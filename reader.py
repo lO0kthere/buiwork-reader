@@ -27,6 +27,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 
@@ -81,7 +82,7 @@ def fetch_page(handle):
 def element_text(el):
     for br in el.find_all("br"):
         br.replace_with("\n")
-    txt = el.get_text().replace("\xa0", " ")
+    txt = unicodedata.normalize("NFKC", el.get_text()).replace("\xa0", " ")
     return "\n".join(line.rstrip() for line in txt.split("\n")).strip()
 
 
@@ -178,7 +179,7 @@ def extract_title(text):
     cleaned = [l for l in cleaned if l]
     for l in cleaned[:6]:
         m = re.match(r"^(job )?(title|position)\s*[:\-]\s*(.+)$", l, re.I)
-        if m:
+        if m and not re.match(r"\d", m.group(3).strip()):
             return _finish_title(m.group(3))
     for l in cleaned[:4]:
         if not GENERIC_TITLE.match(l) and len(l) >= 3:
@@ -191,7 +192,7 @@ def find_place(text):
     lines = text.split("\n")
     zone = None
     for l in lines[:30]:
-        m = re.match(r"^\W*(work |job )?(location|place|duty station|place of work)\s*[:\-]\s*(.+)$", l.strip(), re.I)
+        m = re.match(r"^\W*(work |job )?(locations?|place|duty station|place of work)\s*[:\-]\s*(.+)$", l.strip(), re.I)
         if m:
             zone = m.group(3).strip()
             break
@@ -279,6 +280,7 @@ def classify(title, body, tags, handle):
     t = title.lower().replace("_", " ")
     b = body.lower().replace("_", " ")
     first = re.sub(r"https?://\S+", " ", b[:900])
+    pos = " ".join(raw_positions(body)).lower().replace("_", " ")
     sub_scores = {}
     for sub, chan, kws in C.FIELDS:
         s_title = 0
@@ -287,6 +289,8 @@ def classify(title, body, tags, handle):
             pat = r"(?<![a-z0-9])%s" % re.escape(kw)
             if re.search(pat, t):
                 s_title += 4 if " " in kw.strip() else 3   # multi-word keywords are more specific
+            elif pos and re.search(pat, pos):
+                s_title += 3 if " " in kw.strip() else 2   # job positions listed in the ad
             elif re.search(pat, b):
                 s_body += 1
         sub_scores[sub] = [min(s_title, 6) + min(s_body, 3), chan]
@@ -295,14 +299,15 @@ def classify(title, body, tags, handle):
         sub = C.TAG_TO_SUBFIELD.get(tg)
         if sub and sub in sub_scores and sub not in tag_boost:
             tag_boost.add(sub)
-            sub_scores[sub][0] += 3
+            sub_scores[sub][0] += 2
     chan_score = {}
     for sub, (sc, chan) in sub_scores.items():
         chan_score[chan] = max(chan_score.get(chan, 0), sc)
     for chan, hints in HINTS.items():
         n = sum(1 for h in set(tags) if h in hints)
         chan_score[chan] = chan_score.get(chan, 0) + min(2 * n, 4)
-    ngo = any(re.search(p, first) for p in C.NGO_PHRASES) or any(h in C.NGO_TAGS for h in tags)
+    ngo = (any(re.search(p, first) for p in C.NGO_PHRASES) or any(h in C.NGO_TAGS for h in tags)
+           or handle in C.SOURCE_NGO)
     un = any(re.search(p, first) for p in C.UN_PHRASES)
     if ngo:
         chan_score["health"] = chan_score.get("health", 0) + 8
@@ -310,7 +315,7 @@ def classify(title, body, tags, handle):
     if hint:
         chan_score[hint] = chan_score.get(hint, 0) + 2
     best_chan = max(chan_score, key=lambda c: chan_score[c]) if chan_score else None
-    if not best_chan or chan_score[best_chan] < 2:
+    if not best_chan or chan_score[best_chan] < C.MIN_SCORE:
         return None
     weak = set(C.WEAK_SUBFIELDS)
     in_chan = [(sub, sc - (2 if sub in weak else 0), sc) for sub, (sc, ch) in sub_scores.items() if ch == best_chan]
@@ -321,7 +326,7 @@ def classify(title, body, tags, handle):
         if tag not in fields:
             fields.append(tag)
     if len(fields) < 2:
-        others = sorted(((sc, sub) for sub, (sc, ch) in sub_scores.items() if ch != best_chan and sc >= 3),
+        others = sorted(((sc, sub) for sub, (sc, ch) in sub_scores.items() if ch != best_chan and sc >= (3 if ngo else 4)),
                         key=lambda x: -x[0])
         if others:
             fields.append(others[0][1])
@@ -354,8 +359,21 @@ def position_lines(body):
     return out
 
 
+def raw_positions(body):
+    """Short job-position lines, original case (used to sort multi-job ads)."""
+    out = []
+    for line in body.split("\n"):
+        if SKIPLINE.search(line):
+            continue
+        l = EMOJI.sub("", line).strip()
+        l = re.sub(r"^\W*(position\s*\d*\s*[:.\-;]?\s*|\d+\s*[.:)\-]\s*)", "", l, flags=re.I).strip(" :-")
+        if 2 <= len(l.split()) <= 9:
+            out.append(l)
+    return out[:25]
+
+
 def contacts(text):
-    emails = set(e.lower() for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text))
+    emails = set(e.lower().rstrip(".") for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text))
     phones = set(re.sub(r"\D", "", p)[-9:] for p in re.findall(r"(?:\+?251|0)[\s\-]?\d[\d\s\-]{7,}", text))
     return emails | phones
 
@@ -372,7 +390,7 @@ def is_duplicate(title, body, posted):
         if len(inter) >= 3 and len(inter) >= 0.6 * min(len(lines), len(pl)):
             return True
         tr = SequenceMatcher(None, tn, p["tn"]).ratio()
-        if ct and ct & set(p.get("ct", [])) and tr >= 0.8:
+        if ct and ct & set(p.get("ct", [])) and (inter or tr >= 0.8):
             return True
         sm = SequenceMatcher(None, bn, p["bn"])
         if sm.quick_ratio() < 0.6:
@@ -475,6 +493,53 @@ def tg(token, method, payload):
     raise RuntimeError("Telegram %s failed after retries" % method)
 
 
+def tg_call(token, method, payload):
+    """Single Telegram call that never raises: returns (ok, data)."""
+    try:
+        r = requests.post("https://api.telegram.org/bot%s/%s" % (token, method), json=payload, timeout=20)
+        data = r.json()
+    except (requests.RequestException, ValueError):
+        return False, {"description": "no valid answer from Telegram"}
+    return bool(data.get("ok")), data
+
+
+def preflight(token, chats):
+    """Check the bot token and that the bot can post in every target chat. Prints what is wrong."""
+    ok, me = tg_call(token, "getMe", {})
+    if not ok:
+        print("!! BOT_TOKEN was rejected by Telegram (%s). Re-create the BOT_TOKEN secret with the token from BotFather."
+              % me.get("description"))
+        return False
+    bot = me["result"]
+    print("Bot token OK: @%s" % bot.get("username"))
+    good = True
+    for chat in chats:
+        ok, data = tg_call(token, "getChat", {"chat_id": chat})
+        if not ok:
+            print("!! %s: Telegram says '%s'. Check: the username is spelled exactly right and starts with @, the "
+                  "channel is Public (not Private), and it exists." % (chat, data.get("description")))
+            good = False
+            continue
+        ok, m = tg_call(token, "getChatMember", {"chat_id": chat, "user_id": bot["id"]})
+        if not ok:
+            print("!! %s was found, but the bot is not an admin there (%s). Add @%s as administrator with Post Messages."
+                  % (chat, m.get("description"), bot.get("username")))
+            good = False
+            continue
+        st = m["result"].get("status")
+        if st not in ("administrator", "creator"):
+            print("!! %s: the bot is only '%s'. Make @%s an administrator with Post Messages."
+                  % (chat, st, bot.get("username")))
+            good = False
+        elif st == "administrator" and m["result"].get("can_post_messages") is False:
+            print("!! %s: the bot is an admin but cannot post. Turn on 'Post Messages' for @%s."
+                  % (chat, bot.get("username")))
+            good = False
+        else:
+            print("   OK: %s (bot can post)" % chat)
+    return good
+
+
 def post_job(token, chat, job, route_note=""):
     url = "https://t.me/%s/%d" % (job["chan"], job["id"])
     markup = {"inline_keyboard": [[{"text": "View original & apply", "url": url}]]}
@@ -497,6 +562,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--backfill", type=int, default=int(os.environ.get("BACKFILL") or 0))
     ap.add_argument("--only")
+    ap.add_argument("--check", action="store_true", help="only check the token and channels, then stop")
     ap.add_argument("--fixture", help="parse this saved HTML file instead of fetching (testing)")
     args = ap.parse_args()
     dry = args.dry_run or os.environ.get("DRY_RUN", "").lower() == "true"
@@ -505,6 +571,14 @@ def main():
     admin = os.environ.get("ADMIN_CHAT", "").strip()
     if not dry and not token:
         sys.exit("BOT_TOKEN is not set (use --dry-run to test without it)")
+
+    if not dry:
+        targets = [test_chat] if test_chat else list(C.CHANNELS.values())
+        print("Posting to: %s" % ", ".join(targets))
+        if not preflight(token, targets):
+            sys.exit("Stopping: fix the problem(s) marked !! above, then run again. Nothing was posted.")
+    if args.check:
+        return
 
     state = load_state()
     now = datetime.now(timezone.utc)
@@ -574,7 +648,7 @@ def main():
                 try:
                     post_job(token, chat, job, note)
                 except RuntimeError as e:
-                    print("    ! could not post (%s); will retry next run" % e)
+                    print("    ! could not post to %s (%s); will retry next run" % (chat, e))
                     state["last_id"][handle] = m["id"] - 1
                     break
                 time.sleep(C.SECONDS_BETWEEN_POSTS)
