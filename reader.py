@@ -468,9 +468,11 @@ def trim(text, n):
 
 
 def build_text(job, limit, route_note=""):
-    head = "%s\U0001F4BC <b>%s</b>\n\U0001F5D3 Posted: %s   \U0001F4CD %s\n%s\n\n" % (
-        route_note, esc(job["title"]), fmt_date(job["date"]), esc(job["place"]), " ".join(job["tags"]))
-    foot = '\n\nSource: <a href="https://t.me/%s">@%s</a>' % (job["chan"], job["chan"])
+    """Clean card layout: bold title, labelled lines, collapsible original, hashtags, source."""
+    head = "%s<b>%s</b>\n\nPosted: <b>%s</b>\n\nPlace: <b>%s</b>\n\n" % (
+        route_note, esc(job["title"]), fmt_date(job["date"]), esc(job["place"]))
+    foot = '\n\n%s\n\nSource: <a href="https://t.me/%s">@%s</a>' % (
+        " ".join(job["tags"]), job["chan"], job["chan"])
     visible_overhead = vis_len(head + foot) + 5
     body = trim(job["body"], max(200, limit - visible_overhead))
     return head + "<blockquote expandable>%s</blockquote>" % esc(body) + foot
