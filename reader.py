@@ -116,22 +116,37 @@ def parse_page(page):
 
 
 # --------------------------------------------------------------------------- text helpers
-PROMO = re.compile(r"(t\.me/joinchat|t\.me/\+|telegram\.me/joinchat|join (us|our) (on |at )?(channel|group|telegram)|"
-                   r"subscribe|share (this|to) |advertis|^\W*(https?://)?(fb\.me|facebook\.com)/\S+\W*$)", re.I)
+PROMO = re.compile("|".join("(?:%s)" % p for p in C.PROMO_PATTERNS), re.I | re.M)
+DISPLAY_DROP = re.compile("|".join("(?:%s)" % p for p in C.DISPLAY_ONLY_DROP), re.I)
+FOOT = re.compile(C.FOOTER_CUT, re.I)
 
 
-def clean_body(text, handle):
+def clean_body(text, handle, display=True):
+    """Remove promotion lines for the source channel and navigation footers."""
     keep = []
     for line in text.split("\n"):
-        s = line.strip()
-        if s and (re.search(r"t\.me/%s\b" % re.escape(handle), s, re.I) or PROMO.search(s)):
-            continue
+        s_ = line.strip()
+        if s_:
+            if FOOT.search(s_):
+                break
+            if PROMO.search(s_) or re.search(r"t\.me/%s\b" % re.escape(handle), s_, re.I):
+                continue
+            if display and DISPLAY_DROP.search(s_):
+                continue
+            if re.search(r"@%s\b" % re.escape(handle), s_, re.I) and len(s_) < 120:
+                continue
         keep.append(line)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip()
+    out = "\n".join(keep).replace("[view details below]", "(see the original post for full details)")
+    out = re.sub(r"(?m)^[ \t\u2501\u2500_=\-*\u2022]{3,}$", "", out)
+    return re.sub(r"\n{3,}", "\n\n", out).strip()
 
 
 def hashtags(text):
-    return [h.lower() for h in re.findall(r"#([A-Za-z0-9_]+)", text)]
+    """Source hashtags, lowercase, underscores removed (so #health_care == #healthcare)."""
+    return [h.lower().replace("_", "") for h in re.findall(r"#([A-Za-z0-9_]+)", text)]
+
+
+HINTS = {chan: set(h.replace("_", "") for h in hs) for chan, hs in C.HASHTAG_HINTS.items()}
 
 
 def is_hashtag_line(line):
@@ -143,6 +158,19 @@ GENERIC_TITLE = re.compile(r"^(job )?(vacancy|vacancies|opportunity|announcement
                            r"we are hiring|hiring|new vacancy|urgent|apply now)\b", re.I)
 
 
+def _finish_title(t):
+    t = re.sub(r"\s+", " ", t).strip()
+    if ethiopic_ratio(t) > 0.3:
+        m = re.search(r"\(([A-Za-z][^)]{2,80})\)", t)
+        if m:
+            t = m.group(1).strip()
+    if len(t) > 100:
+        cut = t[:90]
+        cut = cut[:cut.rfind(" ")] if " " in cut else cut
+        t = cut.rstrip(" ,.;:-") + "..."
+    return t
+
+
 def extract_title(text):
     raw = [l for l in text.split("\n") if l.strip()]
     lines = [l for l in raw if not is_hashtag_line(l.strip())]
@@ -151,10 +179,10 @@ def extract_title(text):
     for l in cleaned[:6]:
         m = re.match(r"^(job )?(title|position)\s*[:\-]\s*(.+)$", l, re.I)
         if m:
-            return m.group(3).strip()[:140]
+            return _finish_title(m.group(3))
     for l in cleaned[:4]:
         if not GENERIC_TITLE.match(l) and len(l) >= 3:
-            return (l[:137] + "...") if len(l) > 140 else l
+            return _finish_title(l)
     return "Job opening"
 
 
@@ -179,8 +207,8 @@ def find_place(text):
         for town in C.OTHER_TOWNS:
             if re.search(r"\b%s\b" % re.escape(town.lower()), low):
                 return town, "Other"
-    if zone:
-        return zone[:40], "Other"
+    if zone and len(zone) <= 40:
+        return zone, "Other"
     return "Not stated", "Other"
 
 
@@ -250,7 +278,7 @@ def scam_hit(text):
 def classify(title, body, tags, handle):
     t = title.lower().replace("_", " ")
     b = body.lower().replace("_", " ")
-    first = b[:700]
+    first = re.sub(r"https?://\S+", " ", b[:900])
     sub_scores = {}
     for sub, chan, kws in C.FIELDS:
         s_title = 0
@@ -261,14 +289,20 @@ def classify(title, body, tags, handle):
                 s_title += 4 if " " in kw.strip() else 3   # multi-word keywords are more specific
             elif re.search(pat, b):
                 s_body += 1
-        sub_scores[sub] = (min(s_title, 6) + min(s_body, 3), chan)
+        sub_scores[sub] = [min(s_title, 6) + min(s_body, 3), chan]
+    tag_boost = set()
+    for tg in tags:
+        sub = C.TAG_TO_SUBFIELD.get(tg)
+        if sub and sub in sub_scores and sub not in tag_boost:
+            tag_boost.add(sub)
+            sub_scores[sub][0] += 3
     chan_score = {}
     for sub, (sc, chan) in sub_scores.items():
         chan_score[chan] = max(chan_score.get(chan, 0), sc)
-    for chan, hints in C.HASHTAG_HINTS.items():
-        n = sum(1 for h in tags if h in hints)
+    for chan, hints in HINTS.items():
+        n = sum(1 for h in set(tags) if h in hints)
         chan_score[chan] = chan_score.get(chan, 0) + min(2 * n, 4)
-    ngo = any(re.search(p, first) for p in C.NGO_PHRASES) or any(h in ("ngo", "un", "ngos", "humanitarian") for h in tags)
+    ngo = any(re.search(p, first) for p in C.NGO_PHRASES) or any(h in C.NGO_TAGS for h in tags)
     un = any(re.search(p, first) for p in C.UN_PHRASES)
     if ngo:
         chan_score["health"] = chan_score.get("health", 0) + 8
@@ -278,9 +312,10 @@ def classify(title, body, tags, handle):
     best_chan = max(chan_score, key=lambda c: chan_score[c]) if chan_score else None
     if not best_chan or chan_score[best_chan] < 2:
         return None
-    in_chan = [(sub, sc) for sub, (sc, ch) in sub_scores.items() if ch == best_chan]
+    weak = set(C.WEAK_SUBFIELDS)
+    in_chan = [(sub, sc - (2 if sub in weak else 0), sc) for sub, (sc, ch) in sub_scores.items() if ch == best_chan]
     in_chan.sort(key=lambda x: -x[1])  # stable: config order breaks ties
-    fields = [in_chan[0][0]] if in_chan and in_chan[0][1] > 0 else []
+    fields = [in_chan[0][0]] if in_chan and in_chan[0][2] > 0 else []
     if ngo:
         tag = "UN" if un else "NGO"
         if tag not in fields:
@@ -300,23 +335,59 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
+SKIPLINE = re.compile(r"(deadline|location|apply|experience|education|qualification|degree|requirement|salary|"
+                      r"how to|email|phone|tel\b|http|www|@|gender|vacan|posted|company)", re.I)
+
+
+def position_lines(body):
+    """Short lines such as job positions, normalised. Used to spot the same multi-job ad in two channels."""
+    out = set()
+    for line in body.split("\n"):
+        if SKIPLINE.search(line):
+            continue
+        l = EMOJI.sub("", line).strip()
+        l = re.sub(r"^\W*(position\s*\d*\s*[:.\-]?\s*|\d+\s*[.:)\-]\s*)", "", l, flags=re.I)
+        l = re.sub(r"[^a-z0-9 ]+", " ", l.lower()).strip()
+        words = l.split()
+        if 2 <= len(words) <= 9:
+            out.add(" ".join(words))
+    return out
+
+
+def contacts(text):
+    emails = set(e.lower() for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text))
+    phones = set(re.sub(r"\D", "", p)[-9:] for p in re.findall(r"(?:\+?251|0)[\s\-]?\d[\d\s\-]{7,}", text))
+    return emails | phones
+
+
 def is_duplicate(title, body, posted):
     tn, bn = norm(title), norm(body)[:500]
+    lines = position_lines(body)
+    ct = contacts(body)
     for p in posted:
         if p["bn"] == bn:
+            return True
+        pl = set(p.get("ln", []))
+        inter = lines & pl
+        if len(inter) >= 3 and len(inter) >= 0.6 * min(len(lines), len(pl)):
+            return True
+        tr = SequenceMatcher(None, tn, p["tn"]).ratio()
+        if ct and ct & set(p.get("ct", [])) and tr >= 0.8:
             return True
         sm = SequenceMatcher(None, bn, p["bn"])
         if sm.quick_ratio() < 0.6:
             continue
         br = sm.ratio()
-        if br >= 0.85:
-            return True
-        if br >= 0.6 and SequenceMatcher(None, tn, p["tn"]).ratio() >= 0.9:
+        if br >= 0.85 or (br >= 0.6 and tr >= 0.9):
             return True
     return False
 
 
 # --------------------------------------------------------------------------- decision
+def snippet(text):
+    return re.sub(r"\s+", " ", text).strip()[:80]
+
+
 def decide(msg, handle, state, now):
     text = msg["text"]
     if not text.strip():
@@ -324,26 +395,30 @@ def decide(msg, handle, state, now):
     if msg["date"] and now - msg["date"] > timedelta(days=C.MAX_AGE_DAYS):
         return None, "older than %d days" % C.MAX_AGE_DAYS
     if not looks_like_job(text):
-        return None, "not a job ad"
-    if ethiopic_ratio(text) > 0.5:
-        return None, "mostly Amharic"
-    body = clean_body(text, handle)
+        return None, "not a job ad | " + snippet(text)
+    if ethiopic_ratio(text) > C.AMHARIC_MAX_RATIO:
+        return None, "mostly Amharic | " + snippet(text)
+    body = clean_body(text, handle, display=True)
+    ctext = clean_body(text, handle, display=False)
     if deadline_passed(text, now.astimezone(EAT).date()):
-        return None, "deadline already passed"
+        return None, "deadline already passed | " + snippet(text)
     hit = scam_hit(text)
     if hit:
-        return None, "scam pattern: %s" % hit
+        return None, "scam pattern: %s | %s" % (hit, snippet(text))
     title = extract_title(body)
     place, city_tag = find_place(body)
     has_et = city_tag != "Other" or place in C.OTHER_TOWNS
     if not has_et and re.search(C.FOREIGN, body.lower()):
-        return None, "outside Ethiopia"
-    cls = classify(title, body, hashtags(text), handle)
+        return None, "outside Ethiopia | " + snippet(text)
+    cls = classify(title, ctext, hashtags(text), handle)
     if not cls:
-        return None, "no field match"
+        return None, "no field match | " + snippet(text)
     if is_duplicate(title, body, state["posted"]):
-        return None, "duplicate"
-    tags = ["#%s" % f for f in cls["fields"]] + ["#%s" % city_tag]
+        return None, "duplicate | " + snippet(text)
+    tags = ["#%s" % f for f in cls["fields"]]
+    if place != "Not stated":
+        tags.append("#%s" % ("Ethiopia" if city_tag == "Other" and "ethiopia" in place.lower()
+                             and place not in C.OTHER_TOWNS else city_tag))
     return {"title": title, "body": body, "place": place, "city_tag": city_tag, "tags": tags,
             "channel": cls["channel"], "fields": cls["fields"], "date": msg["date"] or now,
             "chan": msg["chan"], "id": msg["id"], "photo": msg["photo"]}, None
@@ -484,7 +559,8 @@ def main():
                 break
             job, why = decide(m, handle, state, now)
             if not job:
-                reasons[why.split(":")[0]] = reasons.get(why.split(":")[0], 0) + 1
+                key = why.split("|")[0].split(":")[0].strip()
+                reasons[key] = reasons.get(key, 0) + 1
                 print("    skip #%d: %s" % (m["id"], why))
                 state["last_id"][handle] = max(state["last_id"].get(handle, 0), m["id"])
                 continue
@@ -503,7 +579,8 @@ def main():
                     break
                 time.sleep(C.SECONDS_BETWEEN_POSTS)
             state["posted"].append({"t": now.isoformat(), "tn": norm(job["title"]), "bn": norm(job["body"])[:500],
-                                    "src": handle, "ch": job["channel"]})
+                                    "ln": sorted(position_lines(job["body"]))[:40],
+                                    "ct": sorted(contacts(job["body"]))[:6], "src": handle, "ch": job["channel"]})
             state["last_id"][handle] = max(state["last_id"].get(handle, 0), m["id"])
             posted_n += 1
             got += 1
@@ -517,6 +594,11 @@ def main():
     if reasons:
         print("  skipped: " + ", ".join("%s=%d" % kv for kv in sorted(reasons.items(), key=lambda x: -x[1])))
     print("  total posted this run: %d%s" % (posted_n, " (dry run, nothing sent)" if dry else ""))
+
+
+if __name__ == "__main__":
+    main()
+
 
 
 if __name__ == "__main__":
