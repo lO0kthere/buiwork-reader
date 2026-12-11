@@ -23,12 +23,17 @@ SOURCES = [
     (3, "ngojobethiopia"),       # NGO jobs Ethiopia
     (3, "ngovacancy"),           # NGO vacancy in Ethiopia
     (3, "josad_software"),       # Josad Software Jobs
-    (3, "ethio_software_jobs"),  # Ethio Software Jobs
+    # (3, "ethio_software_jobs"),  # no web preview, returned nothing; add back if it ever works
     (3, "michujobs"),            # Michu Jobs
 ]
 
 # Channels whose posts lean towards one of your field channels.
 SOURCE_HINTS = {"ngojobethiopia": "health", "ngovacancy": "health"}
+# Channels that post ONLY NGO/UN jobs: everything from them goes to Health & NGO
+SOURCE_NGO = ["ngojobethiopia", "ngovacancy"]
+
+# A job needs at least this score to be sorted (1 = any keyword hit, 2 = stricter)
+MIN_SCORE = 1
 
 # ---------------------------------------------------------------------------
 # 2. YOUR FIELD CHANNELS (public usernames, with the @)
@@ -87,7 +92,8 @@ SCAM_NEGATION = r"(does not|do not|doesn't|don't|never|no|free of charge|without
 # ---------------------------------------------------------------------------
 # 6. NGO / UN employers -> always go to the Health & NGO channel
 # ---------------------------------------------------------------------------
-NGO_PHRASES = [r"non[- ]governmental", r"\b(international|local|national) ngo\b", r"united nations", r"\bun agency\b",
+NGO_PHRASES = [r"non[- ]?governmental", r"non-?profit", r"terms of reference", r"\btor\b", r"coopi",
+               r"cooperazione internazionale", r"samaritan", r"hanns r\.? neumann", r"\bhrns\b", r"cheshire", r"\b(international|local|national) ngo\b", r"united nations", r"\bun agency\b",
                r"unhcr", r"unicef", r"\bwfp\b", r"world food programme", r"undp", r"unfpa", r"unesco", r"unops",
                r"\bocha\b", r"usaid", r"\bfao\b", r"\biom\b", r"refugee council", r"save the children",
                r"world vision", r"oxfam", r"mercy corps", r"plan international", r"international rescue committee",
@@ -134,7 +140,7 @@ FIELDS = [
                           "back end", "backend", "mobile app", "android", "web developer", "devops", "qa engineer",
                           "tester", "data engineer", "data scientist", "machine learning", "python", "php",
                           "react", "node.js", "flutter", "laravel"]),
-    ("Networking", "tech", ["network engineer", "networking", "cisco", "telecom", "fiber", "fibre", "radio engineer"]),
+    ("Networking", "tech", ["network engineer", "cisco", "telecom", "fiber", "fibre", "radio engineer"]),
     ("Civil", "tech", ["civil engineer", "structural", "site engineer", "road engineer", "quantity surveyor",
                        "land surveyor", "survey engineer", "highway", "water engineer", "construction engineer",
                        "geotechnical", "hydrolog"]),
@@ -178,6 +184,8 @@ FIELDS = [
     ("GeneralWorker", "skilled", ["daily laborer", "daily labourer", "general worker", "helper", "laborer",
                                   "labourer", "porter", "messenger", "office boy", "handyman",
                                   "low and medium skilled"]),
+    ("Agriculture", "skilled", ["agronom", "agricultur", "veterinar", "livestock", "poultry", "farm", "horticultur",
+                                "crop", "forestry", "irrigation", "animal feed", "dairy"]),
     # ---- Business & Management
     ("Accounting", "business", ["accountant", "accounting", "bookkeep", "auditor", "audit", "cashier", "tax ",
                                 "payroll", "budget officer", "accounts"]),
