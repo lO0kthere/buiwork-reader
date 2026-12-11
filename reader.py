@@ -326,7 +326,7 @@ def classify(title, body, tags, handle):
         if tag not in fields:
             fields.append(tag)
     if len(fields) < 2:
-        others = sorted(((sc, sub) for sub, (sc, ch) in sub_scores.items() if ch != best_chan and sc >= 4),
+        others = sorted(((sc, sub) for sub, (sc, ch) in sub_scores.items() if ch != best_chan and sc >= (3 if ngo else 4)),
                         key=lambda x: -x[0])
         if others:
             fields.append(others[0][1])
@@ -493,6 +493,53 @@ def tg(token, method, payload):
     raise RuntimeError("Telegram %s failed after retries" % method)
 
 
+def tg_call(token, method, payload):
+    """Single Telegram call that never raises: returns (ok, data)."""
+    try:
+        r = requests.post("https://api.telegram.org/bot%s/%s" % (token, method), json=payload, timeout=20)
+        data = r.json()
+    except (requests.RequestException, ValueError):
+        return False, {"description": "no valid answer from Telegram"}
+    return bool(data.get("ok")), data
+
+
+def preflight(token, chats):
+    """Check the bot token and that the bot can post in every target chat. Prints what is wrong."""
+    ok, me = tg_call(token, "getMe", {})
+    if not ok:
+        print("!! BOT_TOKEN was rejected by Telegram (%s). Re-create the BOT_TOKEN secret with the token from BotFather."
+              % me.get("description"))
+        return False
+    bot = me["result"]
+    print("Bot token OK: @%s" % bot.get("username"))
+    good = True
+    for chat in chats:
+        ok, data = tg_call(token, "getChat", {"chat_id": chat})
+        if not ok:
+            print("!! %s: Telegram says '%s'. Check: the username is spelled exactly right and starts with @, the "
+                  "channel is Public (not Private), and it exists." % (chat, data.get("description")))
+            good = False
+            continue
+        ok, m = tg_call(token, "getChatMember", {"chat_id": chat, "user_id": bot["id"]})
+        if not ok:
+            print("!! %s was found, but the bot is not an admin there (%s). Add @%s as administrator with Post Messages."
+                  % (chat, m.get("description"), bot.get("username")))
+            good = False
+            continue
+        st = m["result"].get("status")
+        if st not in ("administrator", "creator"):
+            print("!! %s: the bot is only '%s'. Make @%s an administrator with Post Messages."
+                  % (chat, st, bot.get("username")))
+            good = False
+        elif st == "administrator" and m["result"].get("can_post_messages") is False:
+            print("!! %s: the bot is an admin but cannot post. Turn on 'Post Messages' for @%s."
+                  % (chat, bot.get("username")))
+            good = False
+        else:
+            print("   OK: %s (bot can post)" % chat)
+    return good
+
+
 def post_job(token, chat, job, route_note=""):
     url = "https://t.me/%s/%d" % (job["chan"], job["id"])
     markup = {"inline_keyboard": [[{"text": "View original & apply", "url": url}]]}
@@ -515,6 +562,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--backfill", type=int, default=int(os.environ.get("BACKFILL") or 0))
     ap.add_argument("--only")
+    ap.add_argument("--check", action="store_true", help="only check the token and channels, then stop")
     ap.add_argument("--fixture", help="parse this saved HTML file instead of fetching (testing)")
     args = ap.parse_args()
     dry = args.dry_run or os.environ.get("DRY_RUN", "").lower() == "true"
@@ -523,6 +571,14 @@ def main():
     admin = os.environ.get("ADMIN_CHAT", "").strip()
     if not dry and not token:
         sys.exit("BOT_TOKEN is not set (use --dry-run to test without it)")
+
+    if not dry:
+        targets = [test_chat] if test_chat else list(C.CHANNELS.values())
+        print("Posting to: %s" % ", ".join(targets))
+        if not preflight(token, targets):
+            sys.exit("Stopping: fix the problem(s) marked !! above, then run again. Nothing was posted.")
+    if args.check:
+        return
 
     state = load_state()
     now = datetime.now(timezone.utc)
@@ -592,7 +648,7 @@ def main():
                 try:
                     post_job(token, chat, job, note)
                 except RuntimeError as e:
-                    print("    ! could not post (%s); will retry next run" % e)
+                    print("    ! could not post to %s (%s); will retry next run" % (chat, e))
                     state["last_id"][handle] = m["id"] - 1
                     break
                 time.sleep(C.SECONDS_BETWEEN_POSTS)
