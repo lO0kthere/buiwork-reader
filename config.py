@@ -87,14 +87,19 @@ SCAM_NEGATION = r"(does not|do not|doesn't|don't|never|no|free of charge|without
 # ---------------------------------------------------------------------------
 # 6. NGO / UN employers -> always go to the Health & NGO channel
 # ---------------------------------------------------------------------------
-NGO_PHRASES = [r"\bngos?\b", r"non[- ]governmental", r"united nations", r"\bun agency\b", r"unhcr", r"unicef", r"\bwfp\b",
-               r"world food programme", r"undp", r"unfpa", r"unesco", r"unops", r"\bocha\b", r"usaid", r"\bfao\b",
-               r"\biom\b", r"refugee council", r"save the children", r"world vision", r"oxfam", r"mercy corps",
-               r"plan international", r"international rescue committee", r"concern worldwide", r"helvetas",
-               r"christian aid", r"action against hunger", r"red cross", r"catholic relief", r"cordaid",
-               r"care international", r"care ethiopia", r"medecins", r"\bmsf\b", r"amref", r"fhi ?360",
-               r"jhpiego", r"pathfinder", r"intrahealth", r"world health organization", r"humanitarian",
-               r"technoserve", r"\bgiz\b", r"\bjica\b", r"world bank", r"african union", r"\bunep\b", r"\bunwomen\b"]
+NGO_PHRASES = [r"non[- ]governmental", r"\b(international|local|national) ngo\b", r"united nations", r"\bun agency\b",
+               r"unhcr", r"unicef", r"\bwfp\b", r"world food programme", r"undp", r"unfpa", r"unesco", r"unops",
+               r"\bocha\b", r"usaid", r"\bfao\b", r"\biom\b", r"refugee council", r"save the children",
+               r"world vision", r"oxfam", r"mercy corps", r"plan international", r"international rescue committee",
+               r"concern worldwide", r"helvetas", r"christian aid", r"action against hunger", r"red cross",
+               r"catholic relief", r"cordaid", r"care international", r"care ethiopia", r"medecins", r"\bmsf\b",
+               r"amref", r"fhi ?360", r"jhpiego", r"pathfinder", r"intrahealth", r"world health organization",
+               r"technoserve", r"\bgiz\b", r"\bjica\b", r"world bank", r"african union", r"\bunep\b",
+               r"\bunwomen\b", r"\bipas\b", r"\bpact\b ethiopia", r"clinton health", r"\bcdc\b", r"\bifrc\b",
+               r"\bicrc\b"]
+# Hashtags (underscores removed, lowercase) that mark an NGO or UN job
+NGO_TAGS = ["ngo", "ngos", "ngojobs", "ngojob", "un", "unjobs", "undpjobs", "unicefjobs", "unhcrjobs",
+            "humanitarianjobs", "ngovacancy"]
 UN_PHRASES = [r"united nations", r"unhcr", r"unicef", r"\bwfp\b", r"undp", r"unfpa", r"unesco", r"unops", r"\bocha\b",
               r"\bfao\b", r"\biom\b", r"\bunep\b", r"world health organization"]
 
@@ -211,3 +216,40 @@ HASHTAG_HINTS = {
                  "banking", "human_resource", "sales", "marketing", "management", "law", "procurement",
                  "logistics", "economics"],
 }
+
+
+# ---------------------------------------------------------------------------
+# 8. CLEANING: lines that are promotion for the source channel are removed from the reposted quote
+# ---------------------------------------------------------------------------
+PROMO_PATTERNS = [
+    r"t\.me/joinchat", r"t\.me/\+", r"telegram\.me/joinchat",
+    r"join (us|our) (on |at )?(channel|group|telegram)", r"^\W*join\b.*@\w+", r"subscribe",
+    r"share (this|to|with)\b", r"don.t forget to share", r"\u12eb\u130b\u1229",          # Amharic "share"
+    r"browse \d+\+? job", r"^\W*from\s*:.*(@|\.com|\.net|\.org)", r"^\W*_{2,}\W*$", r"^[\s=\-]{3,}$", r"^\W*private client\W*$",
+    r"^\W*\d+ jobs? posted\W*$", r"^\W*website link\b", r"@geezalert_bot", r"telegram \u120b\u12ed",
+    r"advertis", r"^\W*(https?://)?(fb\.me|facebook\.com)/\S+\W*$",
+    r"^\W*@\w+(\s*[|]\s*\S+)*\W*$",          # a line that is only @handles
+]
+# Lines dropped only from the reposted quote (still used for sorting)
+DISPLAY_ONLY_DROP = [r"^\W*related jobs\s*:"]
+# Everything from the first line matching this onwards is cut (navigation blocks)
+FOOTER_CUT = r"explore more jobs"
+
+# Posts with more than this share of Amharic letters are skipped (network is English-only)
+AMHARIC_MAX_RATIO = 0.3
+
+# Hashtags the source attaches (underscores removed, lowercase) -> sub-field. +3 each.
+TAG_TO_SUBFIELD = {
+    "sales": "Sales", "marketing": "Marketing", "accounting": "Accounting", "finance": "Finance",
+    "banking": "Banking", "humanresource": "HR", "humanresources": "HR", "hr": "HR", "recruitment": "HR",
+    "logistics": "Logistics", "supplychain": "Procurement", "procurement": "Procurement",
+    "administration": "Admin", "secretarial": "Secretary", "law": "Legal", "legal": "Legal", "ict": "ICT",
+    "software": "Software", "engineering": "Engineering", "teaching": "Teaching", "nursing": "Nurse",
+    "pharmacy": "Pharmacy", "laboratory": "Laboratory", "security": "Security", "driver": "Driver",
+    "construction": "Construction", "hospitality": "Hospitality", "architecture": "Architecture",
+    "design": "Design", "translation": "Translation", "research": "Research", "media": "Media",
+    "customerservice": "CustomerService", "textile": "Textile", "garment": "Garment",
+}
+
+# Generic sub-fields lose to a more specific one in the same channel
+WEAK_SUBFIELDS = ["Management", "Admin", "Engineering"]
