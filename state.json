@@ -3,8 +3,8 @@
   "etcareersjobs": 3669,
   "ethiojobsofficial": 18316,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 108922,
-  "geezjobs_ethiopia": 26572,
+  "freelance_ethio": 108924,
+  "geezjobs_ethiopia": 26573,
   "Ethiojob1Vacancy": 45662,
   "Ethiojobs2000": 66965,
   "Ethiojobshubs": 33802,
@@ -462,25 +462,72 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:11:02.855140+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description recordkeeping general ledger recording daily transactions maintaining journals and ledgers and keeping financial data organized account reconciliation matching bank statements acc see the original post for full details hamernassa pharmaceuticals plc verified company",
+   "ln": [
+    "hamernassa pharmaceuticals plc",
+    "job title accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:11:02.855140+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description sales representative product sales regional territory coverage full time education experience gender base salary commission bsc or ba degree 1 3 years real estate preferred not mandatory male e see the original post for full details",
+   "ln": [
+    "1 3 years",
+    "applicants needed male",
+    "bsc or ba",
+    "e see the original post for full details",
+    "job title sales",
+    "job type on site permanent full time",
+    "not mandatory",
+    "product sales regional territory coverage full time",
+    "real estate",
+    "sales representative"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:11:02.855140+00:00",
+   "tn": "graduate trainee",
+   "bn": "graduate trainee company samanu plc employment fulltime permanent place of work kality deadline date december 30 2026 19 days left job summary we are seeking a motivated ambitious and career driven management trainee to gain practical experience across different departments of the company the successful candidate will work alongside managers undertake delegated responsibilities and participate in a comprehensive training programme designed to develop their knowledge of business operations manage",
+   "ln": [
+    "employment fulltime permanent",
+    "graduate trainee",
+    "job summary",
+    "place of work kality"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-11T12:02:44.382846+00:00",
-  "ethiojobsofficial": "2026-12-11T12:02:44.382846+00:00",
-  "ethreporterjobs": "2026-12-11T12:02:44.382846+00:00",
-  "freelance_ethio": "2026-12-11T12:02:44.382846+00:00",
-  "geezjobs_ethiopia": "2026-12-11T12:02:44.382846+00:00",
-  "Ethiojob1Vacancy": "2026-12-11T12:02:44.382846+00:00",
-  "Ethiojobs2000": "2026-12-11T12:02:44.382846+00:00",
-  "Ethiojobshubs": "2026-12-11T12:02:44.382846+00:00",
-  "ethio_job_vacancy1": "2026-12-11T12:02:44.382846+00:00",
-  "sera7": "2026-12-11T12:02:44.382846+00:00",
-  "vacancyforallethio": "2026-12-11T12:02:44.382846+00:00",
-  "josad_software": "2026-12-11T12:02:44.382846+00:00",
-  "michujobs": "2026-12-11T12:02:44.382846+00:00",
-  "ngojobethiopia": "2026-12-11T12:02:44.382846+00:00",
-  "ngovacancy": "2026-12-11T12:02:44.382846+00:00",
-  "vacancy3": "2026-12-11T12:02:44.382846+00:00"
+  "etcareersjobs": "2026-12-11T12:11:02.855140+00:00",
+  "ethiojobsofficial": "2026-12-11T12:11:02.855140+00:00",
+  "ethreporterjobs": "2026-12-11T12:11:02.855140+00:00",
+  "freelance_ethio": "2026-12-11T12:11:02.855140+00:00",
+  "geezjobs_ethiopia": "2026-12-11T12:11:02.855140+00:00",
+  "Ethiojob1Vacancy": "2026-12-11T12:11:02.855140+00:00",
+  "Ethiojobs2000": "2026-12-11T12:11:02.855140+00:00",
+  "Ethiojobshubs": "2026-12-11T12:11:02.855140+00:00",
+  "ethio_job_vacancy1": "2026-12-11T12:11:02.855140+00:00",
+  "sera7": "2026-12-11T12:11:02.855140+00:00",
+  "vacancyforallethio": "2026-12-11T12:11:02.855140+00:00",
+  "josad_software": "2026-12-11T12:11:02.855140+00:00",
+  "michujobs": "2026-12-11T12:11:02.855140+00:00",
+  "ngojobethiopia": "2026-12-11T12:11:02.855140+00:00",
+  "ngovacancy": "2026-12-11T12:11:02.855140+00:00",
+  "vacancy3": "2026-12-11T12:11:02.855140+00:00"
  },
  "alerted": {}
 }
