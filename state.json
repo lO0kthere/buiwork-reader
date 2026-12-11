@@ -1,14 +1,14 @@
 {
  "last_id": {
-  "etcareersjobs": 3669,
-  "ethiojobsofficial": 18316,
+  "etcareersjobs": 3675,
+  "ethiojobsofficial": 18336,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 108924,
-  "geezjobs_ethiopia": 26573,
+  "freelance_ethio": 108968,
+  "geezjobs_ethiopia": 26578,
   "Ethiojob1Vacancy": 45662,
-  "Ethiojobs2000": 66965,
-  "Ethiojobshubs": 33802,
-  "ethio_job_vacancy1": 22886,
+  "Ethiojobs2000": 66984,
+  "Ethiojobshubs": 33804,
+  "ethio_job_vacancy1": 22892,
   "sera7": 28600,
   "vacancyforallethio": 14433,
   "josad_software": 5894,
@@ -509,18 +509,588 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "samanu plc 3 job vacancies in ethiopia 2026",
+   "bn": "samanu plc 3 job vacancies in ethiopia 2026 samanu plc invites qualified fresh graduates and experienced professionals to apply for the following positions available positions 1 graduate trainee fresh graduates 2 mechanic 3 operator location kality addis ababa experience fresh graduates experienced deadline december 30 2026 apply see details https etcareers com jobs samanu plc 3 job vacancies fresh graduates experienced professionals 2026 54bda144 samanuplc ethiopiajobs freshgraduatejobs enginee",
+   "ln": [
+    "available positions",
+    "graduate trainee fresh graduates",
+    "samanuplc ethiopiajobs freshgraduatejobs engineeringjobs addisababajobs"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "new life training and event center 3 job vacancies 152 positions 2026",
+   "bn": "new life training and event center 3 job vacancies 152 positions 2026 new life training and event center invites qualified applicants to apply for the following opportunities in hawassa available positions 1 front desk receptionist 2 positions 2 follow up student progress officer 100 positions 3 youth life skills trainer facilitator 50 positions location hawassa employment full time part time deadline december 18 2026 how to apply submit your cv cover letter and relevant credentials in person or",
+   "ln": [
+    "available positions",
+    "employment full time part time",
+    "follow up student progress officer 100 positions",
+    "front desk receptionist 2 positions",
+    "hawassajobs teachingjobs freshgraduatejobs ethiopiajobs",
+    "youth life skills trainer facilitator 50 positions"
+   ],
+   "ct": [
+    "926878467",
+    "nitabuka29@gmail.com"
+   ],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "social media host on camera presenter",
+   "bn": "akoya group vacancy social media host 2026 akoya group is inviting qualified applicants to apply for its social media host on camera presenter position in addis ababa position social media host on camera presenter required number 5 career level entry level fresh graduate employment type full time location addis ababa salary etb 39 568 97 gross attractive commission deadline january 11 2027 requirements relevant education at least 6 months of experience and a demo video or portfolio apply see det",
+   "ln": [
+    "addisababajobs mediajobs marketingjobs ethiopiajobs",
+    "career level entry level fresh graduate",
+    "employment type full time",
+    "required number 5",
+    "social media host on camera presenter"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "ict support internship uneca 2026",
+   "bn": "ict support internship uneca 2026 the united nations economic commission for africa uneca invites qualified applicants to apply for an ict support internship in addis ababa location addis ababa duration 6 months employment type internship unpaid deadline december 16 2026 apply here https etcareers com jobs ict support in it network maintenance and upgrade works 5ccb5696 unecajobs internship ictjobs freshgraduatejobs ethiopiajobs",
+   "ln": [
+    "duration 6 months",
+    "employment type internship unpaid",
+    "ict support internship uneca 2026",
+    "unecajobs internship ictjobs freshgraduatejobs ethiopiajobs"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "amref health africa 8 job vacancies 2026",
+   "bn": "amref health africa 8 job vacancies 2026 amref health africa invites qualified and interested applicants to explore the following career opportunities in ethiopia available positions 1 programme technical officer employment 2 programme technical officer livelihood 3 programme training officer 4 project assistant neglected tropical disease ntds 5 plus 4 additional vacancies work arrangement onsite employment type full time latest posting date december 11 2026 apply see all vacancies https etcaree",
+   "ln": [
+    "amrefhealthafrica ngojobs ethiopiajobs ngojobsinethiopia etcareers",
+    "available positions",
+    "employment type full time",
+    "latest posting date december 11 2026",
+    "programme technical officer employment",
+    "programme technical officer livelihood",
+    "programme training officer",
+    "project assistant neglected tropical disease ntds",
+    "work arrangement onsite"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "junior operator bgi ethiopia 2026",
+   "bn": "junior operator bgi ethiopia 2026 bgi ethiopia invites qualified fresh graduates to apply for its junior operator position qualification bachelor s degree in relevant engineering manufacturing chemistry or food science fields experience 0 2 years locations hawassa sebeta deadline december 21 2026 apply see details https etcareers com jobs bgi ethiopia junior operator job vacancy fresh graduates 2026 f1161915 bgiethiopia freshgraduatejobs ethiopiajobs engineeringjobs manufacturingjobs",
+   "ln": [
+    "bgiethiopia freshgraduatejobs ethiopiajobs engineeringjobs manufacturingjobs",
+    "junior operator bgi ethiopia 2026"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "jr operator sebeta for fresh graduates",
+   "bn": "jr operator sebeta for fresh graduates at bgi ethiopia categories engineering fmcg manufacturing location sebeta deadline dec 21 2026 career level junior level 1 3 years number of people required 1 requirements the position requires a minimum of bachelors degree in manufacturing technology or industrial mechanics or industrial electricity or electrical engineering mechanical engineering industrial engineering electricity or electronic engineering chemistry chemical engineering food science0 2 ye",
+   "ln": [
+    "at bgi ethiopia",
+    "career level junior level 1 3 years",
+    "categories engineering fmcg manufacturing",
+    "jr operator sebeta for fresh graduates",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "physiotherapist",
+   "bn": "physiotherapist at teklehaimanot general hospital categories customerservice location somale tera addis ababa deadline dec 20 2026 career level entry level fresh graduate experience level 0 1 years number of people required 1 requirements bachelor of science degree in physiotherapy physical therapy from a recognized educational institution valid professional license registration as required by the relevant ethiopian regulatory authority relevant clinical experience is preferred",
+   "ln": [
+    "at teklehaimanot general hospital",
+    "career level entry level fresh graduate",
+    "categories customerservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "marketing manager",
+   "bn": "marketing manager at komari beverage categories sales marketing location addis ababa deadline dec 27 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements qualificationseducationba or ma degree in marketing sales business administration or a closely related field from a recognized university experience5 8 years of experience in brand management or marketing roles with exposure to cross functional collaboration with sales and commercial teams ideal",
+   "ln": [
+    "at komari beverage",
+    "career level senior 5 8 years",
+    "categories sales marketing",
+    "marketing manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "store inventory officer",
+   "bn": "store inventory officer at ga engineering group categories accounting finance location addis ababa deadline dec 18 2026 career level junior level 1 3 years number of people required 1 requirements qualification requirements diploma or bachelor s degree in any field of study 2 4 years of relevant work experience experience in construction or engineering companies is preferred good knowledge of inventory and store management practical knowledge of erp systems good computer skills especially micros",
+   "ln": [
+    "at ga engineering group",
+    "career level junior level 1 3 years",
+    "categories accounting finance",
+    "number of people required 1",
+    "store inventory officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "team leader",
+   "bn": "team leader at caritas switzerland cach categories development projectmanagement management socialsciences communityservice location harar or dire dawa deadline dec 18 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements master s degree in governance development studies political science public administration sociology social work international development or related fields minimum 7 years of progressively experience and minimum 4 years in projec",
+   "ln": [
+    "at caritas switzerland cach",
+    "career level senior 5 8 years",
+    "categories development projectmanagement management socialsciences communityservice",
+    "number of people required 1",
+    "team leader"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "3c electronics sales manager channel sales lead",
+   "bn": "3c electronics sales manager channel sales lead at keshi it solutions one member plc categories sales marketing location addis ababa deadline jan 11 2027 career level mid level 3 5 years number of people required 1 requirements 3 years of sales or channel management experience in 3c electronics based in addis ababa with strong knowledge of the local market familiar with major electronics stores retail chains and wholesalers in addis ababa existing channel resources are a strong plus experience i",
+   "ln": [
+    "3c electronics sales manager channel sales lead",
+    "at keshi it solutions one member plc",
+    "career level mid level 3 5 years",
+    "categories sales marketing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "family planning epi nurse antenatal care",
+   "bn": "family planning epi nurse antenatal care at kadisco general hospital categories healthcare location addis ababa deadline dec 14 2026 career level mid level 3 5 years number of people required 5 requirements education a collage university graduate with degree in nursing or other related fields experiences 2 years of working experience in family planning epi nurse and antenatal care or related tasks special knowledge excellent written and verbal communication skillsconfidentiality team player abil",
+   "ln": [
+    "at kadisco general hospital",
+    "career level mid level 3 5 years",
+    "categories healthcare",
+    "family planning epi nurse antenatal care",
+    "number of people required 5"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "head nurse for aicu medical pediatrics nicu and surgical support service",
+   "bn": "head nurse for aicu medical pediatrics nicu and surgical support service at kadisco general hospital categories healthcare location bole gergi addis ababa deadline dec 14 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements educational requirementsnursing degree bachelor of science in nursing bsn or an equivalent degreeexperienceclinical experience usually requires several years 5 years of experience in critical care nursing leadership experience",
+   "ln": [
+    "at kadisco general hospital",
+    "career level senior 5 8 years",
+    "categories healthcare",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "junior biomedical engineer",
+   "bn": "junior biomedical engineer at kadisco general hospital categories engineering location addis ababa deadline dec 14 2026 career level entry level fresh graduate number of people required 1 requirements education bsc degree in biomedical engineering from a recognized university experience 0 to 2 years of relevant experience fresh graduates with strong internship records are encouraged to apply technical skills basic knowledge of medical equipment maintenance oxygen plant icu laboratory and imaging",
+   "ln": [
+    "at kadisco general hospital",
+    "career level entry level fresh graduate",
+    "categories engineering",
+    "junior biomedical engineer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "senior production manager",
+   "bn": "senior production manager at osaka steel pvt ltd co categories engineering location addis ababa deadline jan 11 2027 career level senior 5 8 years number of people required 1 requirements qualifications and skillsbachelor s degree in manufacturing engineering industrial engineering mechanical engineering productionmanagement or a related field minimum of 4 years of relevant work experience in production or manufacturing management proven experience in supervising and managing production teams st",
+   "ln": [
+    "at osaka steel pvt ltd co",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "number of people required 1",
+    "senior production manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "senior special advisor for infection prevention and control ipc program",
+   "bn": "senior special advisor for infection prevention and control ipc program at ministry of health ethiopia categories healthcare location addis ababa deadline dec 19 2026 career level executive vp director number of people required 1 requirements educational background minimum of a master s degree in infectious diseases public health epidemiology medicine nursing laboratory science or environmental health work experience at least 15 years of experience in a field relevant to the position including 5",
+   "ln": [
+    "at ministry of health ethiopia",
+    "career level executive vp director",
+    "categories healthcare",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "export logistics officer",
+   "bn": "export logistics officer at titan industrial trading plc categories business administration economics logistics transport supplychain management socialsciences communityservice location addis ababa deadline dec 21 2026 career level junior level 1 3 years number of people required 1 requirements required qualifications and experiencebachelor s degree in logistics and supply chain management international trade business administration economics management or a related field minimum of 2 3 years of",
+   "ln": [
+    "at titan industrial trading plc",
+    "career level junior level 1 3 years",
+    "export logistics officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "car sales officer",
+   "bn": "car sales officer at titan industrial trading plc categories business administration sales marketing socialsciences communityservice location addis ababa deadline dec 21 2026 career level mid level 3 5 years number of people required 1 requirements required qualifications and experiencebachelor s degree or diploma in marketing sales management business administration business management or a related field bachelor s degree holders minimum 2 years of relevant professional experience diploma holde",
+   "ln": [
+    "at titan industrial trading plc",
+    "car sales officer",
+    "career level mid level 3 5 years",
+    "categories business administration sales marketing socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "construction material manufacturing project implementation advisor",
+   "bn": "construction material manufacturing project implementation advisor at titan industrial trading plc categories development projectmanagement engineering socialsciences communityservice location addis ababa deadline dec 21 2026 career level executive vp director number of people required 1 requirements education requirements minimum degree bachelor s degree bsc beng in mechanical engineering metallurgical engineering industrial engineering civil engineering or manufacturing production engineering ",
+   "ln": [
+    "at titan industrial trading plc",
+    "career level executive vp director",
+    "categories development projectmanagement engineering socialsciences communityservice",
+    "construction material manufacturing project implementation advisor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "senior electrical or electromechanical engineer",
+   "bn": "senior electrical or electromechanical engineer at titan industrial trading plc categories engineering naturalsciences socialsciences communityservice location addis ababa deadline dec 21 2026 career level senior 5 8 years number of people required 1 requirements required qualifications and competencies educational qualificationbsc degree in electrical electromechanical or mechanical engineering or a related field work experienceminimum of five 5 years of relevant professional experience prefera",
+   "ln": [
+    "at titan industrial trading plc",
+    "career level senior 5 8 years",
+    "categories engineering naturalsciences socialsciences communityservice",
+    "number of people required 1",
+    "senior electrical or electromechanical engineer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "the network of ethiopian women s associations terms of reference",
+   "bn": "the network of ethiopian women s associations terms of reference at network of ethiopian women s associations newa categories consultancy training location addis ababa deadline dec 16 2026 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements 10 proposal submission requirementsinterested and eligible applicants are invited to submit both technical and financial proposals containing the following a technical proposalorganizational profile and rele",
+   "ln": [
+    "at network of ethiopian women s associations newa",
+    "career level junior level 1 3 years",
+    "categories consultancy training",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "junior accountant",
+   "bn": "junior accountant at yada business group plc categories accounting finance location addis ababa deadline jan 11 2027 career level entry level fresh graduate experience level 0 1 years number of people required 1 requirements 3 educational qualificationsbachelor s degree in accounting and finance accounting or a related field fresh graduates are encouraged to apply relevant work experience is an advantage 4 required skills and competenciesbasic knowledge of accounting principles and financial pro",
+   "ln": [
+    "at yada business group plc",
+    "career level entry level fresh graduate",
+    "categories accounting finance",
+    "junior accountant",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "maintenance technician",
+   "bn": "job title maintenance technician job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description mmca trading plc vacancy announcement company name fasteco micro electric mobility location addis ababa ethiopia employment type full time we are looking for qualified skilled responsible hard see the original post for full details m m c a trading p l c verified company",
+   "ln": [
+    "applicants needed male",
+    "employment type full time",
+    "job title maintenance technician",
+    "job type on site permanent full time",
+    "m m c a trading p l c",
+    "mmca trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "cad cam designer",
+   "bn": "job title cad cam designer job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation 20 000 etb monthly deadline december 30th 2026 description we are looking for a highly skilled creative and experienced metal fabrication designer to join our team the ideal candidate must have a minimum of 3 years of relevant professional experience with see the original post for full details yohannes tinsae and friends metal work partnership verified com",
+   "ln": [
+    "applicants needed male",
+    "job title cad cam designer",
+    "job type on site permanent full time",
+    "yohannes tinsae and friends metal work partnership"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "receptionist",
+   "bn": "job title receptionist job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description role overview we are looking for an experienced polished and hospitality driven receptionist to serve as the primary point of contact for residents guests and service providers at a premier luxury see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title receptionist",
+    "job type on site permanent full time",
+    "premier luxury see the original post for full details",
+    "role overview"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "senior accountant",
+   "bn": "job title senior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description supervise and manage daily accounting operations and financial transactions prepare review and maintain accurate financial statements and management reports monitor accounts pa see the original post for full details superpower trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title senior accountant",
+    "job type on site permanent full time",
+    "superpower trading plc",
+    "supervise and manage daily accounting operations and financial transactions"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "video editor",
+   "bn": "job title video editor job type remote part time work location addis ababa ethiopia salary compensation 25 000 etb monthly deadline december 14th 2026 description job description we re looking for a skilled video editor to join our editing team and create engaging high quality videos for a faceless youtube channel monthly workload 6 videos per month approxi see the original post for full details",
+   "ln": [
+    "job description",
+    "job title video editor",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "video editor",
+   "bn": "job title video editor job type remote permanent full time work location addis ababa ethiopia salary compensation 40 000 etb monthly deadline december 15th 2026 description job description we re looking for a motion graphics video editor to join our agency editing team and create engaging talking head youtube videos you should be comfortable adding clean motion graphics see the original post for full details",
+   "ln": [
+    "job description",
+    "job title video editor",
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "call center agent english speaking",
+   "bn": "job title call center agent english speaking job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 13th 2026 description position call center agent amharic english speaking job type contractual 1 year with a high possibility of extension salary negotiable based on exprience and skill set job location addis see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "call center agent amharic english speaking",
+    "job title call center agent english speaking",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "sales and social media host",
+   "bn": "job title sales and social media host job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation fixed one time deadline december 15th 2026 description tiktok video daily live 3 see the original post for full details",
+   "ln": [
+    "3 see the original post for full details",
+    "applicants needed female",
+    "daily live",
+    "job title sales and social media host",
+    "job type on site permanent full time",
+    "tiktok video"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "social media manager",
+   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 19th 2026 description job title social media manager tiktok content creator fmcg soap manufacturing company ahla trading and industry job type contractual freelance hybrid location addis ababa kality ar see the original post for full details",
+   "ln": [
+    "job title social media manager",
+    "job type contractual freelance hybrid",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "data engineer azure fabric",
+   "bn": "job title data engineer azure fabric job type remote permanent full time work location addis ababa ethiopia salary compensation 130 000 etb monthly deadline december 18th 2026 description the client is a seattle area ai advisory firm that builds ai agents and applications this role is on a pilot transforming two large us mental health clinics you build and run the data pipelines behi see the original post for full details",
+   "ln": [
+    "job title data engineer azure fabric",
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "physiotherapist",
+   "bn": "physiotherapist company teklehaimanot general hospital employment fulltime internship place of work addis ababa deadline date december 20 2026 9 days left job summary we are seeking a qualified and patient focused physiotherapist to provide comprehensive physiotherapy and rehabilitation services the successful candidate will be responsible for assessing patients developing individualized treatment plans delivering appropriate therapeutic interventions and monitoring patient progress qualificatio",
+   "ln": [
+    "employment fulltime internship",
+    "job summary",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "regional chief risk officer for africa",
+   "bn": "regional chief risk officer for africa company world bank group employment fulltime contract place of work nairobi kenya addis ababa ethiopia dar es salaam tanzania deadline date january 05 2027 25 days left duties and accountabilities lead risk service delivery and the cir work program across africa exercise delegated decision making authority close to operational teams set and uphold standards for timeliness quality and impact act as the risk counterpart to regional industry and division direc",
+   "ln": [
+    "duties and accountabilities",
+    "employment fulltime contract",
+    "regional chief risk officer for africa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "junior accountant",
+   "bn": "0 deadline december 15 2026 ethiochicken invites qualified applicants for the following job position position junior accountant education qualifications and requirement ba in in accounting and finance how to apply online https ethiojobshub com ethiochicken job vacancy 7",
+   "ln": [
+    "ba in in accounting and finance",
+    "ethiochicken invites qualified applicants for the following job position",
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "0 kadisco general hospital job vacancy",
+   "bn": "0 kadisco general hospital job vacancy deadline january 9 2027 kadisco general hospital is the sister company of one of the leading paint manufacturing company position 1 junior medical radiologic technologist position 2 senior general practitioner position 3 reception cashier qualifications bsc degree or diploma in medical radiologic technology family medicine internal medicine accounting finance business management or a related field how to apply https ethiojobshub com kadisco general hospital",
+   "ln": [
+    "junior medical radiologic technologist",
+    "reception cashier",
+    "senior general practitioner"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "",
+   "bn": "deadline december 15 2026 hijra is looking for dynamic energetic conscious and service oriented individuals to make part of its team position 1 branch manager ii position 2 branch manager i position 3 senior database middleware administrator education bachelor s degree in accounting management economics or related fields bachelor s degree in accounting management economics computer science it or related fields how to apply online https ethiojobshub com hijra bank jobs vacancy 2026 7",
+   "ln": [
+    "branch manager i",
+    "branch manager ii",
+    "senior database middleware administrator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "0 samanu plc job vacancy",
+   "bn": "0 samanu plc job vacancy deadline december 30 2026 samanu plc vacancy for fresh graduates and qualified applicants position 1 graduate trainee qualifications ba degree in mechanical chemical and applied chemistry experience fresh graduate position 2 mechanic education diploma or level iii iv in automotive mechanics automotive technology mechanical engineering or a related field experience minimum 3 years of relevant experience as an auto mechanic position 3 operator qualifications diploma techni",
+   "ln": [
+    "graduate trainee"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T23:47:51.526755+00:00",
+   "tn": "jr operator for fresh graduates",
+   "bn": "bgi ethiopia vacancy for fresh graduates qualified applicants deadline december 21 2026 bgi have made a promise to work day in and day out for ethiopia and ethiopians to be a shining sign of hope position jr operator for fresh graduates qualification bachelors degree in manufacturing technology or industrial mechanics or industrial electricity or electrical engineering mechanical engineering industrial engineering electricity or electronic engineering chemistry chemical engineering food science ",
+   "ln": [
+    "jr operator for fresh graduates"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-11T12:11:02.855140+00:00",
-  "ethiojobsofficial": "2026-12-11T12:11:02.855140+00:00",
-  "ethreporterjobs": "2026-12-11T12:11:02.855140+00:00",
-  "freelance_ethio": "2026-12-11T12:11:02.855140+00:00",
-  "geezjobs_ethiopia": "2026-12-11T12:11:02.855140+00:00",
-  "Ethiojob1Vacancy": "2026-12-11T12:11:02.855140+00:00",
-  "Ethiojobs2000": "2026-12-11T12:11:02.855140+00:00",
-  "Ethiojobshubs": "2026-12-11T12:11:02.855140+00:00",
-  "ethio_job_vacancy1": "2026-12-11T12:11:02.855140+00:00",
+  "etcareersjobs": "2026-12-11T23:47:51.526755+00:00",
+  "ethiojobsofficial": "2026-12-11T23:47:51.526755+00:00",
+  "ethreporterjobs": "2026-12-11T23:47:51.526755+00:00",
+  "freelance_ethio": "2026-12-11T23:47:51.526755+00:00",
+  "geezjobs_ethiopia": "2026-12-11T23:47:51.526755+00:00",
+  "Ethiojob1Vacancy": "2026-12-11T23:47:51.526755+00:00",
+  "Ethiojobs2000": "2026-12-11T23:47:51.526755+00:00",
+  "Ethiojobshubs": "2026-12-11T23:47:51.526755+00:00",
+  "ethio_job_vacancy1": "2026-12-11T23:47:51.526755+00:00",
   "sera7": "2026-12-11T12:11:02.855140+00:00",
   "vacancyforallethio": "2026-12-11T12:11:02.855140+00:00",
   "josad_software": "2026-12-11T12:11:02.855140+00:00",
