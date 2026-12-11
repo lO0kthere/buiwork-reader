@@ -1,40 +1,486 @@
 {
  "last_id": {
-  "etcareersjobs": 3666,
-  "ethiojobsofficial": 18313,
+  "etcareersjobs": 3669,
+  "ethiojobsofficial": 18316,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 108913,
-  "geezjobs_ethiopia": 26569,
-  "Ethiojob1Vacancy": 45659,
+  "freelance_ethio": 108922,
+  "geezjobs_ethiopia": 26572,
+  "Ethiojob1Vacancy": 45662,
   "Ethiojobs2000": 66965,
-  "Ethiojobshubs": 33799,
-  "ethio_job_vacancy1": 22885,
-  "sera7": 28597,
-  "vacancyforallethio": 14428,
-  "josad_software": 5891,
+  "Ethiojobshubs": 33802,
+  "ethio_job_vacancy1": 22886,
+  "sera7": 28600,
+  "vacancyforallethio": 14433,
+  "josad_software": 5894,
   "michujobs": 8325,
-  "ngojobethiopia": 1276,
+  "ngojobethiopia": 1279,
   "ngovacancy": 28,
   "vacancy3": 23123
  },
- "posted": [],
+ "posted": [
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "engineering corporation of oromia eco 5 job vacancies 2026",
+   "bn": "engineering corporation of oromia eco 5 job vacancies 2026 engineering corporation of oromia invites qualified and experienced professionals to apply for the following positions available positions 1 quality engineer 2 office engineer 3 material engineer 4 project manager 5 senior structural engineer work locations various project sites in ethiopia qualification bsc msc in relevant fields language afan oromo proficiency mandatory for the first four positions advantageous for senior structural en",
+   "ln": [
+    "available positions",
+    "ethiopiajobs engineeringjobs civilengineering eco etcareers",
+    "material engineer",
+    "office engineer",
+    "project manager",
+    "quality engineer",
+    "senior structural engineer"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "brand promoter event facilitator",
+   "bn": "komari beverage plc 47 brand promoter event facilitator vacancies 2026 komari beverage plc is inviting qualified and energetic applicants to join its team as brand promoters and event facilitators on a part time contractual basis position brand promoter event facilitator vacancies 47 qualification high school diploma or equivalent age requirement 21 years and above locations addis ababa and other listed locations daily wage etb 700 1 000 work schedule part time contractual female applicants are ",
+   "ln": [
+    "brand promoter event facilitator",
+    "daily wage etb 700 1 000",
+    "ethiopiajobs parttimejobs marketingjobs freshjobs etcareers",
+    "work schedule part time contractual"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "sington construction engineers plc 5 job vacancies 2026",
+   "bn": "sington construction engineers plc 5 job vacancies 2026 sington construction engineers plc invites qualified and experienced professionals to apply for the following positions available positions 1 senior hr officer 2 junior accountant 3 general foreman 4 office engineer 5 site engineer location addis ababa ethiopia employment type permanent and contract salary negotiable and attractive deadline december 19 2026 how to apply submit your cv application letter and copies of educational credentials",
+   "ln": [
+    "available positions",
+    "contact 251 98686 8833 99",
+    "employment type permanent and contract",
+    "ethiopiajobs constructionjobs engineeringjobs addisababajobs etcareers",
+    "general foreman",
+    "junior accountant",
+    "office engineer",
+    "senior hr officer",
+    "site engineer"
+   ],
+   "ct": [
+    "986868833",
+    "singtoncone2008@gmail.com"
+   ],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "agronomist",
+   "bn": "agronomist at hanns r neumann stiftung hrns categories agriculture development projectmanagement humanresource recruitment location mettu deadline dec 18 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements m sc or b sc degree in plant science agronomy rural development and agricultural innovation agribusiness and value chain management or a closely related field a minimum of 3 years of relevant experience for candidates with an m sc or 5 year",
+   "ln": [
+    "at hanns r neumann stiftung hrns",
+    "career level mid level 3 5 years",
+    "categories agriculture development projectmanagement humanresource recruitment",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "production manager",
+   "bn": "production manager at cadila pharmaceuticals ethiopia plc categories pharmaceutical location galan deadline dec 17 2026 career level senior 5 8 years experience level 8 12 years number of people required 2 requirements b a pharma degreeb a in production pharmacist and minimum of 8 years of preferred experience in manufacturing",
+   "ln": [
+    "at cadila pharmaceuticals ethiopia plc",
+    "career level senior 5 8 years",
+    "categories pharmaceutical",
+    "number of people required 2",
+    "production manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "terms of reference tor for development of prtnership and networking strategy and",
+   "bn": "terms of reference tor for development of prtnership and networking strategy and development of a lobbying and advocacy strategy at cheshire ethiopia categories consultancy training development projectmanagement socialsciences communityservice location addis ababa deadline dec 18 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements a postgraduate degree in development studies business administration management strategic planning international dev",
+   "ln": [
+    "at cheshire ethiopia",
+    "career level senior 5 8 years",
+    "categories consultancy training development projectmanagement socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "qa formulation manager",
+   "bn": "job title qa formulation manager job type on site permanent full time work location others ethiopia salary compensation monthly deadline december 27th 2026 description main responsibilities design and review livestock and poultry feed formulas set raw material acceptance standards and oversee finished feed quality protocols monitor formulat see the original post for full details seedcom animal feeds processing plc verified company",
+   "ln": [
+    "design and review livestock and poultry feed formulas",
+    "job title qa formulation manager",
+    "job type on site permanent full time",
+    "main responsibilities",
+    "monitor formulat see the original post for full details",
+    "seedcom animal feeds processing plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "senior sales professional",
+   "bn": "job title senior sales professional job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description key responsibilities develop and implement sales strategies to achieve company revenue targets identify and pursue new business opportunities across transportation import and export a see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title senior sales professional",
+    "job type on site permanent full time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "social media host on camera presenter",
+   "bn": "job title social media host on camera presenter job type on site contractual work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description we are looking for a confident charismatic and engaging social media host with excellent communication and presentation skills to represent our company in videos and engage audiences across social m see the original post for full details akoya properties verified company",
+   "ln": [
+    "akoya properties",
+    "job title social media host on camera presenter",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "content creator content writing development",
+   "bn": "job title content creator content writing development job type on site permanent full time work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description our company is looking for a creative and talented content creator with strong writing and content development skills to create engaging informative and compelling content that supports the company see the original post for full details akoya properties verified company",
+   "ln": [
+    "akoya properties",
+    "job title content creator content writing development",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "social media manager",
+   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description we are looking for a creative and strategic social media manager to manage our company s social media platforms develop engaging content strategies grow online presence and drive audience engagemen see the original post for full details akoya properties verified company",
+   "ln": [
+    "akoya properties",
+    "job title social media manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "",
+   "bn": "job title job type on site part time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 1st 2027 description driver night shift event industry see the original post for full details sheger wedding store verified company",
+   "ln": [
+    "applicants needed male",
+    "event industry",
+    "job title",
+    "job type on site part time",
+    "night shift",
+    "see the original post for full details",
+    "sheger wedding store"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "social media host",
+   "bn": "job title social media host job type remote contractual work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 24th 2026 description we are hiring we are looking for a confident energetic and well spoken male host to join our team requirements excellent communication skills confident and presentable friendly outgoing see the original post for full details verified company",
+   "ln": [
+    "applicants needed male",
+    "confident and presentable",
+    "excellent communication skills",
+    "friendly outgoing see the original post for full details",
+    "job title social media host",
+    "job type remote contractual",
+    "we are hiring"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "junior accountant",
+   "bn": "junior accountant company berhan insurance s c employment fulltime permanent place of work addis ababa deadline date december 16 2026 5 days left job summary we are seeking a motivated and detail oriented junior accountant to support day to day accounting and financial operations the successful candidate will assist in maintaining accurate financial records processing accounting transactions preparing financial documents and supporting financial reporting activities educational qualifications ba",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "junior accountant",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "agronomist",
+   "bn": "agronomist company hanns r neumann stiftung employment fulltime permanent place of work mettu deadline date december 18 2026 7 days left job summary the agronomist will lead the effective and efficient implementation of coffee and other crop management activities under the yayu project the role involves coordinating field level agronomic interventions investigating crop quality and production challenges developing context specific agronomic practices and overseeing implementation across the proj",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "place of work mettu"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "nyala motors share company vacancy announcement",
+   "bn": "nyala motors share company vacancy announcement nyala motors share company would like to invites competent and interested candidates for the following position position 1 junior ev parts sales counter person position 2 senior import officer position 3 senior order handler and inventory controller position 4 warehouse supervisor position 5 ev passenger vehicles sales manager how to apply for details use the link below and apply https sewaseweth com nyala motors share company job 2",
+   "ln": [
+    "ev passenger vehicles sales manager",
+    "junior ev parts sales counter person",
+    "senior import officer",
+    "senior order handler and inventory controller",
+    "warehouse supervisor"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "hibret insurance s c vacancy announcement",
+   "bn": "hibret insurance s c vacancy announcement hibret insurance s c would like to invites competent and interested candidates for the following position position 1 cashier position 2 secretary position 3 senior secretary position 4 contact office representative position 5 grade 4 branch manager how to apply for details use the link below and apply https sewaseweth com hibret insurance s c job 3 deadline december 15 2026",
+   "ln": [
+    "contact office representative",
+    "grade 4 branch manager",
+    "senior secretary"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "yonab construction vacancy announcement",
+   "bn": "yonab construction vacancy announcement yonab construction would like to invites competent and interested candidates for the following position position 1 junior human resource officer position 2 junior stock accountant position 3 junior mechanical engineer position 4 junior equipment maintenance engineer position 5 low bed assistant driver position 6 tools keeper how to apply for details use the link below and apply https sewaseweth com yonab construction job 34 application deadline december 18",
+   "ln": [
+    "junior equipment maintenance engineer",
+    "junior human resource officer",
+    "junior mechanical engineer",
+    "junior stock accountant",
+    "low bed assistant driver",
+    "tools keeper"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "new jobs by addis ababa university main campus jobs opportunity dec 11 2026",
+   "bn": "new jobs by addis ababa university main campus jobs opportunity dec 11 2026 1 chief basic service officer 2 operations director iii 3 customer management revenue follow up specialist 4 building administrator 5 revenue development specialist 6 endowment resource mobilization specialist 7 investment financial planning specialist 8 donor relations endowment fund management specialist 9 data monitoring evaluation and operations specialist 10 research information data management specialist 11 researc",
+   "ln": [
+    "academic program specialist",
+    "academic scientific writing specialist",
+    "alumni document verification officer",
+    "auditor iv",
+    "building administrator",
+    "chief basic service officer",
+    "core facility specialist",
+    "customer management revenue follow up specialist",
+    "data monitoring evaluation and operations specialist",
+    "documentation specialist iii",
+    "donor relations endowment fund management specialist",
+    "electronic musical instruments maintenance technician",
+    "endowment resource mobilization specialist",
+    "gym key holder fitness trainer",
+    "ict quality assurance risk management specialist",
+    "information desk officer",
+    "investment financial planning specialist",
+    "journal editor",
+    "knowledge management expert",
+    "news current affairs specialist",
+    "operations director iii",
+    "planning specialist",
+    "program entertainment specialist",
+    "quality improvement strategic planning monitoring evaluation specialist",
+    "research grant project administration specialist",
+    "research information data management specialist",
+    "research innovation quality management specialist",
+    "revenue development specialist",
+    "system administrator",
+    "teaching learning support specialist"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "new jobs by ttk private limited company jobs opportunity dec 11 2026",
+   "bn": "new jobs by ttk private limited company jobs opportunity dec 11 2026 1 junior hr officer 2 training and system development senior officer 3 human resource officer 4 procurement officer qualification ba ma in human resource management business administration business management supply chain management business management logistics business administration or a related field location addis ababa outlet how to apply https elelanjobs com job ttk private limited company jobs opportunity dec 11 2026 de",
+   "ln": [
+    "human resource officer",
+    "junior hr officer",
+    "procurement officer",
+    "training and system development senior officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "new jobs by oromia bank jobs opportunity dec 11 2026",
+   "bn": "new jobs by oromia bank jobs opportunity dec 11 2026 1 branch sales and customer service officer bachelor s degree from a recognized higher learning institution in banking finance accounting finance management economics business administration business management or other business and economics related fields of study how to apply https elelanjobs com job branch sales and customer service officer jobs by oromia bank deadline december 18th 2026",
+   "ln": [
+    "branch sales and customer service officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "belayneh kinde general contractor is a progressing and reputable construction company in",
+   "bn": "belayneh kinde general contractor is a progressing and reputable construction company in ethiopia engaged in road building dam and real estate and other construction works to support our projects we are seeking talented individuals who possess the qualifications outlined below for various positions those who meet the requirement we invited to apply with in 10 days after the first date of announcement applicants should bring copy with original documents",
+   "ln": [],
+   "ct": [],
+   "src": "sera7",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "zero year experience addis media network job vacancy announcement",
+   "bn": "zero year experience addis media network job vacancy announcement position 1 director of sales branding and events directorate position 2 afan oromo language senior news reporter position 3 afan oromo language news reporter position 4 afan oromo language junior news reporter position 5 afan oromo language entertainment reporter position 6 afan oromo language junior entertainment reporter position 7 tigrigna language reporter position 8 somaligna language junior reporter position 9 somaligna lang",
+   "ln": [
+    "1 director of sales branding and events directorate",
+    "10 somaligna language assistant editor producer",
+    "11 arabic language reporter",
+    "12 arabic language senior reporter",
+    "2 afan oromo language senior news reporter",
+    "3 afan oromo language news reporter",
+    "4 afan oromo language junior news reporter",
+    "5 afan oromo language entertainment reporter",
+    "6 afan oromo language junior entertainment reporter",
+    "7 tigrigna language reporter",
+    "8 somaligna language junior reporter",
+    "9 somaligna language reporter"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "coopi ethiopia vacancies",
+   "bn": "coopi ethiopia vacancies deadline dec 16 2026 1 business development expert work supervisor education experience ba bsc or ma msc in business economics marketing or related field 3 5 years experience in business development msme support or incubation ngo experience preferred pay contract 64 323 etb gross 30 hardship allowance 6 month contract renewable 2 community mobilizer education experience degree or diploma in cooperative management economics management or social sciences 2 3 years communit",
+   "ln": [
+    "business development expert work supervisor",
+    "details on ethiojobs"
+   ],
+   "ct": [
+    "recruitment.ethiopia@coopi.org"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "junior software engineer",
+   "bn": "junior software engineer company digital deresegn deadline dec 25 2026 salary monthly job type full time company digital deresegn position junior software engineer location addis ababa ethiopia employment type full time experience junior about digital deresegn digital deresegn is a technology company developing comprehensive digital solutions for merchants and businesses in ethiopia our products and services include electronic invoicing dig freelance ethio junior software engineer josad tech job",
+   "ln": [
+    "about digital deresegn",
+    "electronic invoicing dig",
+    "freelance ethio junior software engineer josad tech jobs",
+    "job type full time",
+    "junior software engineer",
+    "our products and services include"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "senior data analyst",
+   "bn": "senior data analyst company simprints deadline jan 11 2027 about us senior data analyst build great technology that improves millions of lives simprints is a nonprot tech company with a mission to radically increase transparency and effectiveness in global development we build ethical inclusive digital id powered by biometrics to verify that health aid and services truly reach people simpr ethiojobs senior data analyst josad tech jobs",
+   "ln": [
+    "about us",
+    "build great technology that improves millions of lives",
+    "ethiojobs senior data analyst josad tech jobs",
+    "senior data analyst"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "senior solutions design manager",
+   "bn": "senior solutions design manager company simprints deadline jan 11 2027 simprints is a nonprot tech company with a mission to radically increase transparency and effectiveness in global development we build ethical inclusive digital id powered by biometrics to verify that health aid and services truly reach people simprints partners with organisations like gavi to boost immunisation rates in developing countries ethiojobs senior solutions design manager josad tech jobs",
+   "ln": [
+    "ethiojobs senior solutions design manager josad tech jobs",
+    "senior solutions design manager"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "junior advisor giz hmccc programme au office",
+   "bn": "junior advisor giz hmccc programme au office location addis ababa office until oct 31 2027 deadline dec 12 2026 full time 1 opening degree bachelor s in environmental science geography international relations law political science or related field experience 0 1 year in knowledge management research communications reporting or project support climate migration preferred au policy familiarity skills ms office research analysis reporting presentations multicultural teamwork role support knowledge ",
+   "ln": [
+    "junior advisor giz hmccc programme au office",
+    "skills ms office research analysis reporting presentations multicultural teamwork"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-11T12:02:44.382846+00:00",
+   "tn": "facility custodian cleaner samaritan s purse",
+   "bn": "facility custodian cleaner samaritan s purse location kobo woldiya debrebirhan office until dec 31 2027 deadline dec 16 2026 full time 3 openings education secondary school completion experience 1 year in cleaning custodial work english amharic regional language proficiency role clean organize offices restrooms kitchen staff accommodations refill water filters report repairs serve guests tea coffee apply submit max 2 page cv 1 page cover letter via samaritan s purse portal https mycareersethiopi",
+   "ln": [
+    "facility custodian cleaner samaritan s purse"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  }
+ ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-11T11:48:55.329165+00:00",
-  "ethiojobsofficial": "2026-12-11T11:48:55.329165+00:00",
-  "ethreporterjobs": "2026-12-11T11:48:55.329165+00:00",
-  "freelance_ethio": "2026-12-11T11:48:55.329165+00:00",
-  "geezjobs_ethiopia": "2026-12-11T11:48:55.329165+00:00",
-  "Ethiojob1Vacancy": "2026-12-11T11:48:55.329165+00:00",
-  "Ethiojobs2000": "2026-12-11T11:48:55.329165+00:00",
-  "Ethiojobshubs": "2026-12-11T11:48:55.329165+00:00",
-  "ethio_job_vacancy1": "2026-12-11T11:48:55.329165+00:00",
-  "sera7": "2026-12-11T11:48:55.329165+00:00",
-  "vacancyforallethio": "2026-12-11T11:48:55.329165+00:00",
-  "josad_software": "2026-12-11T11:48:55.329165+00:00",
-  "michujobs": "2026-12-11T11:48:55.329165+00:00",
-  "ngojobethiopia": "2026-12-11T11:48:55.329165+00:00",
-  "ngovacancy": "2026-12-11T11:48:55.329165+00:00",
-  "vacancy3": "2026-12-11T11:48:55.329165+00:00"
+  "etcareersjobs": "2026-12-11T12:02:44.382846+00:00",
+  "ethiojobsofficial": "2026-12-11T12:02:44.382846+00:00",
+  "ethreporterjobs": "2026-12-11T12:02:44.382846+00:00",
+  "freelance_ethio": "2026-12-11T12:02:44.382846+00:00",
+  "geezjobs_ethiopia": "2026-12-11T12:02:44.382846+00:00",
+  "Ethiojob1Vacancy": "2026-12-11T12:02:44.382846+00:00",
+  "Ethiojobs2000": "2026-12-11T12:02:44.382846+00:00",
+  "Ethiojobshubs": "2026-12-11T12:02:44.382846+00:00",
+  "ethio_job_vacancy1": "2026-12-11T12:02:44.382846+00:00",
+  "sera7": "2026-12-11T12:02:44.382846+00:00",
+  "vacancyforallethio": "2026-12-11T12:02:44.382846+00:00",
+  "josad_software": "2026-12-11T12:02:44.382846+00:00",
+  "michujobs": "2026-12-11T12:02:44.382846+00:00",
+  "ngojobethiopia": "2026-12-11T12:02:44.382846+00:00",
+  "ngovacancy": "2026-12-11T12:02:44.382846+00:00",
+  "vacancy3": "2026-12-11T12:02:44.382846+00:00"
  },
  "alerted": {}
 }
