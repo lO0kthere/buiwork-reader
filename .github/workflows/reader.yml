@@ -1,0 +1,55 @@
+name: BUIWORK reader
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"        # every 30 minutes (GitHub may delay it a few minutes)
+  workflow_dispatch:               # lets you press "Run workflow" by hand
+    inputs:
+      backfill:
+        description: "On the first look at a channel, also post its last N posts"
+        default: "0"
+      dry_run:
+        description: "true = only print what would be posted"
+        default: "false"
+
+concurrency:
+  group: buiwork-reader
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Read source channels and post
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          TEST_CHAT: ${{ vars.TEST_CHAT }}
+          ADMIN_CHAT: ${{ vars.ADMIN_CHAT }}
+          BACKFILL: ${{ github.event.inputs.backfill || '0' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python reader.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "buiwork-reader"
+          git config user.email "reader@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "update state"
+            git pull --rebase
+            git push
+          fi
