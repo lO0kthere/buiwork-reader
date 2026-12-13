@@ -1,19 +1,19 @@
 {
  "last_id": {
-  "etcareersjobs": 3677,
-  "ethiojobsofficial": 18356,
+  "etcareersjobs": 3681,
+  "ethiojobsofficial": 18358,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 108999,
+  "freelance_ethio": 109013,
   "geezjobs_ethiopia": 26586,
   "Ethiojob1Vacancy": 45662,
-  "Ethiojobs2000": 66989,
-  "Ethiojobshubs": 33810,
-  "ethio_job_vacancy1": 22898,
+  "Ethiojobs2000": 66990,
+  "Ethiojobshubs": 33816,
+  "ethio_job_vacancy1": 22902,
   "sera7": 28600,
-  "vacancyforallethio": 14459,
-  "josad_software": 5898,
+  "vacancyforallethio": 14465,
+  "josad_software": 5902,
   "michujobs": 8325,
-  "ngojobethiopia": 1281,
+  "ngojobethiopia": 1282,
   "ngovacancy": 28,
   "vacancy3": 23123
  },
@@ -1814,25 +1814,327 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "coca cola beverages africa 7 job vacancies 2026",
+   "bn": "coca cola beverages africa 7 job vacancies 2026 east africa bottling s c coca cola beverages africa is recruiting qualified professionals for 7 positions in ethiopia available positions 1 quality controller 2 compliance officer 3 people and culture specialist 4 electrical specialist 5 production team leader 6 country lead new category development 7 country lead customer and channel locations addis ababa and dire dawa qualifications bachelor s degree and relevant professional experience depending",
+   "ln": [
+    "available positions",
+    "cocacolajobs ethiopiajobs manufacturingjobs addisababajobs etcareers",
+    "compliance officer",
+    "country lead customer and channel",
+    "country lead new category development",
+    "december 17 2026 4 positions",
+    "december 20 2026 3 positions",
+    "electrical specialist",
+    "people and culture specialist",
+    "production team leader",
+    "quality controller"
+   ],
+   "ct": [
+    "02690206"
+   ],
+   "src": "etcareersjobs",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "addis ababa university aau 31 job vacancies 2026",
+   "bn": "addis ababa university aau 31 job vacancies 2026 addis ababa university invites qualified and experienced applicants for 31 positions at its main campus addis ababa available positions planning specialists auditors system administrators research specialists ict professionals academic specialists administrative officers and more location addis ababa qualification diploma bachelor s and master s degrees deadline december 20 2026 application in person apply see details https etcareers com jobs addi",
+   "ln": [
+    "application in person"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "archive officer",
+   "bn": "archive officer at national transport plc categories accounting finance admin secretarial clerical business administration customerservice logistics transport supplychain communications media journalism location addis ababa deadline dec 25 2026 career level entry level fresh graduate number of people required 1 requirements bachelor s degree in records management information science accounting finance or a related field minimum of 2 years of relevant experience experience in a finance department",
+   "ln": [
+    "archive officer",
+    "at national transport plc",
+    "career level entry level fresh graduate",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "junior accountant",
+   "bn": "junior accountant at national transport plc categories accounting finance business administration economics it computerscience softwareengineering logistics transport supplychain fmcg manufacturing purchasing procurement location addis ababa deadline dec 25 2026 career level entry level fresh graduate experience level 0 1 years number of people required 2 requirements bachelor s degree in accounting and finance or a related field a diploma in accounting with relevant experience may be considered",
+   "ln": [
+    "at national transport plc",
+    "career level entry level fresh graduate",
+    "junior accountant",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "junior ev charging installation engineers",
+   "bn": "job title junior ev charging installation engineers job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 13th 2026 description job vacancy announcement junior electric vehicle ev charging station installation engineers number of positions 3 employment type contract basis work location addis ababa and project sites as req see the original post for full details zembil software and promotions plc verified company",
+   "ln": [
+    "employment type contract basis",
+    "job title junior ev charging installation engineers",
+    "job type on site contractual",
+    "junior electric vehicle ev charging station installation engineers",
+    "number of positions 3",
+    "zembil software and promotions plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "hr officer",
+   "bn": "job title hr officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job vacancy announcement access ethio trading plc access telecom access ethio trading plc is a dynamic and growing import export company engaged in the export of ethiopian commodities including cof see the original post for full details access ethio trading plc verified company",
+   "ln": [
+    "access ethio trading plc",
+    "access ethio trading plc access telecom",
+    "job title hr officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "digital marketing officer",
+   "bn": "job title digital marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description access ethio trading plc position digital marketing officer international trade export promotion about access ethio trading plc about access ethio trading plc access ethio trading plc is a growin see the original post for full details access ethio trading plc verified company",
+   "ln": [
+    "about access ethio trading plc",
+    "access ethio trading plc",
+    "digital marketing officer international trade export promotion",
+    "job title digital marketing officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "cashier",
+   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 14th 2026 description 1 main roles and responsibilities receive and process customer payments for facility bookings services and other transactions issue receipts and maintain accurate daily sales records see the original post for full details",
+   "ln": [
+    "job title cashier",
+    "job type on site permanent full time",
+    "main roles and responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "customer service",
+   "bn": "job title customer service job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 15th 2026 description we are hiring position customer service administration officer required skills and competencies excellent communication and interpersonal skills good command of spoken and written english and see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "customer service administration officer",
+    "excellent communication and interpersonal skills",
+    "job title customer service",
+    "job type on site permanent full time",
+    "required skills and competencies",
+    "we are hiring"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "nail technician",
+   "bn": "job title nail technician job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 19th 2026 description 2 photo portfolio",
+   "ln": [
+    "applicants needed female",
+    "job title nail technician",
+    "job type on site permanent full time",
+    "photo portfolio"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "sales officer",
+   "bn": "job title sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 18th 2026 description company gofere sportswear manufacturing plc apply 0920003278 telegram buiworksupport requirements minimum 1 year of relevant sales experience basic english communication skills see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "basic english communication skills",
+    "job title sales officer",
+    "job type on site permanent full time",
+    "see the original post for full details"
+   ],
+   "ct": [
+    "920003278"
+   ],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "social media manager content creator and admin",
+   "bn": "job title social media manager content creator and admin job type remote freelance work location from anywhere remote applicants needed female salary compensation monthly deadline december 30th 2026 description about the role we are a growing beauty business looking for someone to represent us in addis ababa you will manage our social media create and edit content take care of customers and handle deliver see the original post for full details",
+   "ln": [
+    "about the role",
+    "applicants needed female",
+    "job title social media manager content creator and admin",
+    "job type remote freelance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "senior video editor motion graphics artist fully remote",
+   "bn": "job title senior video editor motion graphics artist fully remote job type remote permanent full time work location addis ababa ethiopia salary compensation 40 000 etb monthly deadline december 15th 2026 description we re hiring a senior video editor with expert level motion graphics and animation skills to create primarily vertical videos with occasional horizontal projects you ll take a supplied voiceover and see the original post for full details",
+   "ln": [
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "customer service officer",
+   "bn": "job vacancy announcement position customer service officer company ashara software ict solution plc duty station addis ababa ethiopia employment type full time job summary ashara software ict solution plc invites qualified motivated and customer oriented applicants to apply for the position of customer service officer the successful candidate will be responsible for handling customer inquiries providing information about company services resolving complaints and ensuring customer satisfaction du",
+   "ln": [
+    "ability to handle customer complaints professionally",
+    "afan oromo required",
+    "amharic required",
+    "basic computer and social media skills",
+    "contact information 0939027923",
+    "customer service officer",
+    "duties and responsibilities",
+    "duty station addis ababa ethiopia",
+    "employment type full time",
+    "english required",
+    "follow up with customers to ensure satisfaction",
+    "good communication and interpersonal skills",
+    "handle customer complaints and provide appropriate solutions",
+    "job summary",
+    "maintain good customer relationships",
+    "record customer feedback and prepare regular reports"
+   ],
+   "ct": [
+    "939027923"
+   ],
+   "src": "Ethiojobs2000",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "new jobs by american college of technology jobs opportunity dec 12 2026",
+   "bn": "new jobs by american college of technology jobs opportunity dec 12 2026 bachelor s degree in human resource and recruitment business administration or a related field business administration management or related fields how to apply https elelanjobs com job american college of technology jobs opportunity dec 12 2026 deadline december 19th 2026",
+   "ln": [
+    "business administration management or related fields"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "ngo jobs by imagine1day international organization jobs opportunity dec 12 2026",
+   "bn": "ngo jobs by imagine1day international organization jobs opportunity dec 12 2026 1 wash officer bachelor s degree in water hydraulic or civil engineering environmental health public health or a related field 2 wash program specialist bachelor s degree in water hydraulic civil or environmental engineering public health or a related wash discipline 3 cpie and gbv officer bachelor s degree in social work psychology sociology gender studies or a related field 4 case management supervisor bachelor s d",
+   "ln": [
+    "case management supervisor",
+    "cpie and gbv officer",
+    "wash officer",
+    "wash program specialist"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "0 titan industrial trading",
+   "bn": "0 titan industrial trading deadline december 21 2026 titan industrial trading invites qualified and energetic candidates for the following positions position 1 junior electrical electromechanical engineer position 2 senior electrical electromechanical engineer position 3 construction material manufacturing advisor position 4 car sales officer position 5 export logistics officer education ba degree in electrical or electromechanical engineering industrialengineering civilengineering productioneng",
+   "ln": [
+    "0 titan industrial trading",
+    "car sales officer",
+    "construction material manufacturing advisor",
+    "export logistics officer",
+    "junior electrical electromechanical engineer",
+    "senior electrical electromechanical engineer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "junior accountant",
+   "bn": "0 yada business group plc vacancy deadline january 11 2027 yada business group plc is looking for a motivated detail oriented and responsible professional to join its finance and administration department as a junior accountant position junior accountant education bachelor s degree in accounting and finance accounting or a related field fresh graduates are encouraged to apply relevant work experience is an advantage how to apply online https ethiojobshub com yada business group vacancy",
+   "ln": [
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "junior accountant",
+   "bn": "national transport plc job vacancy 0 deadline december 25 2026 national transport is the logistics arm of the east african holdings conglomerate that is engaged in diversified sectors position junior accountant qualifications bachelor s degree in accounting and finance or a related field a diploma in accounting with relevant experience may be considered 0 1 year of relevant accounting experience fresh graduates with strong potential are encouraged to apply how to apply https ethiojobshub com nat",
+   "ln": [
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T04:57:47.623057+00:00",
+   "tn": "coca cola company ethiopia job vacancy announcement",
+   "bn": "coca cola company ethiopia job vacancy announcement position 1 compliance officer educational requirement bachelor s degree in accounting and finance or a related field work place addis ababa registration link https ccba erecruit co candidateapp jobs view ccb261210 6 position 2 production team leader first degree in mechanical industrial electrical engineering with a minimum of 3 years relevant experience in manufacturing environment work place addis ababa registration link https ccba erecruit c",
+   "ln": [
+    "1 compliance officer",
+    "2 production team leader",
+    "3 people and culture specialist",
+    "4 electrical specialist",
+    "5 quality controller",
+    "work place addiis ababa",
+    "work place addis ababa",
+    "work place dire dewa"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-12T12:36:59.676469+00:00",
-  "ethiojobsofficial": "2026-12-12T12:36:59.676469+00:00",
-  "ethreporterjobs": "2026-12-12T12:36:59.676469+00:00",
-  "freelance_ethio": "2026-12-12T12:36:59.676469+00:00",
-  "geezjobs_ethiopia": "2026-12-12T12:36:59.676469+00:00",
-  "Ethiojob1Vacancy": "2026-12-12T12:36:59.676469+00:00",
-  "Ethiojobs2000": "2026-12-12T12:36:59.676469+00:00",
-  "Ethiojobshubs": "2026-12-12T12:36:59.676469+00:00",
-  "ethio_job_vacancy1": "2026-12-12T12:36:59.676469+00:00",
-  "sera7": "2026-12-12T12:36:59.676469+00:00",
-  "vacancyforallethio": "2026-12-12T12:36:59.676469+00:00",
-  "josad_software": "2026-12-12T12:36:59.676469+00:00",
-  "michujobs": "2026-12-12T12:36:59.676469+00:00",
-  "ngojobethiopia": "2026-12-12T12:36:59.676469+00:00",
-  "ngovacancy": "2026-12-12T12:36:59.676469+00:00",
-  "vacancy3": "2026-12-12T12:36:59.676469+00:00"
+  "etcareersjobs": "2026-12-13T04:57:47.623057+00:00",
+  "ethiojobsofficial": "2026-12-13T04:57:47.623057+00:00",
+  "ethreporterjobs": "2026-12-13T04:57:47.623057+00:00",
+  "freelance_ethio": "2026-12-13T04:57:47.623057+00:00",
+  "geezjobs_ethiopia": "2026-12-13T04:57:47.623057+00:00",
+  "Ethiojob1Vacancy": "2026-12-13T04:57:47.623057+00:00",
+  "Ethiojobs2000": "2026-12-13T04:57:47.623057+00:00",
+  "Ethiojobshubs": "2026-12-13T04:57:47.623057+00:00",
+  "ethio_job_vacancy1": "2026-12-13T04:57:47.623057+00:00",
+  "sera7": "2026-12-13T04:57:47.623057+00:00",
+  "vacancyforallethio": "2026-12-13T04:57:47.623057+00:00",
+  "josad_software": "2026-12-13T04:57:47.623057+00:00",
+  "michujobs": "2026-12-13T04:57:47.623057+00:00",
+  "ngojobethiopia": "2026-12-13T04:57:47.623057+00:00",
+  "ngovacancy": "2026-12-13T04:57:47.623057+00:00",
+  "vacancy3": "2026-12-13T04:57:47.623057+00:00"
  },
  "alerted": {}
 }
