@@ -1,21 +1,21 @@
 {
  "last_id": {
-  "etcareersjobs": 3681,
-  "ethiojobsofficial": 18358,
+  "etcareersjobs": 3683,
+  "ethiojobsofficial": 18359,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109013,
-  "geezjobs_ethiopia": 26586,
+  "freelance_ethio": 109035,
+  "geezjobs_ethiopia": 26587,
   "Ethiojob1Vacancy": 45662,
-  "Ethiojobs2000": 66990,
-  "Ethiojobshubs": 33816,
-  "ethio_job_vacancy1": 22902,
+  "Ethiojobs2000": 67008,
+  "Ethiojobshubs": 33819,
+  "ethio_job_vacancy1": 22911,
   "sera7": 28600,
-  "vacancyforallethio": 14465,
+  "vacancyforallethio": 14470,
   "josad_software": 5902,
   "michujobs": 8325,
-  "ngojobethiopia": 1282,
+  "ngojobethiopia": 1283,
   "ngovacancy": 28,
-  "vacancy3": 23123
+  "vacancy3": 23136
  },
  "posted": [
   {
@@ -2116,25 +2116,455 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "national transport plc 2 job vacancies 2026",
+   "bn": "national transport plc 2 job vacancies 2026 national transport plc is hiring in addis ababa available positions 1 junior accountant 2 positions fresh graduates encouraged 2 archive officer 1 position location addis ababa employment full time deadline december 25 2026 apply see details https etcareers com jobs national transport 2 fresh graduate job vacancies 1ef167e7",
+   "ln": [
+    "archive officer 1 position",
+    "available positions",
+    "employment full time",
+    "junior accountant 2 positions fresh graduates encouraged",
+    "national transport plc is hiring in addis ababa"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "office administrator viya health enterprise ltd 2026",
+   "bn": "office administrator viya health enterprise ltd 2026 location addis ababa qualification bachelor s degree in business finance or a related field experience minimum 5 years deadline december 28 2026 apply see details https etcareers com jobs office administrator fd3b4e53",
+   "ln": [
+    "office administrator viya health enterprise ltd 2026"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "chinese translator",
+   "bn": "chinese translator at baijia ceramic manufacturing co ltd categories admin secretarial clerical location amhara region in north shewa tulefa deadline jan 13 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements skill excellent chinese",
+   "ln": [
+    "at baijia ceramic manufacturing co ltd",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical",
+    "chinese translator",
+    "number of people required 1",
+    "skill excellent chinese"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "assistant manager",
+   "bn": "job title assistant manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description about go buzz go buzz is a new premium wellness club in addis ababa that brings fitness recovery and behavioural coaching together under one roof we are opening soon and looking for an assistant man see the original post for full details gobuzz health fitness and behavioral consultancy service plc verified",
+   "ln": [
+    "about go buzz",
+    "applicants needed female",
+    "gobuzz health fitness and behavioral consultancy service plc",
+    "job title assistant manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "production supervisor",
+   "bn": "job title production supervisor job type on site permanent full time work location others ethiopia salary compensation monthly deadline december 24th 2026 description production supervisor 1 main roles and responsibilities plan organize and manage daily production activities and shift schedules to achieve production targets supervise production operators see the original post for full details seedcom animal feeds processing plc verified company",
+   "ln": [
+    "1 main roles and responsibilities",
+    "job title production supervisor",
+    "job type on site permanent full time",
+    "production supervisor",
+    "seedcom animal feeds processing plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "customer service officer",
+   "bn": "job title customer service officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description front line account assistance serve as a primary point of contact for walk in phone and digital inquiries handling patient visitor guidance in hospitals guest requests in hotels passenger see the original post for full details ethio tebib hospital verified company",
+   "ln": [
+    "ethio tebib hospital",
+    "job title customer service officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "call center officer",
+   "bn": "job title call center officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description high volume inbound outbound support handle incoming calls and outbound follow ups confirmations or service alerts with clear calm and courteous communication across shift schedules see the original post for full details ethio tebib hospital verified company",
+   "ln": [
+    "ethio tebib hospital",
+    "job title call center officer",
+    "job type on site permanent full time",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "ict officer electrical engineer",
+   "bn": "job title ict officer electrical engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description network hardware installation install and connect wireless access points waps switches routers ip cameras access control card readers alarm panels and audio visual gear configuration see the original post for full details",
+   "ln": [
+    "configuration see the original post for full details",
+    "job title ict officer electrical engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "marketing",
+   "bn": "job title marketing job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 18th 2026 description main role and responsibilities join hello les at launch to grow brand awareness and attract customers for our delivery service across restaurants shops and everyday errands create engaging socia see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title marketing",
+    "job type on site contractual",
+    "main role and responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "graphics designer",
+   "bn": "job title graphics designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 17th 2026 description important please read before applying do not apply if you are a freelancer looking for project based work rather than a full time position you are a junior designer who requires regular guid see the original post for full details memnon printing and textile industries plc verified company",
+   "ln": [
+    "job title graphics designer",
+    "job type on site permanent full time",
+    "memnon printing and textile industries plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "safaricom shop supervisor",
+   "bn": "job title safaricom shop supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description leapfrog software technology africa plc is an authorized legal distributor of safaricom products and services in ethiopia we are looking for motivated responsible and target driven shop supervisors see the original post for full details leapfrog software technology africa plc verified company",
+   "ln": [
+    "job title safaricom shop supervisor",
+    "job type on site permanent full time",
+    "leapfrog software technology africa plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "academic mentor and female tutor",
+   "bn": "job title academic mentor and female tutor job type on site part time work location addis ababa ethiopia applicants needed female salary compensation 25 000 etb monthly deadline december 26th 2026 description provide english and amharic language support help kg children with homework reading writing and general knowledge requirements female tutor strong command of both english and amharic see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "female tutor",
+    "job title academic mentor and female tutor",
+    "job type on site part time",
+    "provide english and amharic language support",
+    "see the original post for full details",
+    "strong command of both english and amharic"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "social media manager content creator",
+   "bn": "job title social media manager content creator job type remote part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description seleme ethiopia travel we are looking for a passionate creative and organized social media manager content creator to take full ownership of our digital presence you will be the voice and visual see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title social media manager content creator",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "personal assistant for household",
+   "bn": "job title personal assistant for household job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description job vacancy personal assistant location bole addis ababa employment type 3 month contract with possibility of extension salary negotiable i am looking for an organized proactive and reliable pe see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "employment type 3 month contract with possibility of extension",
+    "job title personal assistant for household",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "tutor",
+   "bn": "job title tutor job type on site part time work location addis ababa ethiopia salary compensation monthly deadline december 22nd 2026 description liq is looking for dedicated and dynamic tutors to help students excel if you re passionate about making a real difference in a young person s academic life we want to hear from you require see the original post for full details swift technologies plc verified company",
+   "ln": [
+    "job title tutor",
+    "job type on site part time",
+    "require see the original post for full details",
+    "swift technologies plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "executive assistant",
+   "bn": "job title executive assistant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb fixed one time deadline december 20th 2026 description we are looking for an organized proactive and versatile executive assistant to work directly with the ceo across multiple businesses in marketing sports and events the ideal candidate should be res see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title executive assistant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description job details utopia advanced composites manufacturing plc is ethiopia s first gfrc and uhpc manufacturer producing architectural concrete products in addis ababa we re hiring a junior accountant who see the original post for full details utopia advanced composites manufacturing plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job details",
+    "job title accountant",
+    "job type on site permanent full time",
+    "utopia advanced composites manufacturing plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "interior designer",
+   "bn": "job title interior designer job type hybrid freelance work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 27th 2026 description about the project we re developing a hotel apartment project and need a creative interior designer you would shape guest ready spaces that look good work well and last responsibilities devel see the original post for full details",
+   "ln": [
+    "applicants needed male",
+    "devel see the original post for full details",
+    "job title interior designer",
+    "job type hybrid freelance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "featured jobs this week",
+   "bn": "featured jobs this week kindergarten teacher tender officer spa manager marketing client relations officer hrh system strengthening monitoring evaluation and learning social media management specialist readvert terms of reference tor for trainer consulting firm job readiness training junior accountant don t miss out on these fantastic opportunities check more vacancies at geezjobs com stay ahead with real time updates",
+   "ln": [
+    "don t miss out on these fantastic opportunities",
+    "featured jobs this week",
+    "hrh system strengthening monitoring evaluation and learning",
+    "junior accountant",
+    "kindergarten teacher",
+    "marketing client relations officer",
+    "social media management specialist readvert",
+    "spa manager",
+    "stay ahead with real time updates",
+    "tender officer"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "sales light vehicle driver",
+   "bn": "deadline december 18 2026 gift real estate p l c invites interested and qualified candidates for the following job vacancies position sales light vehicle driver education minimum level iv in automotive technology or a related field experience at least 2 years of relevant driving experience preferably in a sales or customer service how to apply online https ethiojobshub com gift business group job vacancy 3",
+   "ln": [
+    "sales light vehicle driver"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "assistant estimator",
+   "bn": "remote his construction llc job vacancy 0 deadline december 18 2026 his construction llc a general contractor firm based in maryland united states is seeking a motivated and detail oriented assistant estimator to join our team position assistant estimator job qualifications bachelor s degree in civil engineering construction managements from a recognized institution required 0 1 year of professional experience this is an entry level role location remote work from home position how to apply onlin",
+   "ln": [
+    "assistant estimator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "junior accountant",
+   "bn": "0 mabex manufacturing plc vacancy deadline january 8 2027 the company is inviting qualified female fresh graduates to apply for the following position position junior accountant education bachelor s degree in accounting and finance experience not required fresh graduates graduation year 2024 2026 gender female how to apply online https ethiojobshub com mabex manufacturing plc vacancy",
+   "ln": [
+    "graduation year 2024 2026",
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "",
+   "bn": "deadline 12 21 2026 safaricom ethiopia would like to invite qualified candidates for the following job positions position 1 manager regional sales m pesa internal external location bahir dar shashamene dessie hosaena mizan aman and ambo ethiopia position 2 manager quality assurance converged charging systems internal external location addis ababa safaricom hq position 3 technical project lead converged charging systems internal external location addis ababa safaricom hq position 4 enterprise int",
+   "ln": [
+    "engineer data center and campus network",
+    "enterprise integration specialist internal external",
+    "lead merchant",
+    "manager quality assurance converged charging systems internal external",
+    "manager regional merchant payment internal external",
+    "manager regional sales m pesa internal external",
+    "specialist management information system mis reporting internal external",
+    "technical project lead converged charging systems internal external",
+    "usage and retention internal external"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "junior accountant",
+   "bn": "yango elegance general trading plc job vacancy deadline december 20 2026 elegance general trading plc is looking for a professional responsible and trustworthy driver to operate our luxury vehicles position junior accountant education ba degree or diploma tvet level iv in accounting finance or a related field experience 0 2 years of relevant experience in accounting receipt issuance or financial administration how to apply online https ethiojobshub com elegance general trading plc job vacancy 2",
+   "ln": [
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "century addis real estate job vacancy",
+   "bn": "century addis real estate job vacancy deadline december 22 2026 century addis construction plc invites qualified and interested candidates for the following positions position 1 marketing promotion and branding officer iv position 2 marketing research officer iv position 3 senior marketing research officer position 4 senior marketing promotion and branding officer position 5 marketing and sales manager how to apply online https ethiojobshub com century addis real estate vacancy",
+   "ln": [
+    "marketing and sales manager",
+    "marketing promotion and branding officer iv",
+    "marketing research officer iv",
+    "senior marketing promotion and branding officer",
+    "senior marketing research officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "namef trading p l c external vacancy 2026",
+   "bn": "namef trading p l c external vacancy 2026 deadline december 18 2026 namef trading p l c invites qualified and interested applicants to apply for the following vacant positions position 1 sales education bachelor s degree in marketing management accounting accounting and finance management business management or economics with relevant experience position 2 senior auditor education bachelor s degree in management accounting accounting and finance management business management or economics with r",
+   "ln": [
+    "employment type full time",
+    "gurd shola around 1001 restaurant",
+    "senior auditor"
+   ],
+   "ct": [
+    "nahomhalefom1214@gmail.com"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "regional clinical service advisor hiv prevention care and treatment",
+   "bn": "project hope position regional clinical service advisor hiv prevention care and treatment education medical doctor md or public health officer ho an mph or clinical specialty is a strong advantage with relevant skills and experience well experienced location multiple regions in ethiopia required no 15 application deadline december 17 2026",
+   "ln": [
+    "project hope",
+    "regional clinical service advisor hiv prevention care and treatment",
+    "required no 15"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "100 data collectors are needed at clinton",
+   "bn": "100 data collectors are needed at clinton application link https clintonhealth app box com s 42fbwcd8pd4ol52eequaxn28h94ex9v1 after finalising the application send your cv to chai ethiopiahr clintonhealthaccess org",
+   "ln": [
+    "100 data collectors are needed at clinton"
+   ],
+   "ct": [
+    "chai-ethiopiahr@clintonhealthaccess.org"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "hawassa university job vacancy announcement",
+   "bn": "hawassa university job vacancy announcement required number 36 position 1 clinical pharmacy specialist i i position 2 pharmaceutical supply chain specialist i i position 3 surgical nurse specialist i i position 4 biomedical engineer position 5 physiotherapy specialist i i position 6 speech and language therapy specialist position 7 level 4 health informatics technician ii 4 ii position 8 level 4 biomedical equipment technician 4 position 9 level 4 autoclave sterilization technician 4 position 10",
+   "ln": [
+    "1 clinical pharmacy specialist i i",
+    "10 level 4 optometry technician 4",
+    "2 pharmaceutical supply chain specialist i i",
+    "3 surgical nurse specialist i i",
+    "4 biomedical engineer",
+    "5 physiotherapy specialist i i",
+    "6 speech and language therapy specialist",
+    "7 level 4 health informatics technician ii 4 ii",
+    "8 level 4 biomedical equipment technician 4",
+    "9 level 4 autoclave sterilization technician 4",
+    "required number 36"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-13T19:41:37.719920+00:00",
+   "tn": "kerchanshe trading company job vacancy announcement",
+   "bn": "kerchanshe trading company job vacancy announcement position 1 cashier maternity cover educational qualification bachelor s degree or diploma in accounting finance or a related field work experience minimum of 1 2 years of relevant work experience in cashiering cash handling or financial operations experience in using accounting software or erp systems is an advantage required number 2 location addis ababa gelan shger city https forms gle hyxbouzdn6ab4cv18 position 2 cashier accountant top urgen",
+   "ln": [
+    "1 cashier maternity cover",
+    "2 cashier accountant top urgent",
+    "3 senior multimedia designer video motion graphics graphic design",
+    "4 meat live animal export operations specialist",
+    "5 livestock procurement and sourcing expert",
+    "duty station farm area",
+    "required number 2"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-13T04:57:47.623057+00:00",
-  "ethiojobsofficial": "2026-12-13T04:57:47.623057+00:00",
-  "ethreporterjobs": "2026-12-13T04:57:47.623057+00:00",
-  "freelance_ethio": "2026-12-13T04:57:47.623057+00:00",
-  "geezjobs_ethiopia": "2026-12-13T04:57:47.623057+00:00",
-  "Ethiojob1Vacancy": "2026-12-13T04:57:47.623057+00:00",
-  "Ethiojobs2000": "2026-12-13T04:57:47.623057+00:00",
-  "Ethiojobshubs": "2026-12-13T04:57:47.623057+00:00",
-  "ethio_job_vacancy1": "2026-12-13T04:57:47.623057+00:00",
-  "sera7": "2026-12-13T04:57:47.623057+00:00",
-  "vacancyforallethio": "2026-12-13T04:57:47.623057+00:00",
-  "josad_software": "2026-12-13T04:57:47.623057+00:00",
-  "michujobs": "2026-12-13T04:57:47.623057+00:00",
-  "ngojobethiopia": "2026-12-13T04:57:47.623057+00:00",
-  "ngovacancy": "2026-12-13T04:57:47.623057+00:00",
-  "vacancy3": "2026-12-13T04:57:47.623057+00:00"
+  "etcareersjobs": "2026-12-13T19:41:37.719920+00:00",
+  "ethiojobsofficial": "2026-12-13T19:41:37.719920+00:00",
+  "ethreporterjobs": "2026-12-13T19:41:37.719920+00:00",
+  "freelance_ethio": "2026-12-13T19:41:37.719920+00:00",
+  "geezjobs_ethiopia": "2026-12-13T19:41:37.719920+00:00",
+  "Ethiojob1Vacancy": "2026-12-13T19:41:37.719920+00:00",
+  "Ethiojobs2000": "2026-12-13T19:41:37.719920+00:00",
+  "Ethiojobshubs": "2026-12-13T19:41:37.719920+00:00",
+  "ethio_job_vacancy1": "2026-12-13T19:41:37.719920+00:00",
+  "sera7": "2026-12-13T19:41:37.719920+00:00",
+  "vacancyforallethio": "2026-12-13T19:41:37.719920+00:00",
+  "josad_software": "2026-12-13T19:41:37.719920+00:00",
+  "michujobs": "2026-12-13T19:41:37.719920+00:00",
+  "ngojobethiopia": "2026-12-13T19:41:37.719920+00:00",
+  "ngovacancy": "2026-12-13T19:41:37.719920+00:00",
+  "vacancy3": "2026-12-13T19:41:37.719920+00:00"
  },
  "alerted": {}
 }
