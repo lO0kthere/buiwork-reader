@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3683,
-  "ethiojobsofficial": 18359,
+  "ethiojobsofficial": 18397,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109035,
-  "geezjobs_ethiopia": 26587,
+  "freelance_ethio": 109069,
+  "geezjobs_ethiopia": 26606,
   "Ethiojob1Vacancy": 45662,
-  "Ethiojobs2000": 67008,
-  "Ethiojobshubs": 33819,
-  "ethio_job_vacancy1": 22911,
-  "sera7": 28600,
+  "Ethiojobs2000": 67014,
+  "Ethiojobshubs": 33830,
+  "ethio_job_vacancy1": 22914,
+  "sera7": 28620,
   "vacancyforallethio": 14470,
   "josad_software": 5902,
   "michujobs": 8325,
@@ -2546,19 +2546,596 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "general practitioner gp",
+   "bn": "general practitioner gp at bmy medical technologies categories healthcare location jimma city abajifar medical center plc deadline jan 14 2027 career level junior level 1 3 years number of people required 1 requirements educational qualificationdoctor of medicine md degree must possess a valid professional license and certification in accordance with ethiopian laws and regulations work experiencea minimum of 2 years of relevant work experience in a similar position previous experience working in",
+   "ln": [
+    "at bmy medical technologies",
+    "career level junior level 1 3 years",
+    "categories healthcare",
+    "general practitioner gp",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "lease joint venture manager",
+   "bn": "lease joint venture manager at bmy medical technologies categories business administration businessdevelopment location addis ababa ethiopia deadline jan 14 2027 career level mid level 3 5 years number of people required 1 requirements d educational qualifications and experiencebachelor s degree in business administration finance accounting economics management or a related field a minimum of 3 years of relevant experience in leasing business development contract management investment or joint v",
+   "ln": [
+    "at bmy medical technologies",
+    "career level mid level 3 5 years",
+    "categories business administration businessdevelopment",
+    "lease joint venture manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "portfolio manager wtc addis ababa",
+   "bn": "portfolio manager wtc addis ababa at sinopia import and export plc categories accounting finance economics engineering location addis ababa deadline dec 20 2026 career level senior 5 8 years number of people required 1 requirements bachelor s degree in finance economics business engineering or a related field demonstrable experience in finance investment business development consulting or project development excellent analytical research and problem solving capabilities experience in developing ",
+   "ln": [
+    "at sinopia import and export plc",
+    "career level senior 5 8 years",
+    "categories accounting finance economics engineering",
+    "number of people required 1",
+    "portfolio manager wtc addis ababa"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "human resources officer",
+   "bn": "human resources officer at at con engineering architecture consultancy plc categories humanresource recruitment location addis ababa ethiopia deadline dec 18 2026 career level mid level 3 5 years number of people required 1 requirements required qualifications bachelor s degree in human resource management business administration or a related field minimum of 4 years proven experience in an hr role strong knowledge of ethiopian labor law and hr best practices excellent communication and organiza",
+   "ln": [
+    "at at con engineering architecture consultancy plc",
+    "career level mid level 3 5 years",
+    "categories humanresource recruitment",
+    "human resources officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "chinese cook female",
+   "bn": "chinese cook female at zhixing motors manufacturing plc categories hotel hospitality naturalsciences socialsciences communityservice location addis ababa deadline jan 14 2027 career level junior level 1 3 years number of people required 1 requirements required qualifications and experienceproven work experience in preparing and cooking a variety of chinese dishes practical experience working as a chinese cook in different organizations or workplaces good knowledge of chinese cuisine cooking tech",
+   "ln": [
+    "at zhixing motors manufacturing plc",
+    "career level junior level 1 3 years",
+    "chinese cook female",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior sales consultant",
+   "bn": "senior sales consultant at base real estate categories sales marketing location addis ababa deadline jan 14 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements qualifications requirementsa minimum of one 2 year relevant work experience in the real estate industry excellent communication negotiation and interpersonal skills strong sales orientation with the ability to meet and exceed targets self motivated proactive and results driven abili",
+   "ln": [
+    "at base real estate",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "number of people required 1",
+    "senior sales consultant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "driver",
+   "bn": "driver at nolawi tour travel categories naturalsciences socialsciences communityservice location addis ababa deadline jan 14 2027 career level senior 5 8 years experience level 3 5 years number of people required 1 requirements valid ethiopian driver s license with a clean driving record and no serious traffic violations minimum of 5 years of professional driving experience preferably with an ngo excellent knowledge of ethiopian road networks traffic regulations and driving conditions familiarit",
+   "ln": [
+    "at nolawi tour travel",
+    "career level senior 5 8 years",
+    "categories naturalsciences socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior accountant",
+   "bn": "senior accountant at base real estate categories accounting finance location addis ababa deadline dec 21 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements job requirementsa education and experiencequalification bachelor s degree ba in accounting and finance from a recognized university experience minimum total experience of 5 7 years out of this minimum 2 3 years in senior levelb technical competenciestaxation deep knowledge of the ethiopian t",
+   "ln": [
+    "at base real estate",
+    "career level senior 5 8 years",
+    "categories accounting finance",
+    "number of people required 1",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "cso iii accounts for batu banking center",
+   "bn": "cso iii accounts for batu banking center at zemen bank s c categories banking insurance location batu deadline dec 21 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements educational requirementbachelor s degree in accounting finance management economics business administration or related fields minimum work experience at least 4 years relevant experience in the banking industry with 2 years as cso iii accounts level or equivalent",
+   "ln": [
+    "at zemen bank s c",
+    "career level mid level 3 5 years",
+    "categories banking insurance",
+    "cso iii accounts for batu banking center",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior auto electrician",
+   "bn": "senior auto electrician at selam motors tekle tikue import export categories automotive location addis ababa deadline dec 21 2026 career level senior 5 8 years experience level 3 5 years number of people required 3 requirements auto electrician level iii and abovethree years and above on vehicles assembly and maintenance preferably in ev three wheeler ev two wheeler import company",
+   "ln": [
+    "at selam motors tekle tikue import export",
+    "career level senior 5 8 years",
+    "categories automotive",
+    "number of people required 3",
+    "senior auto electrician"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior accountant manufacturing",
+   "bn": "senior accountant manufacturing at addis ababa silk road general hospital categories accounting finance socialsciences communityservice location addis ababa deadline dec 24 2026 career level senior 5 8 years number of people required 1 requirements qualifications requirementseducation bachelor s degree or higher in accounting finance or a closely related field professional accounting qualifications or certifications e g cpa or relevant progress are a plus experience minimum of 5 years of progres",
+   "ln": [
+    "at addis ababa silk road general hospital",
+    "career level senior 5 8 years",
+    "categories accounting finance socialsciences communityservice",
+    "number of people required 1",
+    "senior accountant manufacturing"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "realestate sales person",
+   "bn": "job title realestate sales person job type on site permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 27th 2026 description job vacancy real estate sales person company eskedan properties eskedan engineering plc location addis ababa bole job overview we are looking for a motivated and skilled real estate sales person see the original post for full details eskedan engineering plc verified company",
+   "ln": [
+    "eskedan engineering plc",
+    "job title realestate sales person",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "remote virtual assistant business support professional",
+   "bn": "job title remote virtual assistant business support professional job type remote permanent full time work location from anywhere remote salary compensation monthly deadline january 11th 2027 description mandatory applicants who fail to complete the google form will be automatically disqualified and their r sum s will not be reviewed we are hiring remote business support professional company omega remote talent llc headquarters virginia united states work arrangement 100 remote employment type fu",
+   "ln": [
+    "employment type full time or part time",
+    "headquarters virginia united states",
+    "job title remote virtual assistant business support professional",
+    "job type remote permanent full time",
+    "we are hiring remote business support professional",
+    "work arrangement 100 remote"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "reception sales",
+   "bn": "job title reception sales job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 16th 2026 description job title receptionist sales representative we are looking for a confident friendly and customer oriented individual to join our growing design construction interior finishing and furniture co see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title reception sales",
+    "job title receptionist sales representative",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "chief business development officer cbdo coo",
+   "bn": "job title chief business development officer cbdo coo job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description ba mba in business administration marketing economics management finance or related fields minimum 8 10 years of relevant professional experience and at least 4 6 years in business development see the original post for full details prime multi sector business group verified company",
+   "ln": [
+    "job title chief business development officer cbdo coo",
+    "job type on site permanent full time",
+    "prime multi sector business group"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "umrah operations assistant",
+   "bn": "job title umrah operations assistant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description job description umrah operations assistant we are seeking a responsible organized and proactive individual to assist with the daily operations of our umrah services the role involves coordinatin see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job description umrah operations assistant",
+    "job title umrah operations assistant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "finance manager",
+   "bn": "job title finance manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 28th 2026 description about nuna foods flourish trading plc nuna foods flourish trading plc is a growing ethiopian company based in addis ababa nuna is building a family of businesses that includes food manufacturing see the original post for full details flourish trading plc verified company",
+   "ln": [
+    "about nuna foods flourish trading plc",
+    "flourish trading plc",
+    "job title finance manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "content creator",
+   "bn": "job title content creator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description about the company sunshine retail plc is a dynamic player in the ethiopian food beverage f b and hospitality industry operating flagship brands including cravings restaurant and bar and cravings see the original post for full details sunshine retail plc verified company",
+   "ln": [
+    "job title content creator",
+    "job type on site permanent full time",
+    "sunshine retail plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "accountant sales and inventory control",
+   "bn": "job title accountant sales and inventory control job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 28th 2026 description the east business group plc is seeking a reliable and detail oriented accountant to support our sales finance and inventory controls in addis ababa this role helps keep accurate records and reconci see the original post for full details the east business group verified company",
+   "ln": [
+    "job title accountant sales and inventory control",
+    "job type on site permanent full time",
+    "the east business group"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "general service officer",
+   "bn": "job title general service officer job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 21st 2026 description key duties and responsibilities a office and facility management coordinate cleaning sanitation and housekeeping services and monitor the cleanliness of office premises monitor see the original post for full details vertex sacco ltd verified company",
+   "ln": [
+    "a office and facility management",
+    "applicants needed male",
+    "job title general service officer",
+    "job type on site permanent full time",
+    "key duties and responsibilities",
+    "monitor see the original post for full details",
+    "vertex sacco ltd"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior sales",
+   "bn": "job title senior sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 23rd 2026 description develop and implement the company s marketing strategy conduct market research and competitor analysis identify potential customers and new business opportunities promote company products and servi see the original post for full details hope star buisness group plc verified company",
+   "ln": [
+    "conduct market research and competitor analysis",
+    "hope star buisness group plc",
+    "identify potential customers and new business opportunities",
+    "job title senior sales",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description strong communication and customer service skills ability to meet sales targets and build client relationships professional confident and well organized good product presen see the original post for full details balemuya interior design and homeware manufacturing plc verified company",
+   "ln": [
+    "ability to meet sales targets and build client relationships",
+    "applicants needed female",
+    "balemuya interior design and homeware manufacturing plc",
+    "job title sales representative",
+    "job type on site permanent full time",
+    "professional confident and well organized",
+    "strong communication and customer service skills"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "director assistance officer chinese speaker is preferable",
+   "bn": "job title director assistance officer chinese speaker is preferable job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description 1 key duties and responsibilities manage the director s daily schedule and appointments arrange meetings and prepare meeting minutes prepare letters reports and official docum see the original post for full details blue elephant fiberboard manufacturing plc verified ",
+   "ln": [
+    "applicants needed female",
+    "arrange meetings and prepare meeting minutes",
+    "blue elephant fiberboard manufacturing plc",
+    "job title director assistance officer chinese speaker is preferable",
+    "job type on site permanent full time",
+    "key duties and responsibilities",
+    "manage the director s daily schedule and appointments"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "senior business accountant auditor",
+   "bn": "job title senior business accountant auditor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 18th 2026 description please fill the following form https forms gle rjehvwfm9cvy5piy7 360ground verified company",
+   "ln": [
+    "job title senior business accountant auditor",
+    "job type on site permanent full time",
+    "please fill the following form"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "forklift operator butajira",
+   "bn": "job title forklift operator butajira job type on site permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline december 26th 2026 description 1 key duties and responsibilities operate forklifts safely and efficiently load and unload raw materials and finished products transport materials between production departments see the original post for full details blue elephant fiberboard manufacturing plc verified company",
+   "ln": [
+    "applicants needed male",
+    "blue elephant fiberboard manufacturing plc",
+    "job title forklift operator butajira",
+    "job type on site permanent full time",
+    "key duties and responsibilities",
+    "load and unload raw materials and finished products",
+    "operate forklifts safely and efficiently"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "warehouse keeper",
+   "bn": "job title warehouse keeper job type on site permanent full time work location others ethiopia salary compensation monthly deadline december 26th 2026 description 1 key duties and responsibilities receive and inspect incoming materials and goods verify quantities against purchase orders and delivery documents record all received and issued see the original post for full details blue elephant fiberboard manufacturing plc verified company",
+   "ln": [
+    "blue elephant fiberboard manufacturing plc",
+    "job title warehouse keeper",
+    "job type on site permanent full time",
+    "key duties and responsibilities",
+    "receive and inspect incoming materials and goods",
+    "verify quantities against purchase orders and delivery documents"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "public relation",
+   "bn": "job title public relation job type hybrid permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline december 31st 2026 description 1 key duties and responsibilities maintain good relationships with government offices and external stakeholders represent the company during official events and meetings prepare see the original post for full details blue elephant fiberboard manufacturing plc verified company",
+   "ln": [
+    "applicants needed male",
+    "blue elephant fiberboard manufacturing plc",
+    "job title public relation",
+    "job type hybrid permanent full time",
+    "key duties and responsibilities",
+    "maintain good relationships with government offices and external stakeholders",
+    "prepare see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "social media management specialist readvert",
+   "bn": "social media management specialist readvert company muko home center employment fulltime permanent place of work addis ababa salary attractive deadline date january 07 2027 24 days left position summary the social media management specialist is responsible for the day to day execution of muko home center s digital marketing operations this role transforms the strategic framework designed into a consistent high quality and lead generating digital presence across all relevant social media platform",
+   "ln": [
+    "employment fulltime permanent",
+    "place of work addis ababa",
+    "social media management specialist readvert"
+   ],
+   "ct": [
+    "mukohcjobs@gmail.com"
+   ],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "production division head steel melting plant",
+   "bn": "production division head steel melting plant company amg holdings employment fulltime permanent place of work addis ababa akaki gelan deadline date december 28 2026 14 days left job summary the production division head steel melting plant will lead safe continuous and cost effective steel melting refining and casting operations to ensure production output and quality targets are achieved educational qualifications bsc degree in mechanical engineering electrical engineering industrial engineering",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "place of work addis ababa akaki gelan",
+    "production division head steel melting plant"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "we re hiring import export specialist",
+   "bn": "we re hiring import export specialist on behalf of our client we are seeking an experienced professional to handle import and export operations requirements bachelor s degree in logistics supply chain international trade or a related field 3 4 years of relevant experience hands on experience in beans agricultural exports through ecx knowledge of ethiopian customs procedures and nbe regulations good english and amharic communication skills salary etb 25 000 28 000 net apply send your cv via teleg",
+   "ln": [
+    "good english and amharic communication skills",
+    "knowledge of ethiopian customs procedures and nbe regulations",
+    "we re hiring import export specialist"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by kerchanshe trading company jobs opportunity dec 14 2026",
+   "bn": "new jobs by kerchanshe trading company jobs opportunity dec 14 2026 1 cashier 2 cashier accountant 3 senior multimedia designer 4 meat live animal export operations specialist 5 livestock procurement and sourcing expert how to apply https elelanjobs com job kerchanshe trading company jobs opportunity dec 14 2026 deadline december 19 2026",
+   "ln": [
+    "cashier accountant",
+    "livestock procurement and sourcing expert",
+    "meat live animal export operations specialist",
+    "senior multimedia designer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by ramar trading plc jobs opportunity dec 14 2026",
+   "bn": "new jobs by ramar trading plc jobs opportunity dec 14 2026 position 1 senior accountant education ba degree in accounting position 2 equipment administration education bsc degree in mechanical engineering or diploma in automotive technology position 3 excavator operator education completion of 10th grade with an appropriate driving license position 4 mechanic education diploma in auto mechanics or a related field position 5 isuzu driver education appropriate and renewed driving license how to ap",
+   "ln": [
+    "equipment administration",
+    "excavator operator",
+    "isuzu driver",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by awash yango jobs opportunity dec 14 2026",
+   "bn": "new jobs by awash yango jobs opportunity dec 14 2026 1 call operator 24 7 shift based education relevant qualifications are an advantage 2 remote call operator education relevant qualifications are an advantage 3 scout field scout education relevant qualifications are an advantage 4 office manager education relevant qualifications are an advantage 5 senior accountant education bachelor s degree in accounting and finance or a related field a master s degree or professional certification acca cpa ",
+   "ln": [
+    "call operator 24 7 shift based",
+    "finance human resources manager",
+    "office manager",
+    "remote call operator",
+    "scout field scout",
+    "scout manager",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by bunna bank jobs opportunity dec 14 2026",
+   "bn": "new jobs by bunna bank jobs opportunity dec 14 2026 position 1 supply chain ecosystem management officer education and qualification first degree in computer science software engineering computer engineering electrical engineering information technology or a related field position 2 senior supply chain ecosystem management officer education and qualification first degree in computer science software engineering computer engineering electrical engineering information technology or a related field",
+   "ln": [
+    "principal supply chain ecosystem management officer",
+    "senior supply chain ecosystem management officer",
+    "supply chain ecosystem management officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by tsehay bank jobs opportunity dec 14 2026",
+   "bn": "new jobs by tsehay bank jobs opportunity dec 14 2026 1 job position manager human resources operation division qualification ba ma degree holder from a recognized higher learning institution in management human resource management business administration or related field of discipline 2 job position manager learning and development division qualification ba ma degree holder from a recognized higher learning institution in management human resource management business administration or related fi",
+   "ln": [
+    "job position manager human resources operation division",
+    "job position manager learning and development division",
+    "job position principal human resource management officer",
+    "job position principal learning and development officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by united beverages share company jobs opportunity dec 14 2026",
+   "bn": "new jobs by united beverages share company jobs opportunity dec 14 2026 diploma or certificate in food preparation catering or a related field bachelor s degree in accounting finance business administration or related field how to apply https elelanjobs com job united beverages share company jobs opportunity dec 14 2026 deadline december 17 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by addis ababa silk road general hospital jobs opportunity dec 14 2026",
+   "bn": "new jobs by addis ababa silk road general hospital jobs opportunity dec 14 2026 education bachelor s degree or higher in accounting finance or a closely related field how to apply https elelanjobs com job addis ababa silk road general hospital jobs opportunity dec 14 2026 deadline december 24th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "new jobs by zemen bank jobs opportunity dec 14 2026",
+   "bn": "new jobs by zemen bank jobs opportunity dec 14 2026 1 cso iii accounts bachelor s degree in accounting finance management economics business administration or related fields how to apply https elelanjobs com job cso iii accounts deadline december 21th 2026",
+   "ln": [
+    "cso iii accounts"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "",
+   "bn": "deadline december 18 2026 tsehay bank invites qualified applicants for the following positions position 1 principal human resource management officer position 2 principal learning and development officer position 3 manager human resources operation division position 4 manager learning and development division how to apply online https ethiojobshub com tsehay bank s c job vacancy 6",
+   "ln": [
+    "manager human resources operation division",
+    "manager learning and development division",
+    "principal human resource management officer",
+    "principal learning and development officer",
+    "tsehay bank invites qualified applicants for the following positions"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-14T08:48:09.160472+00:00",
+   "tn": "furniture designer",
+   "bn": "job vacancy furniture designer minaye plc addis ababa bachelor s degree in interior design furniture design architecture or related disciplines with relevant work experience duties and responsibilities design and develop custom furniture pieces and interior layouts aligned with project briefs create 2d drawings mood boards and 3d visualizations to communicate design intent select appropriate materials finishes fabrics and accessories that reflect project goals collaborate closely with suppliers ",
+   "ln": [
+    "addis ababa",
+    "duties and responsibilities",
+    "furniture designer",
+    "minaye plc",
+    "quanitity required 5"
+   ],
+   "ct": [
+    "talentaquisitionminaye@gmail.com"
+   ],
+   "src": "sera7",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-13T19:41:37.719920+00:00",
-  "ethiojobsofficial": "2026-12-13T19:41:37.719920+00:00",
-  "ethreporterjobs": "2026-12-13T19:41:37.719920+00:00",
-  "freelance_ethio": "2026-12-13T19:41:37.719920+00:00",
-  "geezjobs_ethiopia": "2026-12-13T19:41:37.719920+00:00",
-  "Ethiojob1Vacancy": "2026-12-13T19:41:37.719920+00:00",
-  "Ethiojobs2000": "2026-12-13T19:41:37.719920+00:00",
-  "Ethiojobshubs": "2026-12-13T19:41:37.719920+00:00",
-  "ethio_job_vacancy1": "2026-12-13T19:41:37.719920+00:00",
-  "sera7": "2026-12-13T19:41:37.719920+00:00",
+  "etcareersjobs": "2026-12-14T08:48:09.160472+00:00",
+  "ethiojobsofficial": "2026-12-14T08:48:09.160472+00:00",
+  "ethreporterjobs": "2026-12-14T08:48:09.160472+00:00",
+  "freelance_ethio": "2026-12-14T08:48:09.160472+00:00",
+  "geezjobs_ethiopia": "2026-12-14T08:48:09.160472+00:00",
+  "Ethiojob1Vacancy": "2026-12-14T08:48:09.160472+00:00",
+  "Ethiojobs2000": "2026-12-14T08:48:09.160472+00:00",
+  "Ethiojobshubs": "2026-12-14T08:48:09.160472+00:00",
+  "ethio_job_vacancy1": "2026-12-14T08:48:09.160472+00:00",
+  "sera7": "2026-12-14T08:48:09.160472+00:00",
   "vacancyforallethio": "2026-12-13T19:41:37.719920+00:00",
   "josad_software": "2026-12-13T19:41:37.719920+00:00",
   "michujobs": "2026-12-13T19:41:37.719920+00:00",
