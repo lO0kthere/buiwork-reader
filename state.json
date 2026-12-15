@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18461,
+  "ethiojobsofficial": 18466,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109194,
-  "geezjobs_ethiopia": 26637,
+  "freelance_ethio": 109204,
+  "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
@@ -13,7 +13,7 @@
   "vacancyforallethio": 14514,
   "josad_software": 5905,
   "michujobs": 8325,
-  "ngojobethiopia": 1293,
+  "ngojobethiopia": 1294,
   "ngovacancy": 28,
   "vacancy3": 23140,
   "melat_nigussie_16": 2863
@@ -5513,26 +5513,141 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "cashier",
+   "bn": "cashier at meqrez health services categories accounting finance socialsciences communityservice location addis ababa deadline dec 21 2026 career level junior level 1 3 years number of people required 2 requirements required qualifications ba degree or diploma in accounting and finance with at least 1 year of experience",
+   "ln": [
+    "at meqrez health services",
+    "career level junior level 1 3 years",
+    "categories accounting finance socialsciences communityservice",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "human rights officer female",
+   "bn": "human rights officer female at ethiopian human rights commission ehrc categories humanresource recruitment legal socialsciences communityservice location addis ababa deadline dec 24 2026 career level mid level 3 5 years number of people required 1 requirements qualifications and experienceeducation ma llb degree in law llm human rights law international law experience 4 years of relevant experience for ba llb and 2 years of relevant experience for ma llm other requirements computer literate know",
+   "ln": [
+    "at ethiopian human rights commission ehrc",
+    "career level mid level 3 5 years",
+    "categories humanresource recruitment legal socialsciences communityservice",
+    "human rights officer female",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "door to door sales representative",
+   "bn": "door to door sales representative at nib candy factory plc categories management sales marketing location addis ababa deadline dec 30 2026 career level junior level 1 3 years number of people required 1 requirements requirements degree or diploma in salesman ship marketing business management or related field with 3 and above years of experience basic knowledge of odoo sales application electronic invoicing e invoicing customer registration and digital sales transaction processing is preferred b",
+   "ln": [
+    "at nib candy factory plc",
+    "career level junior level 1 3 years",
+    "categories management sales marketing",
+    "door to door sales representative",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "junior accountant",
+   "bn": "job title junior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 20th 2026 description job description etsoft technology plc is ethiopian registered technology company specialized on software development computer and accessories sales network and cctv materials sales network and cc see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job description",
+    "job title junior accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "host",
+   "bn": "job title host job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 18th 2026 description hello we are looking for talented video hosts to join our team your role present and host videos for our real estate delivering scripts naturally or speaking confidently from talking points requi see the original post for full details emarosh real state verified company",
+   "ln": [
+    "emarosh real state",
+    "job title host",
+    "job type on site permanent full time",
+    "requi see the original post for full details",
+    "your role"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "customer support agent",
+   "bn": "job title customer support agent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description zero experience full potential excellent english we re looking for motivated individuals to join our customer support team who we re looking for high school graduates with a certificate or univ see the original post for full details cci ethiopia verified company",
+   "ln": [
+    "cci ethiopia",
+    "job title customer support agent",
+    "job type on site permanent full time",
+    "who we re looking for"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "assistance chef",
+   "bn": "job title assistance chef job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 24th 2026 description who can prepare both habeshan and western foods specially italian food must must have at list 1 year of experience and above and willing to work on both shifts morning and afternoon salary negoti see the original post for full details gursha kichen one member plc verified company",
+   "ln": [
+    "applicants needed female",
+    "gursha kichen one member plc",
+    "job title assistance chef",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T13:50:30.793888+00:00",
+   "tn": "logistics coordinator",
+   "bn": "job title logistics coordinator job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description fleet operations officer truck dispatch coordinator we are seeking a dedicated and organized fleet operations officer to join our transportation team the successful candidate will be responsible fo see the original post for full details awlo business center verified company",
+   "ln": [
+    "awlo business center",
+    "fleet operations officer truck dispatch coordinator",
+    "job title logistics coordinator",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T13:30:20.706085+00:00",
-  "ethiojobsofficial": "2026-12-15T13:30:20.706085+00:00",
-  "ethreporterjobs": "2026-12-15T13:30:20.706085+00:00",
-  "freelance_ethio": "2026-12-15T13:30:20.706085+00:00",
-  "geezjobs_ethiopia": "2026-12-15T13:30:20.706085+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T13:30:20.706085+00:00",
-  "Ethiojobs2000": "2026-12-15T13:30:20.706085+00:00",
-  "Ethiojobshubs": "2026-12-15T13:30:20.706085+00:00",
-  "ethio_job_vacancy1": "2026-12-15T13:30:20.706085+00:00",
-  "sera7": "2026-12-15T13:30:20.706085+00:00",
-  "vacancyforallethio": "2026-12-15T13:30:20.706085+00:00",
-  "josad_software": "2026-12-15T13:30:20.706085+00:00",
-  "michujobs": "2026-12-15T13:30:20.706085+00:00",
-  "ngojobethiopia": "2026-12-15T13:30:20.706085+00:00",
-  "ngovacancy": "2026-12-15T13:30:20.706085+00:00",
-  "vacancy3": "2026-12-15T13:30:20.706085+00:00",
-  "melat_nigussie_16": "2026-12-15T13:30:20.706085+00:00"
+  "etcareersjobs": "2026-12-15T13:50:30.793888+00:00",
+  "ethiojobsofficial": "2026-12-15T13:50:30.793888+00:00",
+  "ethreporterjobs": "2026-12-15T13:50:30.793888+00:00",
+  "freelance_ethio": "2026-12-15T13:50:30.793888+00:00",
+  "geezjobs_ethiopia": "2026-12-15T13:50:30.793888+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T13:50:30.793888+00:00",
+  "Ethiojobs2000": "2026-12-15T13:50:30.793888+00:00",
+  "Ethiojobshubs": "2026-12-15T13:50:30.793888+00:00",
+  "ethio_job_vacancy1": "2026-12-15T13:50:30.793888+00:00",
+  "sera7": "2026-12-15T13:50:30.793888+00:00",
+  "vacancyforallethio": "2026-12-15T13:50:30.793888+00:00",
+  "josad_software": "2026-12-15T13:50:30.793888+00:00",
+  "michujobs": "2026-12-15T13:50:30.793888+00:00",
+  "ngojobethiopia": "2026-12-15T13:50:30.793888+00:00",
+  "ngovacancy": "2026-12-15T13:50:30.793888+00:00",
+  "vacancy3": "2026-12-15T13:50:30.793888+00:00",
+  "melat_nigussie_16": "2026-12-15T13:50:30.793888+00:00"
  },
  "alerted": {}
 }
