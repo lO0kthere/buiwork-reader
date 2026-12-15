@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3690,
-  "ethiojobsofficial": 18437,
+  "ethiojobsofficial": 18442,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109149,
-  "geezjobs_ethiopia": 26627,
+  "freelance_ethio": 109151,
+  "geezjobs_ethiopia": 26629,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67020,
   "Ethiojobshubs": 33843,
   "ethio_job_vacancy1": 22926,
   "sera7": 28661,
-  "vacancyforallethio": 14501,
+  "vacancyforallethio": 14502,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1293,
@@ -4690,26 +4690,117 @@
    "ct": [],
    "src": "sera7",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "general manager",
+   "bn": "general manager at east africa business group categories business administration management location addis ababa deadline jan 15 2027 career level executive vp director experience level 8 12 years number of people required 1 requirements educational qualificationsa minimum of a master s degree ma mba msc in business administration hospitality management hotel and tourism management event management or a related field a strong academic background in business administration management hospitality ",
+   "ln": [
+    "at east africa business group",
+    "career level executive vp director",
+    "categories business administration management",
+    "general manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "development of the isa for lce adoption roadmap and delivery of sensitization workshops in ethiopia",
+   "bn": "development of the isa for lce adoption roadmap and delivery of sensitization workshops in ethiopia at expertise france categories accounting finance business administration economics location addis ababa deadline jan 01 2027 career level executive vp director number of people required 1 requirements required profile required expertise and profilenumber of experts per assignment expertise france seeks to contract one individual local expert an ethiopian national or a person legally resident and ",
+   "ln": [
+    "at expertise france",
+    "career level executive vp director",
+    "categories accounting finance business administration economics",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "general manager",
+   "bn": "general manager at kora wellness categories hotel hospitality management socialsciences communityservice location addis ababa deadline jan 15 2027 career level mid level 3 5 years number of people required 1 requirements kora looks for leaders whose sales and business sense is matched by an instinct for service desired qualifications or certifications in fitness management hospitality sports science or business operations preferred college diploma certificate or university degree in management b",
+   "ln": [
+    "05 who thriv",
+    "at kora wellness",
+    "career level mid level 3 5 years",
+    "general manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "electrician",
+   "bn": "job title electrician job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation 7000 etb monthly deadline december 18th 2026 description we need qualified electrician our filed is electrical and electromechanical works with different customer every where in ethiopia key responsibilities install maintain and repair electrical w see the original post for full details kame electrical electromechanical works verified company",
+   "ln": [
+    "applicants needed male",
+    "job title electrician",
+    "job type on site permanent full time",
+    "kame electrical electromechanical works",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "junior level erp support specialist and qa",
+   "bn": "job title junior level erp support specialist and qa job type on site permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 22nd 2026 description key responsibilities a erp user support and incident management provide first level support to erp users across finance hr procurement inventory sales fixed assets and other erp modules receive see the original post for full details techbee innovations verified company",
+   "ln": [
+    "a erp user support and incident management",
+    "job title junior level erp support specialist and qa",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "receive see the original post for full details",
+    "techbee innovations"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T08:40:28.615001+00:00",
+   "tn": "zemen bank job vacancy announcement",
+   "bn": "zemen bank job vacancy announcement position 1 cso iii accounts educational requirement bachelor s degree in accounting finance management economics business administration or related fields minimum work experience at least 4 years relevant experience in the banking industry with 2 years as cso iii accounts level or equivalent place of work for batu banking center position 2 officer fraud monitoring and remedial education type and level bachelor s degree in accounting and finance management econ",
+   "ln": [
+    "1 cso iii accounts",
+    "2 officer fraud monitoring and remedial",
+    "3 senior officer it security audit awareness",
+    "4 senior officer security operations center soc",
+    "place of work addis ababa",
+    "place of work for batu banking center"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T08:21:24.103476+00:00",
-  "ethiojobsofficial": "2026-12-15T08:21:24.103476+00:00",
-  "ethreporterjobs": "2026-12-15T08:21:24.103476+00:00",
-  "freelance_ethio": "2026-12-15T08:21:24.103476+00:00",
-  "geezjobs_ethiopia": "2026-12-15T08:21:24.103476+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T08:21:24.103476+00:00",
-  "Ethiojobs2000": "2026-12-15T08:21:24.103476+00:00",
-  "Ethiojobshubs": "2026-12-15T08:21:24.103476+00:00",
-  "ethio_job_vacancy1": "2026-12-15T08:21:24.103476+00:00",
-  "sera7": "2026-12-15T08:21:24.103476+00:00",
-  "vacancyforallethio": "2026-12-15T08:21:24.103476+00:00",
-  "josad_software": "2026-12-15T08:21:24.103476+00:00",
-  "michujobs": "2026-12-15T08:21:24.103476+00:00",
-  "ngojobethiopia": "2026-12-15T08:21:24.103476+00:00",
-  "ngovacancy": "2026-12-15T08:21:24.103476+00:00",
-  "vacancy3": "2026-12-15T08:21:24.103476+00:00",
-  "melat_nigussie_16": "2026-12-15T08:21:24.103476+00:00"
+  "etcareersjobs": "2026-12-15T08:40:28.615001+00:00",
+  "ethiojobsofficial": "2026-12-15T08:40:28.615001+00:00",
+  "ethreporterjobs": "2026-12-15T08:40:28.615001+00:00",
+  "freelance_ethio": "2026-12-15T08:40:28.615001+00:00",
+  "geezjobs_ethiopia": "2026-12-15T08:40:28.615001+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T08:40:28.615001+00:00",
+  "Ethiojobs2000": "2026-12-15T08:40:28.615001+00:00",
+  "Ethiojobshubs": "2026-12-15T08:40:28.615001+00:00",
+  "ethio_job_vacancy1": "2026-12-15T08:40:28.615001+00:00",
+  "sera7": "2026-12-15T08:40:28.615001+00:00",
+  "vacancyforallethio": "2026-12-15T08:40:28.615001+00:00",
+  "josad_software": "2026-12-15T08:40:28.615001+00:00",
+  "michujobs": "2026-12-15T08:40:28.615001+00:00",
+  "ngojobethiopia": "2026-12-15T08:40:28.615001+00:00",
+  "ngovacancy": "2026-12-15T08:40:28.615001+00:00",
+  "vacancy3": "2026-12-15T08:40:28.615001+00:00",
+  "melat_nigussie_16": "2026-12-15T08:40:28.615001+00:00"
  },
  "alerted": {}
 }
