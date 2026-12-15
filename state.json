@@ -3,14 +3,14 @@
   "etcareersjobs": 3692,
   "ethiojobsofficial": 18501,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109216,
+  "freelance_ethio": 109217,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
   "ethio_job_vacancy1": 22934,
-  "sera7": 28673,
-  "vacancyforallethio": 14514,
+  "sera7": 28675,
+  "vacancyforallethio": 14516,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1294,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2863
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "qa formulation manager",
-   "bn": "job title qa formulation manager job type on site permanent full time work location others ethiopia salary compensation monthly deadline december 27th 2026 description main responsibilities design and review livestock and poultry feed formulas set raw material acceptance standards and oversee finished feed quality protocols monitor formulat see the original post for full details seedcom animal feeds processing plc verified company",
-   "ln": [
-    "design and review livestock and poultry feed formulas",
-    "job title qa formulation manager",
-    "job type on site permanent full time",
-    "main responsibilities",
-    "monitor formulat see the original post for full details",
-    "seedcom animal feeds processing plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "senior sales professional",
@@ -5857,26 +5841,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T15:20:17.720366+00:00",
+   "tn": "video editor senior creative content producer social media specialist",
+   "bn": "job title video editor senior creative content producer social media specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 17th 2026 description mizan institute of technology mit seeks an exceptionally creative multidisciplinary tech savvy professional to lead its content production and social media operations we are not looking for an or see the original post for full details mizan institute of technology verified compan",
+   "ln": [
+    "job type on site permanent full time",
+    "mizan institute of technology"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T14:50:18.126564+00:00",
-  "ethiojobsofficial": "2026-12-15T14:50:18.126564+00:00",
-  "ethreporterjobs": "2026-12-15T14:50:18.126564+00:00",
-  "freelance_ethio": "2026-12-15T14:50:18.126564+00:00",
-  "geezjobs_ethiopia": "2026-12-15T14:50:18.126564+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T14:50:18.126564+00:00",
-  "Ethiojobs2000": "2026-12-15T14:50:18.126564+00:00",
-  "Ethiojobshubs": "2026-12-15T14:50:18.126564+00:00",
-  "ethio_job_vacancy1": "2026-12-15T14:50:18.126564+00:00",
-  "sera7": "2026-12-15T14:50:18.126564+00:00",
-  "vacancyforallethio": "2026-12-15T14:50:18.126564+00:00",
-  "josad_software": "2026-12-15T14:50:18.126564+00:00",
-  "michujobs": "2026-12-15T14:50:18.126564+00:00",
-  "ngojobethiopia": "2026-12-15T14:50:18.126564+00:00",
-  "ngovacancy": "2026-12-15T14:50:18.126564+00:00",
-  "vacancy3": "2026-12-15T14:50:18.126564+00:00",
-  "melat_nigussie_16": "2026-12-15T14:50:18.126564+00:00"
+  "etcareersjobs": "2026-12-15T15:20:17.720366+00:00",
+  "ethiojobsofficial": "2026-12-15T15:20:17.720366+00:00",
+  "ethreporterjobs": "2026-12-15T15:20:17.720366+00:00",
+  "freelance_ethio": "2026-12-15T15:20:17.720366+00:00",
+  "geezjobs_ethiopia": "2026-12-15T15:20:17.720366+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T15:20:17.720366+00:00",
+  "Ethiojobs2000": "2026-12-15T15:20:17.720366+00:00",
+  "Ethiojobshubs": "2026-12-15T15:20:17.720366+00:00",
+  "ethio_job_vacancy1": "2026-12-15T15:20:17.720366+00:00",
+  "sera7": "2026-12-15T15:20:17.720366+00:00",
+  "vacancyforallethio": "2026-12-15T15:20:17.720366+00:00",
+  "josad_software": "2026-12-15T15:20:17.720366+00:00",
+  "michujobs": "2026-12-15T15:20:17.720366+00:00",
+  "ngojobethiopia": "2026-12-15T15:20:17.720366+00:00",
+  "ngovacancy": "2026-12-15T15:20:17.720366+00:00",
+  "vacancy3": "2026-12-15T15:20:17.720366+00:00",
+  "melat_nigussie_16": "2026-12-15T15:20:17.720366+00:00"
  },
  "alerted": {}
 }
