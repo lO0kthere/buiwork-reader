@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18459,
+  "ethiojobsofficial": 18461,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109192,
+  "freelance_ethio": 109194,
   "geezjobs_ethiopia": 26637,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
   "ethio_job_vacancy1": 22931,
   "sera7": 28671,
-  "vacancyforallethio": 14513,
+  "vacancyforallethio": 14514,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1293,
@@ -5482,26 +5482,57 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T13:30:20.706085+00:00",
+   "tn": "senior nurse",
+   "bn": "senior nurse at meqrez health services categories healthcare naturalsciences location addis ababa deadline dec 21 2026 career level mid level 3 5 years number of people required 5 requirements required qualifications bsc degree in nursing with at least 3 years of experience",
+   "ln": [
+    "at meqrez health services",
+    "career level mid level 3 5 years",
+    "categories healthcare naturalsciences",
+    "number of people required 5",
+    "senior nurse"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T13:30:20.706085+00:00",
+   "tn": "marketing sales officer",
+   "bn": "job title marketing sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 18th 2026 description marketing sales officer company construction and building materials supply company location addis ababa ethiopia employment type full time experience fresh graduates welcome 0 years about the see the original post for full details",
+   "ln": [
+    "about the see the original post for full details",
+    "applicants needed female",
+    "employment type full time",
+    "job title marketing sales officer",
+    "job type on site permanent full time",
+    "marketing sales officer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T13:20:20.099618+00:00",
-  "ethiojobsofficial": "2026-12-15T13:20:20.099618+00:00",
-  "ethreporterjobs": "2026-12-15T13:20:20.099618+00:00",
-  "freelance_ethio": "2026-12-15T13:20:20.099618+00:00",
-  "geezjobs_ethiopia": "2026-12-15T13:20:20.099618+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T13:20:20.099618+00:00",
-  "Ethiojobs2000": "2026-12-15T13:20:20.099618+00:00",
-  "Ethiojobshubs": "2026-12-15T13:20:20.099618+00:00",
-  "ethio_job_vacancy1": "2026-12-15T13:20:20.099618+00:00",
-  "sera7": "2026-12-15T13:20:20.099618+00:00",
-  "vacancyforallethio": "2026-12-15T13:20:20.099618+00:00",
-  "josad_software": "2026-12-15T13:20:20.099618+00:00",
-  "michujobs": "2026-12-15T13:20:20.099618+00:00",
-  "ngojobethiopia": "2026-12-15T13:20:20.099618+00:00",
-  "ngovacancy": "2026-12-15T13:20:20.099618+00:00",
-  "vacancy3": "2026-12-15T13:20:20.099618+00:00",
-  "melat_nigussie_16": "2026-12-15T13:20:20.099618+00:00"
+  "etcareersjobs": "2026-12-15T13:30:20.706085+00:00",
+  "ethiojobsofficial": "2026-12-15T13:30:20.706085+00:00",
+  "ethreporterjobs": "2026-12-15T13:30:20.706085+00:00",
+  "freelance_ethio": "2026-12-15T13:30:20.706085+00:00",
+  "geezjobs_ethiopia": "2026-12-15T13:30:20.706085+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T13:30:20.706085+00:00",
+  "Ethiojobs2000": "2026-12-15T13:30:20.706085+00:00",
+  "Ethiojobshubs": "2026-12-15T13:30:20.706085+00:00",
+  "ethio_job_vacancy1": "2026-12-15T13:30:20.706085+00:00",
+  "sera7": "2026-12-15T13:30:20.706085+00:00",
+  "vacancyforallethio": "2026-12-15T13:30:20.706085+00:00",
+  "josad_software": "2026-12-15T13:30:20.706085+00:00",
+  "michujobs": "2026-12-15T13:30:20.706085+00:00",
+  "ngojobethiopia": "2026-12-15T13:30:20.706085+00:00",
+  "ngovacancy": "2026-12-15T13:30:20.706085+00:00",
+  "vacancy3": "2026-12-15T13:30:20.706085+00:00",
+  "melat_nigussie_16": "2026-12-15T13:30:20.706085+00:00"
  },
  "alerted": {}
 }
