@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3690,
-  "ethiojobsofficial": 18433,
+  "ethiojobsofficial": 18435,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109131,
+  "freelance_ethio": 109134,
   "geezjobs_ethiopia": 26619,
   "Ethiojob1Vacancy": 45684,
-  "Ethiojobs2000": 67018,
+  "Ethiojobs2000": 67020,
   "Ethiojobshubs": 33839,
-  "ethio_job_vacancy1": 22924,
+  "ethio_job_vacancy1": 22925,
   "sera7": 28628,
   "vacancyforallethio": 14499,
   "josad_software": 5905,
@@ -4189,26 +4189,103 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:39:16.583389+00:00",
+   "tn": "ehs officer",
+   "bn": "ehs officer at repi soap detergent plc categories environment naturalresource location addis ababa deadline dec 19 2026 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements qualification degree environmental science occupational health and safety applied industrial chemistry or any qualification engineering degree with experience of manufacturing industry experience two years of experience",
+   "ln": [
+    "at repi soap detergent plc",
+    "career level junior level 1 3 years",
+    "categories environment naturalresource",
+    "ehs officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T06:39:16.583389+00:00",
+   "tn": "assistant operator i ii iii",
+   "bn": "assistant operator i ii iii at repi soap detergent plc categories fmcg manufacturing location addis ababa deadline jan 01 2027 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements qualificationslevel ii industrial electrical machine drive surviving and related field of studyminimum 1 4 year experience in an fmcg industry in operator position",
+   "ln": [
+    "assistant operator i ii iii",
+    "at repi soap detergent plc",
+    "career level mid level 3 5 years",
+    "categories fmcg manufacturing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:39:16.583389+00:00",
+   "tn": "senior graphics designer",
+   "bn": "job title senior graphics designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description role overview the senior graphic designer acts as the bridge between creative vision and execution leading the visual identity of a brand overseeing the work of junior staff and collaborating dire see the original post for full details blih marketing and communications plc verified company",
+   "ln": [
+    "blih marketing and communications plc",
+    "job title senior graphics designer",
+    "job type on site permanent full time",
+    "role overview"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:39:16.583389+00:00",
+   "tn": "content creator script writer director",
+   "bn": "job title content creator script writer director job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 25 000 etb monthly deadline december 24th 2026 description 0956787575 write scripts and direct social media marketing videos create content ideas for different companies direct models in videos and adapt social media trends requirements degree or see the original post for full details haileab seifu retail shops verified company",
+   "ln": [
+    "applicants needed female",
+    "create content ideas for different companies",
+    "direct models in videos and adapt social media trends",
+    "haileab seifu retail shops",
+    "job title content creator script writer director",
+    "job type on site permanent full time",
+    "write scripts and direct social media marketing videos"
+   ],
+   "ct": [
+    "956787575"
+   ],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:39:16.583389+00:00",
+   "tn": "cosmetics salespersons",
+   "bn": "job title cosmetics salespersons job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description applicants must be around or close to bole the ideal candidate will excel at delivering exceptional customer service achieving sales targets and creating a welcoming professional retail experience see the original post for full details",
+   "ln": [
+    "applicants must be around or close to bole",
+    "applicants needed female",
+    "job title cosmetics salespersons",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T06:07:48.117886+00:00",
-  "ethiojobsofficial": "2026-12-15T06:07:48.117886+00:00",
-  "ethreporterjobs": "2026-12-15T06:07:48.117886+00:00",
-  "freelance_ethio": "2026-12-15T06:07:48.117886+00:00",
-  "geezjobs_ethiopia": "2026-12-15T06:07:48.117886+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T06:07:48.117886+00:00",
-  "Ethiojobs2000": "2026-12-15T06:07:48.117886+00:00",
-  "Ethiojobshubs": "2026-12-15T06:07:48.117886+00:00",
-  "ethio_job_vacancy1": "2026-12-15T06:07:48.117886+00:00",
-  "sera7": "2026-12-15T06:07:48.117886+00:00",
-  "vacancyforallethio": "2026-12-15T06:07:48.117886+00:00",
-  "josad_software": "2026-12-15T06:07:48.117886+00:00",
-  "michujobs": "2026-12-15T06:07:48.117886+00:00",
-  "ngojobethiopia": "2026-12-15T06:07:48.117886+00:00",
-  "ngovacancy": "2026-12-15T06:07:48.117886+00:00",
-  "vacancy3": "2026-12-15T06:07:48.117886+00:00",
-  "melat_nigussie_16": "2026-12-15T06:07:48.117886+00:00"
+  "etcareersjobs": "2026-12-15T06:39:16.583389+00:00",
+  "ethiojobsofficial": "2026-12-15T06:39:16.583389+00:00",
+  "ethreporterjobs": "2026-12-15T06:39:16.583389+00:00",
+  "freelance_ethio": "2026-12-15T06:39:16.583389+00:00",
+  "geezjobs_ethiopia": "2026-12-15T06:39:16.583389+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T06:39:16.583389+00:00",
+  "Ethiojobs2000": "2026-12-15T06:39:16.583389+00:00",
+  "Ethiojobshubs": "2026-12-15T06:39:16.583389+00:00",
+  "ethio_job_vacancy1": "2026-12-15T06:39:16.583389+00:00",
+  "sera7": "2026-12-15T06:39:16.583389+00:00",
+  "vacancyforallethio": "2026-12-15T06:39:16.583389+00:00",
+  "josad_software": "2026-12-15T06:39:16.583389+00:00",
+  "michujobs": "2026-12-15T06:39:16.583389+00:00",
+  "ngojobethiopia": "2026-12-15T06:39:16.583389+00:00",
+  "ngovacancy": "2026-12-15T06:39:16.583389+00:00",
+  "vacancy3": "2026-12-15T06:39:16.583389+00:00",
+  "melat_nigussie_16": "2026-12-15T06:39:16.583389+00:00"
  },
  "alerted": {}
 }
