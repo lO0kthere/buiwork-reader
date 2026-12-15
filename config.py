@@ -25,6 +25,7 @@ SOURCES = [
     (3, "josad_software"),       # Josad Software Jobs
     # (3, "ethio_software_jobs"),  # no web preview, returned nothing; add back if it ever works
     (3, "michujobs"),            # Michu Jobs
+    (3, "melat_nigussie_16"),    # added by the owner (check the first dry run shows posts)
 ]
 
 # Channels whose posts lean towards one of your field channels.
@@ -261,3 +262,11 @@ TAG_TO_SUBFIELD = {
 
 # Generic sub-fields lose to a more specific one in the same channel
 WEAK_SUBFIELDS = ["Management", "Admin", "Engineering"]
+
+
+# ---------------------------------------------------------------------------
+# 9. POST DESIGN
+# ---------------------------------------------------------------------------
+CARD_ORIGINAL_QUOTE = True     # keep the original post in a collapsed quote at the bottom
+# Second row of buttons under every post, e.g. [("BUIWORK Hub", "https://t.me/buiwork_hub")] ; [] = none
+EXTRA_BUTTONS = []
