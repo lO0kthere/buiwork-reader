@@ -8,8 +8,8 @@
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
-  "ethio_job_vacancy1": 22935,
-  "sera7": 28678,
+  "ethio_job_vacancy1": 22936,
+  "sera7": 28679,
   "vacancyforallethio": 14516,
   "josad_software": 5905,
   "michujobs": 8325,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2863
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "social media manager",
-   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description we are looking for a creative and strategic social media manager to manage our company s social media platforms develop engaging content strategies grow online presence and drive audience engagemen see the original post for full details akoya properties verified company",
-   "ln": [
-    "akoya properties",
-    "job title social media manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "",
@@ -5857,26 +5844,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T16:20:19.108260+00:00",
+   "tn": "pre sales support",
+   "bn": "haron computer plc job vacancy deadline january 15 2027 we are seeking a motivated candidates to join our dynamic finance team position pre sales support education bachelor s degree in business information systems computer science marketing or a related field experience 0 2 years of experience in pre sales sales support customer engagement or a similar role how to apply online https ethiojobshub com haron computer plc vacancy fresh",
+   "ln": [
+    "pre sales support"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T16:00:21.929644+00:00",
-  "ethiojobsofficial": "2026-12-15T16:00:21.929644+00:00",
-  "ethreporterjobs": "2026-12-15T16:00:21.929644+00:00",
-  "freelance_ethio": "2026-12-15T16:00:21.929644+00:00",
-  "geezjobs_ethiopia": "2026-12-15T16:00:21.929644+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T16:00:21.929644+00:00",
-  "Ethiojobs2000": "2026-12-15T16:00:21.929644+00:00",
-  "Ethiojobshubs": "2026-12-15T16:00:21.929644+00:00",
-  "ethio_job_vacancy1": "2026-12-15T16:00:21.929644+00:00",
-  "sera7": "2026-12-15T16:00:21.929644+00:00",
-  "vacancyforallethio": "2026-12-15T16:00:21.929644+00:00",
-  "josad_software": "2026-12-15T16:00:21.929644+00:00",
-  "michujobs": "2026-12-15T16:00:21.929644+00:00",
-  "ngojobethiopia": "2026-12-15T16:00:21.929644+00:00",
-  "ngovacancy": "2026-12-15T16:00:21.929644+00:00",
-  "vacancy3": "2026-12-15T16:00:21.929644+00:00",
-  "melat_nigussie_16": "2026-12-15T16:00:21.929644+00:00"
+  "etcareersjobs": "2026-12-15T16:20:19.108260+00:00",
+  "ethiojobsofficial": "2026-12-15T16:20:19.108260+00:00",
+  "ethreporterjobs": "2026-12-15T16:20:19.108260+00:00",
+  "freelance_ethio": "2026-12-15T16:20:19.108260+00:00",
+  "geezjobs_ethiopia": "2026-12-15T16:20:19.108260+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T16:20:19.108260+00:00",
+  "Ethiojobs2000": "2026-12-15T16:20:19.108260+00:00",
+  "Ethiojobshubs": "2026-12-15T16:20:19.108260+00:00",
+  "ethio_job_vacancy1": "2026-12-15T16:20:19.108260+00:00",
+  "sera7": "2026-12-15T16:20:19.108260+00:00",
+  "vacancyforallethio": "2026-12-15T16:20:19.108260+00:00",
+  "josad_software": "2026-12-15T16:20:19.108260+00:00",
+  "michujobs": "2026-12-15T16:20:19.108260+00:00",
+  "ngojobethiopia": "2026-12-15T16:20:19.108260+00:00",
+  "ngovacancy": "2026-12-15T16:20:19.108260+00:00",
+  "vacancy3": "2026-12-15T16:20:19.108260+00:00",
+  "melat_nigussie_16": "2026-12-15T16:20:19.108260+00:00"
  },
  "alerted": {}
 }
