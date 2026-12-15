@@ -460,7 +460,7 @@ META_KEYS = ["job type", "employment type", "employment", "deadline date", "dead
 META = re.compile(r"^\W*(%s)\b[^:\n]{0,25}[:\-]" % "|".join(META_KEYS), re.I)
 _END = r"\s*(?:[:\-\u2013]|$)"
 HEAD_ABOUT = re.compile(r"^(?:job |position |role )?(?:description|summary|overview)%s|^about (?:the )?(?:position|role|job)%s" % (_END, _END), re.I)
-HEAD_RESP = re.compile(r"^(?:key |main |major )?(?:roles? (?:and|&) )?(?:responsibilities|responsibility|duties|tasks)%s|^what you.ll do%s|^role%s|^main responsibilities%s" % (_END, _END, _END, _END), re.I)
+HEAD_RESP = re.compile(r"^(?:key |main |major |core |primary |job )?(?:(?:roles?|duties) (?:and|&) )?(?:responsibilities|responsibility|duties|tasks)%s|^what you.ll do%s|^role%s|^main responsibilities%s" % (_END, _END, _END, _END), re.I)
 HEAD_REQ = re.compile(
     r"^education\s*(?:and|&)\s*experience%(e)s"
     r"|^(?:minimum |candidate |job |key |educational )?(?:requirements?|qualifications?)(?: (?:and|&) (?:requirements?|experience|qualifications?))?%(e)s"
@@ -727,74 +727,93 @@ def _bullets(items):
     return "\n".join("\u2022 %s" % esc(i) for i in items)
 
 
-def build_text(job, limit, route_note=""):
-    """Job card: title, employer/place, chips, about, responsibilities, requirements, footer, original post."""
-    c = job["card"]
-    blocks = ["%s<b>%s</b>" % (route_note, esc(job["title"]))]
-    meta = []
-    if c["employer"]:
-        meta.append("\U0001F3E2 " + esc(c["employer"]))
-    if job["place"] != "Not stated":
-        meta.append("\U0001F4CD " + esc(job["place"]))
-    if meta:
-        blocks[0] += "\n" + "   ".join(meta)
-    chips = []
-    if c["job_type"]:
-        chips.append("\U0001F552 " + c["job_type"])
-    if c["work_mode"]:
-        chips.append("\U0001F3E0 " + c["work_mode"])
-    if c["deadline"]:
-        chips.append("\U0001F4C5 Deadline: " + fmt_short_date(c["deadline"]))
-    if c["salary"]:
-        chips.append("\U0001F4B0 " + esc(c["salary"]))
-    if chips:
-        blocks[0] += "\n" + "  \u00b7  ".join(chips)
-    if c["verified"]:
-        blocks[0] += "\n\u2705 Verified company"
+def fmt_long_date(d):
+    return "%s %d, %d" % (d.strftime("%B"), d.day, d.year)
+
+
+def nice_field(name):
+    """CustomerService -> Customer Service"""
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name or "").strip()
+
+
+def _quote_html(c, req_n, resp_n):
+    """Inside of the collapsible quote: requirements + responsibilities (or the best fallback)."""
+    parts = []
     if c["positions"]:
         shown = c["positions"][:8]
-        more = len(c["positions"]) - len(shown)
-        txt = "\U0001F4CB <b>Open positions</b>\n" + _bullets(shown)
-        if more > 0:
-            txt += "\n\u2022 +%d more in the original post" % more
-        blocks.append(txt)
-    if c["about"]:
-        blocks.append("\u2139\uFE0F <b>About the role</b>\n" + esc(c["about"]))
-    if c["resp"]:
-        blocks.append("\u2705 <b>Key responsibilities</b>\n" + _bullets(c["resp"]))
+        txt = "\U0001F4CB <b>Open Positions:</b>\n" + _bullets(shown)
+        if len(c["positions"]) > len(shown):
+            txt += "\n\u2022 +%d more in the original post" % (len(c["positions"]) - len(shown))
+        parts.append(txt)
     if c["req"]:
-        blocks.append("\U0001F393 <b>Candidate requirements</b>\n" + _bullets(c["req"]))
-    if c["truncated"]:
-        blocks.append("<i>The source shortened this post. Full details are in the original vacancy.</i>")
-    if not c["apply_url"]:
-        how = []
-        if c["apply_email"]:
-            how.append(esc(c["apply_email"]))
-        if c["apply_phone"]:
-            how.append(esc(c["apply_phone"]))
+        parts.append("\U0001F4CB <b>Job Requirements:</b>\n" + _bullets(c["req"][:req_n]))
+    if c["resp"]:
+        parts.append("\U0001F3AF <b>Core Responsibilities:</b>\n" + _bullets(c["resp"][:resp_n]))
+    if not parts and c["about"]:
+        parts.append("\u2139\uFE0F <b>About the Role:</b>\n" + esc(c["about"]))
+    if parts and not c["apply_url"]:
+        how = [esc(x) for x in (c["apply_email"], c["apply_phone"]) if x]
         if how:
-            blocks.append("\U0001F4E9 <b>How to apply:</b> " + "  \u00b7  ".join(how))
-    footer = "\U0001F5D3 Posted %s  \u00b7  Source: <a href=\"https://t.me/%s\">@%s</a>" % (
-        fmt_date(job["date"]), job["chan"], job["chan"])
-    if job["tags"]:
-        footer += "\n" + " ".join(job["tags"])
-    blocks.append(footer)
-    text = "\n\n".join(blocks)
-    if getattr(C, "CARD_ORIGINAL_QUOTE", True):
-        room = limit - vis_len(text) - 60
-        if room >= 250:
-            text += "\n\n\U0001F4C4 <b>Original post</b>\n<blockquote expandable>%s</blockquote>" % esc(trim(job["body"], room))
-    return text
+            parts.append("\U0001F4E9 <b>How to Apply:</b> " + "  |  ".join(how))
+    if parts and c["truncated"]:
+        parts.append("<i>The source shortened this post. See the original for full details.</i>")
+    return "\n\n".join(parts)
+
+
+def build_text(job, limit, route_note=""):
+    """Card layout: category | place, title, employer, detail lines, collapsible quote, tags, source, posted date."""
+    c = job["card"]
+    place = job["place"] if job["place"] != "Not stated" else ""
+    field = nice_field(job["fields"][0]) if job.get("fields") else ""
+    top = " | ".join(x for x in (field, place) if x)
+
+    head = route_note
+    if top:
+        head += "<i>\U0001F4BC %s</i>\n" % esc(top)
+    head += "<b>%s</b>" % esc(job["title"])
+    if c["employer"]:
+        head += "\n<i>%s</i>" % esc(c["employer"])
+
+    lines = []
+    if place:
+        loc = "\U0001F4CD <b>Location:</b> " + esc(place)
+        if c["work_mode"]:
+            loc += " (%s)" % esc(c["work_mode"])
+        lines.append(loc)
+    if c["salary"]:
+        lines.append("\U0001F4B0 <b>Salary:</b> " + esc(c["salary"]))
+    if c["deadline"]:
+        lines.append("\U0001F5D3 <b>Deadline:</b> " + fmt_long_date(c["deadline"]))
+    if c["job_type"]:
+        lines.append("\u23F0 <b>Job Type:</b> " + esc(c["job_type"]))
+    head += "\n\n" + "\n\n".join(lines) + "\n\n" if lines else "\n\n"
+
+    brand = getattr(C, "BRAND_HANDLE", "").lstrip("@")
+    src = 'Source: <a href="https://t.me/%s">@%s</a>' % (job["chan"], job["chan"])
+    if brand:
+        src += ' | <a href="https://t.me/%s">@%s</a>' % (brand, brand)
+    src += " | #buiwork"
+    foot = "\n\n" + (" ".join(job["tags"]) + "\n" if job["tags"] else "") + src
+    foot += "\n\nPosted: %s" % fmt_date(job["date"])
+
+    room = limit - vis_len(head + foot) - 5
+    for req_n, resp_n in ((6, 5), (4, 3), (3, 2), (2, 2), (2, 1)):
+        q = _quote_html(c, req_n, resp_n)
+        if q and vis_len(q) <= room:
+            return head + "<blockquote expandable>%s</blockquote>" % q + foot
+    if not q:                                    # nothing could be extracted: quote the original post
+        q = "\U0001F4C4 <b>Original Post:</b>\n" + esc(trim(job["body"], max(200, room - 20)))
+        return head + "<blockquote expandable>%s</blockquote>" % q + foot
+    # extracted sections exist but even the smallest version is too long: quote a trimmed original instead
+    q = esc(trim(job["body"], max(200, room)))
+    return head + "<blockquote expandable>%s</blockquote>" % q + foot
 
 
 def build_markup(job):
     url = "https://t.me/%s/%d" % (job["chan"], job["id"])
-    rows = []
+    rows = [[{"text": "\u26A1 Apply Now (View Original Post)", "url": url}]]
     if job["card"]["apply_url"]:
-        rows.append([{"text": "Apply Now", "url": job["card"]["apply_url"]}])
-        rows.append([{"text": "View Original Vacancy", "url": url}])
-    else:
-        rows.append([{"text": "View original & apply", "url": url}])
+        rows.append([{"text": "\U0001F517 Direct Apply Link", "url": job["card"]["apply_url"]}])
     extra = [{"text": t, "url": u} for t, u in getattr(C, "EXTRA_BUTTONS", [])]
     if extra:
         rows.append(extra)
