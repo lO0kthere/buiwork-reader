@@ -1,10 +1,10 @@
 {
  "last_id": {
-  "etcareersjobs": 3690,
+  "etcareersjobs": 3691,
   "ethiojobsofficial": 18447,
   "ethreporterjobs": 4081,
   "freelance_ethio": 109155,
-  "geezjobs_ethiopia": 26630,
+  "geezjobs_ethiopia": 26631,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67020,
   "Ethiojobshubs": 33843,
@@ -16,7 +16,7 @@
   "ngojobethiopia": 1293,
   "ngovacancy": 28,
   "vacancy3": 23140,
-  "melat_nigussie_16": 2856
+  "melat_nigussie_16": 2861
  },
  "posted": [
   {
@@ -4856,26 +4856,57 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T10:10:20.539231+00:00",
+   "tn": "trainee banker global bank ethiopia s c 2026",
+   "bn": "trainee banker global bank ethiopia s c 2026 global bank ethiopia s c invites fresh graduates to apply for 15 trainee banker positions in addis ababa qualification ba degree in accounting banking management or related fields cgpa minimum 3 00 experience not required graduation year 2024 25 or 2026 deadline december 19 2026 apply here https etcareers com jobs trainee banker global bank ethiopia 15 positions 5a7fb547",
+   "ln": [
+    "cgpa minimum 3 00",
+    "graduation year 2024 25 or 2026",
+    "trainee banker global bank ethiopia s c 2026"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T10:10:20.539231+00:00",
+   "tn": "hello melat",
+   "bn": "hello melat we the following staffe to engage our company please help us vacancy announcement savior consulting architects engineers plc savior consulting is a reputable consulting firm engaged in construction supervision contract administration and engineering services we are urgently seeking qualified and experienced professionals to join our team 1 site supervisors 2 positions qualifications bachelor s degree bsc in civil engineering or construction management minimum of 4 years proven experi",
+   "ln": [
+    "call 0930099851",
+    "contact information",
+    "contract administration",
+    "hello melat",
+    "savior consulting architects engineers plc",
+    "site supervisors 2 positions"
+   ],
+   "ct": [
+    "930099851"
+   ],
+   "src": "melat_nigussie_16",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T09:50:19.288967+00:00",
-  "ethiojobsofficial": "2026-12-15T09:50:19.288967+00:00",
-  "ethreporterjobs": "2026-12-15T09:50:19.288967+00:00",
-  "freelance_ethio": "2026-12-15T09:50:19.288967+00:00",
-  "geezjobs_ethiopia": "2026-12-15T09:50:19.288967+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T09:50:19.288967+00:00",
-  "Ethiojobs2000": "2026-12-15T09:50:19.288967+00:00",
-  "Ethiojobshubs": "2026-12-15T09:50:19.288967+00:00",
-  "ethio_job_vacancy1": "2026-12-15T09:50:19.288967+00:00",
-  "sera7": "2026-12-15T09:50:19.288967+00:00",
-  "vacancyforallethio": "2026-12-15T09:50:19.288967+00:00",
-  "josad_software": "2026-12-15T09:50:19.288967+00:00",
-  "michujobs": "2026-12-15T09:50:19.288967+00:00",
-  "ngojobethiopia": "2026-12-15T09:50:19.288967+00:00",
-  "ngovacancy": "2026-12-15T09:50:19.288967+00:00",
-  "vacancy3": "2026-12-15T09:50:19.288967+00:00",
-  "melat_nigussie_16": "2026-12-15T09:50:19.288967+00:00"
+  "etcareersjobs": "2026-12-15T10:10:20.539231+00:00",
+  "ethiojobsofficial": "2026-12-15T10:10:20.539231+00:00",
+  "ethreporterjobs": "2026-12-15T10:10:20.539231+00:00",
+  "freelance_ethio": "2026-12-15T10:10:20.539231+00:00",
+  "geezjobs_ethiopia": "2026-12-15T10:10:20.539231+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T10:10:20.539231+00:00",
+  "Ethiojobs2000": "2026-12-15T10:10:20.539231+00:00",
+  "Ethiojobshubs": "2026-12-15T10:10:20.539231+00:00",
+  "ethio_job_vacancy1": "2026-12-15T10:10:20.539231+00:00",
+  "sera7": "2026-12-15T10:10:20.539231+00:00",
+  "vacancyforallethio": "2026-12-15T10:10:20.539231+00:00",
+  "josad_software": "2026-12-15T10:10:20.539231+00:00",
+  "michujobs": "2026-12-15T10:10:20.539231+00:00",
+  "ngojobethiopia": "2026-12-15T10:10:20.539231+00:00",
+  "ngovacancy": "2026-12-15T10:10:20.539231+00:00",
+  "vacancy3": "2026-12-15T10:10:20.539231+00:00",
+  "melat_nigussie_16": "2026-12-15T10:10:20.539231+00:00"
  },
  "alerted": {}
 }
