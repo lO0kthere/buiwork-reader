@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18450,
+  "ethiojobsofficial": 18453,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109180,
-  "geezjobs_ethiopia": 26634,
+  "freelance_ethio": 109183,
+  "geezjobs_ethiopia": 26635,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67024,
-  "Ethiojobshubs": 33846,
+  "Ethiojobs2000": 67026,
+  "Ethiojobshubs": 33847,
   "ethio_job_vacancy1": 22929,
   "sera7": 28671,
   "vacancyforallethio": 14508,
@@ -5257,26 +5257,67 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T12:30:24.716107+00:00",
+   "tn": "senior nurse",
+   "bn": "senior nurse at washington healthcare plc categories healthcare location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 3 requirements required minimum qualificationsdiploma or degree in nursing from an accredited institution valid nursing license registration to practice minimum 5 7 years of professional clinical nursing experience including experience across inpatient wards opd and other departments preferred bachelor s degree in nursing experience in ",
+   "ln": [
+    "at washington healthcare plc",
+    "career level senior 5 8 years",
+    "categories healthcare",
+    "number of people required 3",
+    "senior nurse"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T12:30:24.716107+00:00",
+   "tn": "live stream host anchors",
+   "bn": "job title live stream host anchors job type on site part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 12th 2027 description kokeb star media digital con production is looking for confident talented and energetic anchors to join our entertainment live streaming team if you love performing engaging with people and c see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title live stream host anchors",
+    "job type on site part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T12:30:24.716107+00:00",
+   "tn": "new jobs by enat bank jobs opportunity dec 15 2026",
+   "bn": "new jobs by enat bank jobs opportunity dec 15 2026 position 1 general maintenance clerk job requirements diploma or level iv certificates in general mechanics electricity and office equipment maintenance or in related field position 2 senior customer service specialist qualification ba in accounting finance banking finance management business management economics marketing management and any other related fields position 3 branch manager grade c job requirements ba in accounting finance banking ",
+   "ln": [
+    "branch manager grade c",
+    "general maintenance clerk",
+    "senior customer service specialist"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T12:10:22.405877+00:00",
-  "ethiojobsofficial": "2026-12-15T12:10:22.405877+00:00",
-  "ethreporterjobs": "2026-12-15T12:10:22.405877+00:00",
-  "freelance_ethio": "2026-12-15T12:10:22.405877+00:00",
-  "geezjobs_ethiopia": "2026-12-15T12:10:22.405877+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T12:10:22.405877+00:00",
-  "Ethiojobs2000": "2026-12-15T12:10:22.405877+00:00",
-  "Ethiojobshubs": "2026-12-15T12:10:22.405877+00:00",
-  "ethio_job_vacancy1": "2026-12-15T12:10:22.405877+00:00",
-  "sera7": "2026-12-15T12:10:22.405877+00:00",
-  "vacancyforallethio": "2026-12-15T12:10:22.405877+00:00",
-  "josad_software": "2026-12-15T12:10:22.405877+00:00",
-  "michujobs": "2026-12-15T12:10:22.405877+00:00",
-  "ngojobethiopia": "2026-12-15T12:10:22.405877+00:00",
-  "ngovacancy": "2026-12-15T12:10:22.405877+00:00",
-  "vacancy3": "2026-12-15T12:10:22.405877+00:00",
-  "melat_nigussie_16": "2026-12-15T12:10:22.405877+00:00"
+  "etcareersjobs": "2026-12-15T12:30:24.716107+00:00",
+  "ethiojobsofficial": "2026-12-15T12:30:24.716107+00:00",
+  "ethreporterjobs": "2026-12-15T12:30:24.716107+00:00",
+  "freelance_ethio": "2026-12-15T12:30:24.716107+00:00",
+  "geezjobs_ethiopia": "2026-12-15T12:30:24.716107+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T12:30:24.716107+00:00",
+  "Ethiojobs2000": "2026-12-15T12:30:24.716107+00:00",
+  "Ethiojobshubs": "2026-12-15T12:30:24.716107+00:00",
+  "ethio_job_vacancy1": "2026-12-15T12:30:24.716107+00:00",
+  "sera7": "2026-12-15T12:30:24.716107+00:00",
+  "vacancyforallethio": "2026-12-15T12:30:24.716107+00:00",
+  "josad_software": "2026-12-15T12:30:24.716107+00:00",
+  "michujobs": "2026-12-15T12:30:24.716107+00:00",
+  "ngojobethiopia": "2026-12-15T12:30:24.716107+00:00",
+  "ngovacancy": "2026-12-15T12:30:24.716107+00:00",
+  "vacancy3": "2026-12-15T12:30:24.716107+00:00",
+  "melat_nigussie_16": "2026-12-15T12:30:24.716107+00:00"
  },
  "alerted": {}
 }
