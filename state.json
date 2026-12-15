@@ -3,12 +3,12 @@
   "etcareersjobs": 3692,
   "ethiojobsofficial": 18447,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109159,
+  "freelance_ethio": 109161,
   "geezjobs_ethiopia": 26631,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67020,
   "Ethiojobshubs": 33843,
-  "ethio_job_vacancy1": 22927,
+  "ethio_job_vacancy1": 22928,
   "sera7": 28671,
   "vacancyforallethio": 14508,
   "josad_software": 5905,
@@ -4938,26 +4938,69 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T10:50:14.961987+00:00",
+   "tn": "sales agent",
+   "bn": "job title sales agent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description nyi real estate sales agent recruitment we are currently recruiting junior and senior real estate sales agents to join our growing team 1 positions available junior sales agents senior sale see the original post for full details enyi general business plc verified company",
+   "ln": [
+    "enyi general business plc",
+    "job title sales agent",
+    "job type on site permanent full time",
+    "junior sales agents",
+    "nyi real estate sales agent recruitment",
+    "positions available",
+    "senior sale see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T10:50:14.961987+00:00",
+   "tn": "senior elevator technician",
+   "bn": "job title senior elevator technician job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 30th 2026 description senior elevator technician five star elevator manufacturing plc is a leading elevator company in ethiopia specializing in elevator installation assembly maintenance and after sales services we see the original post for full details five star elevator manufacturing plc verified company",
+   "ln": [
+    "applicants needed male",
+    "five star elevator manufacturing plc",
+    "job title senior elevator technician",
+    "job type on site permanent full time",
+    "senior elevator technician"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T10:50:14.961987+00:00",
+   "tn": "junior officers",
+   "bn": "0 deadline december 24 2026 ethiopian capital market authority job vacancy 2026 position junior officers qualification requirements bachelor s degree in economics law finance business administration management accounting and finance strategic management public policy it statistics journalism monitoring evaluation or a closely related field from an accredited institution 0 1 year experience only 2025 or 2026 internship and summer camp participants on ecma how to apply https ethiojobshub com ethio",
+   "ln": [
+    "junior officers"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T10:40:17.802723+00:00",
-  "ethiojobsofficial": "2026-12-15T10:40:17.802723+00:00",
-  "ethreporterjobs": "2026-12-15T10:40:17.802723+00:00",
-  "freelance_ethio": "2026-12-15T10:40:17.802723+00:00",
-  "geezjobs_ethiopia": "2026-12-15T10:40:17.802723+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T10:40:17.802723+00:00",
-  "Ethiojobs2000": "2026-12-15T10:40:17.802723+00:00",
-  "Ethiojobshubs": "2026-12-15T10:40:17.802723+00:00",
-  "ethio_job_vacancy1": "2026-12-15T10:40:17.802723+00:00",
-  "sera7": "2026-12-15T10:40:17.802723+00:00",
-  "vacancyforallethio": "2026-12-15T10:40:17.802723+00:00",
-  "josad_software": "2026-12-15T10:40:17.802723+00:00",
-  "michujobs": "2026-12-15T10:40:17.802723+00:00",
-  "ngojobethiopia": "2026-12-15T10:40:17.802723+00:00",
-  "ngovacancy": "2026-12-15T10:40:17.802723+00:00",
-  "vacancy3": "2026-12-15T10:40:17.802723+00:00",
-  "melat_nigussie_16": "2026-12-15T10:40:17.802723+00:00"
+  "etcareersjobs": "2026-12-15T10:50:14.961987+00:00",
+  "ethiojobsofficial": "2026-12-15T10:50:14.961987+00:00",
+  "ethreporterjobs": "2026-12-15T10:50:14.961987+00:00",
+  "freelance_ethio": "2026-12-15T10:50:14.961987+00:00",
+  "geezjobs_ethiopia": "2026-12-15T10:50:14.961987+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T10:50:14.961987+00:00",
+  "Ethiojobs2000": "2026-12-15T10:50:14.961987+00:00",
+  "Ethiojobshubs": "2026-12-15T10:50:14.961987+00:00",
+  "ethio_job_vacancy1": "2026-12-15T10:50:14.961987+00:00",
+  "sera7": "2026-12-15T10:50:14.961987+00:00",
+  "vacancyforallethio": "2026-12-15T10:50:14.961987+00:00",
+  "josad_software": "2026-12-15T10:50:14.961987+00:00",
+  "michujobs": "2026-12-15T10:50:14.961987+00:00",
+  "ngojobethiopia": "2026-12-15T10:50:14.961987+00:00",
+  "ngovacancy": "2026-12-15T10:50:14.961987+00:00",
+  "vacancy3": "2026-12-15T10:50:14.961987+00:00",
+  "melat_nigussie_16": "2026-12-15T10:50:14.961987+00:00"
  },
  "alerted": {}
 }
