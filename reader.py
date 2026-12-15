@@ -40,7 +40,7 @@ EAT = timezone(timedelta(hours=3))
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(HERE, "state.json")
 UA = "Mozilla/5.0 (compatible; BUIWORK-reader/1.0)"
-EMOJI = re.compile("[\U0001F000-\U0001FFFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200d\u203c\u2049]+")
+EMOJI = re.compile("[\U0001F000-\U0001FFFF\u2600-\u27BF\u2B00-\u2BFF\u2300-\u23FF\u25A0-\u25FF\u2190-\u21FF\uFE0F\u200d\u203c\u2049]+")
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -194,7 +194,8 @@ def find_place(text):
     for l in lines[:30]:
         m = re.match(r"^\W*(work |job )?(locations?|place|duty station|place of work)\s*[:\-]\s*(.+)$", l.strip(), re.I)
         if m:
-            zone = m.group(3).strip()
+            zone = re.split(r"\s*\|\s*", m.group(3).strip())[0]
+            zone = re.sub(r"\s*\((?:office|head office)\)\s*$", "", zone, flags=re.I).strip()
             break
     hay = [zone] if zone else []
     hay.append("\n".join(lines[:14]))
@@ -228,6 +229,9 @@ def parse_date_str(s):
     m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(\d{4})", s)
     if m and m.group(2)[:3].lower() in MONTHS:
         return _mk(int(m.group(3)), MONTHS[m.group(2)[:3].lower()], int(m.group(1)))
+    m = re.search(r"([A-Za-z]{3,9}),?\s+(\d{1,2})/(\d{4})", s)
+    if m and m.group(1)[:3].lower() in MONTHS:
+        return _mk(int(m.group(3)), MONTHS[m.group(1)[:3].lower()], int(m.group(2)))
     m = re.search(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})", s)
     if m:
         return _mk(int(m.group(3)), int(m.group(2)), int(m.group(1)))
@@ -433,13 +437,265 @@ def decide(msg, handle, state, now):
         return None, "no field match | " + snippet(text)
     if is_duplicate(title, body, state["posted"]):
         return None, "duplicate | " + snippet(text)
+    card = extract_card(text, body, title, handle, place)
     tags = ["#%s" % f for f in cls["fields"]]
     if place != "Not stated":
         tags.append("#%s" % ("Ethiopia" if city_tag == "Other" and "ethiopia" in place.lower()
                              and place not in C.OTHER_TOWNS else city_tag))
     return {"title": title, "body": body, "place": place, "city_tag": city_tag, "tags": tags,
             "channel": cls["channel"], "fields": cls["fields"], "date": msg["date"] or now,
-            "chan": msg["chan"], "id": msg["id"], "photo": msg["photo"]}, None
+            "chan": msg["chan"], "id": msg["id"], "photo": msg["photo"], "card": card}, None
+
+
+# --------------------------------------------------------------------------- card extraction
+BULLET = re.compile(r"^[\s\u2022\u2023\u25E6\u2043\u2219\u00b7\-\*\u2013\u2014>\u25BA\u2192\u25AA\u25AB\u2713\u2714\u27A1]+")
+NUMBERED = re.compile(r"^\s*(?:position\s*\d+\s*[:.;\-]?|\d{1,2}\s*[.:)\-;])\s*", re.I)
+META_KEYS = ["job type", "employment type", "employment", "deadline date", "deadline", "application deadline",
+             "registration deadline", "closing date", "work locations?", "locations?", "place of work", "duty station",
+             "salary/compensation", "salary", "compensation", "company", "employer", "categories", "career level",
+             "experience level", "number of people required", "applicants needed", "gender", "age requirement",
+             "work arrangement", "vacancies", "how to apply", "apply here", "apply now", "apply online", "apply",
+             "posted", "until", "duration of the contract", "pay & contract", "salary and benefit", "work schedule",
+             "daily wage", "contact", "email", "phone", "read detail", "details on ethiojobs"]
+META = re.compile(r"^\W*(%s)\b[^:\n]{0,25}[:\-]" % "|".join(META_KEYS), re.I)
+_END = r"\s*(?:[:\-\u2013]|$)"
+HEAD_ABOUT = re.compile(r"^(?:job |position |role )?(?:description|summary|overview)%s|^about (?:the )?(?:position|role|job)%s" % (_END, _END), re.I)
+HEAD_RESP = re.compile(r"^(?:key |main |major )?(?:roles? (?:and|&) )?(?:responsibilities|responsibility|duties|tasks)%s|^what you.ll do%s|^role%s|^main responsibilities%s" % (_END, _END, _END, _END), re.I)
+HEAD_REQ = re.compile(
+    r"^education\s*(?:and|&)\s*experience%(e)s"
+    r"|^(?:minimum |candidate |job |key |educational )?(?:requirements?|qualifications?)(?: (?:and|&) (?:requirements?|experience|qualifications?))?%(e)s"
+    r"|^education(?:al)?(?: (?:qualifications?|requirements?))?%(e)s|^degree%(e)s|^(?:work |years of )?experience%(e)s"
+    r"|^skills%(e)s|^who you are%(e)s" % {"e": _END}, re.I)
+TITLE_WORDS = re.compile(r"\b(officer|manager|engineer|assistant|specialist|coordinator|director|accountant|developer|analyst|expert|"
+                         r"supervisor|technician|driver|secretary|cashier|teller|nurse|lecturer|instructor|head|advisor|adviser|"
+                         r"representative|promoter|operator|clerk|guard|cook|waiter|designer|auditor|worker|keeper|handler|"
+                         r"controller|mechanic|electrician|administrator|reporter|editor|producer|lawyer|attorney|intern|"
+                         r"consultant|trainer|teacher|pharmacist|physician|midwife|cleaner|architect|surveyor|foreman|mobili[sz]er|associate|"
+                         r"executive|agent|rider|inspector|scout|secretary)s?\b", re.I)
+TRUNC = "(see the original post for full details)"
+PLACEHOLDER_SALARY = re.compile(r"^(monthly|fixed|attractive|daily|weekly|yearly|as per.*|one-time|\(one-time\))$", re.I)
+
+
+def _item(t, n=115):
+    t = re.sub(r"\s+", " ", BULLET.sub("", t)).strip(" .;:-")
+    if len(t) > n:
+        cut = t[:n]
+        t = cut[:cut.rfind(" ")] if " " in cut else cut
+        t = t.rstrip(" ,.;:-") + "..."
+    return t
+
+
+def _split_items(lines):
+    out = []
+    for ln in lines:
+        for part in re.split(r"(?<=[a-z0-9\)])\.(?=[A-Z])|;\s+|\.\s+(?=[A-Z])", ln):
+            it = _item(part)
+            if len(it) >= 6 and not re.match(r"^\d+\s*[:.)]\s*\S+$", it) and len(it.split()) > 1:
+                out.append(it)
+    return out
+
+
+def _sentences(text, n=300):
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    end = max(cut.rfind(". "), cut.rfind("; "))
+    if end > n * 0.5:
+        return cut[:end + 1]
+    cut = cut[:cut.rfind(" ")] if " " in cut else cut
+    return cut.rstrip(" ,.;:-") + "..."
+
+
+def find_deadline(text):
+    m = re.search(r"(deadline|closing date|closes?|last date|registration deadline|application deadline)[^\n:]{0,25}[:\-]\s*([^\n]+)", text, re.I)
+    return parse_date_str(m.group(2)) if m else None
+
+
+def fmt_short_date(d):
+    return "%s %d, %d" % (d.strftime("%b"), d.day, d.year)
+
+
+def find_employer(raw, body, title):
+    m = re.search(r"(?im)^\W*(?:company|employer|organization|organisation)\s*[:\-]\s*([^\n|]{2,70})", raw)
+    if m:
+        return _emp(m.group(1))
+    lines = [l.strip() for l in raw.split("\n") if l.strip()]
+    if len(lines) > 1:
+        m = re.match(r"^at\s+(.{3,80})$", lines[1], re.I)
+        if m:
+            return _emp(m.group(1))
+    blines = [l.strip() for l in body.split("\n") if l.strip()]
+    for i, l in enumerate(blines):
+        if re.search(r"verified company", l, re.I):
+            block = []
+            for p in reversed(blines[:i]):
+                if len(p) > 60 or p.endswith(".") or re.search(r"[:]", p):
+                    break
+                block.insert(0, p)
+                if len(block) == 4:
+                    break
+            if block:
+                return _emp(" ".join(block))
+    t = EMOJI.sub("", title).strip()
+    m = re.match(r"^.{3,}?\s\u2014\s(.{3,60})$", t)
+    if m:
+        return _emp(m.group(1))
+    for pat in (r"^(.*?)\s*[\u2013\u2014-]\s*\d+\s+[^|]{0,90}?\b(?:vacanc\w+|positions?)\b",
+                r"^\[?\s*new\s*\]?\s*jobs?\s+by\s+(.*?)\s*(?:[|]|$)",
+                r"^(?:now hiring|hiring|vacancy)\s*[|:\-]\s*(.+)$",
+                r"^(.*?)\s*[-\u2013\u2014]\s*vacancy announcement",
+                r"^(.*?)\s+(?:new\s+)?(?:job\s+)?vacanc(?:y|ies)\b"):
+        m = re.match(pat, t, re.I)
+        if m and 2 < len(m.group(1).strip()) <= 70:
+            return _emp(m.group(1))
+    stop = re.compile(r"^(We|The|Applicants?|Candidates?|Interested|Qualified|You|Our|This|To|For|In|At|On|With|As|If|When|It)\b")
+    for l in blines[:14]:
+        l = EMOJI.sub("", l).strip()
+        for pat in (r"^([A-Z][\w&.'\u2019\- ]{2,50}?)\s+is\s+(?:a|an|one of)\b",
+                    r"^([A-Z][\w&.'\u2019\- ]{2,50}?)\s+(?:is|are)\s+(?:currently\s+)?(?:looking|seeking|hiring|inviting|recruiting|in need)",
+                    r"^([A-Z][\w&.'\u2019\- ]{2,50}?)\s+(?:would like to invites?|invites?|is pleased)"):
+            m = re.match(pat, l)
+            if m:
+                name = m.group(1).strip()
+                if len(name.split()) <= 7 and not stop.match(name):
+                    return _emp(name)
+                break
+    return None
+
+
+def _emp(s):
+    s = re.sub(r"\s+", " ", EMOJI.sub("", s)).strip(" .,:;-|")
+    s = re.sub(r"^(the|at)\s+", "", s, flags=re.I)
+    if re.search(r"\w-\s+[A-Z]", s):
+        first, last = re.split(r"\w-\s+(?=[A-Z])", s, maxsplit=1)[0], re.split(r"-\s+", s)[-1]
+        if re.search(r"\b(zero|year|experience|fresh|graduate|urgent|new|hot)\b", first, re.I):
+            s = last.strip()
+    return s[:60] if len(s) >= 2 else None
+
+
+def find_salary(raw):
+    m = re.search(r"(?im)^\W*(?:salary|compensation|pay|wage|daily wage)[^\n:]{0,25}[:\-]\s*([^\n]+)", raw)
+    if not m:
+        return None
+    v = re.sub(r"\s+", " ", m.group(1)).strip(" .")
+    if re.search(r"\d", v) or re.search(r"negotiable|as per", v, re.I):
+        if not PLACEHOLDER_SALARY.match(v):
+            return v[:45]
+    return None
+
+
+def find_apply(ctext, handle):
+    """Best apply link (https or Telegram contact), an email, and a phone number."""
+    bad = re.compile(r"(t\.me/joinchat|t\.me/\+|facebook\.com|fb\.me|instagram\.com|tiktok\.com|youtube\.com|youtu\.be|"
+                     r"twitter\.com|x\.com/|linkedin\.com/company)", re.I)
+    apply_line = re.compile(r"(apply|details|view|click|link|read|submit|register)", re.I)
+    cands = []
+    for line in ctext.split("\n"):
+        for u in re.findall(r"https?://[^\s<>\"']+", line):
+            u = u.rstrip(".,;:)!?\u2026")
+            host_path = re.sub(r"^https?://", "", u).split("/", 1)
+            if bad.search(u) or len(u) > 400:
+                continue
+            if len(host_path) < 2 or not host_path[1].strip("/?"):
+                continue                                   # bare home page, not a job page
+            cands.append((0 if apply_line.search(line) else 1, u))
+        if apply_line.search(line):
+            for h in re.findall(r"(?<![\w/])@([A-Za-z][A-Za-z0-9_]{4,31})\b", line):
+                if h.lower() != handle.lower() and "@" + h.lower() not in ("@gmail",):
+                    cands.append((0, "https://t.me/%s" % h))
+    cands.sort(key=lambda x: x[0])
+    url = cands[0][1] if cands else None
+    emails = [e.rstrip(".") for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", ctext)]
+    email = emails[0] if emails else None
+    pm = re.search(r"(?<!\d)(?:\+?251[\s\-]?|0)\d[\d\s\-]{7,12}\d(?!\d)", ctext)
+    phone = re.sub(r"\s+", " ", pm.group(0)).strip() if pm else None
+    return url, email, phone
+
+
+def extract_card(raw, body, title, handle, place):
+    truncated = TRUNC in body
+    work = body.replace(TRUNC, "")
+    secs = {"about": [], "resp": [], "req": []}
+    free, cur = [], None
+    title_clean = re.sub(r"\s+", " ", EMOJI.sub("", title)).strip().lower()
+    numbered_titles, bullet_titles = [], []
+    for ln in work.split("\n"):
+        line = EMOJI.sub("", ln).strip()
+        if not line:
+            continue
+        st = BULLET.sub("", line).strip()
+        if (not st or re.sub(r"\s+", " ", st).lower() == title_clean or is_hashtag_line(st)
+                or re.match(r"^https?://\S+$", st)):
+            continue
+        if META.match(st):
+            cur = None
+            continue
+        head = None
+        for key, rx in (("about", HEAD_ABOUT), ("resp", HEAD_RESP), ("req", HEAD_REQ)):
+            m = rx.match(st)
+            if m:
+                head = (key, st[m.end():].strip(" :-\u2013"))
+                break
+        if head:
+            cur = head[0]
+            if head[1]:
+                secs[cur].append(st if cur == "req" else head[1])
+            continue
+        is_num = bool(NUMBERED.match(line))
+        is_bul = bool(re.match(r"^\s*[\u2022\u00b7\-\*\u2713\u2714\u27A1\u25AA\u25BA]", line)) or bool(re.match(r"^[\U0001F000-\U0001FFFF\u2600-\u27BF]", ln.strip()))
+        short = len(st.split()) <= 9
+        if short and re.match(r"^\s*position\s*\d+", line, re.I):
+            numbered_titles.append(NUMBERED.sub("", st).strip(" :-"))
+        elif short and TITLE_WORDS.search(st):
+            if is_num:
+                numbered_titles.append(NUMBERED.sub("", st).strip(" :-"))
+            elif is_bul:
+                bullet_titles.append(st)
+        if cur:
+            secs[cur].append(st)
+        else:
+            free.append(st)
+    multi = len(numbered_titles) >= 2 or len(bullet_titles) >= 3
+    positions = []
+    if multi and not secs["resp"]:
+        src = numbered_titles if len(numbered_titles) >= 2 else bullet_titles
+        positions = [_item(NUMBERED.sub("", p)) for p in src if len(_item(p)) >= 4][:30]
+    about = ""
+    if not multi:
+        if secs["about"]:
+            about = _sentences(" ".join(secs["about"]))
+        else:
+            prose = [f for f in free if len(f) >= 50 and not f.endswith(":")
+                     and not re.search(r"\b(e-?mail|apply|send your|submit|subject line|curriculum|cover letter)\b", f, re.I)]
+            if prose:
+                about = _sentences(" ".join(prose[:2]))
+    glued = re.compile(r"\b(?:(?:Key|Must-Have|Minimum|Education|Educational|Language|Other|Work|Years of Work)\s+)?"
+                       r"(?:Requirements|Qualifications|Experience)(?:\s+and\s+Experience)?(?=[A-Z0-9])")
+    secs = {k: [glued.sub("", l) for l in v] for k, v in secs.items()}
+    resp = [] if multi else _split_items(secs["resp"])[:5]
+    req = _split_items(secs["req"])[: (2 if multi else 6)]
+    if truncated:
+        resp = [r for r in resp if not re.search(r"\b(of|in|and|or|with|to|for|the|a|an|at|on)$", r)]
+        req = [r for r in req if not re.search(r"\b(of|in|and|or|with|to|for|the|a|an|at|on)$", r)]
+    raw_l = raw
+    jt = None
+    for pat, lab in ((r"full[- ]?time", "Full-time"), (r"part[- ]?time", "Part-time"), (r"contract(?:ual)?", "Contract"),
+                     (r"permanent", "Permanent"), (r"intern(?:ship)?\b", "Internship"), (r"temporary", "Temporary"),
+                     (r"freelance", "Freelance"), (r"volunteer", "Volunteer")):
+        if re.search(r"\b%s\b" % pat, raw_l, re.I):
+            jt = lab
+            break
+    wm = None
+    for pat, lab in ((r"on[- ]?site", "On-site"), (r"hybrid", "Hybrid"), (r"remote", "Remote")):
+        if re.search(r"\b%s\b" % pat, raw_l, re.I):
+            wm = lab
+            break
+    url, email, phone = find_apply(body, handle)
+    return {"employer": find_employer(raw, work, title), "job_type": jt, "work_mode": wm,
+            "deadline": find_deadline(raw), "salary": find_salary(raw), "about": about, "resp": resp, "req": req,
+            "positions": positions, "apply_url": url, "apply_email": email, "apply_phone": phone,
+            "verified": bool(re.search(r"verified company", raw, re.I)), "truncated": truncated}
 
 
 # --------------------------------------------------------------------------- formatting and posting
@@ -467,15 +723,82 @@ def trim(text, n):
     return cut.rstrip() + "\n..."
 
 
+def _bullets(items):
+    return "\n".join("\u2022 %s" % esc(i) for i in items)
+
+
 def build_text(job, limit, route_note=""):
-    """Clean card layout: bold title, labelled lines, collapsible original, hashtags, source."""
-    head = "%s<b>%s</b>\n\nPosted: <b>%s</b>\n\nPlace: <b>%s</b>\n\n" % (
-        route_note, esc(job["title"]), fmt_date(job["date"]), esc(job["place"]))
-    foot = '\n\n%s\n\nSource: <a href="https://t.me/%s">@%s</a>' % (
-        " ".join(job["tags"]), job["chan"], job["chan"])
-    visible_overhead = vis_len(head + foot) + 5
-    body = trim(job["body"], max(200, limit - visible_overhead))
-    return head + "<blockquote expandable>%s</blockquote>" % esc(body) + foot
+    """Job card: title, employer/place, chips, about, responsibilities, requirements, footer, original post."""
+    c = job["card"]
+    blocks = ["%s<b>%s</b>" % (route_note, esc(job["title"]))]
+    meta = []
+    if c["employer"]:
+        meta.append("\U0001F3E2 " + esc(c["employer"]))
+    if job["place"] != "Not stated":
+        meta.append("\U0001F4CD " + esc(job["place"]))
+    if meta:
+        blocks[0] += "\n" + "   ".join(meta)
+    chips = []
+    if c["job_type"]:
+        chips.append("\U0001F552 " + c["job_type"])
+    if c["work_mode"]:
+        chips.append("\U0001F3E0 " + c["work_mode"])
+    if c["deadline"]:
+        chips.append("\U0001F4C5 Deadline: " + fmt_short_date(c["deadline"]))
+    if c["salary"]:
+        chips.append("\U0001F4B0 " + esc(c["salary"]))
+    if chips:
+        blocks[0] += "\n" + "  \u00b7  ".join(chips)
+    if c["verified"]:
+        blocks[0] += "\n\u2705 Verified company"
+    if c["positions"]:
+        shown = c["positions"][:8]
+        more = len(c["positions"]) - len(shown)
+        txt = "\U0001F4CB <b>Open positions</b>\n" + _bullets(shown)
+        if more > 0:
+            txt += "\n\u2022 +%d more in the original post" % more
+        blocks.append(txt)
+    if c["about"]:
+        blocks.append("\u2139\uFE0F <b>About the role</b>\n" + esc(c["about"]))
+    if c["resp"]:
+        blocks.append("\u2705 <b>Key responsibilities</b>\n" + _bullets(c["resp"]))
+    if c["req"]:
+        blocks.append("\U0001F393 <b>Candidate requirements</b>\n" + _bullets(c["req"]))
+    if c["truncated"]:
+        blocks.append("<i>The source shortened this post. Full details are in the original vacancy.</i>")
+    if not c["apply_url"]:
+        how = []
+        if c["apply_email"]:
+            how.append(esc(c["apply_email"]))
+        if c["apply_phone"]:
+            how.append(esc(c["apply_phone"]))
+        if how:
+            blocks.append("\U0001F4E9 <b>How to apply:</b> " + "  \u00b7  ".join(how))
+    footer = "\U0001F5D3 Posted %s  \u00b7  Source: <a href=\"https://t.me/%s\">@%s</a>" % (
+        fmt_date(job["date"]), job["chan"], job["chan"])
+    if job["tags"]:
+        footer += "\n" + " ".join(job["tags"])
+    blocks.append(footer)
+    text = "\n\n".join(blocks)
+    if getattr(C, "CARD_ORIGINAL_QUOTE", True):
+        room = limit - vis_len(text) - 60
+        if room >= 250:
+            text += "\n\n\U0001F4C4 <b>Original post</b>\n<blockquote expandable>%s</blockquote>" % esc(trim(job["body"], room))
+    return text
+
+
+def build_markup(job):
+    url = "https://t.me/%s/%d" % (job["chan"], job["id"])
+    rows = []
+    if job["card"]["apply_url"]:
+        rows.append([{"text": "Apply Now", "url": job["card"]["apply_url"]}])
+        rows.append([{"text": "View Original Vacancy", "url": url}])
+    else:
+        rows.append([{"text": "View original & apply", "url": url}])
+    extra = [{"text": t, "url": u} for t, u in getattr(C, "EXTRA_BUTTONS", [])]
+    if extra:
+        rows.append(extra)
+    return {"inline_keyboard": rows}
 
 
 def tg(token, method, payload):
@@ -543,8 +866,7 @@ def preflight(token, chats):
 
 
 def post_job(token, chat, job, route_note=""):
-    url = "https://t.me/%s/%d" % (job["chan"], job["id"])
-    markup = {"inline_keyboard": [[{"text": "View original & apply", "url": url}]]}
+    markup = build_markup(job)
     if job["photo"]:
         caption = build_text(job, 1000, route_note)
         if vis_len(caption) <= 1020:
@@ -554,8 +876,16 @@ def post_job(token, chat, job, route_note=""):
                 return
             except RuntimeError as e:
                 print("    photo post failed, sending text only (%s)" % e)
-    tg(token, "sendMessage", {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
-                              "disable_web_page_preview": True, "reply_markup": markup})
+    try:
+        tg(token, "sendMessage", {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
+                                  "disable_web_page_preview": True, "reply_markup": markup})
+    except RuntimeError as e:
+        if "BUTTON_URL_INVALID" in str(e) and job["card"]["apply_url"]:
+            job["card"]["apply_url"] = None        # a bad apply link must not stop the post
+            tg(token, "sendMessage", {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
+                                      "disable_web_page_preview": True, "reply_markup": build_markup(job)})
+        else:
+            raise
 
 
 # --------------------------------------------------------------------------- main
