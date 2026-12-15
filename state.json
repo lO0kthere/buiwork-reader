@@ -3,7 +3,7 @@
   "etcareersjobs": 3692,
   "ethiojobsofficial": 18499,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109208,
+  "freelance_ethio": 109211,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
@@ -5829,26 +5829,61 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:20:19.974049+00:00",
+   "tn": "kg teacher",
+   "bn": "job title kg teacher job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description kindergarten teacher tariku aynoaddis ababa ethiopia ethio american academy is seeking a passionate creative and energetic kindergarten teacher to join our vibrant team in this role you will see the original post for full details ethio america academy verified company",
+   "ln": [
+    "applicants needed female",
+    "ethio america academy",
+    "job title kg teacher",
+    "job type on site permanent full time",
+    "kindergarten teacher",
+    "tariku aynoaddis ababa ethiopia"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T14:20:19.974049+00:00",
+   "tn": "sales and marketing",
+   "bn": "job title sales and marketing job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline december 19th 2026 description job vacancy announcement possible technology plc position sales and marketing officer number of employees required 5 employment type full time work arrangement on site monthly salary etb 8 000 wo see the original post for full details possible technology plc verified company",
+   "ln": [
+    "applicants needed female",
+    "employment type full time",
+    "job title sales and marketing",
+    "job type on site permanent full time",
+    "number of employees required 5",
+    "possible technology plc",
+    "sales and marketing officer",
+    "wo see the original post for full details",
+    "work arrangement on site"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T14:10:18.010153+00:00",
-  "ethiojobsofficial": "2026-12-15T14:10:18.010153+00:00",
-  "ethreporterjobs": "2026-12-15T14:10:18.010153+00:00",
-  "freelance_ethio": "2026-12-15T14:10:18.010153+00:00",
-  "geezjobs_ethiopia": "2026-12-15T14:10:18.010153+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T14:10:18.010153+00:00",
-  "Ethiojobs2000": "2026-12-15T14:10:18.010153+00:00",
-  "Ethiojobshubs": "2026-12-15T14:10:18.010153+00:00",
-  "ethio_job_vacancy1": "2026-12-15T14:10:18.010153+00:00",
-  "sera7": "2026-12-15T14:10:18.010153+00:00",
-  "vacancyforallethio": "2026-12-15T14:10:18.010153+00:00",
-  "josad_software": "2026-12-15T14:10:18.010153+00:00",
-  "michujobs": "2026-12-15T14:10:18.010153+00:00",
-  "ngojobethiopia": "2026-12-15T14:10:18.010153+00:00",
-  "ngovacancy": "2026-12-15T14:10:18.010153+00:00",
-  "vacancy3": "2026-12-15T14:10:18.010153+00:00",
-  "melat_nigussie_16": "2026-12-15T14:10:18.010153+00:00"
+  "etcareersjobs": "2026-12-15T14:20:19.974049+00:00",
+  "ethiojobsofficial": "2026-12-15T14:20:19.974049+00:00",
+  "ethreporterjobs": "2026-12-15T14:20:19.974049+00:00",
+  "freelance_ethio": "2026-12-15T14:20:19.974049+00:00",
+  "geezjobs_ethiopia": "2026-12-15T14:20:19.974049+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T14:20:19.974049+00:00",
+  "Ethiojobs2000": "2026-12-15T14:20:19.974049+00:00",
+  "Ethiojobshubs": "2026-12-15T14:20:19.974049+00:00",
+  "ethio_job_vacancy1": "2026-12-15T14:20:19.974049+00:00",
+  "sera7": "2026-12-15T14:20:19.974049+00:00",
+  "vacancyforallethio": "2026-12-15T14:20:19.974049+00:00",
+  "josad_software": "2026-12-15T14:20:19.974049+00:00",
+  "michujobs": "2026-12-15T14:20:19.974049+00:00",
+  "ngojobethiopia": "2026-12-15T14:20:19.974049+00:00",
+  "ngovacancy": "2026-12-15T14:20:19.974049+00:00",
+  "vacancy3": "2026-12-15T14:20:19.974049+00:00",
+  "melat_nigussie_16": "2026-12-15T14:20:19.974049+00:00"
  },
  "alerted": {}
 }
