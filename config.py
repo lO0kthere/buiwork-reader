@@ -270,3 +270,7 @@ WEAK_SUBFIELDS = ["Management", "Admin", "Engineering"]
 CARD_ORIGINAL_QUOTE = True     # keep the original post in a collapsed quote at the bottom
 # Second row of buttons under every post, e.g. [("BUIWORK Hub", "https://t.me/buiwork_hub")] ; [] = none
 EXTRA_BUTTONS = []
+
+# Your brand handle shown in the footer of every post: "Source: @source | @your_hub | #buiwork"
+# Use "buiwork_hub" while testing, change to "buiwork" when the Hub takes the main name. "" = hide.
+BRAND_HANDLE = "buiwork_hub"
