@@ -3,7 +3,7 @@
   "etcareersjobs": 3694,
   "ethiojobsofficial": 18501,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109220,
+  "freelance_ethio": 109221,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2864
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "yonab construction vacancy announcement",
-   "bn": "yonab construction vacancy announcement yonab construction would like to invites competent and interested candidates for the following position position 1 junior human resource officer position 2 junior stock accountant position 3 junior mechanical engineer position 4 junior equipment maintenance engineer position 5 low bed assistant driver position 6 tools keeper how to apply for details use the link below and apply https sewaseweth com yonab construction job 34 application deadline december 18",
-   "ln": [
-    "junior equipment maintenance engineer",
-    "junior human resource officer",
-    "junior mechanical engineer",
-    "junior stock accountant",
-    "low bed assistant driver",
-    "tools keeper"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "new jobs by addis ababa university main campus jobs opportunity dec 11 2026",
@@ -5851,26 +5835,39 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T17:40:21.459790+00:00",
+   "tn": "esthetician",
+   "bn": "job title esthetician job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 12th 2027 description practical facial treatment experience skin analysis knowledge hygiene and customer service when interviewing candidates",
+   "ln": [
+    "applicants needed female",
+    "job title esthetician",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T17:30:24.373487+00:00",
-  "ethiojobsofficial": "2026-12-15T17:30:24.373487+00:00",
-  "ethreporterjobs": "2026-12-15T17:30:24.373487+00:00",
-  "freelance_ethio": "2026-12-15T17:30:24.373487+00:00",
-  "geezjobs_ethiopia": "2026-12-15T17:30:24.373487+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T17:30:24.373487+00:00",
-  "Ethiojobs2000": "2026-12-15T17:30:24.373487+00:00",
-  "Ethiojobshubs": "2026-12-15T17:30:24.373487+00:00",
-  "ethio_job_vacancy1": "2026-12-15T17:30:24.373487+00:00",
-  "sera7": "2026-12-15T17:30:24.373487+00:00",
-  "vacancyforallethio": "2026-12-15T17:30:24.373487+00:00",
-  "josad_software": "2026-12-15T17:30:24.373487+00:00",
-  "michujobs": "2026-12-15T17:30:24.373487+00:00",
-  "ngojobethiopia": "2026-12-15T17:30:24.373487+00:00",
-  "ngovacancy": "2026-12-15T17:30:24.373487+00:00",
-  "vacancy3": "2026-12-15T17:30:24.373487+00:00",
-  "melat_nigussie_16": "2026-12-15T17:30:24.373487+00:00"
+  "etcareersjobs": "2026-12-15T17:40:21.459790+00:00",
+  "ethiojobsofficial": "2026-12-15T17:40:21.459790+00:00",
+  "ethreporterjobs": "2026-12-15T17:40:21.459790+00:00",
+  "freelance_ethio": "2026-12-15T17:40:21.459790+00:00",
+  "geezjobs_ethiopia": "2026-12-15T17:40:21.459790+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T17:40:21.459790+00:00",
+  "Ethiojobs2000": "2026-12-15T17:40:21.459790+00:00",
+  "Ethiojobshubs": "2026-12-15T17:40:21.459790+00:00",
+  "ethio_job_vacancy1": "2026-12-15T17:40:21.459790+00:00",
+  "sera7": "2026-12-15T17:40:21.459790+00:00",
+  "vacancyforallethio": "2026-12-15T17:40:21.459790+00:00",
+  "josad_software": "2026-12-15T17:40:21.459790+00:00",
+  "michujobs": "2026-12-15T17:40:21.459790+00:00",
+  "ngojobethiopia": "2026-12-15T17:40:21.459790+00:00",
+  "ngovacancy": "2026-12-15T17:40:21.459790+00:00",
+  "vacancy3": "2026-12-15T17:40:21.459790+00:00",
+  "melat_nigussie_16": "2026-12-15T17:40:21.459790+00:00"
  },
  "alerted": {}
 }
