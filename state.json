@@ -3,19 +3,20 @@
   "etcareersjobs": 3690,
   "ethiojobsofficial": 18433,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109127,
+  "freelance_ethio": 109131,
   "geezjobs_ethiopia": 26619,
-  "Ethiojob1Vacancy": 45680,
-  "Ethiojobs2000": 67014,
-  "Ethiojobshubs": 33830,
-  "ethio_job_vacancy1": 22914,
-  "sera7": 28620,
-  "vacancyforallethio": 14470,
-  "josad_software": 5902,
+  "Ethiojob1Vacancy": 45684,
+  "Ethiojobs2000": 67018,
+  "Ethiojobshubs": 33839,
+  "ethio_job_vacancy1": 22924,
+  "sera7": 28628,
+  "vacancyforallethio": 14499,
+  "josad_software": 5905,
   "michujobs": 8325,
-  "ngojobethiopia": 1283,
+  "ngojobethiopia": 1293,
   "ngovacancy": 28,
-  "vacancy3": 23136
+  "vacancy3": 23140,
+  "melat_nigussie_16": 2856
  },
  "posted": [
   {
@@ -3719,25 +3720,495 @@
    "ct": [],
    "src": "Ethiojob1Vacancy",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "operations assistant",
+   "bn": "job title operations assistant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 18 000 etb monthly deadline december 29th 2026 description we re hiring operations assistant apex financial solutions addis ababa full time reports to the general director about the role apex financial solutions is looking for an operations assistant to see the original post for full details",
+   "ln": [
+    "about the role",
+    "apex financial solutions addis ababa full time",
+    "applicants needed female",
+    "job title operations assistant",
+    "job type on site permanent full time",
+    "reports to the general director",
+    "we re hiring operations assistant"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "outdoor sales",
+   "bn": "job title outdoor sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 18th 2026 description job vacancy announcement danob trading plc position outdoor sales representative employment type full time location addis ababa salary 10 000 plus commission key responsibilities identify see the original post for full details",
+   "ln": [
+    "danob trading plc",
+    "employment type full time",
+    "identify see the original post for full details",
+    "job title outdoor sales",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "outdoor sales representative"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "furniture designer",
+   "bn": "job title furniture designer job type on site permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline december 31st 2026 description guben furniture is looking for a creative talented and detail oriented furniture designer to join our team requirements minimum of 2 years of experience in furniture design knowledge of furniture see the original post for full details",
+   "ln": [
+    "job title furniture designer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "real estate sales representative",
+   "bn": "job title real estate sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 19th 2026 description we are looking for a senior and junior real estate sales representative requirement for the junior position main roles and responsibilities identify and approach potential buyers and sellers promo see the original post for full details noble homes verified company",
+   "ln": [
+    "identify and approach potential buyers and sellers",
+    "job title real estate sales representative",
+    "job type on site permanent full time",
+    "main roles and responsibilities",
+    "noble homes",
+    "promo see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "junior mechanical engineer",
+   "bn": "hagbes plc vacancy announcement hagbes plc would like to invites competent and interested candidates for the following position position junior mechanical engineer how to apply for details use the link below and apply https sewaseweth com hagbes plc job 15 deadline december 20 2026",
+   "ln": [
+    "junior mechanical engineer"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "samanu plc vacancy announcement",
+   "bn": "samanu plc vacancy announcement samanu plc would like to invites competent and interested candidates for the following position position 1 graduate trainee position 2 mechanic position 3 operator how to apply for details use the link below and apply https sewaseweth com samanu plc job 11 application deadline december 30 2026",
+   "ln": [
+    "graduate trainee"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "accountant account receivable",
+   "bn": "ethiochicken vacancy announcement ethiochicken would like to invites competent and interested candidates for the following position position accountant account receivable how to apply for details use the link below and apply https sewaseweth com ethiochicken job 22 deadline december 16 2026",
+   "ln": [
+    "accountant account receivable"
+   ],
+   "ct": [],
+   "src": "Ethiojob1Vacancy",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "new jobs by international medical corps jobs opportunity dec 14 2026",
+   "bn": "new jobs by international medical corps jobs opportunity dec 14 2026 bachelor s degree masters in sociology social work public health or maternal and newborn health or related how to apply https elelanjobs com job vawg response officer deadline december 20th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "new jobs by global insurance company jobs opportunity dec 14 2026",
+   "bn": "new jobs by global insurance company jobs opportunity dec 14 2026 management accounting economics statistics mathematics and related fields diploma electricity plumbing how to apply https elelanjobs com job global insurance company jobs opportunity dec 14 2026 deadline december 22th 2026",
+   "ln": [
+    "diploma electricity plumbing",
+    "management accounting economics statistics mathematics and related fields"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "graduate trainee ifb",
+   "bn": "fresh graduates jobs by wegagen bank jobs opportunity dec 14 2026 position graduate trainee ifb educational qualification bachelor s degree in management business administration economics accounting banking finance marketing or other banking related fields how to apply https elelanjobs com job graduate trainee ifb deadline december 19th 2026",
+   "ln": [
+    "graduate trainee ifb"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "fresh graduates and exp jobs by timex trading private limited company jobs",
+   "bn": "fresh graduates and exp jobs by timex trading private limited company jobs opportunity dec 14 2026 position 1 junior import and export officer education degree in logistics and supply chain management or a related field experience no experience required fresh graduates are encouraged to apply position 2 junior accountant education bachelor s degree in accounting and finance experience no experience required fresh graduates are encouraged to apply position 3 secretary education bachelor s degree ",
+   "ln": [
+    "finance manager",
+    "junior accountant",
+    "junior import and export officer",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "new jobs by at con engineering architecture consultancy plc jobs opportunity dec 14 2026",
+   "bn": "new jobs by at con engineering architecture consultancy plc jobs opportunity dec 14 2026 position 1 junior contract engineer education bachelor s degree in civil engineering construction management or a related engineering field position 2 human resources officer education bachelor s degree in human resource management business administration or a related field position 3 senior bid organizer education bsc or msc degree in civil engineering construction management or a related field position 4 s",
+   "ln": [
+    "human resources officer",
+    "junior contract engineer",
+    "senior bid organizer",
+    "senior mechanical engineer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "graduate trainee ifb",
+   "bn": "0 deadline 12 19 2026 wegagen bank invites fresh candidates and qualified applicants for the following job positions position graduate trainee ifb qualifications bachelor degree in management business administration economics accounting banking and finance marketing mis and other banking business related fields experience zero years of experience salary attractive salary and benefit packages how to apply online https ethiojobshub com wegagen bank vacancy 2",
+   "ln": [
+    "graduate trainee ifb"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "driver",
+   "bn": "ethiopian skylight hotel vacancy deadline december 17 2026 ethiopian skylight hotel invites qualified applicants for the following positions position driver education experience a minimum of 12th 10th grade complete per the old new curriculum with dry ii public ii driving license and minimum of four years driving experience in a known organization how to apply https ethiojobshub com ethiopian skylight job vacancy 7",
+   "ln": [],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "junior laboratory technician",
+   "bn": "ethiopian engineering corporation job vacancy deadline december 16 2026 ethiopian engineering corporation invites interested and qualified candidates for the following positions position junior laboratory technician education tvet level iii iv in laboratory technology or related field of study experience experience not required location harari how to apply online https ethiojobshub com ethiopian engineering corporation vacancy 7",
+   "ln": [
+    "junior laboratory technician"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "national transport plc job vacancy announcement",
+   "bn": "national transport plc job vacancy announcement position 1 junior accountant bachelor s degree in accounting and finance or a related field a diploma in accounting with relevant experience may be considered 0 1 year of relevant accounting experience fresh graduates with strong potential are encouraged to apply skills and competencies basic knowledge of erp or accounting software e g odoo peachtree quickbooks is an added advantage working knowledge of microsoft excel and word required number 2 po",
+   "ln": [
+    "1 junior accountant",
+    "2 archive officer",
+    "required number 2",
+    "skills and competencies",
+    "specific skills",
+    "strong filing indexing document tracking and retrieval skills",
+    "work place addis ababa",
+    "working knowledge of microsoft excel and word"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "ethiopian federal auditor general office ofag job vacancy announcement",
+   "bn": "ethiopian federal auditor general office ofag job vacancy announcement position 1 general services manager education ba degree in management or logistics and supply management or business administration or economics or transport management experience 9 years of relevant work experience salary birr28 837 position 2 human resource management manager education ba degree in management public administration human resource management or business administration experience 9 years of relevant work exper",
+   "ln": [
+    "1 general services manager",
+    "2 human resource management manager",
+    "work place addis ababa"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "enat bank job vacancy announcement",
+   "bn": "enat bank job vacancy announcement position 1 branch manager grade c job requirements ma mba in banking finance accounting business administration economics management and any other related fields with 6 5 years of experience for male candidates with 5 5 years of experience for female candidates or ba in the same fields with 8 5 years of experience for male candidates 7 5 years of experience for female candidates years of experience in banking industry of which 2 years in customer services manag",
+   "ln": [
+    "1 branch manager grade c",
+    "place of work dodola ginchi"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "heran medium clinic",
+   "bn": "heran medium clinic location ambo positions 1 position bsc nurse education bsc in nursing with relevant skills and experience minimum experience 1 year and above 2 position medical laboratory technology education bsc in medical laboratory science with relevant skills and experience minimum experience 1 year and above 3 position internist education doctor of medicine medical doctor plus specialty in internal medicine with relevant skills and experience minimum experience 6 months of clinical expo",
+   "ln": [
+    "for further information 0909419922 0926758270",
+    "heran medium clinic",
+    "position accountant",
+    "position bsc nurse",
+    "position internist",
+    "position medical laboratory technology",
+    "position radiotechnologist"
+   ],
+   "ct": [
+    "909419922",
+    "926758270",
+    "gudetaim2013@gmail.com"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "one acre fundone acre fund is inviting qualified and experienced professionals to apply",
+   "bn": "job vacancies in ethiopia one acre fundone acre fund is inviting qualified and experienced professionals to apply for the following positions 1 ethiopia financial advisory services specialist fixed term qualifications relevant bachelor s degree experience in an audit or accounting firm is an advantage advanced excel modelling and google sheets skills working knowledge of power bi sound understanding of accounting and finance including gaap or ifrs knowledge of ethiopian government reporting and ",
+   "ln": [
+    "1 ethiopia financial advisory services specialist fixed term",
+    "2 content development associate fixed term",
+    "3 strategic partnerships manager senior manager fixed term",
+    "4 program expansion associate fixed term",
+    "5 global mel senior associate fixed term",
+    "6 ethiopia innovations and growth lead",
+    "demonstrated leadership ownership and accountability",
+    "english required french is a significant advantage",
+    "fluency in english",
+    "strong analytical and problem solving skills",
+    "strong analytical problem solving and decision making skills",
+    "strong analytical rigor attention to detail and reproducibility",
+    "strong writing communication budgeting data analysis and spreadsheet skills",
+    "willingness to live outside the capital city during deployments"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "180",
+   "bn": "180 alemayehu ketema general contractor vacancy announcement 2026 manager maintenance division head project engineer laboratory technician cost accountant equipment maintenance head property admin head procurement analyst application data officer accountant office engineer equipment admin officer safety officer level man earth work foreman fuel boy fol keeper store keeper asphalt plant foreman crusher foreman coordinator industrial electrician auto electrician welder tyre man guard head machine ",
+   "ln": [
+    "join telegram channel"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "senior software engineer",
+   "bn": "senior software engineer company private client verified experience level senior job type remote full time working hours monday to friday remote deadline december 29 2026 description we re looking for a reliable motivated engineer with 4 years of professional experience and excellent english communication skills requirements high level english c1 c2 minimum 4 years of professional development experience strong knowledge of modern programming languages and frameworks e g javascript typescript pyt",
+   "ln": [
+    "high level english c1 c2",
+    "job type remote full time",
+    "senior software engineer",
+    "working hours monday to friday remote"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "model social media",
+   "bn": "model social media deadline jan 07 2027 salary monthly job type contractual we are building mobile application that translates english between local languages and local languages between local languages send your portfolio to henna endale t if this applies to you and you fulfill the requirements below we are looking for a model to promote the application on different platforms and we are casting for a photoshoot for the freelance ethio model social media josad tech jobs",
+   "ln": [
+    "freelance ethio model social media josad tech jobs",
+    "job type contractual",
+    "model social media"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "senior manager digital health ethiopia",
+   "bn": "senior manager digital health ethiopia company last mile health this role was posted on december 14 2026 and applications close on january 04 2027 at 11 59 pm east africa time we read applications as they arrive and every application received by the deadline will be reviewed applications received after the deadline may not be considered about last mile health last mile health saves lives in the wor linkedin senior manager digital health ethiopia josad tech jobs",
+   "ln": [
+    "about last mile health",
+    "last mile health saves lives in the wor",
+    "linkedin senior manager digital health ethiopia josad tech jobs",
+    "senior manager digital health ethiopia"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "pharmaceutical store manager",
+   "bn": "job vacancy announcement megamed trading plc position pharmaceutical store manager megamed trading plc a pharmaceutical import wholesale and distribution company invites qualified and motivated professionals to apply for the position of pharmaceutical store manager key responsibilities manage the day to day operations of the pharmaceutical warehouse and store ensure proper receiving storage handling and distribution of pharmaceutical products maintain accurate inventory records and stock managem",
+   "ln": [
+    "building reliable pharmaceutical supply chains for better healthcare",
+    "conduct regular physical stock counts and reconcile inventory discrepancies",
+    "coordinate with procurement sales finance and logistics departments",
+    "duty station",
+    "high level of integrity accountability and attention to detail",
+    "jemo addis ababa ethiopia",
+    "key responsibilities",
+    "maintain accurate inventory records and stock management systems",
+    "megamed trading plc",
+    "monitor batch numbers expiry dates and product traceability",
+    "pharmaceutical store manager",
+    "prepare periodic inventory and warehouse performance reports",
+    "strong organizational leadership and communication skills",
+    "subject application pharmaceutical store manager",
+    "supervise store personnel and ensure efficient warehouse operations",
+    "valid professional license and registration as applicable"
+   ],
+   "ct": [
+    "megamedtrading@gmail.com"
+   ],
+   "src": "melat_nigussie_16",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "job alert vawg response officer",
+   "bn": "job alert vawg response officer organization international medical corps imc location shire its surrounding idp sites level type mid level full time 2 positions deadline december 20 2026 key duties lead daily vawg prevention case management and psychosocial support supervise staff conduct training and mobilize local communities coordinate with unhcr unicef unfpa and government partners requirements ba ma in sociology social work public health or maternal health 3 4 years experience in vawg prote",
+   "ln": [
+    "coordinate with unhcr unicef unfpa and government partners",
+    "fluent in english local language strongly preferred",
+    "job alert vawg response officer",
+    "key duties",
+    "lead daily vawg prevention case management and psychosocial support",
+    "level type mid level full time 2 positions",
+    "organization international medical corps imc",
+    "supervise staff conduct training and mobilize local communities"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "100 plus data collectors 100 positions",
+   "bn": "100 plus data collectors 100 positions clinton health access initiative chai location all regions ethiopia hybrid contract max 3 months education bachelor s in medical lab science preferred public health biology statistics or related field experience 3 5 years in health lab settings or survey data collection skilled in kobotoolbox odk ms office languages local regional language english deadline december 16 2026 how to apply download the application form complete it and email it with your updated",
+   "ln": [
+    "100 plus data collectors 100 positions",
+    "clinton health access initiative chai",
+    "contract max 3 months",
+    "languages local regional language english"
+   ],
+   "ct": [
+    "chai-ethiopiahr@clintonhealthaccess.org"
+   ],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "graphics design specialist maternity cover plan international ethiopia",
+   "bn": "graphics design specialist maternity cover plan international ethiopia key responsibilities a social media management and digital engagementb strategic graphic design and brand managementc multimedia production and digital storytellingd digital campaigns advocacy and institutional visibilitye digital asset management and knowledge sharing qualifications experience skills essential bachelor s degree in graphic design digital media fine arts architecture computer science information technology min",
+   "ln": [
+    "closing date december 20 2026",
+    "excellent layout typography visual composition and brand application skills",
+    "fluency in written and spoken english is essential",
+    "graphics design specialist maternity cover plan international ethiopia",
+    "reports to communication manager",
+    "type of role fixed term for six month"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "the international livestock research institute new vacancy",
+   "bn": "the international livestock research institute new vacancy position 1 youth enterprise development market systems and inclusive finance specialist academic and professional qualifications education master s degree or phd in finance marketing agribusiness business administration entrepreneurship economics agricultural economics development studies or a related field professional training in incubation market system development msme finance inclusive finance investment readiness or enterprise coac",
+   "ln": [
+    "duty station addis ababa ethiopia",
+    "level hg 15",
+    "research officer iii agricultural economics and quantitative analysis",
+    "youth enterprise development market systems and inclusive finance specialist"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "amg holding new job vacancy",
+   "bn": "amg holding new job vacancy amg steel factory would like to invite qualified and interested applicants for the following vacant positions position 1 junior mechanical engineer position 2 junior electrical engineer position 3 commercial director position 4 adjuster position 5 machinist position 6 auto electrician position 7 safety officer position 8 senior public relations expert how to apply https abayjobs com amg holdings jobs vacancy 6357 deadline december 15 2026 share forward for your belove",
+   "ln": [
+    "auto electrician",
+    "commercial director",
+    "junior electrical engineer",
+    "junior mechanical engineer",
+    "safety officer",
+    "senior public relations expert",
+    "share forward for your beloved"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "az plc new job vacancy",
+   "bn": "az plc new job vacancy az plc is a company that has been in trading business for over 30 years in ethiopian market position 1 junior tube miller machine operator position 2 product packer position 3 junior slitting machine operator position 4 junior electrician position 5 welder position 6 senior welder position 7 production maintenance supervisor position 8 marketing manager how to apply https abayjobs com az jobs vacancy 6359 deadline december 15 2026 share forward for your beloved",
+   "ln": [
+    "junior electrician",
+    "junior slitting machine operator",
+    "junior tube miller machine operator",
+    "marketing manager",
+    "product packer",
+    "production maintenance supervisor",
+    "senior welder",
+    "share forward for your beloved"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T06:07:48.117886+00:00",
+   "tn": "ethio tebib general hospital job vacancy",
+   "bn": "ethio tebib general hospital job vacancy ethio tebib general hospital is one of the larger private hospitals in addis ababa ethiopia position 1 receptionist position 2 icu nurse position 3 phlebotomy position 4 senior dialysis nurse position 5 clinical pharmacy position 6 senior biomedical engineer position 7 hotel and tourism manager position 8 senior nurse professional how to apply https abayjobs com ethio tebib general hospitaljobs vacancy deadline december 15 2026 share forward for your belo",
+   "ln": [
+    "clinical pharmacy",
+    "icu nurse",
+    "senior biomedical engineer",
+    "senior dialysis nurse",
+    "senior nurse professional",
+    "share forward for your beloved"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T05:46:49.262760+00:00",
-  "ethiojobsofficial": "2026-12-15T05:46:49.262760+00:00",
-  "ethreporterjobs": "2026-12-15T05:46:49.262760+00:00",
-  "freelance_ethio": "2026-12-15T05:46:49.262760+00:00",
-  "geezjobs_ethiopia": "2026-12-15T05:46:49.262760+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T05:46:49.262760+00:00",
-  "Ethiojobs2000": "2026-12-14T08:48:09.160472+00:00",
-  "Ethiojobshubs": "2026-12-14T08:48:09.160472+00:00",
-  "ethio_job_vacancy1": "2026-12-14T08:48:09.160472+00:00",
-  "sera7": "2026-12-14T08:48:09.160472+00:00",
-  "vacancyforallethio": "2026-12-13T19:41:37.719920+00:00",
-  "josad_software": "2026-12-13T19:41:37.719920+00:00",
-  "michujobs": "2026-12-13T19:41:37.719920+00:00",
-  "ngojobethiopia": "2026-12-13T19:41:37.719920+00:00",
-  "ngovacancy": "2026-12-13T19:41:37.719920+00:00",
-  "vacancy3": "2026-12-13T19:41:37.719920+00:00"
+  "etcareersjobs": "2026-12-15T06:07:48.117886+00:00",
+  "ethiojobsofficial": "2026-12-15T06:07:48.117886+00:00",
+  "ethreporterjobs": "2026-12-15T06:07:48.117886+00:00",
+  "freelance_ethio": "2026-12-15T06:07:48.117886+00:00",
+  "geezjobs_ethiopia": "2026-12-15T06:07:48.117886+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T06:07:48.117886+00:00",
+  "Ethiojobs2000": "2026-12-15T06:07:48.117886+00:00",
+  "Ethiojobshubs": "2026-12-15T06:07:48.117886+00:00",
+  "ethio_job_vacancy1": "2026-12-15T06:07:48.117886+00:00",
+  "sera7": "2026-12-15T06:07:48.117886+00:00",
+  "vacancyforallethio": "2026-12-15T06:07:48.117886+00:00",
+  "josad_software": "2026-12-15T06:07:48.117886+00:00",
+  "michujobs": "2026-12-15T06:07:48.117886+00:00",
+  "ngojobethiopia": "2026-12-15T06:07:48.117886+00:00",
+  "ngovacancy": "2026-12-15T06:07:48.117886+00:00",
+  "vacancy3": "2026-12-15T06:07:48.117886+00:00",
+  "melat_nigussie_16": "2026-12-15T06:07:48.117886+00:00"
  },
  "alerted": {}
 }
