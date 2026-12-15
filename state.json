@@ -1,22 +1,22 @@
 {
  "last_id": {
-  "etcareersjobs": 3691,
+  "etcareersjobs": 3692,
   "ethiojobsofficial": 18447,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109155,
+  "freelance_ethio": 109159,
   "geezjobs_ethiopia": 26631,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67020,
   "Ethiojobshubs": 33843,
   "ethio_job_vacancy1": 22927,
   "sera7": 28671,
-  "vacancyforallethio": 14504,
+  "vacancyforallethio": 14508,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1293,
   "ngovacancy": 28,
   "vacancy3": 23140,
-  "melat_nigussie_16": 2862
+  "melat_nigussie_16": 2863
  },
  "posted": [
   {
@@ -4906,26 +4906,58 @@
    ],
    "src": "melat_nigussie_16",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T10:40:17.802723+00:00",
+   "tn": "drafting",
+   "bn": "job title drafting job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 22nd 2026 description drafting designs using computer aided design cad software collaborating with the design team to review drawings and designs making adjustments to drawings according to feedback from engineers see the original post for full details dudus design verified company",
+   "ln": [
+    "drafting designs using computer aided design cad software",
+    "dudus design",
+    "job title drafting",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T10:40:17.802723+00:00",
+   "tn": "drafting",
+   "bn": "job title drafting job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 18th 2026 description announcement date 15 12 2026 san trading plc position autocad drafting structural and architectural required number 1 salary negotiable and attractive place of work addis ababa how to apply see the original post for full details san trading plc verified company",
+   "ln": [
+    "announcement date 15 12 2026",
+    "autocad drafting structural and architectural",
+    "job title drafting",
+    "job type hybrid permanent full time",
+    "place of work addis ababa",
+    "required number 1",
+    "san trading plc",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T10:30:23.255048+00:00",
-  "ethiojobsofficial": "2026-12-15T10:30:23.255048+00:00",
-  "ethreporterjobs": "2026-12-15T10:30:23.255048+00:00",
-  "freelance_ethio": "2026-12-15T10:30:23.255048+00:00",
-  "geezjobs_ethiopia": "2026-12-15T10:30:23.255048+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T10:30:23.255048+00:00",
-  "Ethiojobs2000": "2026-12-15T10:30:23.255048+00:00",
-  "Ethiojobshubs": "2026-12-15T10:30:23.255048+00:00",
-  "ethio_job_vacancy1": "2026-12-15T10:30:23.255048+00:00",
-  "sera7": "2026-12-15T10:30:23.255048+00:00",
-  "vacancyforallethio": "2026-12-15T10:30:23.255048+00:00",
-  "josad_software": "2026-12-15T10:30:23.255048+00:00",
-  "michujobs": "2026-12-15T10:30:23.255048+00:00",
-  "ngojobethiopia": "2026-12-15T10:30:23.255048+00:00",
-  "ngovacancy": "2026-12-15T10:30:23.255048+00:00",
-  "vacancy3": "2026-12-15T10:30:23.255048+00:00",
-  "melat_nigussie_16": "2026-12-15T10:30:23.255048+00:00"
+  "etcareersjobs": "2026-12-15T10:40:17.802723+00:00",
+  "ethiojobsofficial": "2026-12-15T10:40:17.802723+00:00",
+  "ethreporterjobs": "2026-12-15T10:40:17.802723+00:00",
+  "freelance_ethio": "2026-12-15T10:40:17.802723+00:00",
+  "geezjobs_ethiopia": "2026-12-15T10:40:17.802723+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T10:40:17.802723+00:00",
+  "Ethiojobs2000": "2026-12-15T10:40:17.802723+00:00",
+  "Ethiojobshubs": "2026-12-15T10:40:17.802723+00:00",
+  "ethio_job_vacancy1": "2026-12-15T10:40:17.802723+00:00",
+  "sera7": "2026-12-15T10:40:17.802723+00:00",
+  "vacancyforallethio": "2026-12-15T10:40:17.802723+00:00",
+  "josad_software": "2026-12-15T10:40:17.802723+00:00",
+  "michujobs": "2026-12-15T10:40:17.802723+00:00",
+  "ngojobethiopia": "2026-12-15T10:40:17.802723+00:00",
+  "ngovacancy": "2026-12-15T10:40:17.802723+00:00",
+  "vacancy3": "2026-12-15T10:40:17.802723+00:00",
+  "melat_nigussie_16": "2026-12-15T10:40:17.802723+00:00"
  },
  "alerted": {}
 }
