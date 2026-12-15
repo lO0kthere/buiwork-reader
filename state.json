@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18469,
+  "ethiojobsofficial": 18499,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109205,
+  "freelance_ethio": 109208,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
-  "ethio_job_vacancy1": 22933,
-  "sera7": 28671,
+  "ethio_job_vacancy1": 22934,
+  "sera7": 28672,
   "vacancyforallethio": 14514,
   "josad_software": 5905,
   "michujobs": 8325,
@@ -5672,26 +5672,183 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "hostess",
+   "bn": "hostess at dega coffee plc categories hotel hospitality location addis ababa salitemihiret to figa road infront of heli building deadline dec 22 2026 career level junior level 1 3 years number of people required 1 requirements qualifications diploma tvet level ii iii in hotel operations front office or hospitality fluency in amharic afaan oromo and english is a plus relevant work experience minimum 2 years of relevant hospitality experience",
+   "ln": [
+    "at dega coffee plc",
+    "career level junior level 1 3 years",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "f b restaurant supervisor",
+   "bn": "f b restaurant supervisor at dega coffee plc categories hotel hospitality location addis ababa salitemihiret to figa road infront of heli building deadline dec 22 2026 career level mid level 3 5 years number of people required 1 requirements qualifications ba degree or diploma tvet level iv coc in hotel management hospitality management or food beverage service relevant work experience minimum 3 years of relevant professional experience in restaurant or f b supervision",
+   "ln": [
+    "at dega coffee plc",
+    "career level mid level 3 5 years",
+    "f b restaurant supervisor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "baristas",
+   "bn": "baristas at dega coffee plc categories hotel hospitality location addis ababa salitemihiret to figa road infront of heli building deadline dec 22 2026 career level junior level 1 3 years number of people required 2 requirements qualifications certificate tvet level ii iii in coffee preparation barista training or food beverage service relevant work experience minimum 2 years of professional experience in coffee preparation and beverage service",
+   "ln": [
+    "at dega coffee plc",
+    "career level junior level 1 3 years",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "accountants",
+   "bn": "accountants at dega coffee plc categories accounting finance location addis ababa salitemihiret to figa road infront of heli building deadline dec 22 2026 career level junior level 1 3 years number of people required 3 requirements qualifications ba degree or diploma tvet level iv coc in accounting finance proficiency in accounting software peachtree quickbooks is a plus relevant work experience minimum 2 years of relevant accounting and financial reporting experience",
+   "ln": [
+    "at dega coffee plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "housekeeping staff attendants",
+   "bn": "housekeeping staff attendants at dega coffee plc categories hotel hospitality location addis ababa salitemihiret to figa road infront of heli building deadline dec 22 2026 career level entry level fresh graduate number of people required 3 requirements qualifications grade 10 12 completed or certificate tvet level i ii in housekeeping laundry operations relevant work experience fresh graduates and candidates without prior experience are welcome",
+   "ln": [
+    "at dega coffee plc",
+    "career level entry level fresh graduate",
+    "housekeeping staff attendants",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "climate resilient and sustainable agrifood systems cras technical coordinator",
+   "bn": "climate resilient and sustainable agrifood systems cras technical coordinator at sasakawa africa association categories business administration location addis ababa deadline dec 25 2026 career level senior executive c level number of people required 1 requirements required qualifications and experienceeducation master s degree in regenerative agriculture agroecology agrobiodiversity climate smart agriculture sustainable agriculture agronomy soil science crop science natural resources management ",
+   "ln": [
+    "at sasakawa africa association",
+    "career level senior executive c level",
+    "categories business administration",
+    "climate resilient and sustainable agrifood systems cras technical coordinator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "senior marketing and communications officer ii",
+   "bn": "senior marketing and communications officer ii at aspire microfinance institution s c categories management communications media journalism location adiss abeba deadline dec 21 2026 career level senior 5 8 years number of people required 1 requirements",
+   "ln": [
+    "at aspire microfinance institution s c",
+    "career level senior 5 8 years",
+    "categories management communications media journalism",
+    "number of people required 1",
+    "senior marketing and communications officer ii"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "3d printing and orthotic professional",
+   "bn": "3d printing and orthotic professional at alliance for birth defects categories architecture construction location adiss abeba deadline dec 31 2026 career level junior level 1 3 years requirements educationat least diploma in prosthetics and orthoticsexperienceat least one year of experience in p and o settingpreferred experiencedemonstrated practical experience training in one or more of 3d printing cad cam 3d scanning digital fabrication equipment maintenance technical quality control experienc",
+   "ln": [
+    "3d printing and orthotic professional",
+    "at alliance for birth defects",
+    "career level junior level 1 3 years",
+    "categories architecture construction"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "sales",
+   "bn": "sales at ascensor general plc categories sales marketing location adiss abeba deadline jan 15 2027 career level junior level 1 3 years requirements qualifications and requirementsbachelor s degree in marketing business administration management or a related field previous experience in sales or customer relationship management is an advantage good communication negotiation and interpersonal skills strong customer service and problem solving abilities ability to meet sales targets and work indepe",
+   "ln": [
+    "at ascensor general plc",
+    "career level junior level 1 3 years",
+    "categories sales marketing"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "senior real estate sales",
+   "bn": "job title senior real estate sales job type on site permanent full time work location addis ababa ethiopia salary compensation 13 000 etb monthly deadline december 30th 2026 description prompt 1 job title senior real estate sales 1 5 years job type full time location location addis ababa role overview we are seeking an experienced results driven senior real estate sale see the original post for full details agaz general trading plc royal real estate verified company",
+   "ln": [
+    "agaz general trading plc",
+    "job title senior real estate sales",
+    "job title senior real estate sales 1 5 years",
+    "job type full time",
+    "job type on site permanent full time",
+    "prompt 1",
+    "role overview",
+    "royal real estate"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T14:10:18.010153+00:00",
+   "tn": "senior supply chain logistics officer maternity cover",
+   "bn": "job title senior supply chain logistics officer maternity cover job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job purpose we are seeking an experienced senior supply chain logistics officer to coordinate international procurement documentation import related banking arrangements regulatory applications an see the original post for full details ease engineering plc verified company",
+   "ln": [
+    "ease engineering plc",
+    "job purpose",
+    "job title senior supply chain logistics officer maternity cover",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T14:00:22.129094+00:00",
-  "ethiojobsofficial": "2026-12-15T14:00:22.129094+00:00",
-  "ethreporterjobs": "2026-12-15T14:00:22.129094+00:00",
-  "freelance_ethio": "2026-12-15T14:00:22.129094+00:00",
-  "geezjobs_ethiopia": "2026-12-15T14:00:22.129094+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T14:00:22.129094+00:00",
-  "Ethiojobs2000": "2026-12-15T14:00:22.129094+00:00",
-  "Ethiojobshubs": "2026-12-15T14:00:22.129094+00:00",
-  "ethio_job_vacancy1": "2026-12-15T14:00:22.129094+00:00",
-  "sera7": "2026-12-15T14:00:22.129094+00:00",
-  "vacancyforallethio": "2026-12-15T14:00:22.129094+00:00",
-  "josad_software": "2026-12-15T14:00:22.129094+00:00",
-  "michujobs": "2026-12-15T14:00:22.129094+00:00",
-  "ngojobethiopia": "2026-12-15T14:00:22.129094+00:00",
-  "ngovacancy": "2026-12-15T14:00:22.129094+00:00",
-  "vacancy3": "2026-12-15T14:00:22.129094+00:00",
-  "melat_nigussie_16": "2026-12-15T14:00:22.129094+00:00"
+  "etcareersjobs": "2026-12-15T14:10:18.010153+00:00",
+  "ethiojobsofficial": "2026-12-15T14:10:18.010153+00:00",
+  "ethreporterjobs": "2026-12-15T14:10:18.010153+00:00",
+  "freelance_ethio": "2026-12-15T14:10:18.010153+00:00",
+  "geezjobs_ethiopia": "2026-12-15T14:10:18.010153+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T14:10:18.010153+00:00",
+  "Ethiojobs2000": "2026-12-15T14:10:18.010153+00:00",
+  "Ethiojobshubs": "2026-12-15T14:10:18.010153+00:00",
+  "ethio_job_vacancy1": "2026-12-15T14:10:18.010153+00:00",
+  "sera7": "2026-12-15T14:10:18.010153+00:00",
+  "vacancyforallethio": "2026-12-15T14:10:18.010153+00:00",
+  "josad_software": "2026-12-15T14:10:18.010153+00:00",
+  "michujobs": "2026-12-15T14:10:18.010153+00:00",
+  "ngojobethiopia": "2026-12-15T14:10:18.010153+00:00",
+  "ngovacancy": "2026-12-15T14:10:18.010153+00:00",
+  "vacancy3": "2026-12-15T14:10:18.010153+00:00",
+  "melat_nigussie_16": "2026-12-15T14:10:18.010153+00:00"
  },
  "alerted": {}
 }
