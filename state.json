@@ -3,13 +3,13 @@
   "etcareersjobs": 3693,
   "ethiojobsofficial": 18501,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109219,
+  "freelance_ethio": 109220,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
   "Ethiojobshubs": 33847,
   "ethio_job_vacancy1": 22936,
-  "sera7": 28679,
+  "sera7": 28680,
   "vacancyforallethio": 14516,
   "josad_software": 5905,
   "michujobs": 8325,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2863
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "social media host",
-   "bn": "job title social media host job type remote contractual work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 24th 2026 description we are hiring we are looking for a confident energetic and well spoken male host to join our team requirements excellent communication skills confident and presentable friendly outgoing see the original post for full details verified company",
-   "ln": [
-    "applicants needed male",
-    "confident and presentable",
-    "excellent communication skills",
-    "friendly outgoing see the original post for full details",
-    "job title social media host",
-    "job type remote contractual",
-    "we are hiring"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "junior accountant",
@@ -5847,26 +5830,38 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T16:40:16.194573+00:00",
+   "tn": "professional barber",
+   "bn": "job title professional barber job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 21st 2026 description we are looking for a skilled reliable and customer focused professional barber to join our barbershop team the ideal candidate delivers sharp consistent grooming services maintains strict hygiene see the original post for full details",
+   "ln": [
+    "job title professional barber",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T16:30:22.908217+00:00",
-  "ethiojobsofficial": "2026-12-15T16:30:22.908217+00:00",
-  "ethreporterjobs": "2026-12-15T16:30:22.908217+00:00",
-  "freelance_ethio": "2026-12-15T16:30:22.908217+00:00",
-  "geezjobs_ethiopia": "2026-12-15T16:30:22.908217+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T16:30:22.908217+00:00",
-  "Ethiojobs2000": "2026-12-15T16:30:22.908217+00:00",
-  "Ethiojobshubs": "2026-12-15T16:30:22.908217+00:00",
-  "ethio_job_vacancy1": "2026-12-15T16:30:22.908217+00:00",
-  "sera7": "2026-12-15T16:30:22.908217+00:00",
-  "vacancyforallethio": "2026-12-15T16:30:22.908217+00:00",
-  "josad_software": "2026-12-15T16:30:22.908217+00:00",
-  "michujobs": "2026-12-15T16:30:22.908217+00:00",
-  "ngojobethiopia": "2026-12-15T16:30:22.908217+00:00",
-  "ngovacancy": "2026-12-15T16:30:22.908217+00:00",
-  "vacancy3": "2026-12-15T16:30:22.908217+00:00",
-  "melat_nigussie_16": "2026-12-15T16:30:22.908217+00:00"
+  "etcareersjobs": "2026-12-15T16:40:16.194573+00:00",
+  "ethiojobsofficial": "2026-12-15T16:40:16.194573+00:00",
+  "ethreporterjobs": "2026-12-15T16:40:16.194573+00:00",
+  "freelance_ethio": "2026-12-15T16:40:16.194573+00:00",
+  "geezjobs_ethiopia": "2026-12-15T16:40:16.194573+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T16:40:16.194573+00:00",
+  "Ethiojobs2000": "2026-12-15T16:40:16.194573+00:00",
+  "Ethiojobshubs": "2026-12-15T16:40:16.194573+00:00",
+  "ethio_job_vacancy1": "2026-12-15T16:40:16.194573+00:00",
+  "sera7": "2026-12-15T16:40:16.194573+00:00",
+  "vacancyforallethio": "2026-12-15T16:40:16.194573+00:00",
+  "josad_software": "2026-12-15T16:40:16.194573+00:00",
+  "michujobs": "2026-12-15T16:40:16.194573+00:00",
+  "ngojobethiopia": "2026-12-15T16:40:16.194573+00:00",
+  "ngovacancy": "2026-12-15T16:40:16.194573+00:00",
+  "vacancy3": "2026-12-15T16:40:16.194573+00:00",
+  "melat_nigussie_16": "2026-12-15T16:40:16.194573+00:00"
  },
  "alerted": {}
 }
