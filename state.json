@@ -3,7 +3,7 @@
   "etcareersjobs": 3692,
   "ethiojobsofficial": 18501,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109215,
+  "freelance_ethio": 109216,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67029,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2863
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "terms of reference tor for development of prtnership and networking strategy and",
-   "bn": "terms of reference tor for development of prtnership and networking strategy and development of a lobbying and advocacy strategy at cheshire ethiopia categories consultancy training development projectmanagement socialsciences communityservice location addis ababa deadline dec 18 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements a postgraduate degree in development studies business administration management strategic planning international dev",
-   "ln": [
-    "at cheshire ethiopia",
-    "career level senior 5 8 years",
-    "categories consultancy training development projectmanagement socialsciences communityservice",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "qa formulation manager",
@@ -5856,26 +5842,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-15T14:50:18.126564+00:00",
+   "tn": "field sales officer merchant acquisition",
+   "bn": "job title field sales officer merchant acquisition job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description about lehisab lehisab is a growing ethiopian technology company based in bole addis ababa we help businesses accept digital payments track their sales and run their operations with confidence we r see the original post for full details lehisab technologies verified company",
+   "ln": [
+    "about lehisab",
+    "job title field sales officer merchant acquisition",
+    "job type hybrid permanent full time",
+    "lehisab technologies",
+    "we r see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T14:40:18.279135+00:00",
-  "ethiojobsofficial": "2026-12-15T14:40:18.279135+00:00",
-  "ethreporterjobs": "2026-12-15T14:40:18.279135+00:00",
-  "freelance_ethio": "2026-12-15T14:40:18.279135+00:00",
-  "geezjobs_ethiopia": "2026-12-15T14:40:18.279135+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T14:40:18.279135+00:00",
-  "Ethiojobs2000": "2026-12-15T14:40:18.279135+00:00",
-  "Ethiojobshubs": "2026-12-15T14:40:18.279135+00:00",
-  "ethio_job_vacancy1": "2026-12-15T14:40:18.279135+00:00",
-  "sera7": "2026-12-15T14:40:18.279135+00:00",
-  "vacancyforallethio": "2026-12-15T14:40:18.279135+00:00",
-  "josad_software": "2026-12-15T14:40:18.279135+00:00",
-  "michujobs": "2026-12-15T14:40:18.279135+00:00",
-  "ngojobethiopia": "2026-12-15T14:40:18.279135+00:00",
-  "ngovacancy": "2026-12-15T14:40:18.279135+00:00",
-  "vacancy3": "2026-12-15T14:40:18.279135+00:00",
-  "melat_nigussie_16": "2026-12-15T14:40:18.279135+00:00"
+  "etcareersjobs": "2026-12-15T14:50:18.126564+00:00",
+  "ethiojobsofficial": "2026-12-15T14:50:18.126564+00:00",
+  "ethreporterjobs": "2026-12-15T14:50:18.126564+00:00",
+  "freelance_ethio": "2026-12-15T14:50:18.126564+00:00",
+  "geezjobs_ethiopia": "2026-12-15T14:50:18.126564+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T14:50:18.126564+00:00",
+  "Ethiojobs2000": "2026-12-15T14:50:18.126564+00:00",
+  "Ethiojobshubs": "2026-12-15T14:50:18.126564+00:00",
+  "ethio_job_vacancy1": "2026-12-15T14:50:18.126564+00:00",
+  "sera7": "2026-12-15T14:50:18.126564+00:00",
+  "vacancyforallethio": "2026-12-15T14:50:18.126564+00:00",
+  "josad_software": "2026-12-15T14:50:18.126564+00:00",
+  "michujobs": "2026-12-15T14:50:18.126564+00:00",
+  "ngojobethiopia": "2026-12-15T14:50:18.126564+00:00",
+  "ngovacancy": "2026-12-15T14:50:18.126564+00:00",
+  "vacancy3": "2026-12-15T14:50:18.126564+00:00",
+  "melat_nigussie_16": "2026-12-15T14:50:18.126564+00:00"
  },
  "alerted": {}
 }
