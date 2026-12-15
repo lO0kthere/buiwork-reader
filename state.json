@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3690,
-  "ethiojobsofficial": 18443,
+  "ethiojobsofficial": 18444,
   "ethreporterjobs": 4081,
   "freelance_ethio": 109155,
   "geezjobs_ethiopia": 26629,
@@ -4811,26 +4811,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-15T09:20:19.142741+00:00",
+   "tn": "data collector",
+   "bn": "data collector at ayat s co categories engineering location addis ababa deadline dec 26 2026 career level mid level 3 5 years number of people required 1 requirements level 2 3 4 in construction management or related fields of study with 4 3 2 respectively work experience",
+   "ln": [
+    "at ayat s co",
+    "career level mid level 3 5 years",
+    "categories engineering",
+    "data collector",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T09:10:21.739932+00:00",
-  "ethiojobsofficial": "2026-12-15T09:10:21.739932+00:00",
-  "ethreporterjobs": "2026-12-15T09:10:21.739932+00:00",
-  "freelance_ethio": "2026-12-15T09:10:21.739932+00:00",
-  "geezjobs_ethiopia": "2026-12-15T09:10:21.739932+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T09:10:21.739932+00:00",
-  "Ethiojobs2000": "2026-12-15T09:10:21.739932+00:00",
-  "Ethiojobshubs": "2026-12-15T09:10:21.739932+00:00",
-  "ethio_job_vacancy1": "2026-12-15T09:10:21.739932+00:00",
-  "sera7": "2026-12-15T09:10:21.739932+00:00",
-  "vacancyforallethio": "2026-12-15T09:10:21.739932+00:00",
-  "josad_software": "2026-12-15T09:10:21.739932+00:00",
-  "michujobs": "2026-12-15T09:10:21.739932+00:00",
-  "ngojobethiopia": "2026-12-15T09:10:21.739932+00:00",
-  "ngovacancy": "2026-12-15T09:10:21.739932+00:00",
-  "vacancy3": "2026-12-15T09:10:21.739932+00:00",
-  "melat_nigussie_16": "2026-12-15T09:10:21.739932+00:00"
+  "etcareersjobs": "2026-12-15T09:20:19.142741+00:00",
+  "ethiojobsofficial": "2026-12-15T09:20:19.142741+00:00",
+  "ethreporterjobs": "2026-12-15T09:20:19.142741+00:00",
+  "freelance_ethio": "2026-12-15T09:20:19.142741+00:00",
+  "geezjobs_ethiopia": "2026-12-15T09:20:19.142741+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T09:20:19.142741+00:00",
+  "Ethiojobs2000": "2026-12-15T09:20:19.142741+00:00",
+  "Ethiojobshubs": "2026-12-15T09:20:19.142741+00:00",
+  "ethio_job_vacancy1": "2026-12-15T09:20:19.142741+00:00",
+  "sera7": "2026-12-15T09:20:19.142741+00:00",
+  "vacancyforallethio": "2026-12-15T09:20:19.142741+00:00",
+  "josad_software": "2026-12-15T09:20:19.142741+00:00",
+  "michujobs": "2026-12-15T09:20:19.142741+00:00",
+  "ngojobethiopia": "2026-12-15T09:20:19.142741+00:00",
+  "ngovacancy": "2026-12-15T09:20:19.142741+00:00",
+  "vacancy3": "2026-12-15T09:20:19.142741+00:00",
+  "melat_nigussie_16": "2026-12-15T09:20:19.142741+00:00"
  },
  "alerted": {}
 }
