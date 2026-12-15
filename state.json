@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18453,
+  "ethiojobsofficial": 18454,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109183,
+  "freelance_ethio": 109184,
   "geezjobs_ethiopia": 26635,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67026,
@@ -5298,26 +5298,56 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T12:40:18.248411+00:00",
+   "tn": "hr administration officer",
+   "bn": "hr administration officer at az pipe manufacturing categories humanresource recruitment location addis ababa deadline jan 15 2027 career level junior level 1 3 years number of people required 1 requirements second degree from a recognized university college in business management public administration organisational leadership business administration or another relevant field of study orfirst degree from a recognized university college in business management public administration organisational ",
+   "ln": [
+    "at az pipe manufacturing",
+    "career level junior level 1 3 years",
+    "categories humanresource recruitment",
+    "hr administration officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-15T12:40:18.248411+00:00",
+   "tn": "senior project manager",
+   "bn": "job title senior project manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description lead and manage construction projects from planning to completion oversee project budgets schedules quality and resource utilization coordinate consultants contractors engin see the original post for full details wb interior verified company",
+   "ln": [
+    "job title senior project manager",
+    "job type on site permanent full time",
+    "lead and manage construction projects from planning to completion",
+    "oversee project budgets schedules quality and resource utilization",
+    "wb interior"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T12:30:24.716107+00:00",
-  "ethiojobsofficial": "2026-12-15T12:30:24.716107+00:00",
-  "ethreporterjobs": "2026-12-15T12:30:24.716107+00:00",
-  "freelance_ethio": "2026-12-15T12:30:24.716107+00:00",
-  "geezjobs_ethiopia": "2026-12-15T12:30:24.716107+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T12:30:24.716107+00:00",
-  "Ethiojobs2000": "2026-12-15T12:30:24.716107+00:00",
-  "Ethiojobshubs": "2026-12-15T12:30:24.716107+00:00",
-  "ethio_job_vacancy1": "2026-12-15T12:30:24.716107+00:00",
-  "sera7": "2026-12-15T12:30:24.716107+00:00",
-  "vacancyforallethio": "2026-12-15T12:30:24.716107+00:00",
-  "josad_software": "2026-12-15T12:30:24.716107+00:00",
-  "michujobs": "2026-12-15T12:30:24.716107+00:00",
-  "ngojobethiopia": "2026-12-15T12:30:24.716107+00:00",
-  "ngovacancy": "2026-12-15T12:30:24.716107+00:00",
-  "vacancy3": "2026-12-15T12:30:24.716107+00:00",
-  "melat_nigussie_16": "2026-12-15T12:30:24.716107+00:00"
+  "etcareersjobs": "2026-12-15T12:40:18.248411+00:00",
+  "ethiojobsofficial": "2026-12-15T12:40:18.248411+00:00",
+  "ethreporterjobs": "2026-12-15T12:40:18.248411+00:00",
+  "freelance_ethio": "2026-12-15T12:40:18.248411+00:00",
+  "geezjobs_ethiopia": "2026-12-15T12:40:18.248411+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T12:40:18.248411+00:00",
+  "Ethiojobs2000": "2026-12-15T12:40:18.248411+00:00",
+  "Ethiojobshubs": "2026-12-15T12:40:18.248411+00:00",
+  "ethio_job_vacancy1": "2026-12-15T12:40:18.248411+00:00",
+  "sera7": "2026-12-15T12:40:18.248411+00:00",
+  "vacancyforallethio": "2026-12-15T12:40:18.248411+00:00",
+  "josad_software": "2026-12-15T12:40:18.248411+00:00",
+  "michujobs": "2026-12-15T12:40:18.248411+00:00",
+  "ngojobethiopia": "2026-12-15T12:40:18.248411+00:00",
+  "ngovacancy": "2026-12-15T12:40:18.248411+00:00",
+  "vacancy3": "2026-12-15T12:40:18.248411+00:00",
+  "melat_nigussie_16": "2026-12-15T12:40:18.248411+00:00"
  },
  "alerted": {}
 }
