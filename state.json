@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3692,
-  "ethiojobsofficial": 18448,
+  "ethiojobsofficial": 18450,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109179,
+  "freelance_ethio": 109180,
   "geezjobs_ethiopia": 26634,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67024,
-  "Ethiojobshubs": 33845,
+  "Ethiojobshubs": 33846,
   "ethio_job_vacancy1": 22929,
   "sera7": 28671,
   "vacancyforallethio": 14508,
@@ -5213,26 +5213,70 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T12:10:22.405877+00:00",
+   "tn": "sino truck driver without trailer",
+   "bn": "sino truck driver without trailer at abbahawa trading plc categories naturalsciences socialsciences communityservice location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 4 requirements education qualification completion of grade 12 possession of a former valid level 5 driving license or level 3 dry cargo vehicle driving license experience minimum of 6 years of related driving experience",
+   "ln": [
+    "at abbahawa trading plc",
+    "career level senior 5 8 years",
+    "categories naturalsciences socialsciences communityservice",
+    "number of people required 4",
+    "sino truck driver without trailer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-15T12:10:22.405877+00:00",
+   "tn": "junior nurse",
+   "bn": "junior nurse at washington healthcare plc categories healthcare location addis ababa deadline dec 25 2026 career level junior level 1 3 years number of people required 2 requirements required minimum qualificationsdiploma or degree in nursing from an accredited institution valid nursing license registration to practice at least 1 year of clinical nursing experience in a hospital setting preferred bachelor s degree in nursing experience or rotations in inpatient wards and opd knowledge skills and",
+   "ln": [
+    "at washington healthcare plc",
+    "career level junior level 1 3 years",
+    "categories healthcare",
+    "junior nurse",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-15T12:10:22.405877+00:00",
+   "tn": "new jobs by ayat jobs opportunity dec 15 2026",
+   "bn": "new jobs by ayat jobs opportunity dec 15 2026 1 sanitary engineer bachelor s degree in sanitary engineering or relevant fields of study 2 data collector level 2 3 4 in construction management or related fields of study 3 site store clerk 10 3 or diploma equivalent in logistics warehouse management office management or related fields of study how to apply https elelanjobs com job ayat jobs opportunity dec 15 2026 deadline december 23th 2026",
+   "ln": [
+    "data collector",
+    "new jobs by ayat jobs opportunity dec 15 2026",
+    "sanitary engineer",
+    "site store clerk"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T12:00:24.142415+00:00",
-  "ethiojobsofficial": "2026-12-15T12:00:24.142415+00:00",
-  "ethreporterjobs": "2026-12-15T12:00:24.142415+00:00",
-  "freelance_ethio": "2026-12-15T12:00:24.142415+00:00",
-  "geezjobs_ethiopia": "2026-12-15T12:00:24.142415+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T12:00:24.142415+00:00",
-  "Ethiojobs2000": "2026-12-15T12:00:24.142415+00:00",
-  "Ethiojobshubs": "2026-12-15T12:00:24.142415+00:00",
-  "ethio_job_vacancy1": "2026-12-15T12:00:24.142415+00:00",
-  "sera7": "2026-12-15T12:00:24.142415+00:00",
-  "vacancyforallethio": "2026-12-15T12:00:24.142415+00:00",
-  "josad_software": "2026-12-15T12:00:24.142415+00:00",
-  "michujobs": "2026-12-15T12:00:24.142415+00:00",
-  "ngojobethiopia": "2026-12-15T12:00:24.142415+00:00",
-  "ngovacancy": "2026-12-15T12:00:24.142415+00:00",
-  "vacancy3": "2026-12-15T12:00:24.142415+00:00",
-  "melat_nigussie_16": "2026-12-15T12:00:24.142415+00:00"
+  "etcareersjobs": "2026-12-15T12:10:22.405877+00:00",
+  "ethiojobsofficial": "2026-12-15T12:10:22.405877+00:00",
+  "ethreporterjobs": "2026-12-15T12:10:22.405877+00:00",
+  "freelance_ethio": "2026-12-15T12:10:22.405877+00:00",
+  "geezjobs_ethiopia": "2026-12-15T12:10:22.405877+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T12:10:22.405877+00:00",
+  "Ethiojobs2000": "2026-12-15T12:10:22.405877+00:00",
+  "Ethiojobshubs": "2026-12-15T12:10:22.405877+00:00",
+  "ethio_job_vacancy1": "2026-12-15T12:10:22.405877+00:00",
+  "sera7": "2026-12-15T12:10:22.405877+00:00",
+  "vacancyforallethio": "2026-12-15T12:10:22.405877+00:00",
+  "josad_software": "2026-12-15T12:10:22.405877+00:00",
+  "michujobs": "2026-12-15T12:10:22.405877+00:00",
+  "ngojobethiopia": "2026-12-15T12:10:22.405877+00:00",
+  "ngovacancy": "2026-12-15T12:10:22.405877+00:00",
+  "vacancy3": "2026-12-15T12:10:22.405877+00:00",
+  "melat_nigussie_16": "2026-12-15T12:10:22.405877+00:00"
  },
  "alerted": {}
 }
