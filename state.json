@@ -3,7 +3,7 @@
   "etcareersjobs": 3692,
   "ethiojobsofficial": 18447,
   "ethreporterjobs": 4081,
-  "freelance_ethio": 109161,
+  "freelance_ethio": 109163,
   "geezjobs_ethiopia": 26631,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67020,
@@ -4981,26 +4981,52 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-15T11:00:25.427745+00:00",
+   "tn": "mechanical engineer",
+   "bn": "job title mechanical engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description we are seeking a skilled analytical and results oriented mechanical engineer to design analyze maintain and optimize mechanical systems machinery and equipment the ideal candidate will apply e see the original post for full details jasper ethiopia business group verified company",
+   "ln": [
+    "jasper ethiopia business group",
+    "job title mechanical engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-15T11:00:25.427745+00:00",
+   "tn": "home tutors",
+   "bn": "job title home tutors job type on site part time work location addis ababa ethiopia salary compensation hourly deadline december 29th 2026 description fidel tutorial is looking for passionate responsible and skilled tutors from all parts of addis ababa to join our growing tutor network requirements must have strong teaching and communication sk see the original post for full details fidel verified startup",
+   "ln": [
+    "job title home tutors",
+    "job type on site part time",
+    "verified startup"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T10:50:14.961987+00:00",
-  "ethiojobsofficial": "2026-12-15T10:50:14.961987+00:00",
-  "ethreporterjobs": "2026-12-15T10:50:14.961987+00:00",
-  "freelance_ethio": "2026-12-15T10:50:14.961987+00:00",
-  "geezjobs_ethiopia": "2026-12-15T10:50:14.961987+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T10:50:14.961987+00:00",
-  "Ethiojobs2000": "2026-12-15T10:50:14.961987+00:00",
-  "Ethiojobshubs": "2026-12-15T10:50:14.961987+00:00",
-  "ethio_job_vacancy1": "2026-12-15T10:50:14.961987+00:00",
-  "sera7": "2026-12-15T10:50:14.961987+00:00",
-  "vacancyforallethio": "2026-12-15T10:50:14.961987+00:00",
-  "josad_software": "2026-12-15T10:50:14.961987+00:00",
-  "michujobs": "2026-12-15T10:50:14.961987+00:00",
-  "ngojobethiopia": "2026-12-15T10:50:14.961987+00:00",
-  "ngovacancy": "2026-12-15T10:50:14.961987+00:00",
-  "vacancy3": "2026-12-15T10:50:14.961987+00:00",
-  "melat_nigussie_16": "2026-12-15T10:50:14.961987+00:00"
+  "etcareersjobs": "2026-12-15T11:00:25.427745+00:00",
+  "ethiojobsofficial": "2026-12-15T11:00:25.427745+00:00",
+  "ethreporterjobs": "2026-12-15T11:00:25.427745+00:00",
+  "freelance_ethio": "2026-12-15T11:00:25.427745+00:00",
+  "geezjobs_ethiopia": "2026-12-15T11:00:25.427745+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T11:00:25.427745+00:00",
+  "Ethiojobs2000": "2026-12-15T11:00:25.427745+00:00",
+  "Ethiojobshubs": "2026-12-15T11:00:25.427745+00:00",
+  "ethio_job_vacancy1": "2026-12-15T11:00:25.427745+00:00",
+  "sera7": "2026-12-15T11:00:25.427745+00:00",
+  "vacancyforallethio": "2026-12-15T11:00:25.427745+00:00",
+  "josad_software": "2026-12-15T11:00:25.427745+00:00",
+  "michujobs": "2026-12-15T11:00:25.427745+00:00",
+  "ngojobethiopia": "2026-12-15T11:00:25.427745+00:00",
+  "ngovacancy": "2026-12-15T11:00:25.427745+00:00",
+  "vacancy3": "2026-12-15T11:00:25.427745+00:00",
+  "melat_nigussie_16": "2026-12-15T11:00:25.427745+00:00"
  },
  "alerted": {}
 }
