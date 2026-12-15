@@ -16,23 +16,9 @@
   "ngojobethiopia": 1294,
   "ngovacancy": 28,
   "vacancy3": 23141,
-  "melat_nigussie_16": 2863
+  "melat_nigussie_16": 2864
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "junior accountant",
-   "bn": "junior accountant company berhan insurance s c employment fulltime permanent place of work addis ababa deadline date december 16 2026 5 days left job summary we are seeking a motivated and detail oriented junior accountant to support day to day accounting and financial operations the successful candidate will assist in maintaining accurate financial records processing accounting transactions preparing financial documents and supporting financial reporting activities educational qualifications ba",
-   "ln": [
-    "employment fulltime permanent",
-    "job summary",
-    "junior accountant",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T12:02:44.382846+00:00",
    "tn": "agronomist",
@@ -5842,26 +5828,43 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-15T16:50:16.921094+00:00",
+   "tn": "stem academy is looking to hire three 3 female assistant teachers",
+   "bn": "urgent job vacancy stem academy stem academy is looking to hire three 3 female assistant teachers requirements fresh graduates are encouraged to apply excellent spoken english energetic passionate and dedicated love working with young children willingness to learn and grow professionally must live close to the school torhayloch how to apply interested applicants should send their cv via shaevent16 join our team and grow with us stem academy building bright futures",
+   "ln": [
+    "energetic passionate and dedicated",
+    "excellent spoken english",
+    "join our team and grow with us",
+    "love working with young children",
+    "must live close to the school torhayloch",
+    "stem academy building bright futures",
+    "willingness to learn and grow professionally"
+   ],
+   "ct": [],
+   "src": "melat_nigussie_16",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-15T16:40:16.194573+00:00",
-  "ethiojobsofficial": "2026-12-15T16:40:16.194573+00:00",
-  "ethreporterjobs": "2026-12-15T16:40:16.194573+00:00",
-  "freelance_ethio": "2026-12-15T16:40:16.194573+00:00",
-  "geezjobs_ethiopia": "2026-12-15T16:40:16.194573+00:00",
-  "Ethiojob1Vacancy": "2026-12-15T16:40:16.194573+00:00",
-  "Ethiojobs2000": "2026-12-15T16:40:16.194573+00:00",
-  "Ethiojobshubs": "2026-12-15T16:40:16.194573+00:00",
-  "ethio_job_vacancy1": "2026-12-15T16:40:16.194573+00:00",
-  "sera7": "2026-12-15T16:40:16.194573+00:00",
-  "vacancyforallethio": "2026-12-15T16:40:16.194573+00:00",
-  "josad_software": "2026-12-15T16:40:16.194573+00:00",
-  "michujobs": "2026-12-15T16:40:16.194573+00:00",
-  "ngojobethiopia": "2026-12-15T16:40:16.194573+00:00",
-  "ngovacancy": "2026-12-15T16:40:16.194573+00:00",
-  "vacancy3": "2026-12-15T16:40:16.194573+00:00",
-  "melat_nigussie_16": "2026-12-15T16:40:16.194573+00:00"
+  "etcareersjobs": "2026-12-15T16:50:16.921094+00:00",
+  "ethiojobsofficial": "2026-12-15T16:50:16.921094+00:00",
+  "ethreporterjobs": "2026-12-15T16:50:16.921094+00:00",
+  "freelance_ethio": "2026-12-15T16:50:16.921094+00:00",
+  "geezjobs_ethiopia": "2026-12-15T16:50:16.921094+00:00",
+  "Ethiojob1Vacancy": "2026-12-15T16:50:16.921094+00:00",
+  "Ethiojobs2000": "2026-12-15T16:50:16.921094+00:00",
+  "Ethiojobshubs": "2026-12-15T16:50:16.921094+00:00",
+  "ethio_job_vacancy1": "2026-12-15T16:50:16.921094+00:00",
+  "sera7": "2026-12-15T16:50:16.921094+00:00",
+  "vacancyforallethio": "2026-12-15T16:50:16.921094+00:00",
+  "josad_software": "2026-12-15T16:50:16.921094+00:00",
+  "michujobs": "2026-12-15T16:50:16.921094+00:00",
+  "ngojobethiopia": "2026-12-15T16:50:16.921094+00:00",
+  "ngovacancy": "2026-12-15T16:50:16.921094+00:00",
+  "vacancy3": "2026-12-15T16:50:16.921094+00:00",
+  "melat_nigussie_16": "2026-12-15T16:50:16.921094+00:00"
  },
  "alerted": {}
 }
