@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18526,
+  "ethiojobsofficial": 18530,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109258,
+  "freelance_ethio": 109259,
   "geezjobs_ethiopia": 26650,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67034,
   "Ethiojobshubs": 33855,
-  "ethio_job_vacancy1": 22942,
+  "ethio_job_vacancy1": 22943,
   "sera7": 28702,
   "vacancyforallethio": 14524,
   "josad_software": 5905,
@@ -19,32 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "physiotherapist",
-   "bn": "physiotherapist company teklehaimanot general hospital employment fulltime internship place of work addis ababa deadline date december 20 2026 9 days left job summary we are seeking a qualified and patient focused physiotherapist to provide comprehensive physiotherapy and rehabilitation services the successful candidate will be responsible for assessing patients developing individualized treatment plans delivering appropriate therapeutic interventions and monitoring patient progress qualificatio",
-   "ln": [
-    "employment fulltime internship",
-    "job summary",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "regional chief risk officer for africa",
-   "bn": "regional chief risk officer for africa company world bank group employment fulltime contract place of work nairobi kenya addis ababa ethiopia dar es salaam tanzania deadline date january 05 2027 25 days left duties and accountabilities lead risk service delivery and the cir work program across africa exercise delegated decision making authority close to operational teams set and uphold standards for timeliness quality and impact act as the risk counterpart to regional industry and division direc",
-   "ln": [
-    "duties and accountabilities",
-    "employment fulltime contract",
-    "regional chief risk officer for africa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "junior accountant",
@@ -5830,26 +5804,53 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-16T09:10:16.709326+00:00",
+   "tn": "at midroc investment group mining cluster salam comprehensive specialized hospital",
+   "bn": "at midroc investment group mining cluster salam comprehensive specialized hospital categories admin secretarial clerical business administration management socialsciences communityservice location addis ababa deadline dec 21 2026 career level senior 5 8 years number of people required 1 requirements minimum specificationeducational qualification and work experiencebachelor s degree in secretarial science and office management management business administration public administration business mana",
+   "ln": [
+    "career level senior 5 8 years",
+    "categories admin secretarial clerical business administration management socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T09:10:16.709326+00:00",
+   "tn": "sales supervisor",
+   "bn": "job title sales supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation 82 672 etb monthly deadline december 30th 2026 description akoya properties is looking for experienced and results driven sales supervisor to lead supervise and manage our real estate sales teams requirements bachelor s degree in any field minimum o see the original post for full details akoya properties verified company",
+   "ln": [
+    "akoya properties",
+    "job title sales supervisor",
+    "job type on site permanent full time",
+    "minimum o see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T09:00:24.080742+00:00",
-  "ethiojobsofficial": "2026-12-16T09:00:24.080742+00:00",
-  "ethreporterjobs": "2026-12-16T09:00:24.080742+00:00",
-  "freelance_ethio": "2026-12-16T09:00:24.080742+00:00",
-  "geezjobs_ethiopia": "2026-12-16T09:00:24.080742+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T09:00:24.080742+00:00",
-  "Ethiojobs2000": "2026-12-16T09:00:24.080742+00:00",
-  "Ethiojobshubs": "2026-12-16T09:00:24.080742+00:00",
-  "ethio_job_vacancy1": "2026-12-16T09:00:24.080742+00:00",
-  "sera7": "2026-12-16T09:00:24.080742+00:00",
-  "vacancyforallethio": "2026-12-16T09:00:24.080742+00:00",
-  "josad_software": "2026-12-16T09:00:24.080742+00:00",
-  "michujobs": "2026-12-16T09:00:24.080742+00:00",
-  "ngojobethiopia": "2026-12-16T09:00:24.080742+00:00",
-  "ngovacancy": "2026-12-16T09:00:24.080742+00:00",
-  "vacancy3": "2026-12-16T09:00:24.080742+00:00",
-  "melat_nigussie_16": "2026-12-16T09:00:24.080742+00:00"
+  "etcareersjobs": "2026-12-16T09:10:16.709326+00:00",
+  "ethiojobsofficial": "2026-12-16T09:10:16.709326+00:00",
+  "ethreporterjobs": "2026-12-16T09:10:16.709326+00:00",
+  "freelance_ethio": "2026-12-16T09:10:16.709326+00:00",
+  "geezjobs_ethiopia": "2026-12-16T09:10:16.709326+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T09:10:16.709326+00:00",
+  "Ethiojobs2000": "2026-12-16T09:10:16.709326+00:00",
+  "Ethiojobshubs": "2026-12-16T09:10:16.709326+00:00",
+  "ethio_job_vacancy1": "2026-12-16T09:10:16.709326+00:00",
+  "sera7": "2026-12-16T09:10:16.709326+00:00",
+  "vacancyforallethio": "2026-12-16T09:10:16.709326+00:00",
+  "josad_software": "2026-12-16T09:10:16.709326+00:00",
+  "michujobs": "2026-12-16T09:10:16.709326+00:00",
+  "ngojobethiopia": "2026-12-16T09:10:16.709326+00:00",
+  "ngovacancy": "2026-12-16T09:10:16.709326+00:00",
+  "vacancy3": "2026-12-16T09:10:16.709326+00:00",
+  "melat_nigussie_16": "2026-12-16T09:10:16.709326+00:00"
  },
  "alerted": {}
 }
