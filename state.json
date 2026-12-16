@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18518,
+  "ethiojobsofficial": 18519,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109236,
-  "geezjobs_ethiopia": 26640,
+  "freelance_ethio": 109237,
+  "geezjobs_ethiopia": 26641,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67031,
+  "Ethiojobs2000": 67032,
   "Ethiojobshubs": 33855,
   "ethio_job_vacancy1": 22940,
   "sera7": 28702,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "family planning epi nurse antenatal care",
-   "bn": "family planning epi nurse antenatal care at kadisco general hospital categories healthcare location addis ababa deadline dec 14 2026 career level mid level 3 5 years number of people required 5 requirements education a collage university graduate with degree in nursing or other related fields experiences 2 years of working experience in family planning epi nurse and antenatal care or related tasks special knowledge excellent written and verbal communication skillsconfidentiality team player abil",
-   "ln": [
-    "at kadisco general hospital",
-    "career level mid level 3 5 years",
-    "categories healthcare",
-    "family planning epi nurse antenatal care",
-    "number of people required 5"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "head nurse for aicu medical pediatrics nicu and surgical support service",
@@ -5828,26 +5813,41 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:00:27.353336+00:00",
+   "tn": "senior outdoor sales",
+   "bn": "job title senior outdoor sales job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description identify and approach potential customers and new business opportunities promote and sell company products and services through field visits develop and maintain strong relations see the original post for full details convention fitness and training privit limited verified company",
+   "ln": [
+    "applicants needed female",
+    "convention fitness and training privit limited",
+    "identify and approach potential customers and new business opportunities",
+    "job title senior outdoor sales",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T06:50:24.242311+00:00",
-  "ethiojobsofficial": "2026-12-16T06:50:24.242311+00:00",
-  "ethreporterjobs": "2026-12-16T06:50:24.242311+00:00",
-  "freelance_ethio": "2026-12-16T06:50:24.242311+00:00",
-  "geezjobs_ethiopia": "2026-12-16T06:50:24.242311+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T06:50:24.242311+00:00",
-  "Ethiojobs2000": "2026-12-16T06:50:24.242311+00:00",
-  "Ethiojobshubs": "2026-12-16T06:50:24.242311+00:00",
-  "ethio_job_vacancy1": "2026-12-16T06:50:24.242311+00:00",
-  "sera7": "2026-12-16T06:50:24.242311+00:00",
-  "vacancyforallethio": "2026-12-16T06:50:24.242311+00:00",
-  "josad_software": "2026-12-16T06:50:24.242311+00:00",
-  "michujobs": "2026-12-16T06:50:24.242311+00:00",
-  "ngojobethiopia": "2026-12-16T06:50:24.242311+00:00",
-  "ngovacancy": "2026-12-16T06:50:24.242311+00:00",
-  "vacancy3": "2026-12-16T06:50:24.242311+00:00",
-  "melat_nigussie_16": "2026-12-16T06:50:24.242311+00:00"
+  "etcareersjobs": "2026-12-16T07:00:27.353336+00:00",
+  "ethiojobsofficial": "2026-12-16T07:00:27.353336+00:00",
+  "ethreporterjobs": "2026-12-16T07:00:27.353336+00:00",
+  "freelance_ethio": "2026-12-16T07:00:27.353336+00:00",
+  "geezjobs_ethiopia": "2026-12-16T07:00:27.353336+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T07:00:27.353336+00:00",
+  "Ethiojobs2000": "2026-12-16T07:00:27.353336+00:00",
+  "Ethiojobshubs": "2026-12-16T07:00:27.353336+00:00",
+  "ethio_job_vacancy1": "2026-12-16T07:00:27.353336+00:00",
+  "sera7": "2026-12-16T07:00:27.353336+00:00",
+  "vacancyforallethio": "2026-12-16T07:00:27.353336+00:00",
+  "josad_software": "2026-12-16T07:00:27.353336+00:00",
+  "michujobs": "2026-12-16T07:00:27.353336+00:00",
+  "ngojobethiopia": "2026-12-16T07:00:27.353336+00:00",
+  "ngovacancy": "2026-12-16T07:00:27.353336+00:00",
+  "vacancy3": "2026-12-16T07:00:27.353336+00:00",
+  "melat_nigussie_16": "2026-12-16T07:00:27.353336+00:00"
  },
  "alerted": {}
 }
