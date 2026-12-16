@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18535,
+  "ethiojobsofficial": 18538,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109260,
+  "freelance_ethio": 109261,
   "geezjobs_ethiopia": 26651,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
@@ -19,62 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "assistant estimator his construction llc 2026",
-   "bn": "assistant estimator his construction llc 2026 his construction llc is inviting applications for an entry level remote assistant estimator position fresh graduates in civil engineering or construction management are encouraged to apply work location remote work from home qualification bachelor s degree in civil engineering or construction management experience 0 1 year fresh graduates work schedule monday friday 7 00 am 3 30 pm ethiopian time deadline december 18 2026 apply see details here https",
-   "ln": [
-    "assistant estimator his construction llc 2026",
-    "remotejobs freshgraduatejobs engineeringjobs ethiopiajobs etcareers"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "branch laon officer",
-   "bn": "branch laon officer at digaf micro credit provider sc categories accounting finance banking insurance business administration economics location shashemene deadline dec 19 2026 career level junior level 1 3 years number of people required 1 requirements qualifications and experienceeducation background bachelor s degree in accounting finance economics management business administration or a related field experience 1 years relevant experience in microfinance banking credit lending or financial s",
-   "ln": [
-    "at digaf micro credit provider sc",
-    "branch laon officer",
-    "career level junior level 1 3 years",
-    "categories accounting finance banking insurance business administration economics",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "cashier maternity cover",
-   "bn": "cashier maternity cover at kerchanshe trading company categories accounting finance location addis ababa gelan shger city deadline dec 19 2026 career level mid level 3 5 years number of people required 2 requirements educational qualification bachelor s degree or diploma in accounting finance or a related field work experience minimum of 1 2 years of relevant work experience in cashiering cash handling or financial operations experience in using accounting software or erp systems is an advantage",
-   "ln": [
-    "career level mid level 3 5 years",
-    "cashier maternity cover",
-    "categories accounting finance",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "senior project manager",
-   "bn": "senior project manager at pitron tech solutions categories development projectmanagement it computerscience softwareengineering location 22 bata complex deadline dec 26 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements bachelor s degree in computer science information technology software engineering business administration management or a related field a master s degree is an advantageat least 5 years of experience in it or software project ma",
-   "ln": [
-    "at pitron tech solutions",
-    "career level senior 5 8 years",
-    "categories development projectmanagement it computerscience softwareengineering",
-    "number of people required 1",
-    "senior project manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-12T11:56:46.326869+00:00",
    "tn": "finance director on behalf of our client",
@@ -5837,26 +5781,86 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T10:20:18.791639+00:00",
+   "tn": "junior import officer",
+   "bn": "junior import officer at yasbin trading plc categories logistics transport supplychain location bole woreda 03 deadline dec 25 2026 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements what you bringeducationba degree in logistics and supplies management or a related field experience0 2 years in import and export operations logistics or related activities fresh graduates are welcome to apply skills and competenciesstrong communication skillsexce",
+   "ln": [
+    "at yasbin trading plc",
+    "career level junior level 1 3 years",
+    "categories logistics transport supplychain",
+    "junior import officer",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T10:20:18.791639+00:00",
+   "tn": "production manager",
+   "bn": "production manager at yasbin trading plc categories fmcg manufacturing location bole woreda 03 deadline dec 25 2026 career level mid level 3 5 years experience level 3 5 years number of people required 2 requirements educationbsc degree in industrial engineering mechanical engineering manufacturing engineering or a related field experienceminimum of 5 years of relevant manufacturing experience including at least 2 years in a managerial position knowledge and skillsstrong knowledge of production ",
+   "ln": [
+    "at yasbin trading plc",
+    "career level mid level 3 5 years",
+    "categories fmcg manufacturing",
+    "number of people required 2",
+    "production manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-16T10:20:18.791639+00:00",
+   "tn": "pharmaceutical sales representative",
+   "bn": "pharmaceutical sales representative at yasbin trading plc categories pharmaceutical location bole woreda 03 deadline dec 22 2026 career level mid level 3 5 years experience level 3 5 years number of people required 4 requirements qualifications and requirementsbachelor s degree in pharmacy b pharm or equivalent minimum of 3 years of proven experience in pharmaceutical sales strong knowledge of pharmaceutical products and the local pharmaceutical market excellent communication negotiation and cus",
+   "ln": [
+    "at yasbin trading plc",
+    "career level mid level 3 5 years",
+    "categories pharmaceutical",
+    "number of people required 4",
+    "pharmaceutical sales representative"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T10:20:18.791639+00:00",
+   "tn": "senior finance officer",
+   "bn": "job title senior finance officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description senior finance officer job summary the senior finance officer oversees accurate financial record keeping cash flow reconciliations and budget tracking the role ensures financial operations meet see the original post for full details dagem kennedy general trading plc verified company",
+   "ln": [
+    "dagem kennedy general trading plc",
+    "job summary",
+    "job title senior finance officer",
+    "job type on site permanent full time",
+    "senior finance officer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T10:10:15.771070+00:00",
-  "ethiojobsofficial": "2026-12-16T10:10:15.771070+00:00",
-  "ethreporterjobs": "2026-12-16T10:10:15.771070+00:00",
-  "freelance_ethio": "2026-12-16T10:10:15.771070+00:00",
-  "geezjobs_ethiopia": "2026-12-16T10:10:15.771070+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T10:10:15.771070+00:00",
-  "Ethiojobs2000": "2026-12-16T10:10:15.771070+00:00",
-  "Ethiojobshubs": "2026-12-16T10:10:15.771070+00:00",
-  "ethio_job_vacancy1": "2026-12-16T10:10:15.771070+00:00",
-  "sera7": "2026-12-16T10:10:15.771070+00:00",
-  "vacancyforallethio": "2026-12-16T10:10:15.771070+00:00",
-  "josad_software": "2026-12-16T10:10:15.771070+00:00",
-  "michujobs": "2026-12-16T10:10:15.771070+00:00",
-  "ngojobethiopia": "2026-12-16T10:10:15.771070+00:00",
-  "ngovacancy": "2026-12-16T10:10:15.771070+00:00",
-  "vacancy3": "2026-12-16T10:10:15.771070+00:00",
-  "melat_nigussie_16": "2026-12-16T10:10:15.771070+00:00"
+  "etcareersjobs": "2026-12-16T10:20:18.791639+00:00",
+  "ethiojobsofficial": "2026-12-16T10:20:18.791639+00:00",
+  "ethreporterjobs": "2026-12-16T10:20:18.791639+00:00",
+  "freelance_ethio": "2026-12-16T10:20:18.791639+00:00",
+  "geezjobs_ethiopia": "2026-12-16T10:20:18.791639+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T10:20:18.791639+00:00",
+  "Ethiojobs2000": "2026-12-16T10:20:18.791639+00:00",
+  "Ethiojobshubs": "2026-12-16T10:20:18.791639+00:00",
+  "ethio_job_vacancy1": "2026-12-16T10:20:18.791639+00:00",
+  "sera7": "2026-12-16T10:20:18.791639+00:00",
+  "vacancyforallethio": "2026-12-16T10:20:18.791639+00:00",
+  "josad_software": "2026-12-16T10:20:18.791639+00:00",
+  "michujobs": "2026-12-16T10:20:18.791639+00:00",
+  "ngojobethiopia": "2026-12-16T10:20:18.791639+00:00",
+  "ngovacancy": "2026-12-16T10:20:18.791639+00:00",
+  "vacancy3": "2026-12-16T10:20:18.791639+00:00",
+  "melat_nigussie_16": "2026-12-16T10:20:18.791639+00:00"
  },
  "alerted": {}
 }
