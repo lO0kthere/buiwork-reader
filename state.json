@@ -3,47 +3,22 @@
   "etcareersjobs": 3696,
   "ethiojobsofficial": 18581,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109299,
+  "freelance_ethio": 109300,
   "geezjobs_ethiopia": 26659,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67039,
   "Ethiojobshubs": 33862,
   "ethio_job_vacancy1": 22947,
   "sera7": 28702,
-  "vacancyforallethio": 14533,
-  "josad_software": 5906,
+  "vacancyforallethio": 14534,
+  "josad_software": 5907,
   "michujobs": 8325,
   "ngojobethiopia": 1298,
   "ngovacancy": 28,
-  "vacancy3": 23146,
+  "vacancy3": 23147,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "new jobs by american college of technology jobs opportunity dec 12 2026",
-   "bn": "new jobs by american college of technology jobs opportunity dec 12 2026 bachelor s degree in human resource and recruitment business administration or a related field business administration management or related fields how to apply https elelanjobs com job american college of technology jobs opportunity dec 12 2026 deadline december 19th 2026",
-   "ln": [
-    "business administration management or related fields"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "ngo jobs by imagine1day international organization jobs opportunity dec 12 2026",
-   "bn": "ngo jobs by imagine1day international organization jobs opportunity dec 12 2026 1 wash officer bachelor s degree in water hydraulic or civil engineering environmental health public health or a related field 2 wash program specialist bachelor s degree in water hydraulic civil or environmental engineering public health or a related wash discipline 3 cpie and gbv officer bachelor s degree in social work psychology sociology gender studies or a related field 4 case management supervisor bachelor s d",
-   "ln": [
-    "case management supervisor",
-    "cpie and gbv officer",
-    "wash officer",
-    "wash program specialist"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "health"
-  },
   {
    "t": "2026-12-13T04:57:47.623057+00:00",
    "tn": "0 titan industrial trading",
@@ -5825,26 +5800,49 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T15:30:20.304257+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type remote part time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description motivated communication persuasion negotiate sales see the original post for full details",
+   "ln": [
+    "job title sales representative",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T15:30:20.304257+00:00",
+   "tn": "top beverage industries trading tbit job vacancies",
+   "bn": "top beverage industries trading tbit job vacancies location addis ababa deadline december 19 2026 1 sales and marketing officer tbit representative education bachelor s degree in marketing business administration management commerce economics communications or a related field or diploma in a relevant field more info apply https hagerejobs com ethiopia job type ethiopia q top",
+   "ln": [
+    "sales and marketing officer tbit representative"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T15:20:19.490443+00:00",
-  "ethiojobsofficial": "2026-12-16T15:20:19.490443+00:00",
-  "ethreporterjobs": "2026-12-16T15:20:19.490443+00:00",
-  "freelance_ethio": "2026-12-16T15:20:19.490443+00:00",
-  "geezjobs_ethiopia": "2026-12-16T15:20:19.490443+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T15:20:19.490443+00:00",
-  "Ethiojobs2000": "2026-12-16T15:20:19.490443+00:00",
-  "Ethiojobshubs": "2026-12-16T15:20:19.490443+00:00",
-  "ethio_job_vacancy1": "2026-12-16T15:20:19.490443+00:00",
-  "sera7": "2026-12-16T15:20:19.490443+00:00",
-  "vacancyforallethio": "2026-12-16T15:20:19.490443+00:00",
-  "josad_software": "2026-12-16T15:20:19.490443+00:00",
-  "michujobs": "2026-12-16T15:20:19.490443+00:00",
-  "ngojobethiopia": "2026-12-16T15:20:19.490443+00:00",
-  "ngovacancy": "2026-12-16T15:20:19.490443+00:00",
-  "vacancy3": "2026-12-16T15:20:19.490443+00:00",
-  "melat_nigussie_16": "2026-12-16T15:20:19.490443+00:00"
+  "etcareersjobs": "2026-12-16T15:30:20.304257+00:00",
+  "ethiojobsofficial": "2026-12-16T15:30:20.304257+00:00",
+  "ethreporterjobs": "2026-12-16T15:30:20.304257+00:00",
+  "freelance_ethio": "2026-12-16T15:30:20.304257+00:00",
+  "geezjobs_ethiopia": "2026-12-16T15:30:20.304257+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T15:30:20.304257+00:00",
+  "Ethiojobs2000": "2026-12-16T15:30:20.304257+00:00",
+  "Ethiojobshubs": "2026-12-16T15:30:20.304257+00:00",
+  "ethio_job_vacancy1": "2026-12-16T15:30:20.304257+00:00",
+  "sera7": "2026-12-16T15:30:20.304257+00:00",
+  "vacancyforallethio": "2026-12-16T15:30:20.304257+00:00",
+  "josad_software": "2026-12-16T15:30:20.304257+00:00",
+  "michujobs": "2026-12-16T15:30:20.304257+00:00",
+  "ngojobethiopia": "2026-12-16T15:30:20.304257+00:00",
+  "ngovacancy": "2026-12-16T15:30:20.304257+00:00",
+  "vacancy3": "2026-12-16T15:30:20.304257+00:00",
+  "melat_nigussie_16": "2026-12-16T15:30:20.304257+00:00"
  },
  "alerted": {}
 }
