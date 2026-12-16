@@ -1,84 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18556,
+  "ethiojobsofficial": 18569,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109282,
-  "geezjobs_ethiopia": 26656,
+  "freelance_ethio": 109283,
+  "geezjobs_ethiopia": 26658,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
   "Ethiojobshubs": 33862,
   "ethio_job_vacancy1": 22946,
   "sera7": 28702,
-  "vacancyforallethio": 14532,
+  "vacancyforallethio": 14533,
   "josad_software": 5906,
   "michujobs": 8325,
-  "ngojobethiopia": 1296,
+  "ngojobethiopia": 1297,
   "ngovacancy": 28,
   "vacancy3": 23145,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "marketing and entertainment manager",
-   "bn": "marketing and entertainment manager at nehco trading plc century mall categories business administration economics sales marketing location addis ababa deadline dec 22 2026 career level senior executive c level number of people required 1 requirements ma or ba in marketing business management economics or related fields 10 12 years of relevant work experience with substantial experience in marketing management sales entertainment and promotional activities preferably in shopping malls hospitalit",
-   "ln": [
-    "at nehco trading plc century mall",
-    "career level senior executive c level",
-    "categories business administration economics sales marketing",
-    "marketing and entertainment manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "marketing and sales manager",
-   "bn": "marketing and sales manager at century addis real estate categories business administration economics sales marketing location addis ababa deadline dec 22 2026 career level executive vp director number of people required 1 requirements ma or ba in marketing business management economics and related fields 10 12 years of relevant work experience including substantial experience in marketing and sales management preferably in real estate property development or the construction industry demonstrat",
-   "ln": [
-    "at century addis real estate",
-    "career level executive vp director",
-    "categories business administration economics sales marketing",
-    "marketing and sales manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "senior marketing promotion and branding officer",
-   "bn": "senior marketing promotion and branding officer at century addis real estate categories business administration economics sales marketing location addis ababa deadline dec 22 2026 career level senior 5 8 years number of people required 2 requirements",
-   "ln": [
-    "at century addis real estate",
-    "career level senior 5 8 years",
-    "categories business administration economics sales marketing",
-    "number of people required 2",
-    "senior marketing promotion and branding officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "marketing research officer iv",
-   "bn": "marketing research officer iv at century addis real estate categories sales marketing location addis ababa deadline dec 22 2026 career level mid level 3 5 years number of people required 2 requirements ma or ba in marketing management4 6 years relevant work experience in market research marketing analysis and business development",
-   "ln": [
-    "at century addis real estate",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "marketing research officer iv",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-12T12:36:59.676469+00:00",
    "tn": "home tutor",
@@ -5843,26 +5783,81 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T13:10:22.622494+00:00",
+   "tn": "senior network engineering officer",
+   "bn": "senior network engineering officer at amg holdings categories it computerscience softwareengineering location adiss abeba deadline dec 26 2026 career level senior 5 8 years number of people required 1 requirements education levelbsc msc degree in computer science information technology software engineering web development telecommunications or cybersecurity or in any related field of study relevant experienceminimum 5 years of relevant experience in enterprise network engineering and infrastruct",
+   "ln": [
+    "at amg holdings",
+    "career level senior 5 8 years",
+    "categories it computerscience softwareengineering",
+    "number of people required 1",
+    "senior network engineering officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T13:10:22.622494+00:00",
+   "tn": "junior auditor",
+   "bn": "junior auditor at amg holdings categories accounting finance socialsciences communityservice location adiss abeba deadline dec 26 2026 career level mid level 3 5 years number of people required 1 requirements education levelba degree in accounting and finance accounting or in any related field of study relevant experienceminimum of 2 years relevant experience preferably with in manufacturing arearequired skillbasic manufacturing cost accounting audit working paper preparation basic erp and accou",
+   "ln": [
+    "at amg holdings",
+    "career level mid level 3 5 years",
+    "categories accounting finance socialsciences communityservice",
+    "junior auditor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T13:10:22.622494+00:00",
+   "tn": "automotive engineering",
+   "bn": "job title automotive engineering job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 16th 2026 description as an automotive engineer spare parts technical specialist at beemnet trading plc you will bridge the gap between engineering standards manufacturing quality and commercial spare parts operations see the original post for full details beemnet trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "beemnet trading plc",
+    "job title automotive engineering",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T13:10:22.622494+00:00",
+   "tn": "natural resource officer at international rescue committee irc",
+   "bn": "natural resource officer at international rescue committee irc job requirements educational requirements postgraduate degree first degree or college diploma degree in natural resource management environmental science forestry water resources management soil and water conservation agriculture climate change irrigation engineering environmental engineering rural development or a related field master s degree in a relevant discipline is an added advantage professional training in climate change ada",
+   "ln": [
+    "natural resource officer at international rescue committee irc"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T13:00:28.728637+00:00",
-  "ethiojobsofficial": "2026-12-16T13:00:28.728637+00:00",
-  "ethreporterjobs": "2026-12-16T13:00:28.728637+00:00",
-  "freelance_ethio": "2026-12-16T13:00:28.728637+00:00",
-  "geezjobs_ethiopia": "2026-12-16T13:00:28.728637+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T13:00:28.728637+00:00",
-  "Ethiojobs2000": "2026-12-16T13:00:28.728637+00:00",
-  "Ethiojobshubs": "2026-12-16T13:00:28.728637+00:00",
-  "ethio_job_vacancy1": "2026-12-16T13:00:28.728637+00:00",
-  "sera7": "2026-12-16T13:00:28.728637+00:00",
-  "vacancyforallethio": "2026-12-16T13:00:28.728637+00:00",
-  "josad_software": "2026-12-16T13:00:28.728637+00:00",
-  "michujobs": "2026-12-16T13:00:28.728637+00:00",
-  "ngojobethiopia": "2026-12-16T13:00:28.728637+00:00",
-  "ngovacancy": "2026-12-16T13:00:28.728637+00:00",
-  "vacancy3": "2026-12-16T13:00:28.728637+00:00",
-  "melat_nigussie_16": "2026-12-16T13:00:28.728637+00:00"
+  "etcareersjobs": "2026-12-16T13:10:22.622494+00:00",
+  "ethiojobsofficial": "2026-12-16T13:10:22.622494+00:00",
+  "ethreporterjobs": "2026-12-16T13:10:22.622494+00:00",
+  "freelance_ethio": "2026-12-16T13:10:22.622494+00:00",
+  "geezjobs_ethiopia": "2026-12-16T13:10:22.622494+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T13:10:22.622494+00:00",
+  "Ethiojobs2000": "2026-12-16T13:10:22.622494+00:00",
+  "Ethiojobshubs": "2026-12-16T13:10:22.622494+00:00",
+  "ethio_job_vacancy1": "2026-12-16T13:10:22.622494+00:00",
+  "sera7": "2026-12-16T13:10:22.622494+00:00",
+  "vacancyforallethio": "2026-12-16T13:10:22.622494+00:00",
+  "josad_software": "2026-12-16T13:10:22.622494+00:00",
+  "michujobs": "2026-12-16T13:10:22.622494+00:00",
+  "ngojobethiopia": "2026-12-16T13:10:22.622494+00:00",
+  "ngovacancy": "2026-12-16T13:10:22.622494+00:00",
+  "vacancy3": "2026-12-16T13:10:22.622494+00:00",
+  "melat_nigussie_16": "2026-12-16T13:10:22.622494+00:00"
  },
  "alerted": {}
 }
