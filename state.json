@@ -3,7 +3,7 @@
   "etcareersjobs": 3696,
   "ethiojobsofficial": 18581,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109294,
+  "freelance_ethio": 109296,
   "geezjobs_ethiopia": 26659,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67039,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "social media manager content creator and admin",
-   "bn": "job title social media manager content creator and admin job type remote freelance work location from anywhere remote applicants needed female salary compensation monthly deadline december 30th 2026 description about the role we are a growing beauty business looking for someone to represent us in addis ababa you will manage our social media create and edit content take care of customers and handle deliver see the original post for full details",
-   "ln": [
-    "about the role",
-    "applicants needed female",
-    "job title social media manager content creator and admin",
-    "job type remote freelance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-13T04:57:47.623057+00:00",
    "tn": "senior video editor motion graphics artist fully remote",
@@ -5833,26 +5819,43 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T15:00:26.270850+00:00",
+   "tn": "store keeper",
+   "bn": "job title store keeper job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 26th 2026 description position title store keeper work unit import and logistics department summary of job the store keeper is responsible to perform store activities including receiving recording storing and issuing see the original post for full details alta computec plc verified company",
+   "ln": [
+    "alta computec plc",
+    "applicants needed male",
+    "job title store keeper",
+    "job type on site permanent full time",
+    "summary of job",
+    "title store keeper",
+    "work unit import and logistics department"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T14:50:31.000462+00:00",
-  "ethiojobsofficial": "2026-12-16T14:50:31.000462+00:00",
-  "ethreporterjobs": "2026-12-16T14:50:31.000462+00:00",
-  "freelance_ethio": "2026-12-16T14:50:31.000462+00:00",
-  "geezjobs_ethiopia": "2026-12-16T14:50:31.000462+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T14:50:31.000462+00:00",
-  "Ethiojobs2000": "2026-12-16T14:50:31.000462+00:00",
-  "Ethiojobshubs": "2026-12-16T14:50:31.000462+00:00",
-  "ethio_job_vacancy1": "2026-12-16T14:50:31.000462+00:00",
-  "sera7": "2026-12-16T14:50:31.000462+00:00",
-  "vacancyforallethio": "2026-12-16T14:50:31.000462+00:00",
-  "josad_software": "2026-12-16T14:50:31.000462+00:00",
-  "michujobs": "2026-12-16T14:50:31.000462+00:00",
-  "ngojobethiopia": "2026-12-16T14:50:31.000462+00:00",
-  "ngovacancy": "2026-12-16T14:50:31.000462+00:00",
-  "vacancy3": "2026-12-16T14:50:31.000462+00:00",
-  "melat_nigussie_16": "2026-12-16T14:50:31.000462+00:00"
+  "etcareersjobs": "2026-12-16T15:00:26.270850+00:00",
+  "ethiojobsofficial": "2026-12-16T15:00:26.270850+00:00",
+  "ethreporterjobs": "2026-12-16T15:00:26.270850+00:00",
+  "freelance_ethio": "2026-12-16T15:00:26.270850+00:00",
+  "geezjobs_ethiopia": "2026-12-16T15:00:26.270850+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T15:00:26.270850+00:00",
+  "Ethiojobs2000": "2026-12-16T15:00:26.270850+00:00",
+  "Ethiojobshubs": "2026-12-16T15:00:26.270850+00:00",
+  "ethio_job_vacancy1": "2026-12-16T15:00:26.270850+00:00",
+  "sera7": "2026-12-16T15:00:26.270850+00:00",
+  "vacancyforallethio": "2026-12-16T15:00:26.270850+00:00",
+  "josad_software": "2026-12-16T15:00:26.270850+00:00",
+  "michujobs": "2026-12-16T15:00:26.270850+00:00",
+  "ngojobethiopia": "2026-12-16T15:00:26.270850+00:00",
+  "ngovacancy": "2026-12-16T15:00:26.270850+00:00",
+  "vacancy3": "2026-12-16T15:00:26.270850+00:00",
+  "melat_nigussie_16": "2026-12-16T15:00:26.270850+00:00"
  },
  "alerted": {}
 }
