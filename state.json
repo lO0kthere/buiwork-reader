@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18555,
+  "ethiojobsofficial": 18556,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109280,
-  "geezjobs_ethiopia": 26654,
+  "freelance_ethio": 109282,
+  "geezjobs_ethiopia": 26656,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
-  "Ethiojobshubs": 33861,
+  "Ethiojobshubs": 33862,
   "ethio_job_vacancy1": 22946,
   "sera7": 28702,
   "vacancyforallethio": 14532,
@@ -15,69 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1296,
   "ngovacancy": 28,
-  "vacancy3": 23144,
+  "vacancy3": 23145,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "youth network for sustainable development ynsd",
-   "bn": "youth network for sustainable development ynsd position 1 project coordinator education postgraduate degree master s or equivalent in social sciences development studies project management business administration or a related field experience minimum of 5 years of progressive experience managing complex youth empowerment livelihoods social innovation or enterprise development projects contextual expertise proven track record working in fragile humanitarian or refugee hosting contexts in ethiopia",
-   "ln": [
-    "project coordinator",
-    "regional senior officer business development service bds",
-    "technical competencies",
-    "youth network for sustainable development ynsd"
-   ],
-   "ct": [
-    "ynsdhr2025@gmail.com"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "1 team lead consumer and diaspora banking crm",
-   "bn": "vacancy announcement 1 team lead consumer and diaspora banking crm 2 team lead digital financing strategic partnership 3 marketing digital marketing expert 4 marketing and communication expert 5 associate program management expert 6 associate learning expert 7 senior expert product development 8 product development expert 9 multimedia expert 11 associate security camera follow up and record expert 12 security camera follow up and record officer 13 furniture and fixture technician i notice regist",
-   "ln": [
-    "associate learning expert",
-    "associate program management expert",
-    "associate security camera follow up and record expert",
-    "end date december 18 2026",
-    "furniture and fixture technician i",
-    "marketing and communication expert",
-    "marketing digital marketing expert",
-    "multimedia expert",
-    "only short listed candidates will be contacted",
-    "product development expert",
-    "registration date 7 seven consecutive days",
-    "security camera follow up and record officer",
-    "senior expert product development",
-    "team lead consumer and diaspora banking crm",
-    "team lead digital financing strategic partnership"
-   ],
-   "ct": [
-    "115571135"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "junior accountant mabex manufacturing plc 2027",
-   "bn": "junior accountant mabex manufacturing plc 2027 mabex manufacturing plc invites qualified female fresh graduates to apply for its junior accountant position in addis ababa location bole addis ababa qualification bachelor s degree in accounting and finance experience not required fresh graduates graduation year 2024 2026 gender female salary negotiable employment type full time deadline january 8 2027 apply here https etcareers com jobs mabex manufacturing plc junior accountant job vacancy 2026 20",
-   "ln": [
-    "accountingjobs freshgraduatejobs financejobs addisababajobs ethiopiajobs",
-    "employment type full time",
-    "graduation year 2024 2026",
-    "junior accountant mabex manufacturing plc 2027"
-   ],
-   "ct": [
-    "620277812"
-   ],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-12T12:36:59.676469+00:00",
    "tn": "marketing and entertainment manager",
@@ -5864,26 +5805,64 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T12:50:15.632124+00:00",
+   "tn": "call for consultancy mid term evaluation mabqat program",
+   "bn": "call for consultancy mid term evaluation mabqat program at petco ethiopia recycling community organization categories consultancy training location addis ababa deadline dec 25 2026 career level mid level 3 5 years number of people required 1 requirements eligibility legal requirementsinterested applicants must be legally registered consultancy firms meeting the following mandatory criteria valid and renewed trade business licensetin taxpayer identification number certificatevat value added tax r",
+   "ln": [
+    "at petco ethiopia recycling community organization",
+    "call for consultancy mid term evaluation mabqat program",
+    "career level mid level 3 5 years",
+    "categories consultancy training",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T12:50:15.632124+00:00",
+   "tn": "pharmacist",
+   "bn": "job title pharmacist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are looking for a pharmacist to safely dispense medications advise patients and manage daily pharmacy operations verify and dispense prescriptions accurately checking dosages and drug interacti see the original post for full details",
+   "ln": [
+    "job title pharmacist",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-16T12:50:15.632124+00:00",
+   "tn": "new jobs by safe zone logistic plc jobs opportunity dec 16 2026",
+   "bn": "new jobs by safe zone logistic plc jobs opportunity dec 16 2026 ba degree in business administration management human resource management secretarial science office management or other related fields how to apply https elelanjobs com job jobs by safe zone logistic plc december 22th 2026",
+   "ln": [
+    "december 22th 2026"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T12:40:17.125896+00:00",
-  "ethiojobsofficial": "2026-12-16T12:40:17.125896+00:00",
-  "ethreporterjobs": "2026-12-16T12:40:17.125896+00:00",
-  "freelance_ethio": "2026-12-16T12:40:17.125896+00:00",
-  "geezjobs_ethiopia": "2026-12-16T12:40:17.125896+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T12:40:17.125896+00:00",
-  "Ethiojobs2000": "2026-12-16T12:40:17.125896+00:00",
-  "Ethiojobshubs": "2026-12-16T12:40:17.125896+00:00",
-  "ethio_job_vacancy1": "2026-12-16T12:40:17.125896+00:00",
-  "sera7": "2026-12-16T12:40:17.125896+00:00",
-  "vacancyforallethio": "2026-12-16T12:40:17.125896+00:00",
-  "josad_software": "2026-12-16T12:40:17.125896+00:00",
-  "michujobs": "2026-12-16T12:40:17.125896+00:00",
-  "ngojobethiopia": "2026-12-16T12:40:17.125896+00:00",
-  "ngovacancy": "2026-12-16T12:40:17.125896+00:00",
-  "vacancy3": "2026-12-16T12:40:17.125896+00:00",
-  "melat_nigussie_16": "2026-12-16T12:40:17.125896+00:00"
+  "etcareersjobs": "2026-12-16T12:50:15.632124+00:00",
+  "ethiojobsofficial": "2026-12-16T12:50:15.632124+00:00",
+  "ethreporterjobs": "2026-12-16T12:50:15.632124+00:00",
+  "freelance_ethio": "2026-12-16T12:50:15.632124+00:00",
+  "geezjobs_ethiopia": "2026-12-16T12:50:15.632124+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T12:50:15.632124+00:00",
+  "Ethiojobs2000": "2026-12-16T12:50:15.632124+00:00",
+  "Ethiojobshubs": "2026-12-16T12:50:15.632124+00:00",
+  "ethio_job_vacancy1": "2026-12-16T12:50:15.632124+00:00",
+  "sera7": "2026-12-16T12:50:15.632124+00:00",
+  "vacancyforallethio": "2026-12-16T12:50:15.632124+00:00",
+  "josad_software": "2026-12-16T12:50:15.632124+00:00",
+  "michujobs": "2026-12-16T12:50:15.632124+00:00",
+  "ngojobethiopia": "2026-12-16T12:50:15.632124+00:00",
+  "ngovacancy": "2026-12-16T12:50:15.632124+00:00",
+  "vacancy3": "2026-12-16T12:50:15.632124+00:00",
+  "melat_nigussie_16": "2026-12-16T12:50:15.632124+00:00"
  },
  "alerted": {}
 }
