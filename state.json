@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3694,
+  "etcareersjobs": 3695,
   "ethiojobsofficial": 18535,
   "ethreporterjobs": 4083,
   "freelance_ethio": 109260,
@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33855,
   "ethio_job_vacancy1": 22943,
   "sera7": 28702,
-  "vacancyforallethio": 14524,
+  "vacancyforallethio": 14525,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1295,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "jr operator for fresh graduates",
-   "bn": "bgi ethiopia vacancy for fresh graduates qualified applicants deadline december 21 2026 bgi have made a promise to work day in and day out for ethiopia and ethiopians to be a shining sign of hope position jr operator for fresh graduates qualification bachelors degree in manufacturing technology or industrial mechanics or industrial electricity or electrical engineering mechanical engineering industrial engineering electricity or electronic engineering chemistry chemical engineering food science ",
-   "ln": [
-    "jr operator for fresh graduates"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-12T11:56:46.326869+00:00",
    "tn": "assistant estimator his construction llc 2026",
@@ -5839,26 +5828,35 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T10:10:15.771070+00:00",
+   "tn": "anbesa bank 19 job vacancies 2026",
+   "bn": "anbesa bank 19 job vacancies 2026 anbesa bank invites fresh graduates and experienced professionals to apply for 19 vacancies in banking it law engineering procurement marketing and management location addis ababa deadline december 21 2026 apply see details https etcareers com jobs multiple banking legal it and management jobs in ethiopia d1a51b5a",
+   "ln": [],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T10:00:24.218284+00:00",
-  "ethiojobsofficial": "2026-12-16T10:00:24.218284+00:00",
-  "ethreporterjobs": "2026-12-16T10:00:24.218284+00:00",
-  "freelance_ethio": "2026-12-16T10:00:24.218284+00:00",
-  "geezjobs_ethiopia": "2026-12-16T10:00:24.218284+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T10:00:24.218284+00:00",
-  "Ethiojobs2000": "2026-12-16T10:00:24.218284+00:00",
-  "Ethiojobshubs": "2026-12-16T10:00:24.218284+00:00",
-  "ethio_job_vacancy1": "2026-12-16T10:00:24.218284+00:00",
-  "sera7": "2026-12-16T10:00:24.218284+00:00",
-  "vacancyforallethio": "2026-12-16T10:00:24.218284+00:00",
-  "josad_software": "2026-12-16T10:00:24.218284+00:00",
-  "michujobs": "2026-12-16T10:00:24.218284+00:00",
-  "ngojobethiopia": "2026-12-16T10:00:24.218284+00:00",
-  "ngovacancy": "2026-12-16T10:00:24.218284+00:00",
-  "vacancy3": "2026-12-16T10:00:24.218284+00:00",
-  "melat_nigussie_16": "2026-12-16T10:00:24.218284+00:00"
+  "etcareersjobs": "2026-12-16T10:10:15.771070+00:00",
+  "ethiojobsofficial": "2026-12-16T10:10:15.771070+00:00",
+  "ethreporterjobs": "2026-12-16T10:10:15.771070+00:00",
+  "freelance_ethio": "2026-12-16T10:10:15.771070+00:00",
+  "geezjobs_ethiopia": "2026-12-16T10:10:15.771070+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T10:10:15.771070+00:00",
+  "Ethiojobs2000": "2026-12-16T10:10:15.771070+00:00",
+  "Ethiojobshubs": "2026-12-16T10:10:15.771070+00:00",
+  "ethio_job_vacancy1": "2026-12-16T10:10:15.771070+00:00",
+  "sera7": "2026-12-16T10:10:15.771070+00:00",
+  "vacancyforallethio": "2026-12-16T10:10:15.771070+00:00",
+  "josad_software": "2026-12-16T10:10:15.771070+00:00",
+  "michujobs": "2026-12-16T10:10:15.771070+00:00",
+  "ngojobethiopia": "2026-12-16T10:10:15.771070+00:00",
+  "ngovacancy": "2026-12-16T10:10:15.771070+00:00",
+  "vacancy3": "2026-12-16T10:10:15.771070+00:00",
+  "melat_nigussie_16": "2026-12-16T10:10:15.771070+00:00"
  },
  "alerted": {}
 }
