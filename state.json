@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18532,
+  "ethiojobsofficial": 18535,
   "ethreporterjobs": 4083,
   "freelance_ethio": 109259,
   "geezjobs_ethiopia": 26651,
@@ -19,45 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "junior accountant",
-   "bn": "0 deadline december 15 2026 ethiochicken invites qualified applicants for the following job position position junior accountant education qualifications and requirement ba in in accounting and finance how to apply online https ethiojobshub com ethiochicken job vacancy 7",
-   "ln": [
-    "ba in in accounting and finance",
-    "ethiochicken invites qualified applicants for the following job position",
-    "junior accountant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "0 kadisco general hospital job vacancy",
-   "bn": "0 kadisco general hospital job vacancy deadline january 9 2027 kadisco general hospital is the sister company of one of the leading paint manufacturing company position 1 junior medical radiologic technologist position 2 senior general practitioner position 3 reception cashier qualifications bsc degree or diploma in medical radiologic technology family medicine internal medicine accounting finance business management or a related field how to apply https ethiojobshub com kadisco general hospital",
-   "ln": [
-    "junior medical radiologic technologist",
-    "reception cashier",
-    "senior general practitioner"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "",
-   "bn": "deadline december 15 2026 hijra is looking for dynamic energetic conscious and service oriented individuals to make part of its team position 1 branch manager ii position 2 branch manager i position 3 senior database middleware administrator education bachelor s degree in accounting management economics or related fields bachelor s degree in accounting management economics computer science it or related fields how to apply online https ethiojobshub com hijra bank jobs vacancy 2026 7",
-   "ln": [
-    "branch manager i",
-    "branch manager ii",
-    "senior database middleware administrator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "0 samanu plc job vacancy",
@@ -5831,26 +5792,70 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T09:50:15.285120+00:00",
+   "tn": "graphic motion graphics designer",
+   "bn": "graphic motion graphics designer at visionary media communication group categories it computerscience softwareengineering naturalsciences socialsciences communityservice location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements requirements1 3 years of relevant design experience proficiency in adobe photoshop and illustrator working knowledge of after effects including keyframing and basic animation strong understanding of typography c",
+   "ln": [
+    "at visionary media communication group",
+    "career level junior level 1 3 years",
+    "categories it computerscience softwareengineering naturalsciences socialsciences communityservice",
+    "graphic motion graphics designer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T09:50:15.285120+00:00",
+   "tn": "digital marketing manager",
+   "bn": "digital marketing manager at visionary media communication group categories naturalsciences sales marketing socialsciences communityservice location addis ababa deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements requirementsrelevant experience in digital marketing and social media management practical knowledge of meta ads google ads and analytics tools strong planning communication and project management skills ability to translate audience insights into",
+   "ln": [
+    "at visionary media communication group",
+    "career level senior 5 8 years",
+    "categories naturalsciences sales marketing socialsciences communityservice",
+    "digital marketing manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T09:50:15.285120+00:00",
+   "tn": "at medecins sans frontieres belgium msf belgium",
+   "bn": "at medecins sans frontieres belgium msf belgium categories healthcare location korem deadline dec 22 2026 career level senior 5 8 years experience level 3 5 years number of people required 1 requirements educationessential bachelor s in science of nursing desirable master s in public health specialization or training in tropical medicine would be also an asset experienceessential proven working experience of at least 3 three years in nursing management activities related jobs desirable working e",
+   "ln": [
+    "at medecins sans frontieres belgium msf belgium",
+    "career level senior 5 8 years",
+    "categories healthcare",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T09:40:22.685304+00:00",
-  "ethiojobsofficial": "2026-12-16T09:40:22.685304+00:00",
-  "ethreporterjobs": "2026-12-16T09:40:22.685304+00:00",
-  "freelance_ethio": "2026-12-16T09:40:22.685304+00:00",
-  "geezjobs_ethiopia": "2026-12-16T09:40:22.685304+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T09:40:22.685304+00:00",
-  "Ethiojobs2000": "2026-12-16T09:40:22.685304+00:00",
-  "Ethiojobshubs": "2026-12-16T09:40:22.685304+00:00",
-  "ethio_job_vacancy1": "2026-12-16T09:40:22.685304+00:00",
-  "sera7": "2026-12-16T09:40:22.685304+00:00",
-  "vacancyforallethio": "2026-12-16T09:40:22.685304+00:00",
-  "josad_software": "2026-12-16T09:40:22.685304+00:00",
-  "michujobs": "2026-12-16T09:40:22.685304+00:00",
-  "ngojobethiopia": "2026-12-16T09:40:22.685304+00:00",
-  "ngovacancy": "2026-12-16T09:40:22.685304+00:00",
-  "vacancy3": "2026-12-16T09:40:22.685304+00:00",
-  "melat_nigussie_16": "2026-12-16T09:40:22.685304+00:00"
+  "etcareersjobs": "2026-12-16T09:50:15.285120+00:00",
+  "ethiojobsofficial": "2026-12-16T09:50:15.285120+00:00",
+  "ethreporterjobs": "2026-12-16T09:50:15.285120+00:00",
+  "freelance_ethio": "2026-12-16T09:50:15.285120+00:00",
+  "geezjobs_ethiopia": "2026-12-16T09:50:15.285120+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T09:50:15.285120+00:00",
+  "Ethiojobs2000": "2026-12-16T09:50:15.285120+00:00",
+  "Ethiojobshubs": "2026-12-16T09:50:15.285120+00:00",
+  "ethio_job_vacancy1": "2026-12-16T09:50:15.285120+00:00",
+  "sera7": "2026-12-16T09:50:15.285120+00:00",
+  "vacancyforallethio": "2026-12-16T09:50:15.285120+00:00",
+  "josad_software": "2026-12-16T09:50:15.285120+00:00",
+  "michujobs": "2026-12-16T09:50:15.285120+00:00",
+  "ngojobethiopia": "2026-12-16T09:50:15.285120+00:00",
+  "ngovacancy": "2026-12-16T09:50:15.285120+00:00",
+  "vacancy3": "2026-12-16T09:50:15.285120+00:00",
+  "melat_nigussie_16": "2026-12-16T09:50:15.285120+00:00"
  },
  "alerted": {}
 }
