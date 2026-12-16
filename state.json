@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18553,
+  "ethiojobsofficial": 18554,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109279,
+  "freelance_ethio": 109280,
   "geezjobs_ethiopia": 26654,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
-  "Ethiojobshubs": 33857,
-  "ethio_job_vacancy1": 22945,
+  "Ethiojobshubs": 33859,
+  "ethio_job_vacancy1": 22946,
   "sera7": 28702,
   "vacancyforallethio": 14532,
   "josad_software": 5906,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "junior operator for fresh graduates",
-   "bn": "bgi ethiopia job vacancy announcement position junior operator for fresh graduates job summary to support production packaging or utility operations by executing basic tasks under supervision this role ensures adherence to safety protocols and contributes to product quality sustainability goals and efficient operations assist safe operation and maintenance of machinery and production lines in the assigned process lines by configuring the equipment loading and operating the machines and reducing ",
-   "ln": [
-    "job summary",
-    "junior operator for fresh graduates",
-    "place of work hawassa sebeta wolkite"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "unicef new jobs",
-   "bn": "unicef new jobs 1 people and culture associate g 6 ta 6 months 00139718 addis ababa ethiopia minimum requirements education completion of secondary education is required work experience at least 6 years of relevant work experience in human resources human resources operations recruitment and selection compensation and benefits employee relations job classification workforce planning learning and development performance management hr administration and any other related fields is required skills ",
-   "ln": [
-    "unicef new jobs"
-   ],
-   "ct": [
-    "00090478",
-    "00139718"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-12T11:56:46.326869+00:00",
    "tn": "youth network for sustainable development ynsd",
@@ -5862,26 +5835,55 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-16T12:30:20.810300+00:00",
+   "tn": "component lead financial inclusion and access to finance for women led msmes in ethiopia m w",
+   "bn": "component lead financial inclusion and access to finance for women led msmes in ethiopia m w at expertise france categories accounting finance banking insurance business administration development projectmanagement economics location addis ababa deadline jan 15 2027 career level senior 5 8 years number of people required 1 requirements required profilequalifications and competencesmaster s degree in finance economics banking business administration development economics or another relevant field",
+   "ln": [
+    "at expertise france",
+    "career level senior 5 8 years",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T12:30:20.810300+00:00",
+   "tn": "fresh grauates jobs by dream saccos jobs opportunity dec 16 2026",
+   "bn": "fresh grauates jobs by dream saccos jobs opportunity dec 16 2026 branch manager internal auditor os auditor customer relations officer cro customer service officer cso sales and marketing officer marketing messenger and guard guard how to apply https elelanjobs com job dream saccos jobs opportunity dec 16 2026",
+   "ln": [
+    "branch manager",
+    "customer relations officer cro",
+    "customer service officer cso",
+    "internal auditor os",
+    "messenger and guard",
+    "sales and marketing officer marketing"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T12:20:16.875223+00:00",
-  "ethiojobsofficial": "2026-12-16T12:20:16.875223+00:00",
-  "ethreporterjobs": "2026-12-16T12:20:16.875223+00:00",
-  "freelance_ethio": "2026-12-16T12:20:16.875223+00:00",
-  "geezjobs_ethiopia": "2026-12-16T12:20:16.875223+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T12:20:16.875223+00:00",
-  "Ethiojobs2000": "2026-12-16T12:20:16.875223+00:00",
-  "Ethiojobshubs": "2026-12-16T12:20:16.875223+00:00",
-  "ethio_job_vacancy1": "2026-12-16T12:20:16.875223+00:00",
-  "sera7": "2026-12-16T12:20:16.875223+00:00",
-  "vacancyforallethio": "2026-12-16T12:20:16.875223+00:00",
-  "josad_software": "2026-12-16T12:20:16.875223+00:00",
-  "michujobs": "2026-12-16T12:20:16.875223+00:00",
-  "ngojobethiopia": "2026-12-16T12:20:16.875223+00:00",
-  "ngovacancy": "2026-12-16T12:20:16.875223+00:00",
-  "vacancy3": "2026-12-16T12:20:16.875223+00:00",
-  "melat_nigussie_16": "2026-12-16T12:20:16.875223+00:00"
+  "etcareersjobs": "2026-12-16T12:30:20.810300+00:00",
+  "ethiojobsofficial": "2026-12-16T12:30:20.810300+00:00",
+  "ethreporterjobs": "2026-12-16T12:30:20.810300+00:00",
+  "freelance_ethio": "2026-12-16T12:30:20.810300+00:00",
+  "geezjobs_ethiopia": "2026-12-16T12:30:20.810300+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T12:30:20.810300+00:00",
+  "Ethiojobs2000": "2026-12-16T12:30:20.810300+00:00",
+  "Ethiojobshubs": "2026-12-16T12:30:20.810300+00:00",
+  "ethio_job_vacancy1": "2026-12-16T12:30:20.810300+00:00",
+  "sera7": "2026-12-16T12:30:20.810300+00:00",
+  "vacancyforallethio": "2026-12-16T12:30:20.810300+00:00",
+  "josad_software": "2026-12-16T12:30:20.810300+00:00",
+  "michujobs": "2026-12-16T12:30:20.810300+00:00",
+  "ngojobethiopia": "2026-12-16T12:30:20.810300+00:00",
+  "ngovacancy": "2026-12-16T12:30:20.810300+00:00",
+  "vacancy3": "2026-12-16T12:30:20.810300+00:00",
+  "melat_nigussie_16": "2026-12-16T12:30:20.810300+00:00"
  },
  "alerted": {}
 }
