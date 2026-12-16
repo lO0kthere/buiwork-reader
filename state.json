@@ -1,64 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18540,
+  "ethiojobsofficial": 18541,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109273,
+  "freelance_ethio": 109274,
   "geezjobs_ethiopia": 26651,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
   "Ethiojobshubs": 33855,
-  "ethio_job_vacancy1": 22944,
+  "ethio_job_vacancy1": 22945,
   "sera7": 28702,
   "vacancyforallethio": 14529,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1296,
   "ngovacancy": 28,
-  "vacancy3": 23142,
+  "vacancy3": 23144,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "video editor",
-   "bn": "job title video editor job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 17th 2026 description we are looking for a skilled video editor to edit both long form and short form video content our long form videos often run for hours and our short form videos are quick clips for social media you see the original post for full details",
-   "ln": [
-    "job title video editor",
-    "job type on site contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description accountant company delmela trading plc location addis ababa ethiopia employment type full time about the role delmela trading plc is looking for a detail oriented organized and responsible accou see the original post for full details delmela trading plc verified company",
-   "ln": [
-    "about the role",
-    "delmela trading plc",
-    "employment type full time",
-    "job title accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-12T11:56:46.326869+00:00",
-   "tn": "field sales representative",
-   "bn": "job title field sales representative job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description field sales representative alshuraim ceramics is looking for motivated and enthusiastic field sales representatives to join our team responsibilities identify and approach potential customers see the original post for full details",
-   "ln": [
-    "field sales representative",
-    "job title field sales representative",
-    "job type hybrid permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-12T11:56:46.326869+00:00",
    "tn": "tax accountant",
@@ -5842,26 +5802,66 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T11:50:16.329528+00:00",
+   "tn": "deputy general manager operations commercial",
+   "bn": "deputy general manager operations commercial at yasbin trading plc categories logistics transport supplychain location bole woreda 03 deadline dec 21 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements education bachelor s degree in pharmacy and bio medical engineering experience 7 years of relevant experience in ethiopia s pharmaceutical or medical equipment import distribution sector including 3 years in a senior management position e g operat",
+   "ln": [
+    "at yasbin trading plc",
+    "career level senior 5 8 years",
+    "categories logistics transport supplychain",
+    "deputy general manager operations commercial",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T11:50:16.329528+00:00",
+   "tn": "telemarketing sales coach",
+   "bn": "job title telemarketing sales coach job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 21st 2026 description job vacancy telemarketing sales coach job summary we are looking for an energetic proactive and results driven telemarketing sales coach to train develop motivate and improve the performance of see the original post for full details",
+   "ln": [
+    "job summary",
+    "job title telemarketing sales coach",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T11:50:16.329528+00:00",
+   "tn": "sales and marketing officer tbit representative",
+   "bn": "119 positions top beverages industries trading job vacancy deadline december 19 2026 top beverage industries trading tbit invites qualified experienced and highly motivated professionals position sales and marketing officer tbit representative education bachelor s degree in marketing business administration management commerce economics communications or a related field or diploma in a relevant field experience at least 1 year of relevant experience for bachelor s degree holders or at least 2 ye",
+   "ln": [
+    "required no 119",
+    "sales and marketing officer tbit representative"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T11:40:29.448096+00:00",
-  "ethiojobsofficial": "2026-12-16T11:40:29.448096+00:00",
-  "ethreporterjobs": "2026-12-16T11:40:29.448096+00:00",
-  "freelance_ethio": "2026-12-16T11:40:29.448096+00:00",
-  "geezjobs_ethiopia": "2026-12-16T11:40:29.448096+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T11:40:29.448096+00:00",
-  "Ethiojobs2000": "2026-12-16T11:40:29.448096+00:00",
-  "Ethiojobshubs": "2026-12-16T11:40:29.448096+00:00",
-  "ethio_job_vacancy1": "2026-12-16T11:40:29.448096+00:00",
-  "sera7": "2026-12-16T11:40:29.448096+00:00",
-  "vacancyforallethio": "2026-12-16T11:40:29.448096+00:00",
-  "josad_software": "2026-12-16T11:40:29.448096+00:00",
-  "michujobs": "2026-12-16T11:40:29.448096+00:00",
-  "ngojobethiopia": "2026-12-16T11:40:29.448096+00:00",
-  "ngovacancy": "2026-12-16T11:40:29.448096+00:00",
-  "vacancy3": "2026-12-16T11:40:29.448096+00:00",
-  "melat_nigussie_16": "2026-12-16T11:40:29.448096+00:00"
+  "etcareersjobs": "2026-12-16T11:50:16.329528+00:00",
+  "ethiojobsofficial": "2026-12-16T11:50:16.329528+00:00",
+  "ethreporterjobs": "2026-12-16T11:50:16.329528+00:00",
+  "freelance_ethio": "2026-12-16T11:50:16.329528+00:00",
+  "geezjobs_ethiopia": "2026-12-16T11:50:16.329528+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T11:50:16.329528+00:00",
+  "Ethiojobs2000": "2026-12-16T11:50:16.329528+00:00",
+  "Ethiojobshubs": "2026-12-16T11:50:16.329528+00:00",
+  "ethio_job_vacancy1": "2026-12-16T11:50:16.329528+00:00",
+  "sera7": "2026-12-16T11:50:16.329528+00:00",
+  "vacancyforallethio": "2026-12-16T11:50:16.329528+00:00",
+  "josad_software": "2026-12-16T11:50:16.329528+00:00",
+  "michujobs": "2026-12-16T11:50:16.329528+00:00",
+  "ngojobethiopia": "2026-12-16T11:50:16.329528+00:00",
+  "ngovacancy": "2026-12-16T11:50:16.329528+00:00",
+  "vacancy3": "2026-12-16T11:50:16.329528+00:00",
+  "melat_nigussie_16": "2026-12-16T11:50:16.329528+00:00"
  },
  "alerted": {}
 }
