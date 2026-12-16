@@ -3,8 +3,8 @@
   "etcareersjobs": 3694,
   "ethiojobsofficial": 18525,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109241,
-  "geezjobs_ethiopia": 26642,
+  "freelance_ethio": 109244,
+  "geezjobs_ethiopia": 26643,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67034,
   "Ethiojobshubs": 33855,
@@ -19,65 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "construction material manufacturing project implementation advisor",
-   "bn": "construction material manufacturing project implementation advisor at titan industrial trading plc categories development projectmanagement engineering socialsciences communityservice location addis ababa deadline dec 21 2026 career level executive vp director number of people required 1 requirements education requirements minimum degree bachelor s degree bsc beng in mechanical engineering metallurgical engineering industrial engineering civil engineering or manufacturing production engineering ",
-   "ln": [
-    "at titan industrial trading plc",
-    "career level executive vp director",
-    "categories development projectmanagement engineering socialsciences communityservice",
-    "construction material manufacturing project implementation advisor",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "senior electrical or electromechanical engineer",
-   "bn": "senior electrical or electromechanical engineer at titan industrial trading plc categories engineering naturalsciences socialsciences communityservice location addis ababa deadline dec 21 2026 career level senior 5 8 years number of people required 1 requirements required qualifications and competencies educational qualificationbsc degree in electrical electromechanical or mechanical engineering or a related field work experienceminimum of five 5 years of relevant professional experience prefera",
-   "ln": [
-    "at titan industrial trading plc",
-    "career level senior 5 8 years",
-    "categories engineering naturalsciences socialsciences communityservice",
-    "number of people required 1",
-    "senior electrical or electromechanical engineer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "the network of ethiopian women s associations terms of reference",
-   "bn": "the network of ethiopian women s associations terms of reference at network of ethiopian women s associations newa categories consultancy training location addis ababa deadline dec 16 2026 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements 10 proposal submission requirementsinterested and eligible applicants are invited to submit both technical and financial proposals containing the following a technical proposalorganizational profile and rele",
-   "ln": [
-    "at network of ethiopian women s associations newa",
-    "career level junior level 1 3 years",
-    "categories consultancy training",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "junior accountant",
-   "bn": "junior accountant at yada business group plc categories accounting finance location addis ababa deadline jan 11 2027 career level entry level fresh graduate experience level 0 1 years number of people required 1 requirements 3 educational qualificationsbachelor s degree in accounting and finance accounting or a related field fresh graduates are encouraged to apply relevant work experience is an advantage 4 required skills and competenciesbasic knowledge of accounting principles and financial pro",
-   "ln": [
-    "at yada business group plc",
-    "career level entry level fresh graduate",
-    "categories accounting finance",
-    "junior accountant",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "maintenance technician",
@@ -5824,26 +5765,86 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:50:16.682900+00:00",
+   "tn": "sales merchant onboarding representatives",
+   "bn": "job title sales merchant onboarding representatives job type hybrid permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline january 5th 2027 description about merri local merri local is a fast growing local commerce and discovery platform connecting shoppers across addis ababa with trusted neighborhood businesses from caf s restaurants and salons t see the original post for full details merri technologies p l c verified company",
+   "ln": [
+    "about merri local",
+    "job title sales merchant onboarding representatives",
+    "job type hybrid permanent full time",
+    "merri technologies p l c"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:50:16.682900+00:00",
+   "tn": "time keeper",
+   "bn": "job title time keeper job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 20th 2026 description reports to project manager job purpose to maintain accurate records of employee attendance working hours overtime and manpower deployment for effective workforce and payroll management key respo see the original post for full details kirubel hiruy verified company",
+   "ln": [
+    "applicants needed female",
+    "job title time keeper",
+    "job type on site permanent full time",
+    "key respo see the original post for full details",
+    "kirubel hiruy",
+    "reports to project manager"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-16T07:50:16.682900+00:00",
+   "tn": "finance officer",
+   "bn": "job title finance officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 20th 2026 description reports to general manager project manager job purpose to manage and control project financial transactions maintain accurate financial records and ensure effective financial management key resp see the original post for full details kirubel hiruy verified company",
+   "ln": [
+    "applicants needed female",
+    "job title finance officer",
+    "job type on site permanent full time",
+    "key resp see the original post for full details",
+    "kirubel hiruy",
+    "reports to general manager project manager"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:50:16.682900+00:00",
+   "tn": "partnerships and innovations intern",
+   "bn": "partnerships and innovations intern company unhcr employment parttime internship place of work addis ababa deadline date december 19 2026 3 days left job summary the partnerships and innovations intern will support unhcr s efforts to strengthen partnerships promote innovative solutions and advance refugee inclusion the role provides an opportunity to contribute to initiatives involving private sector engagement livelihoods digital and financial inclusion research and data management the intern w",
+   "ln": [
+    "employment parttime internship",
+    "job summary",
+    "partnerships and innovations intern",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T07:40:19.637525+00:00",
-  "ethiojobsofficial": "2026-12-16T07:40:19.637525+00:00",
-  "ethreporterjobs": "2026-12-16T07:40:19.637525+00:00",
-  "freelance_ethio": "2026-12-16T07:40:19.637525+00:00",
-  "geezjobs_ethiopia": "2026-12-16T07:40:19.637525+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T07:40:19.637525+00:00",
-  "Ethiojobs2000": "2026-12-16T07:40:19.637525+00:00",
-  "Ethiojobshubs": "2026-12-16T07:40:19.637525+00:00",
-  "ethio_job_vacancy1": "2026-12-16T07:40:19.637525+00:00",
-  "sera7": "2026-12-16T07:40:19.637525+00:00",
-  "vacancyforallethio": "2026-12-16T07:40:19.637525+00:00",
-  "josad_software": "2026-12-16T07:40:19.637525+00:00",
-  "michujobs": "2026-12-16T07:40:19.637525+00:00",
-  "ngojobethiopia": "2026-12-16T07:40:19.637525+00:00",
-  "ngovacancy": "2026-12-16T07:40:19.637525+00:00",
-  "vacancy3": "2026-12-16T07:40:19.637525+00:00",
-  "melat_nigussie_16": "2026-12-16T07:40:19.637525+00:00"
+  "etcareersjobs": "2026-12-16T07:50:16.682900+00:00",
+  "ethiojobsofficial": "2026-12-16T07:50:16.682900+00:00",
+  "ethreporterjobs": "2026-12-16T07:50:16.682900+00:00",
+  "freelance_ethio": "2026-12-16T07:50:16.682900+00:00",
+  "geezjobs_ethiopia": "2026-12-16T07:50:16.682900+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T07:50:16.682900+00:00",
+  "Ethiojobs2000": "2026-12-16T07:50:16.682900+00:00",
+  "Ethiojobshubs": "2026-12-16T07:50:16.682900+00:00",
+  "ethio_job_vacancy1": "2026-12-16T07:50:16.682900+00:00",
+  "sera7": "2026-12-16T07:50:16.682900+00:00",
+  "vacancyforallethio": "2026-12-16T07:50:16.682900+00:00",
+  "josad_software": "2026-12-16T07:50:16.682900+00:00",
+  "michujobs": "2026-12-16T07:50:16.682900+00:00",
+  "ngojobethiopia": "2026-12-16T07:50:16.682900+00:00",
+  "ngovacancy": "2026-12-16T07:50:16.682900+00:00",
+  "vacancy3": "2026-12-16T07:50:16.682900+00:00",
+  "melat_nigussie_16": "2026-12-16T07:50:16.682900+00:00"
  },
  "alerted": {}
 }
