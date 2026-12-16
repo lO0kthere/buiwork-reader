@@ -3,8 +3,8 @@
   "etcareersjobs": 3694,
   "ethiojobsofficial": 18525,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109244,
-  "geezjobs_ethiopia": 26643,
+  "freelance_ethio": 109246,
+  "geezjobs_ethiopia": 26644,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67034,
   "Ethiojobshubs": 33855,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "maintenance technician",
-   "bn": "job title maintenance technician job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description mmca trading plc vacancy announcement company name fasteco micro electric mobility location addis ababa ethiopia employment type full time we are looking for qualified skilled responsible hard see the original post for full details m m c a trading p l c verified company",
-   "ln": [
-    "applicants needed male",
-    "employment type full time",
-    "job title maintenance technician",
-    "job type on site permanent full time",
-    "m m c a trading p l c",
-    "mmca trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "cad cam designer",
@@ -5825,26 +5809,44 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-16T08:00:20.360206+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 21st 2026 description record keeping financial reporting planning cash flow management taxation regulatory compliance internal controls reporting other supporting",
+   "ln": [
+    "cash flow management",
+    "financial reporting planning",
+    "internal controls",
+    "job title accountant",
+    "job type on site permanent full time",
+    "record keeping",
+    "reporting other supporting",
+    "taxation regulatory compliance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T07:50:16.682900+00:00",
-  "ethiojobsofficial": "2026-12-16T07:50:16.682900+00:00",
-  "ethreporterjobs": "2026-12-16T07:50:16.682900+00:00",
-  "freelance_ethio": "2026-12-16T07:50:16.682900+00:00",
-  "geezjobs_ethiopia": "2026-12-16T07:50:16.682900+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T07:50:16.682900+00:00",
-  "Ethiojobs2000": "2026-12-16T07:50:16.682900+00:00",
-  "Ethiojobshubs": "2026-12-16T07:50:16.682900+00:00",
-  "ethio_job_vacancy1": "2026-12-16T07:50:16.682900+00:00",
-  "sera7": "2026-12-16T07:50:16.682900+00:00",
-  "vacancyforallethio": "2026-12-16T07:50:16.682900+00:00",
-  "josad_software": "2026-12-16T07:50:16.682900+00:00",
-  "michujobs": "2026-12-16T07:50:16.682900+00:00",
-  "ngojobethiopia": "2026-12-16T07:50:16.682900+00:00",
-  "ngovacancy": "2026-12-16T07:50:16.682900+00:00",
-  "vacancy3": "2026-12-16T07:50:16.682900+00:00",
-  "melat_nigussie_16": "2026-12-16T07:50:16.682900+00:00"
+  "etcareersjobs": "2026-12-16T08:00:20.360206+00:00",
+  "ethiojobsofficial": "2026-12-16T08:00:20.360206+00:00",
+  "ethreporterjobs": "2026-12-16T08:00:20.360206+00:00",
+  "freelance_ethio": "2026-12-16T08:00:20.360206+00:00",
+  "geezjobs_ethiopia": "2026-12-16T08:00:20.360206+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T08:00:20.360206+00:00",
+  "Ethiojobs2000": "2026-12-16T08:00:20.360206+00:00",
+  "Ethiojobshubs": "2026-12-16T08:00:20.360206+00:00",
+  "ethio_job_vacancy1": "2026-12-16T08:00:20.360206+00:00",
+  "sera7": "2026-12-16T08:00:20.360206+00:00",
+  "vacancyforallethio": "2026-12-16T08:00:20.360206+00:00",
+  "josad_software": "2026-12-16T08:00:20.360206+00:00",
+  "michujobs": "2026-12-16T08:00:20.360206+00:00",
+  "ngojobethiopia": "2026-12-16T08:00:20.360206+00:00",
+  "ngovacancy": "2026-12-16T08:00:20.360206+00:00",
+  "vacancy3": "2026-12-16T08:00:20.360206+00:00",
+  "melat_nigussie_16": "2026-12-16T08:00:20.360206+00:00"
  },
  "alerted": {}
 }
