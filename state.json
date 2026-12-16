@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3695,
-  "ethiojobsofficial": 18572,
+  "ethiojobsofficial": 18575,
   "ethreporterjobs": 4084,
   "freelance_ethio": 109285,
   "geezjobs_ethiopia": 26659,
@@ -19,40 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "data engineer azure fabric",
-   "bn": "data engineer azure fabric deadline dec 18 2026 salary 130000 etb monthly job type full time the client is a seattle area ai advisory firm that builds ai agents and applications this role is on a pilot transforming two large us mental health clinics you build and run the data pipelines behind it and work directly with the technical lead and clinic stakeholders what you ll do design build and run pipelines on azure sql synapse or freelance ethio data engineer azure fabric josad tech jobs",
-   "ln": [
-    "data engineer azure fabric",
-    "freelance ethio data engineer azure fabric josad tech jobs",
-    "job type full time",
-    "what you ll do"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-12T12:36:59.676469+00:00",
-   "tn": "full stack developer",
-   "bn": "full stack developer company eromo ventures reports to tech lead work schedule must work u s pacific time hours working hours 7 00 pm 3 00 am e a t 8 00 am 4 00 pm pst employment type independent contractor full time role description eromo ventures is hiring a full stack developer with strong front end skills to help build and ship web products you ll work across t linkedin fullstack developer josad tech jobs",
-   "ln": [
-    "employment type",
-    "full stack developer",
-    "independent contractor full time",
-    "linkedin fullstack developer josad tech jobs",
-    "must work u s pacific time hours",
-    "reports to",
-    "role description",
-    "tech lead",
-    "work schedule",
-    "working hours"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-13T04:57:47.623057+00:00",
    "tn": "coca cola beverages africa 7 job vacancies 2026",
@@ -5848,26 +5814,55 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T13:50:18.763634+00:00",
+   "tn": "general service supervisor yekatit paper converting plc",
+   "bn": "general service supervisor yekatit paper converting plc at great abyssinia group categories management location addis ababa deadline jan 02 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements required qualifications and experienceeducation ba degree or diploma in management business administration logistics and supply chain management or other related fields experience minimum of 7 years of relevant work experience in general services facilities",
+   "ln": [
+    "at great abyssinia group",
+    "career level senior 5 8 years",
+    "categories management",
+    "general service supervisor yekatit paper converting plc",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T13:50:18.763634+00:00",
+   "tn": "sales and marketing officer blue mountain bottling and manufacturing plc",
+   "bn": "sales and marketing officer blue mountain bottling and manufacturing plc at great abyssinia group categories sales marketing location addis ababa deadline dec 31 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements qualifications and requirementsbachelor s degree in marketing sales management business administration management or a related field minimum of 3 years of relevant experience in sales and marketing preferably in the beverage bottled",
+   "ln": [
+    "at great abyssinia group",
+    "career level mid level 3 5 years",
+    "categories sales marketing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T13:40:19.261138+00:00",
-  "ethiojobsofficial": "2026-12-16T13:40:19.261138+00:00",
-  "ethreporterjobs": "2026-12-16T13:40:19.261138+00:00",
-  "freelance_ethio": "2026-12-16T13:40:19.261138+00:00",
-  "geezjobs_ethiopia": "2026-12-16T13:40:19.261138+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T13:40:19.261138+00:00",
-  "Ethiojobs2000": "2026-12-16T13:40:19.261138+00:00",
-  "Ethiojobshubs": "2026-12-16T13:40:19.261138+00:00",
-  "ethio_job_vacancy1": "2026-12-16T13:40:19.261138+00:00",
-  "sera7": "2026-12-16T13:40:19.261138+00:00",
-  "vacancyforallethio": "2026-12-16T13:40:19.261138+00:00",
-  "josad_software": "2026-12-16T13:40:19.261138+00:00",
-  "michujobs": "2026-12-16T13:40:19.261138+00:00",
-  "ngojobethiopia": "2026-12-16T13:40:19.261138+00:00",
-  "ngovacancy": "2026-12-16T13:40:19.261138+00:00",
-  "vacancy3": "2026-12-16T13:40:19.261138+00:00",
-  "melat_nigussie_16": "2026-12-16T13:40:19.261138+00:00"
+  "etcareersjobs": "2026-12-16T13:50:18.763634+00:00",
+  "ethiojobsofficial": "2026-12-16T13:50:18.763634+00:00",
+  "ethreporterjobs": "2026-12-16T13:50:18.763634+00:00",
+  "freelance_ethio": "2026-12-16T13:50:18.763634+00:00",
+  "geezjobs_ethiopia": "2026-12-16T13:50:18.763634+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T13:50:18.763634+00:00",
+  "Ethiojobs2000": "2026-12-16T13:50:18.763634+00:00",
+  "Ethiojobshubs": "2026-12-16T13:50:18.763634+00:00",
+  "ethio_job_vacancy1": "2026-12-16T13:50:18.763634+00:00",
+  "sera7": "2026-12-16T13:50:18.763634+00:00",
+  "vacancyforallethio": "2026-12-16T13:50:18.763634+00:00",
+  "josad_software": "2026-12-16T13:50:18.763634+00:00",
+  "michujobs": "2026-12-16T13:50:18.763634+00:00",
+  "ngojobethiopia": "2026-12-16T13:50:18.763634+00:00",
+  "ngovacancy": "2026-12-16T13:50:18.763634+00:00",
+  "vacancy3": "2026-12-16T13:50:18.763634+00:00",
+  "melat_nigussie_16": "2026-12-16T13:50:18.763634+00:00"
  },
  "alerted": {}
 }
