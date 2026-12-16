@@ -8,33 +8,17 @@
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67039,
   "Ethiojobshubs": 33862,
-  "ethio_job_vacancy1": 22947,
+  "ethio_job_vacancy1": 22948,
   "sera7": 28702,
   "vacancyforallethio": 14535,
   "josad_software": 5907,
   "michujobs": 8325,
   "ngojobethiopia": 1298,
   "ngovacancy": 28,
-  "vacancy3": 23147,
+  "vacancy3": 23148,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "0 titan industrial trading",
-   "bn": "0 titan industrial trading deadline december 21 2026 titan industrial trading invites qualified and energetic candidates for the following positions position 1 junior electrical electromechanical engineer position 2 senior electrical electromechanical engineer position 3 construction material manufacturing advisor position 4 car sales officer position 5 export logistics officer education ba degree in electrical or electromechanical engineering industrialengineering civilengineering productioneng",
-   "ln": [
-    "0 titan industrial trading",
-    "car sales officer",
-    "construction material manufacturing advisor",
-    "export logistics officer",
-    "junior electrical electromechanical engineer",
-    "senior electrical electromechanical engineer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-13T04:57:47.623057+00:00",
    "tn": "junior accountant",
@@ -5823,26 +5807,38 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T16:20:32.005378+00:00",
+   "tn": "ehs intern",
+   "bn": "0 dodai manufacturing vacancy internship for fresh graduates deadline december 30 2026 dodai manufacturing looking to engage dynamic ethiopian talent position ehs intern qualifications bachelor s degree in occupational health and safety industrial engineering environmental science or related fields current student or recent graduate how to apply online https ethiojobshub com dodai manufacturing vacancy 10",
+   "ln": [
+    "dodai manufacturing looking to engage dynamic ethiopian talent",
+    "ehs intern"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T16:10:16.696073+00:00",
-  "ethiojobsofficial": "2026-12-16T16:10:16.696073+00:00",
-  "ethreporterjobs": "2026-12-16T16:10:16.696073+00:00",
-  "freelance_ethio": "2026-12-16T16:10:16.696073+00:00",
-  "geezjobs_ethiopia": "2026-12-16T16:10:16.696073+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T16:10:16.696073+00:00",
-  "Ethiojobs2000": "2026-12-16T16:10:16.696073+00:00",
-  "Ethiojobshubs": "2026-12-16T16:10:16.696073+00:00",
-  "ethio_job_vacancy1": "2026-12-16T16:10:16.696073+00:00",
-  "sera7": "2026-12-16T16:10:16.696073+00:00",
-  "vacancyforallethio": "2026-12-16T16:10:16.696073+00:00",
-  "josad_software": "2026-12-16T16:10:16.696073+00:00",
-  "michujobs": "2026-12-16T16:10:16.696073+00:00",
-  "ngojobethiopia": "2026-12-16T16:10:16.696073+00:00",
-  "ngovacancy": "2026-12-16T16:10:16.696073+00:00",
-  "vacancy3": "2026-12-16T16:10:16.696073+00:00",
-  "melat_nigussie_16": "2026-12-16T16:10:16.696073+00:00"
+  "etcareersjobs": "2026-12-16T16:20:32.005378+00:00",
+  "ethiojobsofficial": "2026-12-16T16:20:32.005378+00:00",
+  "ethreporterjobs": "2026-12-16T16:20:32.005378+00:00",
+  "freelance_ethio": "2026-12-16T16:20:32.005378+00:00",
+  "geezjobs_ethiopia": "2026-12-16T16:20:32.005378+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T16:20:32.005378+00:00",
+  "Ethiojobs2000": "2026-12-16T16:20:32.005378+00:00",
+  "Ethiojobshubs": "2026-12-16T16:20:32.005378+00:00",
+  "ethio_job_vacancy1": "2026-12-16T16:20:32.005378+00:00",
+  "sera7": "2026-12-16T16:20:32.005378+00:00",
+  "vacancyforallethio": "2026-12-16T16:20:32.005378+00:00",
+  "josad_software": "2026-12-16T16:20:32.005378+00:00",
+  "michujobs": "2026-12-16T16:20:32.005378+00:00",
+  "ngojobethiopia": "2026-12-16T16:20:32.005378+00:00",
+  "ngovacancy": "2026-12-16T16:20:32.005378+00:00",
+  "vacancy3": "2026-12-16T16:20:32.005378+00:00",
+  "melat_nigussie_16": "2026-12-16T16:20:32.005378+00:00"
  },
  "alerted": {}
 }
