@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18509,
+  "ethiojobsofficial": 18512,
   "ethreporterjobs": 4082,
-  "freelance_ethio": 109229,
+  "freelance_ethio": 109230,
   "geezjobs_ethiopia": 26638,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67029,
-  "Ethiojobshubs": 33850,
+  "Ethiojobs2000": 67031,
+  "Ethiojobshubs": 33853,
   "ethio_job_vacancy1": 22939,
   "sera7": 28693,
-  "vacancyforallethio": 14520,
+  "vacancyforallethio": 14522,
   "josad_software": 5905,
   "michujobs": 8325,
   "ngojobethiopia": 1295,
@@ -19,74 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "senior solutions design manager",
-   "bn": "senior solutions design manager company simprints deadline jan 11 2027 simprints is a nonprot tech company with a mission to radically increase transparency and effectiveness in global development we build ethical inclusive digital id powered by biometrics to verify that health aid and services truly reach people simprints partners with organisations like gavi to boost immunisation rates in developing countries ethiojobs senior solutions design manager josad tech jobs",
-   "ln": [
-    "ethiojobs senior solutions design manager josad tech jobs",
-    "senior solutions design manager"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "junior advisor giz hmccc programme au office",
-   "bn": "junior advisor giz hmccc programme au office location addis ababa office until oct 31 2027 deadline dec 12 2026 full time 1 opening degree bachelor s in environmental science geography international relations law political science or related field experience 0 1 year in knowledge management research communications reporting or project support climate migration preferred au policy familiarity skills ms office research analysis reporting presentations multicultural teamwork role support knowledge ",
-   "ln": [
-    "junior advisor giz hmccc programme au office",
-    "skills ms office research analysis reporting presentations multicultural teamwork"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T12:02:44.382846+00:00",
-   "tn": "facility custodian cleaner samaritan s purse",
-   "bn": "facility custodian cleaner samaritan s purse location kobo woldiya debrebirhan office until dec 31 2027 deadline dec 16 2026 full time 3 openings education secondary school completion experience 1 year in cleaning custodial work english amharic regional language proficiency role clean organize offices restrooms kitchen staff accommodations refill water filters report repairs serve guests tea coffee apply submit max 2 page cv 1 page cover letter via samaritan s purse portal https mycareersethiopi",
-   "ln": [
-    "facility custodian cleaner samaritan s purse"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T12:11:02.855140+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description recordkeeping general ledger recording daily transactions maintaining journals and ledgers and keeping financial data organized account reconciliation matching bank statements acc see the original post for full details hamernassa pharmaceuticals plc verified company",
-   "ln": [
-    "hamernassa pharmaceuticals plc",
-    "job title accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-11T12:11:02.855140+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description sales representative product sales regional territory coverage full time education experience gender base salary commission bsc or ba degree 1 3 years real estate preferred not mandatory male e see the original post for full details",
-   "ln": [
-    "1 3 years",
-    "applicants needed male",
-    "bsc or ba",
-    "e see the original post for full details",
-    "job title sales",
-    "job type on site permanent full time",
-    "not mandatory",
-    "product sales regional territory coverage full time",
-    "real estate",
-    "sales representative"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T12:11:02.855140+00:00",
    "tn": "graduate trainee",
@@ -5827,26 +5759,97 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T06:20:18.893328+00:00",
+   "tn": "junior attorney litigation for addis ababa head office",
+   "bn": "junior attorney litigation for addis ababa head office at dashen bank s c categories legal location addis ababa deadline dec 25 2026 career level junior level 1 3 years number of people required 1 requirements academic and professional qualificationsbachelor s degree in law experienceminimum of two 2 years relevant experiencefunctional technical competenciesability to prepare and file legal documents records compiles and documents legal documents judicial opinions statutes and regulations in com",
+   "ln": [
+    "at dashen bank s c",
+    "career level junior level 1 3 years",
+    "categories legal",
+    "junior attorney litigation for addis ababa head office",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T06:20:18.893328+00:00",
+   "tn": "business developer",
+   "bn": "job title business developer job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description about the job job title business developerorganization confidentialcontract type fixed term project 5 months on site addis ababaworking hours monday friday 9 00 am 5 00 pm about the rolea l see the original post for full details",
+   "ln": [
+    "about the job",
+    "applicants needed female",
+    "job title business developer",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T06:20:18.893328+00:00",
+   "tn": "new jobs by meqrez general hospital jobs opportunity dec 16 2026",
+   "bn": "new jobs by meqrez general hospital jobs opportunity dec 16 2026 position 1 cashier position 2 dialysis nurse position 3 aicu nurse position 4 nicu nurse position 5 senior nurse position 6 senior procurement supply chain officer position 7 pharmaceutical import salesperson position 8 pharmacy storekeeper position 9 senior accountant how to apply https elelanjobs com job meqrez general hospital jobs opportunity dec 16 2026 deadline december 21th 2026",
+   "ln": [
+    "aicu nurse",
+    "dialysis nurse",
+    "nicu nurse",
+    "pharmaceutical import salesperson",
+    "pharmacy storekeeper",
+    "senior accountant",
+    "senior nurse",
+    "senior procurement supply chain officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T06:20:18.893328+00:00",
+   "tn": "new jobs by washington health care jobs opportunity dec 16 2026",
+   "bn": "new jobs by washington health care jobs opportunity dec 16 2026 position 1 junior nurse required qualification and experience education diploma or degree in nursing from an accredited institution valid nursing license registration to practice position 2 senior nurse required qualification and experience education diploma or degree in nursing from an accredited institution valid nursing license registration to practice how to apply https elelanjobs com job washington health care jobs opportunity ",
+   "ln": [
+    "junior nurse",
+    "senior nurse",
+    "valid nursing license registration to practice"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-16T06:20:18.893328+00:00",
+   "tn": "customer service officer i",
+   "bn": "new jobs by wasasa microfinance jobs opportunity dec 16 2026 position customer service officer i education bachelor s degree in a relevant field of study experience no prior work experience is required how to apply https elelanjobs com job wasasa microfinance jobs opportunity dec 16 2026 deadline december 21th 2026",
+   "ln": [
+    "customer service officer i"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T06:00:29.136266+00:00",
-  "ethiojobsofficial": "2026-12-16T06:00:29.136266+00:00",
-  "ethreporterjobs": "2026-12-16T06:00:29.136266+00:00",
-  "freelance_ethio": "2026-12-16T06:00:29.136266+00:00",
-  "geezjobs_ethiopia": "2026-12-16T06:00:29.136266+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T06:00:29.136266+00:00",
-  "Ethiojobs2000": "2026-12-16T06:00:29.136266+00:00",
-  "Ethiojobshubs": "2026-12-16T06:00:29.136266+00:00",
-  "ethio_job_vacancy1": "2026-12-16T06:00:29.136266+00:00",
-  "sera7": "2026-12-16T06:00:29.136266+00:00",
-  "vacancyforallethio": "2026-12-16T06:00:29.136266+00:00",
-  "josad_software": "2026-12-16T06:00:29.136266+00:00",
-  "michujobs": "2026-12-16T06:00:29.136266+00:00",
-  "ngojobethiopia": "2026-12-16T06:00:29.136266+00:00",
-  "ngovacancy": "2026-12-16T06:00:29.136266+00:00",
-  "vacancy3": "2026-12-16T06:00:29.136266+00:00",
-  "melat_nigussie_16": "2026-12-16T06:00:29.136266+00:00"
+  "etcareersjobs": "2026-12-16T06:20:18.893328+00:00",
+  "ethiojobsofficial": "2026-12-16T06:20:18.893328+00:00",
+  "ethreporterjobs": "2026-12-16T06:20:18.893328+00:00",
+  "freelance_ethio": "2026-12-16T06:20:18.893328+00:00",
+  "geezjobs_ethiopia": "2026-12-16T06:20:18.893328+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T06:20:18.893328+00:00",
+  "Ethiojobs2000": "2026-12-16T06:20:18.893328+00:00",
+  "Ethiojobshubs": "2026-12-16T06:20:18.893328+00:00",
+  "ethio_job_vacancy1": "2026-12-16T06:20:18.893328+00:00",
+  "sera7": "2026-12-16T06:20:18.893328+00:00",
+  "vacancyforallethio": "2026-12-16T06:20:18.893328+00:00",
+  "josad_software": "2026-12-16T06:20:18.893328+00:00",
+  "michujobs": "2026-12-16T06:20:18.893328+00:00",
+  "ngojobethiopia": "2026-12-16T06:20:18.893328+00:00",
+  "ngovacancy": "2026-12-16T06:20:18.893328+00:00",
+  "vacancy3": "2026-12-16T06:20:18.893328+00:00",
+  "melat_nigussie_16": "2026-12-16T06:20:18.893328+00:00"
  },
  "alerted": {}
 }
