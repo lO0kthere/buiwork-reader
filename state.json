@@ -6,9 +6,9 @@
   "freelance_ethio": 109306,
   "geezjobs_ethiopia": 26659,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67041,
+  "Ethiojobs2000": 67043,
   "Ethiojobshubs": 33863,
-  "ethio_job_vacancy1": 22948,
+  "ethio_job_vacancy1": 22949,
   "sera7": 28702,
   "vacancyforallethio": 14537,
   "josad_software": 5907,
@@ -19,39 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "coca cola company ethiopia job vacancy announcement",
-   "bn": "coca cola company ethiopia job vacancy announcement position 1 compliance officer educational requirement bachelor s degree in accounting and finance or a related field work place addis ababa registration link https ccba erecruit co candidateapp jobs view ccb261210 6 position 2 production team leader first degree in mechanical industrial electrical engineering with a minimum of 3 years relevant experience in manufacturing environment work place addis ababa registration link https ccba erecruit c",
-   "ln": [
-    "1 compliance officer",
-    "2 production team leader",
-    "3 people and culture specialist",
-    "4 electrical specialist",
-    "5 quality controller",
-    "work place addiis ababa",
-    "work place addis ababa",
-    "work place dire dewa"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "national transport plc 2 job vacancies 2026",
-   "bn": "national transport plc 2 job vacancies 2026 national transport plc is hiring in addis ababa available positions 1 junior accountant 2 positions fresh graduates encouraged 2 archive officer 1 position location addis ababa employment full time deadline december 25 2026 apply see details https etcareers com jobs national transport 2 fresh graduate job vacancies 1ef167e7",
-   "ln": [
-    "archive officer 1 position",
-    "available positions",
-    "employment full time",
-    "junior accountant 2 positions fresh graduates encouraged",
-    "national transport plc is hiring in addis ababa"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-13T19:41:37.719920+00:00",
    "tn": "office administrator viya health enterprise ltd 2026",
@@ -5831,26 +5798,72 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T19:00:22.640194+00:00",
+   "tn": "we re hiring 4 open positions",
+   "bn": "we re hiring 4 open positions hayat hospital medical college plc 1 general practitioner gp outpatient care 2 person see and treat outpatients make sound clinical decisions and give every patient a caring first experience full time at least 1 year of experience valid professional licence required 2 general practitioner gp or health officer quality officer provide quality clinical care and public health services as part of a dedicated medical team all experience levels welcome any shift 3 it syste",
+   "ln": [
+    "1 general practitioner gp outpatient care 2 person",
+    "2 general practitioner gp or health officer quality officer",
+    "3 it system administrator",
+    "4 marketing sales officer",
+    "any shift",
+    "for information contact us 0942621111",
+    "full time",
+    "hayat hospital medical college plc",
+    "shift day",
+    "shift flexible",
+    "valid professional licence required",
+    "we re hiring 4 open positions"
+   ],
+   "ct": [
+    "942621111"
+   ],
+   "src": "Ethiojobs2000",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-16T19:00:22.640194+00:00",
+   "tn": "harbu microfinance institution vacancy",
+   "bn": "harbu microfinance institution vacancy deadline december 18 2026 harbu microfinance institution invites qualified and competent applicants to apply for the following vacant positions position 1 internal auditor position 2 cashier position 3 junior attorney officer position 4 office secretary position 5 junior mis officer position 6 senior accountant position 7 senior planning monitoring evaluation officer position 8 kyc officer position 9 internal auditor regional position 10 senior internal aud",
+   "ln": [
+    "accounts and finance manager",
+    "executive assistant",
+    "internal auditor",
+    "internal auditor regional",
+    "junior attorney officer",
+    "junior mis officer",
+    "kyc officer",
+    "office secretary",
+    "senior accountant",
+    "senior internal auditor",
+    "senior planning monitoring evaluation officer",
+    "senior portfolio analyst appraisal"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T18:50:19.352683+00:00",
-  "ethiojobsofficial": "2026-12-16T18:50:19.352683+00:00",
-  "ethreporterjobs": "2026-12-16T18:50:19.352683+00:00",
-  "freelance_ethio": "2026-12-16T18:50:19.352683+00:00",
-  "geezjobs_ethiopia": "2026-12-16T18:50:19.352683+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T18:50:19.352683+00:00",
-  "Ethiojobs2000": "2026-12-16T18:50:19.352683+00:00",
-  "Ethiojobshubs": "2026-12-16T18:50:19.352683+00:00",
-  "ethio_job_vacancy1": "2026-12-16T18:50:19.352683+00:00",
-  "sera7": "2026-12-16T18:50:19.352683+00:00",
-  "vacancyforallethio": "2026-12-16T18:50:19.352683+00:00",
-  "josad_software": "2026-12-16T18:50:19.352683+00:00",
-  "michujobs": "2026-12-16T18:50:19.352683+00:00",
-  "ngojobethiopia": "2026-12-16T18:50:19.352683+00:00",
-  "ngovacancy": "2026-12-16T18:50:19.352683+00:00",
-  "vacancy3": "2026-12-16T18:50:19.352683+00:00",
-  "melat_nigussie_16": "2026-12-16T18:50:19.352683+00:00"
+  "etcareersjobs": "2026-12-16T19:00:22.640194+00:00",
+  "ethiojobsofficial": "2026-12-16T19:00:22.640194+00:00",
+  "ethreporterjobs": "2026-12-16T19:00:22.640194+00:00",
+  "freelance_ethio": "2026-12-16T19:00:22.640194+00:00",
+  "geezjobs_ethiopia": "2026-12-16T19:00:22.640194+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T19:00:22.640194+00:00",
+  "Ethiojobs2000": "2026-12-16T19:00:22.640194+00:00",
+  "Ethiojobshubs": "2026-12-16T19:00:22.640194+00:00",
+  "ethio_job_vacancy1": "2026-12-16T19:00:22.640194+00:00",
+  "sera7": "2026-12-16T19:00:22.640194+00:00",
+  "vacancyforallethio": "2026-12-16T19:00:22.640194+00:00",
+  "josad_software": "2026-12-16T19:00:22.640194+00:00",
+  "michujobs": "2026-12-16T19:00:22.640194+00:00",
+  "ngojobethiopia": "2026-12-16T19:00:22.640194+00:00",
+  "ngovacancy": "2026-12-16T19:00:22.640194+00:00",
+  "vacancy3": "2026-12-16T19:00:22.640194+00:00",
+  "melat_nigussie_16": "2026-12-16T19:00:22.640194+00:00"
  },
  "alerted": {}
 }
