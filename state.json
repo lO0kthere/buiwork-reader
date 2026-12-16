@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18524,
+  "ethiojobsofficial": 18525,
   "ethreporterjobs": 4083,
   "freelance_ethio": 109241,
-  "geezjobs_ethiopia": 26641,
+  "geezjobs_ethiopia": 26642,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67034,
   "Ethiojobshubs": 33855,
-  "ethio_job_vacancy1": 22941,
+  "ethio_job_vacancy1": 22942,
   "sera7": 28702,
   "vacancyforallethio": 14522,
   "josad_software": 5905,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "car sales officer",
-   "bn": "car sales officer at titan industrial trading plc categories business administration sales marketing socialsciences communityservice location addis ababa deadline dec 21 2026 career level mid level 3 5 years number of people required 1 requirements required qualifications and experiencebachelor s degree or diploma in marketing sales management business administration business management or a related field bachelor s degree holders minimum 2 years of relevant professional experience diploma holde",
-   "ln": [
-    "at titan industrial trading plc",
-    "car sales officer",
-    "career level mid level 3 5 years",
-    "categories business administration sales marketing socialsciences communityservice",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "construction material manufacturing project implementation advisor",
@@ -5828,26 +5813,37 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-16T07:40:19.637525+00:00",
+   "tn": "sales assistant",
+   "bn": "alvima foods complex vacancy 2026 deadline dec 21 2026 alvima foods complex invites qualified employee for the following job position position sales assistant qualifications ba degree or diploma in marketing and sales marketing management accounting or related fields salary benefits negotiable attractive how to apply online https ethiojobshub com alvima foods complex vacancy 2",
+   "ln": [
+    "sales assistant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T07:30:33.299383+00:00",
-  "ethiojobsofficial": "2026-12-16T07:30:33.299383+00:00",
-  "ethreporterjobs": "2026-12-16T07:30:33.299383+00:00",
-  "freelance_ethio": "2026-12-16T07:30:33.299383+00:00",
-  "geezjobs_ethiopia": "2026-12-16T07:30:33.299383+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T07:30:33.299383+00:00",
-  "Ethiojobs2000": "2026-12-16T07:30:33.299383+00:00",
-  "Ethiojobshubs": "2026-12-16T07:30:33.299383+00:00",
-  "ethio_job_vacancy1": "2026-12-16T07:30:33.299383+00:00",
-  "sera7": "2026-12-16T07:30:33.299383+00:00",
-  "vacancyforallethio": "2026-12-16T07:30:33.299383+00:00",
-  "josad_software": "2026-12-16T07:30:33.299383+00:00",
-  "michujobs": "2026-12-16T07:30:33.299383+00:00",
-  "ngojobethiopia": "2026-12-16T07:30:33.299383+00:00",
-  "ngovacancy": "2026-12-16T07:30:33.299383+00:00",
-  "vacancy3": "2026-12-16T07:30:33.299383+00:00",
-  "melat_nigussie_16": "2026-12-16T07:30:33.299383+00:00"
+  "etcareersjobs": "2026-12-16T07:40:19.637525+00:00",
+  "ethiojobsofficial": "2026-12-16T07:40:19.637525+00:00",
+  "ethreporterjobs": "2026-12-16T07:40:19.637525+00:00",
+  "freelance_ethio": "2026-12-16T07:40:19.637525+00:00",
+  "geezjobs_ethiopia": "2026-12-16T07:40:19.637525+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T07:40:19.637525+00:00",
+  "Ethiojobs2000": "2026-12-16T07:40:19.637525+00:00",
+  "Ethiojobshubs": "2026-12-16T07:40:19.637525+00:00",
+  "ethio_job_vacancy1": "2026-12-16T07:40:19.637525+00:00",
+  "sera7": "2026-12-16T07:40:19.637525+00:00",
+  "vacancyforallethio": "2026-12-16T07:40:19.637525+00:00",
+  "josad_software": "2026-12-16T07:40:19.637525+00:00",
+  "michujobs": "2026-12-16T07:40:19.637525+00:00",
+  "ngojobethiopia": "2026-12-16T07:40:19.637525+00:00",
+  "ngovacancy": "2026-12-16T07:40:19.637525+00:00",
+  "vacancy3": "2026-12-16T07:40:19.637525+00:00",
+  "melat_nigussie_16": "2026-12-16T07:40:19.637525+00:00"
  },
  "alerted": {}
 }
