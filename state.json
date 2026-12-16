@@ -3,39 +3,22 @@
   "etcareersjobs": 3696,
   "ethiojobsofficial": 18581,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109293,
+  "freelance_ethio": 109294,
   "geezjobs_ethiopia": 26659,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67036,
   "Ethiojobshubs": 33862,
-  "ethio_job_vacancy1": 22946,
+  "ethio_job_vacancy1": 22947,
   "sera7": 28702,
   "vacancyforallethio": 14533,
   "josad_software": 5906,
   "michujobs": 8325,
   "ngojobethiopia": 1298,
   "ngovacancy": 28,
-  "vacancy3": 23145,
+  "vacancy3": 23146,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T04:57:47.623057+00:00",
-   "tn": "sales officer",
-   "bn": "job title sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 18th 2026 description company gofere sportswear manufacturing plc apply 0920003278 telegram buiworksupport requirements minimum 1 year of relevant sales experience basic english communication skills see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "basic english communication skills",
-    "job title sales officer",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [
-    "920003278"
-   ],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-13T04:57:47.623057+00:00",
    "tn": "social media manager content creator and admin",
@@ -5836,26 +5819,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-16T14:40:42.179291+00:00",
+   "tn": "senior solar energy sales manager",
+   "bn": "job title senior solar energy sales manager job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 17th 2026 description senior solar energy sales manager position summary the senior solar energy sales manager leads the sales strategy and team for residential commercial or utility scale solar solutions this role is r see the original post for full details sungo solar importplc verified company",
+   "ln": [
+    "job title senior solar energy sales manager",
+    "job type on site permanent full time",
+    "senior solar energy sales manager",
+    "sungo solar importplc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T14:20:16.199730+00:00",
-  "ethiojobsofficial": "2026-12-16T14:20:16.199730+00:00",
-  "ethreporterjobs": "2026-12-16T14:20:16.199730+00:00",
-  "freelance_ethio": "2026-12-16T14:20:16.199730+00:00",
-  "geezjobs_ethiopia": "2026-12-16T14:20:16.199730+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T14:20:16.199730+00:00",
-  "Ethiojobs2000": "2026-12-16T14:20:16.199730+00:00",
-  "Ethiojobshubs": "2026-12-16T14:20:16.199730+00:00",
-  "ethio_job_vacancy1": "2026-12-16T14:20:16.199730+00:00",
-  "sera7": "2026-12-16T14:20:16.199730+00:00",
-  "vacancyforallethio": "2026-12-16T14:20:16.199730+00:00",
-  "josad_software": "2026-12-16T14:20:16.199730+00:00",
-  "michujobs": "2026-12-16T14:20:16.199730+00:00",
-  "ngojobethiopia": "2026-12-16T14:20:16.199730+00:00",
-  "ngovacancy": "2026-12-16T14:20:16.199730+00:00",
-  "vacancy3": "2026-12-16T14:20:16.199730+00:00",
-  "melat_nigussie_16": "2026-12-16T14:20:16.199730+00:00"
+  "etcareersjobs": "2026-12-16T14:40:42.179291+00:00",
+  "ethiojobsofficial": "2026-12-16T14:40:42.179291+00:00",
+  "ethreporterjobs": "2026-12-16T14:40:42.179291+00:00",
+  "freelance_ethio": "2026-12-16T14:40:42.179291+00:00",
+  "geezjobs_ethiopia": "2026-12-16T14:40:42.179291+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T14:40:42.179291+00:00",
+  "Ethiojobs2000": "2026-12-16T14:40:42.179291+00:00",
+  "Ethiojobshubs": "2026-12-16T14:40:42.179291+00:00",
+  "ethio_job_vacancy1": "2026-12-16T14:40:42.179291+00:00",
+  "sera7": "2026-12-16T14:40:42.179291+00:00",
+  "vacancyforallethio": "2026-12-16T14:40:42.179291+00:00",
+  "josad_software": "2026-12-16T14:40:42.179291+00:00",
+  "michujobs": "2026-12-16T14:40:42.179291+00:00",
+  "ngojobethiopia": "2026-12-16T14:40:42.179291+00:00",
+  "ngovacancy": "2026-12-16T14:40:42.179291+00:00",
+  "vacancy3": "2026-12-16T14:40:42.179291+00:00",
+  "melat_nigussie_16": "2026-12-16T14:40:42.179291+00:00"
  },
  "alerted": {}
 }
