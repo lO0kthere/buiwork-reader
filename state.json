@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3694,
-  "ethiojobsofficial": 18519,
+  "ethiojobsofficial": 18521,
   "ethreporterjobs": 4083,
-  "freelance_ethio": 109237,
+  "freelance_ethio": 109240,
   "geezjobs_ethiopia": 26641,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67032,
+  "Ethiojobs2000": 67033,
   "Ethiojobshubs": 33855,
   "ethio_job_vacancy1": 22940,
   "sera7": 28702,
@@ -19,64 +19,6 @@
   "melat_nigussie_16": 2865
  },
  "posted": [
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "head nurse for aicu medical pediatrics nicu and surgical support service",
-   "bn": "head nurse for aicu medical pediatrics nicu and surgical support service at kadisco general hospital categories healthcare location bole gergi addis ababa deadline dec 14 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements educational requirementsnursing degree bachelor of science in nursing bsn or an equivalent degreeexperienceclinical experience usually requires several years 5 years of experience in critical care nursing leadership experience",
-   "ln": [
-    "at kadisco general hospital",
-    "career level senior 5 8 years",
-    "categories healthcare",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "junior biomedical engineer",
-   "bn": "junior biomedical engineer at kadisco general hospital categories engineering location addis ababa deadline dec 14 2026 career level entry level fresh graduate number of people required 1 requirements education bsc degree in biomedical engineering from a recognized university experience 0 to 2 years of relevant experience fresh graduates with strong internship records are encouraged to apply technical skills basic knowledge of medical equipment maintenance oxygen plant icu laboratory and imaging",
-   "ln": [
-    "at kadisco general hospital",
-    "career level entry level fresh graduate",
-    "categories engineering",
-    "junior biomedical engineer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "senior production manager",
-   "bn": "senior production manager at osaka steel pvt ltd co categories engineering location addis ababa deadline jan 11 2027 career level senior 5 8 years number of people required 1 requirements qualifications and skillsbachelor s degree in manufacturing engineering industrial engineering mechanical engineering productionmanagement or a related field minimum of 4 years of relevant work experience in production or manufacturing management proven experience in supervising and managing production teams st",
-   "ln": [
-    "at osaka steel pvt ltd co",
-    "career level senior 5 8 years",
-    "categories engineering",
-    "number of people required 1",
-    "senior production manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-11T23:47:51.526755+00:00",
-   "tn": "senior special advisor for infection prevention and control ipc program",
-   "bn": "senior special advisor for infection prevention and control ipc program at ministry of health ethiopia categories healthcare location addis ababa deadline dec 19 2026 career level executive vp director number of people required 1 requirements educational background minimum of a master s degree in infectious diseases public health epidemiology medicine nursing laboratory science or environmental health work experience at least 15 years of experience in a field relevant to the position including 5",
-   "ln": [
-    "at ministry of health ethiopia",
-    "career level executive vp director",
-    "categories healthcare",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-11T23:47:51.526755+00:00",
    "tn": "export logistics officer",
@@ -5828,26 +5770,83 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:10:19.827963+00:00",
+   "tn": "forklift truck operator",
+   "bn": "forklift truck operator at heineken ethiopia categories fmcg manufacturing location kilinto deadline dec 22 2026 career level junior level 1 3 years number of people required 1 requirements job purpose forklift truck operator is responsible to execute goods transport from warehouse to loading area from offloading area to storage area and moving of items from warehouse to warehouse in a safe and efficient ways he she is responsible for conducting the movement of goods efficiently professionally a",
+   "ln": [
+    "at heineken ethiopia",
+    "career level junior level 1 3 years",
+    "categories fmcg manufacturing",
+    "forklift truck operator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-16T07:10:19.827963+00:00",
+   "tn": "data clerk data encoder",
+   "bn": "job title data clerk data encoder job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 21st 2026 description we are looking for a detail oriented organized and reliable data clerk data encoder to join our team the ideal candidate should have strong typing skills basic computer knowledge and the abilit see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title data clerk data encoder",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:10:19.827963+00:00",
+   "tn": "junior supervisor",
+   "bn": "job title junior supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description tutu noodles junior restaurant supervisor 2 00 12 30 tutu noodles see the original post for full details tutu noodles verified company",
+   "ln": [
+    "2 00 12 30",
+    "job title junior supervisor",
+    "job type on site permanent full time",
+    "junior restaurant supervisor",
+    "tutu noodles",
+    "tutu noodles see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-16T07:10:19.827963+00:00",
+   "tn": "material engineer concrete batching plant",
+   "bn": "job title material engineer concrete batching plant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are looking for a qualified and experienced material engineer to manage and supervise material quality control concrete mix design laboratory testing and quality assurance activities with bachel see the original post for full details master builders engineering plc verified company",
+   "ln": [
+    "job title material engineer concrete batching plant",
+    "job type on site permanent full time",
+    "master builders engineering plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-16T07:00:27.353336+00:00",
-  "ethiojobsofficial": "2026-12-16T07:00:27.353336+00:00",
-  "ethreporterjobs": "2026-12-16T07:00:27.353336+00:00",
-  "freelance_ethio": "2026-12-16T07:00:27.353336+00:00",
-  "geezjobs_ethiopia": "2026-12-16T07:00:27.353336+00:00",
-  "Ethiojob1Vacancy": "2026-12-16T07:00:27.353336+00:00",
-  "Ethiojobs2000": "2026-12-16T07:00:27.353336+00:00",
-  "Ethiojobshubs": "2026-12-16T07:00:27.353336+00:00",
-  "ethio_job_vacancy1": "2026-12-16T07:00:27.353336+00:00",
-  "sera7": "2026-12-16T07:00:27.353336+00:00",
-  "vacancyforallethio": "2026-12-16T07:00:27.353336+00:00",
-  "josad_software": "2026-12-16T07:00:27.353336+00:00",
-  "michujobs": "2026-12-16T07:00:27.353336+00:00",
-  "ngojobethiopia": "2026-12-16T07:00:27.353336+00:00",
-  "ngovacancy": "2026-12-16T07:00:27.353336+00:00",
-  "vacancy3": "2026-12-16T07:00:27.353336+00:00",
-  "melat_nigussie_16": "2026-12-16T07:00:27.353336+00:00"
+  "etcareersjobs": "2026-12-16T07:10:19.827963+00:00",
+  "ethiojobsofficial": "2026-12-16T07:10:19.827963+00:00",
+  "ethreporterjobs": "2026-12-16T07:10:19.827963+00:00",
+  "freelance_ethio": "2026-12-16T07:10:19.827963+00:00",
+  "geezjobs_ethiopia": "2026-12-16T07:10:19.827963+00:00",
+  "Ethiojob1Vacancy": "2026-12-16T07:10:19.827963+00:00",
+  "Ethiojobs2000": "2026-12-16T07:10:19.827963+00:00",
+  "Ethiojobshubs": "2026-12-16T07:10:19.827963+00:00",
+  "ethio_job_vacancy1": "2026-12-16T07:10:19.827963+00:00",
+  "sera7": "2026-12-16T07:10:19.827963+00:00",
+  "vacancyforallethio": "2026-12-16T07:10:19.827963+00:00",
+  "josad_software": "2026-12-16T07:10:19.827963+00:00",
+  "michujobs": "2026-12-16T07:10:19.827963+00:00",
+  "ngojobethiopia": "2026-12-16T07:10:19.827963+00:00",
+  "ngovacancy": "2026-12-16T07:10:19.827963+00:00",
+  "vacancy3": "2026-12-16T07:10:19.827963+00:00",
+  "melat_nigussie_16": "2026-12-16T07:10:19.827963+00:00"
  },
  "alerted": {}
 }
