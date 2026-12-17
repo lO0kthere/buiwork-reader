@@ -3,7 +3,7 @@
   "etcareersjobs": 3702,
   "ethiojobsofficial": 18668,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109383,
+  "freelance_ethio": 109384,
   "geezjobs_ethiopia": 26680,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67049,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2873
  },
  "posted": [
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "graduate trainee ifb",
-   "bn": "0 deadline 12 19 2026 wegagen bank invites fresh candidates and qualified applicants for the following job positions position graduate trainee ifb qualifications bachelor degree in management business administration economics accounting banking and finance marketing mis and other banking business related fields experience zero years of experience salary attractive salary and benefit packages how to apply online https ethiojobshub com wegagen bank vacancy 2",
-   "ln": [
-    "graduate trainee ifb"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T06:07:48.117886+00:00",
    "tn": "driver",
@@ -5828,26 +5817,43 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T14:50:19.266898+00:00",
+   "tn": "telemarketer and outdoor sales",
+   "bn": "job title telemarketer and outdoor sales job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description telemarketer outdoor sales sales 2 see the original post for full details sheger wedding store verified company",
+   "ln": [
+    "applicants needed female",
+    "job title telemarketer and outdoor sales",
+    "job type on site contractual",
+    "sales 2",
+    "see the original post for full details",
+    "sheger wedding store",
+    "telemarketer outdoor sales"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T14:40:20.642236+00:00",
-  "ethiojobsofficial": "2026-12-17T14:40:20.642236+00:00",
-  "ethreporterjobs": "2026-12-17T14:40:20.642236+00:00",
-  "freelance_ethio": "2026-12-17T14:40:20.642236+00:00",
-  "geezjobs_ethiopia": "2026-12-17T14:40:20.642236+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T14:40:20.642236+00:00",
-  "Ethiojobs2000": "2026-12-17T14:40:20.642236+00:00",
-  "Ethiojobshubs": "2026-12-17T14:40:20.642236+00:00",
-  "ethio_job_vacancy1": "2026-12-17T14:40:20.642236+00:00",
-  "sera7": "2026-12-17T14:40:20.642236+00:00",
-  "vacancyforallethio": "2026-12-17T14:40:20.642236+00:00",
-  "josad_software": "2026-12-17T14:40:20.642236+00:00",
-  "michujobs": "2026-12-17T14:40:20.642236+00:00",
-  "ngojobethiopia": "2026-12-17T14:40:20.642236+00:00",
-  "ngovacancy": "2026-12-17T14:40:20.642236+00:00",
-  "vacancy3": "2026-12-17T14:40:20.642236+00:00",
-  "melat_nigussie_16": "2026-12-17T14:40:20.642236+00:00"
+  "etcareersjobs": "2026-12-17T14:50:19.266898+00:00",
+  "ethiojobsofficial": "2026-12-17T14:50:19.266898+00:00",
+  "ethreporterjobs": "2026-12-17T14:50:19.266898+00:00",
+  "freelance_ethio": "2026-12-17T14:50:19.266898+00:00",
+  "geezjobs_ethiopia": "2026-12-17T14:50:19.266898+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T14:50:19.266898+00:00",
+  "Ethiojobs2000": "2026-12-17T14:50:19.266898+00:00",
+  "Ethiojobshubs": "2026-12-17T14:50:19.266898+00:00",
+  "ethio_job_vacancy1": "2026-12-17T14:50:19.266898+00:00",
+  "sera7": "2026-12-17T14:50:19.266898+00:00",
+  "vacancyforallethio": "2026-12-17T14:50:19.266898+00:00",
+  "josad_software": "2026-12-17T14:50:19.266898+00:00",
+  "michujobs": "2026-12-17T14:50:19.266898+00:00",
+  "ngojobethiopia": "2026-12-17T14:50:19.266898+00:00",
+  "ngovacancy": "2026-12-17T14:50:19.266898+00:00",
+  "vacancy3": "2026-12-17T14:50:19.266898+00:00",
+  "melat_nigussie_16": "2026-12-17T14:50:19.266898+00:00"
  },
  "alerted": {}
 }
