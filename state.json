@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18583,
+  "ethiojobsofficial": 18584,
   "ethreporterjobs": 4084,
   "freelance_ethio": 109312,
-  "geezjobs_ethiopia": 26665,
+  "geezjobs_ethiopia": 26666,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67045,
+  "Ethiojobs2000": 67046,
   "Ethiojobshubs": 33863,
   "ethio_job_vacancy1": 22952,
   "sera7": 28706,
-  "vacancyforallethio": 14541,
+  "vacancyforallethio": 14542,
   "josad_software": 5907,
   "michujobs": 8325,
   "ngojobethiopia": 1298,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "marketing",
-   "bn": "job title marketing job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 18th 2026 description main role and responsibilities join hello les at launch to grow brand awareness and attract customers for our delivery service across restaurants shops and everyday errands create engaging socia see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title marketing",
-    "job type on site contractual",
-    "main role and responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-13T19:41:37.719920+00:00",
    "tn": "graphics designer",
@@ -5849,26 +5835,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T06:10:16.454187+00:00",
+   "tn": "junior commercial specialist",
+   "bn": "junior commercial specialist at transsion manufacturing plc categories banking insurance business administration logistics transport supplychain location addis abeba deadline jan 09 2027 career level entry level fresh graduate number of people required 1 requirements bachelor s degree in business management accounting or related fields 0 1 year of relevant experience fresh graduates are strongly encouraged to apply strong organizational and analytical skills ability to work collaboratively acros",
+   "ln": [
+    "at transsion manufacturing plc",
+    "career level entry level fresh graduate",
+    "categories banking insurance business administration logistics transport supplychain",
+    "junior commercial specialist",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T06:00:23.762970+00:00",
-  "ethiojobsofficial": "2026-12-17T06:00:23.762970+00:00",
-  "ethreporterjobs": "2026-12-17T06:00:23.762970+00:00",
-  "freelance_ethio": "2026-12-17T06:00:23.762970+00:00",
-  "geezjobs_ethiopia": "2026-12-17T06:00:23.762970+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T06:00:23.762970+00:00",
-  "Ethiojobs2000": "2026-12-17T06:00:23.762970+00:00",
-  "Ethiojobshubs": "2026-12-17T06:00:23.762970+00:00",
-  "ethio_job_vacancy1": "2026-12-17T06:00:23.762970+00:00",
-  "sera7": "2026-12-17T06:00:23.762970+00:00",
-  "vacancyforallethio": "2026-12-17T06:00:23.762970+00:00",
-  "josad_software": "2026-12-17T06:00:23.762970+00:00",
-  "michujobs": "2026-12-17T06:00:23.762970+00:00",
-  "ngojobethiopia": "2026-12-17T06:00:23.762970+00:00",
-  "ngovacancy": "2026-12-17T06:00:23.762970+00:00",
-  "vacancy3": "2026-12-17T06:00:23.762970+00:00",
-  "melat_nigussie_16": "2026-12-17T06:00:23.762970+00:00"
+  "etcareersjobs": "2026-12-17T06:10:16.454187+00:00",
+  "ethiojobsofficial": "2026-12-17T06:10:16.454187+00:00",
+  "ethreporterjobs": "2026-12-17T06:10:16.454187+00:00",
+  "freelance_ethio": "2026-12-17T06:10:16.454187+00:00",
+  "geezjobs_ethiopia": "2026-12-17T06:10:16.454187+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T06:10:16.454187+00:00",
+  "Ethiojobs2000": "2026-12-17T06:10:16.454187+00:00",
+  "Ethiojobshubs": "2026-12-17T06:10:16.454187+00:00",
+  "ethio_job_vacancy1": "2026-12-17T06:10:16.454187+00:00",
+  "sera7": "2026-12-17T06:10:16.454187+00:00",
+  "vacancyforallethio": "2026-12-17T06:10:16.454187+00:00",
+  "josad_software": "2026-12-17T06:10:16.454187+00:00",
+  "michujobs": "2026-12-17T06:10:16.454187+00:00",
+  "ngojobethiopia": "2026-12-17T06:10:16.454187+00:00",
+  "ngovacancy": "2026-12-17T06:10:16.454187+00:00",
+  "vacancy3": "2026-12-17T06:10:16.454187+00:00",
+  "melat_nigussie_16": "2026-12-17T06:10:16.454187+00:00"
  },
  "alerted": {}
 }
