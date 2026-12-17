@@ -1,86 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18604,
+  "ethiojobsofficial": 18605,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109320,
+  "freelance_ethio": 109321,
   "geezjobs_ethiopia": 26671,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67047,
   "Ethiojobshubs": 33865,
-  "ethio_job_vacancy1": 22953,
+  "ethio_job_vacancy1": 22954,
   "sera7": 28729,
   "vacancyforallethio": 14542,
   "josad_software": 5907,
   "michujobs": 8325,
-  "ngojobethiopia": 1298,
+  "ngojobethiopia": 1299,
   "ngovacancy": 28,
   "vacancy3": 23149,
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "kerchanshe trading company job vacancy announcement",
-   "bn": "kerchanshe trading company job vacancy announcement position 1 cashier maternity cover educational qualification bachelor s degree or diploma in accounting finance or a related field work experience minimum of 1 2 years of relevant work experience in cashiering cash handling or financial operations experience in using accounting software or erp systems is an advantage required number 2 location addis ababa gelan shger city https forms gle hyxbouzdn6ab4cv18 position 2 cashier accountant top urgen",
-   "ln": [
-    "1 cashier maternity cover",
-    "2 cashier accountant top urgent",
-    "3 senior multimedia designer video motion graphics graphic design",
-    "4 meat live animal export operations specialist",
-    "5 livestock procurement and sourcing expert",
-    "duty station farm area",
-    "required number 2"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "general practitioner gp",
-   "bn": "general practitioner gp at bmy medical technologies categories healthcare location jimma city abajifar medical center plc deadline jan 14 2027 career level junior level 1 3 years number of people required 1 requirements educational qualificationdoctor of medicine md degree must possess a valid professional license and certification in accordance with ethiopian laws and regulations work experiencea minimum of 2 years of relevant work experience in a similar position previous experience working in",
-   "ln": [
-    "at bmy medical technologies",
-    "career level junior level 1 3 years",
-    "categories healthcare",
-    "general practitioner gp",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "lease joint venture manager",
-   "bn": "lease joint venture manager at bmy medical technologies categories business administration businessdevelopment location addis ababa ethiopia deadline jan 14 2027 career level mid level 3 5 years number of people required 1 requirements d educational qualifications and experiencebachelor s degree in business administration finance accounting economics management or a related field a minimum of 3 years of relevant experience in leasing business development contract management investment or joint v",
-   "ln": [
-    "at bmy medical technologies",
-    "career level mid level 3 5 years",
-    "categories business administration businessdevelopment",
-    "lease joint venture manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "portfolio manager wtc addis ababa",
-   "bn": "portfolio manager wtc addis ababa at sinopia import and export plc categories accounting finance economics engineering location addis ababa deadline dec 20 2026 career level senior 5 8 years number of people required 1 requirements bachelor s degree in finance economics business engineering or a related field demonstrable experience in finance investment business development consulting or project development excellent analytical research and problem solving capabilities experience in developing ",
-   "ln": [
-    "at sinopia import and export plc",
-    "career level senior 5 8 years",
-    "categories accounting finance economics engineering",
-    "number of people required 1",
-    "portfolio manager wtc addis ababa"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "human resources officer",
@@ -5847,26 +5785,79 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:40:25.768693+00:00",
+   "tn": "media and communications officer",
+   "bn": "media and communications officer at ethio friends foundation for reefuges categories communications media journalism location addis ababa deadline dec 24 2026 career level executive vp director number of people required 1 requirements required qualifications and experienceeducationbachelor s degree in journalism mass communication media studies film production multimedia digital communications or a related field professional experienceat least 3 years of relevant professional experience in media",
+   "ln": [
+    "at ethio friends foundation for reefuges",
+    "career level executive vp director",
+    "categories communications media journalism",
+    "media and communications officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:40:25.768693+00:00",
+   "tn": "afriwork freelance ethiopia pinned job title online customer service tiktok live",
+   "bn": "afriwork freelance ethiopia pinned job title online customer service tiktok live professionals job type remote permanent full time work location from anywhere remote in ethiopia salary compensation 25 000 etb monthly deadline december 30th 2026 description 8 immediate job",
+   "ln": [],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:40:25.768693+00:00",
+   "tn": "yasbin trading plc job vacancy",
+   "bn": "yasbin trading plc job vacancy deadline dec 22 2026 yasbin trading plc is a major ethiopian import company and a high volume buyer of print machines industrial machinery and related spare parts position 1 junior import officer position 2 tender officer position 3 deputy general manager position 4 production manager position 5 pharmaceuticals sales representative how to apply online https ethiojobshub com yasbin trading plc vacancy 2",
+   "ln": [
+    "deputy general manager",
+    "junior import officer",
+    "pharmaceuticals sales representative",
+    "production manager",
+    "tender officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:40:25.768693+00:00",
+   "tn": "community enumerator",
+   "bn": "coalition of ethiopian civil society organizations for elections cecoe position community enumerator vacancies 12 enumerators 3 per target area duty stations south ethiopia sidama central ethiopia and south west ethiopia assignment duration 5 fieldwork days 1 training day closing date december 18 2026 education bachelor s degree in a relevant social science field experience at least 2 years is an advantage not a strict mandatory requirement languages amharic and at least one local language of th",
+   "ln": [
+    "assignment duration 5 fieldwork days 1 training day",
+    "closing date december 18 2026",
+    "coalition of ethiopian civil society organizations for elections cecoe",
+    "community enumerator"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T07:30:18.987661+00:00",
-  "ethiojobsofficial": "2026-12-17T07:30:18.987661+00:00",
-  "ethreporterjobs": "2026-12-17T07:30:18.987661+00:00",
-  "freelance_ethio": "2026-12-17T07:30:18.987661+00:00",
-  "geezjobs_ethiopia": "2026-12-17T07:30:18.987661+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T07:30:18.987661+00:00",
-  "Ethiojobs2000": "2026-12-17T07:30:18.987661+00:00",
-  "Ethiojobshubs": "2026-12-17T07:30:18.987661+00:00",
-  "ethio_job_vacancy1": "2026-12-17T07:30:18.987661+00:00",
-  "sera7": "2026-12-17T07:30:18.987661+00:00",
-  "vacancyforallethio": "2026-12-17T07:30:18.987661+00:00",
-  "josad_software": "2026-12-17T07:30:18.987661+00:00",
-  "michujobs": "2026-12-17T07:30:18.987661+00:00",
-  "ngojobethiopia": "2026-12-17T07:30:18.987661+00:00",
-  "ngovacancy": "2026-12-17T07:30:18.987661+00:00",
-  "vacancy3": "2026-12-17T07:30:18.987661+00:00",
-  "melat_nigussie_16": "2026-12-17T07:30:18.987661+00:00"
+  "etcareersjobs": "2026-12-17T07:40:25.768693+00:00",
+  "ethiojobsofficial": "2026-12-17T07:40:25.768693+00:00",
+  "ethreporterjobs": "2026-12-17T07:40:25.768693+00:00",
+  "freelance_ethio": "2026-12-17T07:40:25.768693+00:00",
+  "geezjobs_ethiopia": "2026-12-17T07:40:25.768693+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T07:40:25.768693+00:00",
+  "Ethiojobs2000": "2026-12-17T07:40:25.768693+00:00",
+  "Ethiojobshubs": "2026-12-17T07:40:25.768693+00:00",
+  "ethio_job_vacancy1": "2026-12-17T07:40:25.768693+00:00",
+  "sera7": "2026-12-17T07:40:25.768693+00:00",
+  "vacancyforallethio": "2026-12-17T07:40:25.768693+00:00",
+  "josad_software": "2026-12-17T07:40:25.768693+00:00",
+  "michujobs": "2026-12-17T07:40:25.768693+00:00",
+  "ngojobethiopia": "2026-12-17T07:40:25.768693+00:00",
+  "ngovacancy": "2026-12-17T07:40:25.768693+00:00",
+  "vacancy3": "2026-12-17T07:40:25.768693+00:00",
+  "melat_nigussie_16": "2026-12-17T07:40:25.768693+00:00"
  },
  "alerted": {}
 }
