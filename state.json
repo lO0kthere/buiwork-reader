@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3699,
-  "ethiojobsofficial": 18620,
+  "ethiojobsofficial": 18623,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109353,
+  "freelance_ethio": 109355,
   "geezjobs_ethiopia": 26678,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67049,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 22957,
   "sera7": 28731,
   "vacancyforallethio": 14549,
-  "josad_software": 5907,
+  "josad_software": 5908,
   "michujobs": 8325,
   "ngojobethiopia": 1299,
   "ngovacancy": 28,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "ethiopian railways corporation 17 job vacancies 2026",
-   "bn": "ethiopian railways corporation 17 job vacancies 2026 ethiopian railways corporation invites fresh graduates and experienced professionals to apply for 22 vacancies across 17 job positions available positions include junior accountant fresh graduates junior business information systems fresh graduates senior accountant site foreman cashier purchaser senior industrial electrician senior laboratory technician site quality technician dispatch and logistics coordinator senior hr erp specialist archiv",
-   "ln": [
-    "archives officer ii",
-    "available positions include",
-    "dispatch and logistics coordinator",
-    "document controller",
-    "drafts person",
-    "hse engineer",
-    "junior accountant fresh graduates",
-    "junior business information systems fresh graduates",
-    "planning engineer",
-    "planning expert",
-    "senior accountant",
-    "senior hr erp specialist",
-    "senior industrial electrician",
-    "senior laboratory technician",
-    "site foreman",
-    "site quality technician"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "lead performance reward management expert",
-   "bn": "lead performance reward management expert at ethiopian engineering corporation categories humanresource recruitment location addis ababa deadline dec 28 2026 career level senior 5 8 years number of people required 1 requirements ba ma in human resource management management business administration or other related fields6 5 years relevant experiencerequired work experienceproven experience in coordinating and executing payroll for a workforce of more than 3 000 employees experience in managing l",
-   "ln": [
-    "at ethiopian engineering corporation",
-    "career level senior 5 8 years",
-    "categories humanresource recruitment",
-    "lead performance reward management expert",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T05:46:49.262760+00:00",
    "tn": "customer service supervisor accountant",
@@ -5821,26 +5780,57 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T11:50:19.331490+00:00",
+   "tn": "value chain analyst apiculture",
+   "bn": "value chain analyst apiculture at precise consult international plc categories agriculture location jimma deadline dec 28 2026 career level junior level 1 3 years number of people required 1 requirements qualifications and experiencebachelor s degree in agricultural economics agribusiness apiculture food science or a related field 2 3 years of experience in market research value chain analysis or agricultural trade strong excel skills and practical experience collecting and analyzing field data ",
+   "ln": [
+    "at precise consult international plc",
+    "career level junior level 1 3 years",
+    "categories agriculture",
+    "number of people required 1",
+    "value chain analyst apiculture"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-17T11:50:19.331490+00:00",
+   "tn": "sales staff for christmas bazaar",
+   "bn": "job title sales staff for christmas bazaar job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation fixed one time deadline december 19th 2026 description we are looking for experienced confident and customer focused sales representatives to join our team for the upcoming christmas bazaar position clothing sales representative duration 15 days work see the original post for full details verified company",
+   "ln": [
+    "applicants needed female",
+    "clothing sales representative",
+    "duration 15 days",
+    "job title sales staff for christmas bazaar",
+    "job type on site permanent full time",
+    "work see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T11:40:20.674688+00:00",
-  "ethiojobsofficial": "2026-12-17T11:40:20.674688+00:00",
-  "ethreporterjobs": "2026-12-17T11:40:20.674688+00:00",
-  "freelance_ethio": "2026-12-17T11:40:20.674688+00:00",
-  "geezjobs_ethiopia": "2026-12-17T11:40:20.674688+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T11:40:20.674688+00:00",
-  "Ethiojobs2000": "2026-12-17T11:40:20.674688+00:00",
-  "Ethiojobshubs": "2026-12-17T11:40:20.674688+00:00",
-  "ethio_job_vacancy1": "2026-12-17T11:40:20.674688+00:00",
-  "sera7": "2026-12-17T11:40:20.674688+00:00",
-  "vacancyforallethio": "2026-12-17T11:40:20.674688+00:00",
-  "josad_software": "2026-12-17T11:40:20.674688+00:00",
-  "michujobs": "2026-12-17T11:40:20.674688+00:00",
-  "ngojobethiopia": "2026-12-17T11:40:20.674688+00:00",
-  "ngovacancy": "2026-12-17T11:40:20.674688+00:00",
-  "vacancy3": "2026-12-17T11:40:20.674688+00:00",
-  "melat_nigussie_16": "2026-12-17T11:40:20.674688+00:00"
+  "etcareersjobs": "2026-12-17T11:50:19.331490+00:00",
+  "ethiojobsofficial": "2026-12-17T11:50:19.331490+00:00",
+  "ethreporterjobs": "2026-12-17T11:50:19.331490+00:00",
+  "freelance_ethio": "2026-12-17T11:50:19.331490+00:00",
+  "geezjobs_ethiopia": "2026-12-17T11:50:19.331490+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T11:50:19.331490+00:00",
+  "Ethiojobs2000": "2026-12-17T11:50:19.331490+00:00",
+  "Ethiojobshubs": "2026-12-17T11:50:19.331490+00:00",
+  "ethio_job_vacancy1": "2026-12-17T11:50:19.331490+00:00",
+  "sera7": "2026-12-17T11:50:19.331490+00:00",
+  "vacancyforallethio": "2026-12-17T11:50:19.331490+00:00",
+  "josad_software": "2026-12-17T11:50:19.331490+00:00",
+  "michujobs": "2026-12-17T11:50:19.331490+00:00",
+  "ngojobethiopia": "2026-12-17T11:50:19.331490+00:00",
+  "ngovacancy": "2026-12-17T11:50:19.331490+00:00",
+  "vacancy3": "2026-12-17T11:50:19.331490+00:00",
+  "melat_nigussie_16": "2026-12-17T11:50:19.331490+00:00"
  },
  "alerted": {}
 }
