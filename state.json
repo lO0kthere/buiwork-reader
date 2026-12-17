@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18582,
+  "ethiojobsofficial": 18583,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109309,
+  "freelance_ethio": 109312,
   "geezjobs_ethiopia": 26665,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67045,
   "Ethiojobshubs": 33863,
   "ethio_job_vacancy1": 22952,
   "sera7": 28706,
-  "vacancyforallethio": 14540,
+  "vacancyforallethio": 14541,
   "josad_software": 5907,
   "michujobs": 8325,
   "ngojobethiopia": 1298,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "call center officer",
-   "bn": "job title call center officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description high volume inbound outbound support handle incoming calls and outbound follow ups confirmations or service alerts with clear calm and courteous communication across shift schedules see the original post for full details ethio tebib hospital verified company",
-   "ln": [
-    "ethio tebib hospital",
-    "job title call center officer",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "ict officer electrical engineer",
-   "bn": "job title ict officer electrical engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description network hardware installation install and connect wireless access points waps switches routers ip cameras access control card readers alarm panels and audio visual gear configuration see the original post for full details",
-   "ln": [
-    "configuration see the original post for full details",
-    "job title ict officer electrical engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-13T19:41:37.719920+00:00",
    "tn": "marketing",
@@ -5845,26 +5818,57 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T06:00:23.762970+00:00",
+   "tn": "project coordinator",
+   "bn": "project coordinator at zana landscape design contractor plc categories engineering location addis ababa deadline jan 17 2027 career level senior 5 8 years number of people required 1 requirements experience education requirementsbachelor s degree in construction management civil engineering or equivalent practical experience an additional degree or masters in project management is preferable a pmp certificate is preferablea minimum of 4 years of related operations or project handling and coordin",
+   "ln": [
+    "at zana landscape design contractor plc",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "number of people required 1",
+    "project coordinator"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T06:00:23.762970+00:00",
+   "tn": "assistant manager",
+   "bn": "job title assistant manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 31st 2026 description minimum experience 2 years education bachelor s degree in business administration management or a related field english proficiency advanced key responsibilities work closely with the ceo see the original post for full details ak vision verified company",
+   "ln": [
+    "ak vision",
+    "applicants needed female",
+    "english proficiency advanced",
+    "job title assistant manager",
+    "job type on site permanent full time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T05:50:18.184482+00:00",
-  "ethiojobsofficial": "2026-12-17T05:50:18.184482+00:00",
-  "ethreporterjobs": "2026-12-17T05:50:18.184482+00:00",
-  "freelance_ethio": "2026-12-17T05:50:18.184482+00:00",
-  "geezjobs_ethiopia": "2026-12-17T05:50:18.184482+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T05:50:18.184482+00:00",
-  "Ethiojobs2000": "2026-12-17T05:50:18.184482+00:00",
-  "Ethiojobshubs": "2026-12-17T05:50:18.184482+00:00",
-  "ethio_job_vacancy1": "2026-12-17T05:50:18.184482+00:00",
-  "sera7": "2026-12-17T05:50:18.184482+00:00",
-  "vacancyforallethio": "2026-12-17T05:50:18.184482+00:00",
-  "josad_software": "2026-12-17T05:50:18.184482+00:00",
-  "michujobs": "2026-12-17T05:50:18.184482+00:00",
-  "ngojobethiopia": "2026-12-17T05:50:18.184482+00:00",
-  "ngovacancy": "2026-12-17T05:50:18.184482+00:00",
-  "vacancy3": "2026-12-17T05:50:18.184482+00:00",
-  "melat_nigussie_16": "2026-12-17T05:50:18.184482+00:00"
+  "etcareersjobs": "2026-12-17T06:00:23.762970+00:00",
+  "ethiojobsofficial": "2026-12-17T06:00:23.762970+00:00",
+  "ethreporterjobs": "2026-12-17T06:00:23.762970+00:00",
+  "freelance_ethio": "2026-12-17T06:00:23.762970+00:00",
+  "geezjobs_ethiopia": "2026-12-17T06:00:23.762970+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T06:00:23.762970+00:00",
+  "Ethiojobs2000": "2026-12-17T06:00:23.762970+00:00",
+  "Ethiojobshubs": "2026-12-17T06:00:23.762970+00:00",
+  "ethio_job_vacancy1": "2026-12-17T06:00:23.762970+00:00",
+  "sera7": "2026-12-17T06:00:23.762970+00:00",
+  "vacancyforallethio": "2026-12-17T06:00:23.762970+00:00",
+  "josad_software": "2026-12-17T06:00:23.762970+00:00",
+  "michujobs": "2026-12-17T06:00:23.762970+00:00",
+  "ngojobethiopia": "2026-12-17T06:00:23.762970+00:00",
+  "ngovacancy": "2026-12-17T06:00:23.762970+00:00",
+  "vacancy3": "2026-12-17T06:00:23.762970+00:00",
+  "melat_nigussie_16": "2026-12-17T06:00:23.762970+00:00"
  },
  "alerted": {}
 }
