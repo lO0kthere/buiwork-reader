@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18614,
+  "ethiojobsofficial": 18615,
   "ethreporterjobs": 4085,
   "freelance_ethio": 109344,
   "geezjobs_ethiopia": 26677,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "we re hiring import export specialist",
-   "bn": "we re hiring import export specialist on behalf of our client we are seeking an experienced professional to handle import and export operations requirements bachelor s degree in logistics supply chain international trade or a related field 3 4 years of relevant experience hands on experience in beans agricultural exports through ecx knowledge of ethiopian customs procedures and nbe regulations good english and amharic communication skills salary etb 25 000 28 000 net apply send your cv via teleg",
-   "ln": [
-    "good english and amharic communication skills",
-    "knowledge of ethiopian customs procedures and nbe regulations",
-    "we re hiring import export specialist"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "new jobs by kerchanshe trading company jobs opportunity dec 14 2026",
@@ -5839,26 +5826,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T09:50:17.233132+00:00",
+   "tn": "invitation for the provision of external audit service",
+   "bn": "invitation for the provision of external audit service at emmanuel development association eda categories accounting finance location addis ababa deadline dec 23 2026 career level mid level 3 5 years requirements interested qualified auditors must meet the following minimum eligibility and qualification requirements must hold a valid public auditor license issued by the accounting and auditing board of ethiopia aabe authorizing the firm to provide external audit services have practicing certific",
+   "ln": [
+    "at emmanuel development association eda",
+    "career level mid level 3 5 years",
+    "categories accounting finance",
+    "invitation for the provision of external audit service"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T09:40:26.373978+00:00",
-  "ethiojobsofficial": "2026-12-17T09:40:26.373978+00:00",
-  "ethreporterjobs": "2026-12-17T09:40:26.373978+00:00",
-  "freelance_ethio": "2026-12-17T09:40:26.373978+00:00",
-  "geezjobs_ethiopia": "2026-12-17T09:40:26.373978+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T09:40:26.373978+00:00",
-  "Ethiojobs2000": "2026-12-17T09:40:26.373978+00:00",
-  "Ethiojobshubs": "2026-12-17T09:40:26.373978+00:00",
-  "ethio_job_vacancy1": "2026-12-17T09:40:26.373978+00:00",
-  "sera7": "2026-12-17T09:40:26.373978+00:00",
-  "vacancyforallethio": "2026-12-17T09:40:26.373978+00:00",
-  "josad_software": "2026-12-17T09:40:26.373978+00:00",
-  "michujobs": "2026-12-17T09:40:26.373978+00:00",
-  "ngojobethiopia": "2026-12-17T09:40:26.373978+00:00",
-  "ngovacancy": "2026-12-17T09:40:26.373978+00:00",
-  "vacancy3": "2026-12-17T09:40:26.373978+00:00",
-  "melat_nigussie_16": "2026-12-17T09:40:26.373978+00:00"
+  "etcareersjobs": "2026-12-17T09:50:17.233132+00:00",
+  "ethiojobsofficial": "2026-12-17T09:50:17.233132+00:00",
+  "ethreporterjobs": "2026-12-17T09:50:17.233132+00:00",
+  "freelance_ethio": "2026-12-17T09:50:17.233132+00:00",
+  "geezjobs_ethiopia": "2026-12-17T09:50:17.233132+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T09:50:17.233132+00:00",
+  "Ethiojobs2000": "2026-12-17T09:50:17.233132+00:00",
+  "Ethiojobshubs": "2026-12-17T09:50:17.233132+00:00",
+  "ethio_job_vacancy1": "2026-12-17T09:50:17.233132+00:00",
+  "sera7": "2026-12-17T09:50:17.233132+00:00",
+  "vacancyforallethio": "2026-12-17T09:50:17.233132+00:00",
+  "josad_software": "2026-12-17T09:50:17.233132+00:00",
+  "michujobs": "2026-12-17T09:50:17.233132+00:00",
+  "ngojobethiopia": "2026-12-17T09:50:17.233132+00:00",
+  "ngovacancy": "2026-12-17T09:50:17.233132+00:00",
+  "vacancy3": "2026-12-17T09:50:17.233132+00:00",
+  "melat_nigussie_16": "2026-12-17T09:50:17.233132+00:00"
  },
  "alerted": {}
 }
