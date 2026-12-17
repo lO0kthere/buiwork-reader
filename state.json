@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18611,
+  "ethiojobsofficial": 18612,
   "ethreporterjobs": 4085,
-  "freelance_ethio": 109335,
+  "freelance_ethio": 109339,
   "geezjobs_ethiopia": 26675,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67048,
@@ -16,22 +16,9 @@
   "ngojobethiopia": 1299,
   "ngovacancy": 28,
   "vacancy3": 23149,
-  "melat_nigussie_16": 2869
+  "melat_nigussie_16": 2870
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "senior business accountant auditor",
-   "bn": "job title senior business accountant auditor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 18th 2026 description please fill the following form https forms gle rjehvwfm9cvy5piy7 360ground verified company",
-   "ln": [
-    "job title senior business accountant auditor",
-    "job type on site permanent full time",
-    "please fill the following form"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "forklift operator butajira",
@@ -5847,26 +5834,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T09:10:26.084605+00:00",
+   "tn": "tor consultancy service for the development of eurika s environmental social and",
+   "bn": "tor consultancy service for the development of eurika s environmental social and governance esg framework and operational manual under the inclusive gender equity and empowerment project eth 1229 22 at eurika categories consultancy training location addis ababa deadline dec 26 2026 career level senior 5 8 years number of people required 1 requirements required qualifications and experiencevalid and renewed business license tin certificate and tax clearance for firms or equivalent documentation f",
+   "ln": [
+    "at eurika",
+    "career level senior 5 8 years",
+    "categories consultancy training",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T09:00:23.275588+00:00",
-  "ethiojobsofficial": "2026-12-17T09:00:23.275588+00:00",
-  "ethreporterjobs": "2026-12-17T09:00:23.275588+00:00",
-  "freelance_ethio": "2026-12-17T09:00:23.275588+00:00",
-  "geezjobs_ethiopia": "2026-12-17T09:00:23.275588+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T09:00:23.275588+00:00",
-  "Ethiojobs2000": "2026-12-17T09:00:23.275588+00:00",
-  "Ethiojobshubs": "2026-12-17T09:00:23.275588+00:00",
-  "ethio_job_vacancy1": "2026-12-17T09:00:23.275588+00:00",
-  "sera7": "2026-12-17T09:00:23.275588+00:00",
-  "vacancyforallethio": "2026-12-17T09:00:23.275588+00:00",
-  "josad_software": "2026-12-17T09:00:23.275588+00:00",
-  "michujobs": "2026-12-17T09:00:23.275588+00:00",
-  "ngojobethiopia": "2026-12-17T09:00:23.275588+00:00",
-  "ngovacancy": "2026-12-17T09:00:23.275588+00:00",
-  "vacancy3": "2026-12-17T09:00:23.275588+00:00",
-  "melat_nigussie_16": "2026-12-17T09:00:23.275588+00:00"
+  "etcareersjobs": "2026-12-17T09:10:26.084605+00:00",
+  "ethiojobsofficial": "2026-12-17T09:10:26.084605+00:00",
+  "ethreporterjobs": "2026-12-17T09:10:26.084605+00:00",
+  "freelance_ethio": "2026-12-17T09:10:26.084605+00:00",
+  "geezjobs_ethiopia": "2026-12-17T09:10:26.084605+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T09:10:26.084605+00:00",
+  "Ethiojobs2000": "2026-12-17T09:10:26.084605+00:00",
+  "Ethiojobshubs": "2026-12-17T09:10:26.084605+00:00",
+  "ethio_job_vacancy1": "2026-12-17T09:10:26.084605+00:00",
+  "sera7": "2026-12-17T09:10:26.084605+00:00",
+  "vacancyforallethio": "2026-12-17T09:10:26.084605+00:00",
+  "josad_software": "2026-12-17T09:10:26.084605+00:00",
+  "michujobs": "2026-12-17T09:10:26.084605+00:00",
+  "ngojobethiopia": "2026-12-17T09:10:26.084605+00:00",
+  "ngovacancy": "2026-12-17T09:10:26.084605+00:00",
+  "vacancy3": "2026-12-17T09:10:26.084605+00:00",
+  "melat_nigussie_16": "2026-12-17T09:10:26.084605+00:00"
  },
  "alerted": {}
 }
