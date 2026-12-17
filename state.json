@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3702,
-  "ethiojobsofficial": 18649,
+  "ethiojobsofficial": 18652,
   "ethreporterjobs": 4086,
   "freelance_ethio": 109373,
   "geezjobs_ethiopia": 26679,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2873
  },
  "posted": [
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "new life training center vacancy announcement",
-   "bn": "new life training center vacancy announcement new life training center would like to invites competent and interested candidates for the following position position 1 front desk receptionist position 2 follow up student progress officer position 3 youth life skills trainer facilitator how to apply for details use the link below and apply https sewaseweth com new life training center job 2 deadline december 18 2026",
-   "ln": [
-    "follow up student progress officer",
-    "front desk receptionist",
-    "youth life skills trainer facilitator"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T05:46:49.262760+00:00",
    "tn": "jr operator for fresh graduates",
@@ -5797,26 +5784,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T13:30:33.356303+00:00",
+   "tn": "quality assurance lead",
+   "bn": "quality assurance lead at dachi manufacturing plc categories naturalsciences location sheger city furi industry area deadline jan 17 2027 career level junior level 1 3 years number of people required 1 requirements education qualification bsc degree in food science and technology food process engineering food science and nutrition chemistry or related fields experience 1 2 years of relevant experience preferably within the food manufacturing industry including at least 1 year in a supervisory ro",
+   "ln": [
+    "at dachi manufacturing plc",
+    "career level junior level 1 3 years",
+    "categories naturalsciences",
+    "number of people required 1",
+    "quality assurance lead"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T13:20:19.034781+00:00",
-  "ethiojobsofficial": "2026-12-17T13:20:19.034781+00:00",
-  "ethreporterjobs": "2026-12-17T13:20:19.034781+00:00",
-  "freelance_ethio": "2026-12-17T13:20:19.034781+00:00",
-  "geezjobs_ethiopia": "2026-12-17T13:20:19.034781+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T13:20:19.034781+00:00",
-  "Ethiojobs2000": "2026-12-17T13:20:19.034781+00:00",
-  "Ethiojobshubs": "2026-12-17T13:20:19.034781+00:00",
-  "ethio_job_vacancy1": "2026-12-17T13:20:19.034781+00:00",
-  "sera7": "2026-12-17T13:20:19.034781+00:00",
-  "vacancyforallethio": "2026-12-17T13:20:19.034781+00:00",
-  "josad_software": "2026-12-17T13:20:19.034781+00:00",
-  "michujobs": "2026-12-17T13:20:19.034781+00:00",
-  "ngojobethiopia": "2026-12-17T13:20:19.034781+00:00",
-  "ngovacancy": "2026-12-17T13:20:19.034781+00:00",
-  "vacancy3": "2026-12-17T13:20:19.034781+00:00",
-  "melat_nigussie_16": "2026-12-17T13:20:19.034781+00:00"
+  "etcareersjobs": "2026-12-17T13:30:33.356303+00:00",
+  "ethiojobsofficial": "2026-12-17T13:30:33.356303+00:00",
+  "ethreporterjobs": "2026-12-17T13:30:33.356303+00:00",
+  "freelance_ethio": "2026-12-17T13:30:33.356303+00:00",
+  "geezjobs_ethiopia": "2026-12-17T13:30:33.356303+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T13:30:33.356303+00:00",
+  "Ethiojobs2000": "2026-12-17T13:30:33.356303+00:00",
+  "Ethiojobshubs": "2026-12-17T13:30:33.356303+00:00",
+  "ethio_job_vacancy1": "2026-12-17T13:30:33.356303+00:00",
+  "sera7": "2026-12-17T13:30:33.356303+00:00",
+  "vacancyforallethio": "2026-12-17T13:30:33.356303+00:00",
+  "josad_software": "2026-12-17T13:30:33.356303+00:00",
+  "michujobs": "2026-12-17T13:30:33.356303+00:00",
+  "ngojobethiopia": "2026-12-17T13:30:33.356303+00:00",
+  "ngovacancy": "2026-12-17T13:30:33.356303+00:00",
+  "vacancy3": "2026-12-17T13:30:33.356303+00:00",
+  "melat_nigussie_16": "2026-12-17T13:30:33.356303+00:00"
  },
  "alerted": {}
 }
