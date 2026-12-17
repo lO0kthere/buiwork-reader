@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18589,
+  "ethiojobsofficial": 18603,
   "ethreporterjobs": 4084,
-  "freelance_ethio": 109315,
-  "geezjobs_ethiopia": 26669,
+  "freelance_ethio": 109320,
+  "geezjobs_ethiopia": 26671,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67047,
   "Ethiojobshubs": 33863,
@@ -19,147 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "interior designer",
-   "bn": "job title interior designer job type hybrid freelance work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 27th 2026 description about the project we re developing a hotel apartment project and need a creative interior designer you would shape guest ready spaces that look good work well and last responsibilities devel see the original post for full details",
-   "ln": [
-    "applicants needed male",
-    "devel see the original post for full details",
-    "job title interior designer",
-    "job type hybrid freelance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "featured jobs this week",
-   "bn": "featured jobs this week kindergarten teacher tender officer spa manager marketing client relations officer hrh system strengthening monitoring evaluation and learning social media management specialist readvert terms of reference tor for trainer consulting firm job readiness training junior accountant don t miss out on these fantastic opportunities check more vacancies at geezjobs com stay ahead with real time updates",
-   "ln": [
-    "don t miss out on these fantastic opportunities",
-    "featured jobs this week",
-    "hrh system strengthening monitoring evaluation and learning",
-    "junior accountant",
-    "kindergarten teacher",
-    "marketing client relations officer",
-    "social media management specialist readvert",
-    "spa manager",
-    "stay ahead with real time updates",
-    "tender officer"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "sales light vehicle driver",
-   "bn": "deadline december 18 2026 gift real estate p l c invites interested and qualified candidates for the following job vacancies position sales light vehicle driver education minimum level iv in automotive technology or a related field experience at least 2 years of relevant driving experience preferably in a sales or customer service how to apply online https ethiojobshub com gift business group job vacancy 3",
-   "ln": [
-    "sales light vehicle driver"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "assistant estimator",
-   "bn": "remote his construction llc job vacancy 0 deadline december 18 2026 his construction llc a general contractor firm based in maryland united states is seeking a motivated and detail oriented assistant estimator to join our team position assistant estimator job qualifications bachelor s degree in civil engineering construction managements from a recognized institution required 0 1 year of professional experience this is an entry level role location remote work from home position how to apply onlin",
-   "ln": [
-    "assistant estimator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "junior accountant",
-   "bn": "0 mabex manufacturing plc vacancy deadline january 8 2027 the company is inviting qualified female fresh graduates to apply for the following position position junior accountant education bachelor s degree in accounting and finance experience not required fresh graduates graduation year 2024 2026 gender female how to apply online https ethiojobshub com mabex manufacturing plc vacancy",
-   "ln": [
-    "graduation year 2024 2026",
-    "junior accountant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "",
-   "bn": "deadline 12 21 2026 safaricom ethiopia would like to invite qualified candidates for the following job positions position 1 manager regional sales m pesa internal external location bahir dar shashamene dessie hosaena mizan aman and ambo ethiopia position 2 manager quality assurance converged charging systems internal external location addis ababa safaricom hq position 3 technical project lead converged charging systems internal external location addis ababa safaricom hq position 4 enterprise int",
-   "ln": [
-    "engineer data center and campus network",
-    "enterprise integration specialist internal external",
-    "lead merchant",
-    "manager quality assurance converged charging systems internal external",
-    "manager regional merchant payment internal external",
-    "manager regional sales m pesa internal external",
-    "specialist management information system mis reporting internal external",
-    "technical project lead converged charging systems internal external",
-    "usage and retention internal external"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "junior accountant",
-   "bn": "yango elegance general trading plc job vacancy deadline december 20 2026 elegance general trading plc is looking for a professional responsible and trustworthy driver to operate our luxury vehicles position junior accountant education ba degree or diploma tvet level iv in accounting finance or a related field experience 0 2 years of relevant experience in accounting receipt issuance or financial administration how to apply online https ethiojobshub com elegance general trading plc job vacancy 2",
-   "ln": [
-    "junior accountant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "century addis real estate job vacancy",
-   "bn": "century addis real estate job vacancy deadline december 22 2026 century addis construction plc invites qualified and interested candidates for the following positions position 1 marketing promotion and branding officer iv position 2 marketing research officer iv position 3 senior marketing research officer position 4 senior marketing promotion and branding officer position 5 marketing and sales manager how to apply online https ethiojobshub com century addis real estate vacancy",
-   "ln": [
-    "marketing and sales manager",
-    "marketing promotion and branding officer iv",
-    "marketing research officer iv",
-    "senior marketing promotion and branding officer",
-    "senior marketing research officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "namef trading p l c external vacancy 2026",
-   "bn": "namef trading p l c external vacancy 2026 deadline december 18 2026 namef trading p l c invites qualified and interested applicants to apply for the following vacant positions position 1 sales education bachelor s degree in marketing management accounting accounting and finance management business management or economics with relevant experience position 2 senior auditor education bachelor s degree in management accounting accounting and finance management business management or economics with r",
-   "ln": [
-    "employment type full time",
-    "gurd shola around 1001 restaurant",
-    "senior auditor"
-   ],
-   "ct": [
-    "nahomhalefom1214@gmail.com"
-   ],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "regional clinical service advisor hiv prevention care and treatment",
-   "bn": "project hope position regional clinical service advisor hiv prevention care and treatment education medical doctor md or public health officer ho an mph or clinical specialty is a strong advantage with relevant skills and experience well experienced location multiple regions in ethiopia required no 15 application deadline december 17 2026",
-   "ln": [
-    "project hope",
-    "regional clinical service advisor hiv prevention care and treatment",
-    "required no 15"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-13T19:41:37.719920+00:00",
    "tn": "100 data collectors are needed at clinton",
@@ -5853,26 +5712,169 @@
    "ct": [],
    "src": "sera7",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "painter finisher",
+   "bn": "painter finisher at ghion gas plc categories engineering fmcg manufacturing location addis ababa deadline jan 17 2027 career level junior level 1 3 years number of people required 1 requirements education trainingtvet certificate level i iii in finishing painting or proven trade apprenticeshiprequired experience 1 3 years experience skill in wood sanding color matching spray gun operation varnishing and lacquer application",
+   "ln": [
+    "at ghion gas plc",
+    "career level junior level 1 3 years",
+    "categories engineering fmcg manufacturing",
+    "number of people required 1",
+    "painter finisher"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "furniture head",
+   "bn": "furniture head at ghion gas plc categories development projectmanagement management location addis ababa deadline jan 17 2027 career level mid level 3 5 years number of people required 1 requirements education trainingdegree or tvet diploma level iv v in wood science manufacturing or business managementrequired experience3 5 years in furniture production strong leadership production planning costing and quality control skills",
+   "ln": [
+    "at ghion gas plc",
+    "career level mid level 3 5 years",
+    "categories development projectmanagement management",
+    "furniture head",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "national project coordinator npc",
+   "bn": "national project coordinator npc at manufacturing industry development institute categories business administration development projectmanagement economics engineering management location addis ababa deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements required qualificationseducationmaster s degree ma msc or phd in environment project management engineering sciences economics business administration international relations or another relevant discipline pr",
+   "ln": [
+    "at manufacturing industry development institute",
+    "career level senior 5 8 years",
+    "categories business administration development projectmanagement economics engineering management",
+    "national project coordinator npc",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "project assistant",
+   "bn": "project assistant at manufacturing industry development institute categories accounting finance economics management location addis ababa deadline dec 31 2026 career level mid level 3 5 years number of people required 1 requirements required qualificationseducationmaster s degree ma msc or phd in administration management finance accounting economics or a related field professional experienceminimum of five 5 years of relevant professional experience in administrative and financial management of",
+   "ln": [
+    "at manufacturing industry development institute",
+    "career level mid level 3 5 years",
+    "categories accounting finance economics management",
+    "number of people required 1",
+    "project assistant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "graphic designer brand marketing communications tecno ethiopia",
+   "bn": "graphic designer brand marketing communications tecno ethiopia at transsion manufacturing plc categories creativearts eventmanagement communications media journalism sales marketing location addis abeba deadline dec 31 2026 career level mid level 3 5 years number of people required 2 requirements bachelor s degree or diploma in graphic design visual communication multimedia design or a related field minimum of 2 3 years of professional graphic design experience preferably within an fmcg telecomm",
+   "ln": [
+    "at transsion manufacturing plc",
+    "career level mid level 3 5 years",
+    "categories creativearts eventmanagement communications media journalism sales marketing",
+    "graphic designer brand marketing communications tecno ethiopia",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "architect",
+   "bn": "job title architect job type on site permanent full time work location addis ababa ethiopia salary compensation 14 000 etb monthly deadline december 23rd 2026 description we are seeking a highly motivated and skilled architect with approximately 1 years of experience to join our growing landscape design team the senior architect ideal candidate will be a design ori see the original post for full details",
+   "ln": [
+    "job title architect",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "quality assurance qa haccp expert",
+   "bn": "job title quality assurance qa haccp expert job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description about us sunshine retail plc is a fast growing company in ethiopia s food beverage f b and hospitality sector through our flagship brands cravings restaurant and bar and cravings catering we are see the original post for full details sunshine retail plc verified company",
+   "ln": [
+    "about us",
+    "job title quality assurance qa haccp expert",
+    "job type on site permanent full time",
+    "sunshine retail plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "marketing officer",
+   "bn": "job title marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description about the position moti engineering plc is seeking a creative energetic and results driven marketing officer to lead and support our marketing initiatives in this role you will strengthen our bran see the original post for full details moti engineering plc verified company",
+   "ln": [
+    "about the position",
+    "job title marketing officer",
+    "job type on site permanent full time",
+    "moti engineering plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia salary compensation 18 000 etb monthly deadline december 20th 2026 description job vacancy sales are you a natural salesperson do you enjoy challenges and want to earn more through your performance we are looking for ambitious energetic and results driven telemarketing s see the original post for full details",
+   "ln": [
+    "job title sales",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:10:19.682535+00:00",
+   "tn": "product lead",
+   "bn": "job title product lead job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description position product lead merchant solutions department digital channels reports to digital channels manager the product lead merchant solutions will be responsible for identifying market opportuni see the original post for full details sahaypay technologies verified company",
+   "ln": [
+    "department digital channels",
+    "job title product lead",
+    "job type on site permanent full time",
+    "product lead merchant solutions",
+    "reports to digital channels manager",
+    "sahaypay technologies"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T06:40:18.675239+00:00",
-  "ethiojobsofficial": "2026-12-17T06:40:18.675239+00:00",
-  "ethreporterjobs": "2026-12-17T06:40:18.675239+00:00",
-  "freelance_ethio": "2026-12-17T06:40:18.675239+00:00",
-  "geezjobs_ethiopia": "2026-12-17T06:40:18.675239+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T06:40:18.675239+00:00",
-  "Ethiojobs2000": "2026-12-17T06:40:18.675239+00:00",
-  "Ethiojobshubs": "2026-12-17T06:40:18.675239+00:00",
-  "ethio_job_vacancy1": "2026-12-17T06:40:18.675239+00:00",
-  "sera7": "2026-12-17T06:40:18.675239+00:00",
-  "vacancyforallethio": "2026-12-17T06:40:18.675239+00:00",
-  "josad_software": "2026-12-17T06:40:18.675239+00:00",
-  "michujobs": "2026-12-17T06:40:18.675239+00:00",
-  "ngojobethiopia": "2026-12-17T06:40:18.675239+00:00",
-  "ngovacancy": "2026-12-17T06:40:18.675239+00:00",
-  "vacancy3": "2026-12-17T06:40:18.675239+00:00",
-  "melat_nigussie_16": "2026-12-17T06:40:18.675239+00:00"
+  "etcareersjobs": "2026-12-17T07:10:19.682535+00:00",
+  "ethiojobsofficial": "2026-12-17T07:10:19.682535+00:00",
+  "ethreporterjobs": "2026-12-17T07:10:19.682535+00:00",
+  "freelance_ethio": "2026-12-17T07:10:19.682535+00:00",
+  "geezjobs_ethiopia": "2026-12-17T07:10:19.682535+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T07:10:19.682535+00:00",
+  "Ethiojobs2000": "2026-12-17T07:10:19.682535+00:00",
+  "Ethiojobshubs": "2026-12-17T07:10:19.682535+00:00",
+  "ethio_job_vacancy1": "2026-12-17T07:10:19.682535+00:00",
+  "sera7": "2026-12-17T07:10:19.682535+00:00",
+  "vacancyforallethio": "2026-12-17T07:10:19.682535+00:00",
+  "josad_software": "2026-12-17T07:10:19.682535+00:00",
+  "michujobs": "2026-12-17T07:10:19.682535+00:00",
+  "ngojobethiopia": "2026-12-17T07:10:19.682535+00:00",
+  "ngovacancy": "2026-12-17T07:10:19.682535+00:00",
+  "vacancy3": "2026-12-17T07:10:19.682535+00:00",
+  "melat_nigussie_16": "2026-12-17T07:10:19.682535+00:00"
  },
  "alerted": {}
 }
