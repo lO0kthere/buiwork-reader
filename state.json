@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3699,
-  "ethiojobsofficial": 18615,
+  "ethiojobsofficial": 18616,
   "ethreporterjobs": 4086,
   "freelance_ethio": 109351,
   "geezjobs_ethiopia": 26678,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "furniture designer",
-   "bn": "job vacancy furniture designer minaye plc addis ababa bachelor s degree in interior design furniture design architecture or related disciplines with relevant work experience duties and responsibilities design and develop custom furniture pieces and interior layouts aligned with project briefs create 2d drawings mood boards and 3d visualizations to communicate design intent select appropriate materials finishes fabrics and accessories that reflect project goals collaborate closely with suppliers ",
-   "ln": [
-    "addis ababa",
-    "duties and responsibilities",
-    "furniture designer",
-    "minaye plc",
-    "quanitity required 5"
-   ],
-   "ct": [
-    "talentaquisitionminaye@gmail.com"
-   ],
-   "src": "sera7",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-15T05:46:49.262760+00:00",
    "tn": "awash insurance s c 10 job vacancies 2026",
@@ -5844,26 +5827,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T11:30:23.791790+00:00",
+   "tn": "program manager",
+   "bn": "program manager at precise consult international plc categories accounting finance economics location addis ababa deadline dec 28 2026 career level executive vp director number of people required 1 requirements qualifications and experiencemaster s degree in business administration finance economics or a related field at least 10 years of relevant experience including at least 5 years leading donor funded or investment programs in agriculture or finance demonstrated experience managing transacti",
+   "ln": [
+    "at precise consult international plc",
+    "career level executive vp director",
+    "categories accounting finance economics",
+    "number of people required 1",
+    "program manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T11:20:15.894717+00:00",
-  "ethiojobsofficial": "2026-12-17T11:20:15.894717+00:00",
-  "ethreporterjobs": "2026-12-17T11:20:15.894717+00:00",
-  "freelance_ethio": "2026-12-17T11:20:15.894717+00:00",
-  "geezjobs_ethiopia": "2026-12-17T11:20:15.894717+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T11:20:15.894717+00:00",
-  "Ethiojobs2000": "2026-12-17T11:20:15.894717+00:00",
-  "Ethiojobshubs": "2026-12-17T11:20:15.894717+00:00",
-  "ethio_job_vacancy1": "2026-12-17T11:20:15.894717+00:00",
-  "sera7": "2026-12-17T11:20:15.894717+00:00",
-  "vacancyforallethio": "2026-12-17T11:20:15.894717+00:00",
-  "josad_software": "2026-12-17T11:20:15.894717+00:00",
-  "michujobs": "2026-12-17T11:20:15.894717+00:00",
-  "ngojobethiopia": "2026-12-17T11:20:15.894717+00:00",
-  "ngovacancy": "2026-12-17T11:20:15.894717+00:00",
-  "vacancy3": "2026-12-17T11:20:15.894717+00:00",
-  "melat_nigussie_16": "2026-12-17T11:20:15.894717+00:00"
+  "etcareersjobs": "2026-12-17T11:30:23.791790+00:00",
+  "ethiojobsofficial": "2026-12-17T11:30:23.791790+00:00",
+  "ethreporterjobs": "2026-12-17T11:30:23.791790+00:00",
+  "freelance_ethio": "2026-12-17T11:30:23.791790+00:00",
+  "geezjobs_ethiopia": "2026-12-17T11:30:23.791790+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T11:30:23.791790+00:00",
+  "Ethiojobs2000": "2026-12-17T11:30:23.791790+00:00",
+  "Ethiojobshubs": "2026-12-17T11:30:23.791790+00:00",
+  "ethio_job_vacancy1": "2026-12-17T11:30:23.791790+00:00",
+  "sera7": "2026-12-17T11:30:23.791790+00:00",
+  "vacancyforallethio": "2026-12-17T11:30:23.791790+00:00",
+  "josad_software": "2026-12-17T11:30:23.791790+00:00",
+  "michujobs": "2026-12-17T11:30:23.791790+00:00",
+  "ngojobethiopia": "2026-12-17T11:30:23.791790+00:00",
+  "ngovacancy": "2026-12-17T11:30:23.791790+00:00",
+  "vacancy3": "2026-12-17T11:30:23.791790+00:00",
+  "melat_nigussie_16": "2026-12-17T11:30:23.791790+00:00"
  },
  "alerted": {}
 }
