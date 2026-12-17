@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67048,
   "Ethiojobshubs": 33869,
-  "ethio_job_vacancy1": 22955,
+  "ethio_job_vacancy1": 22956,
   "sera7": 28731,
   "vacancyforallethio": 14545,
   "josad_software": 5907,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "new jobs by ramar trading plc jobs opportunity dec 14 2026",
-   "bn": "new jobs by ramar trading plc jobs opportunity dec 14 2026 position 1 senior accountant education ba degree in accounting position 2 equipment administration education bsc degree in mechanical engineering or diploma in automotive technology position 3 excavator operator education completion of 10th grade with an appropriate driving license position 4 mechanic education diploma in auto mechanics or a related field position 5 isuzu driver education appropriate and renewed driving license how to ap",
-   "ln": [
-    "equipment administration",
-    "excavator operator",
-    "isuzu driver",
-    "senior accountant"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "new jobs by awash yango jobs opportunity dec 14 2026",
@@ -5841,26 +5827,39 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T10:10:37.724425+00:00",
+   "tn": "0 digicom intelligent system plc job vacancy",
+   "bn": "0 digicom intelligent system plc job vacancy deadline january 16 2027 digicom intelligent system plc invites qualified applicants for the following positions position 1 executive assistant position 2 accounts executive position 3 operating coordinator qualifications bachelor s degree in business administration management office management marketing information system accounting or a related field how to apply online https ethiojobshub com digicom intelligent vacancy",
+   "ln": [
+    "accounts executive",
+    "executive assistant",
+    "operating coordinator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T10:00:25.386512+00:00",
-  "ethiojobsofficial": "2026-12-17T10:00:25.386512+00:00",
-  "ethreporterjobs": "2026-12-17T10:00:25.386512+00:00",
-  "freelance_ethio": "2026-12-17T10:00:25.386512+00:00",
-  "geezjobs_ethiopia": "2026-12-17T10:00:25.386512+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T10:00:25.386512+00:00",
-  "Ethiojobs2000": "2026-12-17T10:00:25.386512+00:00",
-  "Ethiojobshubs": "2026-12-17T10:00:25.386512+00:00",
-  "ethio_job_vacancy1": "2026-12-17T10:00:25.386512+00:00",
-  "sera7": "2026-12-17T10:00:25.386512+00:00",
-  "vacancyforallethio": "2026-12-17T10:00:25.386512+00:00",
-  "josad_software": "2026-12-17T10:00:25.386512+00:00",
-  "michujobs": "2026-12-17T10:00:25.386512+00:00",
-  "ngojobethiopia": "2026-12-17T10:00:25.386512+00:00",
-  "ngovacancy": "2026-12-17T10:00:25.386512+00:00",
-  "vacancy3": "2026-12-17T10:00:25.386512+00:00",
-  "melat_nigussie_16": "2026-12-17T10:00:25.386512+00:00"
+  "etcareersjobs": "2026-12-17T10:10:37.724425+00:00",
+  "ethiojobsofficial": "2026-12-17T10:10:37.724425+00:00",
+  "ethreporterjobs": "2026-12-17T10:10:37.724425+00:00",
+  "freelance_ethio": "2026-12-17T10:10:37.724425+00:00",
+  "geezjobs_ethiopia": "2026-12-17T10:10:37.724425+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T10:10:37.724425+00:00",
+  "Ethiojobs2000": "2026-12-17T10:10:37.724425+00:00",
+  "Ethiojobshubs": "2026-12-17T10:10:37.724425+00:00",
+  "ethio_job_vacancy1": "2026-12-17T10:10:37.724425+00:00",
+  "sera7": "2026-12-17T10:10:37.724425+00:00",
+  "vacancyforallethio": "2026-12-17T10:10:37.724425+00:00",
+  "josad_software": "2026-12-17T10:10:37.724425+00:00",
+  "michujobs": "2026-12-17T10:10:37.724425+00:00",
+  "ngojobethiopia": "2026-12-17T10:10:37.724425+00:00",
+  "ngovacancy": "2026-12-17T10:10:37.724425+00:00",
+  "vacancy3": "2026-12-17T10:10:37.724425+00:00",
+  "melat_nigussie_16": "2026-12-17T10:10:37.724425+00:00"
  },
  "alerted": {}
 }
