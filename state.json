@@ -3,14 +3,14 @@
   "etcareersjobs": 3702,
   "ethiojobsofficial": 18668,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109384,
+  "freelance_ethio": 109386,
   "geezjobs_ethiopia": 26680,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67049,
+  "Ethiojobs2000": 67052,
   "Ethiojobshubs": 33874,
-  "ethio_job_vacancy1": 22959,
+  "ethio_job_vacancy1": 22960,
   "sera7": 28731,
-  "vacancyforallethio": 14551,
+  "vacancyforallethio": 14552,
   "josad_software": 5908,
   "michujobs": 8325,
   "ngojobethiopia": 1303,
@@ -19,26 +19,6 @@
   "melat_nigussie_16": 2873
  },
  "posted": [
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "driver",
-   "bn": "ethiopian skylight hotel vacancy deadline december 17 2026 ethiopian skylight hotel invites qualified applicants for the following positions position driver education experience a minimum of 12th 10th grade complete per the old new curriculum with dry ii public ii driving license and minimum of four years driving experience in a known organization how to apply https ethiojobshub com ethiopian skylight job vacancy 7",
-   "ln": [],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "junior laboratory technician",
-   "bn": "ethiopian engineering corporation job vacancy deadline december 16 2026 ethiopian engineering corporation invites interested and qualified candidates for the following positions position junior laboratory technician education tvet level iii iv in laboratory technology or related field of study experience experience not required location harari how to apply online https ethiojobshub com ethiopian engineering corporation vacancy 7",
-   "ln": [
-    "junior laboratory technician"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
   {
    "t": "2026-12-15T06:07:48.117886+00:00",
    "tn": "national transport plc job vacancy announcement",
@@ -5834,26 +5814,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T15:10:16.324094+00:00",
+   "tn": "finance and office administration officer",
+   "bn": "job title finance and office administration officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job description finance and office administration officer department finance and administration job location addis ababa ethiopia employment type full time required experience 2 years 1 job sum see the original post for full details leunet ict solutions verified company",
+   "ln": [
+    "department finance and administration",
+    "employment type full time",
+    "finance and office administration officer",
+    "job description",
+    "job sum see the original post for full details",
+    "job title finance and office administration officer",
+    "job type on site permanent full time",
+    "leunet ict solutions"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T15:10:16.324094+00:00",
+   "tn": "graduate intern",
+   "bn": "giz 0 internship ngo job vacancy deadline december 19 2026 deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants position graduate intern required qualification degree in law public policy business administration finance accounting economics project management or a related field 0 1 years fresh graduates are encouraged to apply how to apply online https ethiojobshub com giz vacancy for fresh graduates",
+   "ln": [
+    "deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants",
+    "graduate intern"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T14:50:19.266898+00:00",
-  "ethiojobsofficial": "2026-12-17T14:50:19.266898+00:00",
-  "ethreporterjobs": "2026-12-17T14:50:19.266898+00:00",
-  "freelance_ethio": "2026-12-17T14:50:19.266898+00:00",
-  "geezjobs_ethiopia": "2026-12-17T14:50:19.266898+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T14:50:19.266898+00:00",
-  "Ethiojobs2000": "2026-12-17T14:50:19.266898+00:00",
-  "Ethiojobshubs": "2026-12-17T14:50:19.266898+00:00",
-  "ethio_job_vacancy1": "2026-12-17T14:50:19.266898+00:00",
-  "sera7": "2026-12-17T14:50:19.266898+00:00",
-  "vacancyforallethio": "2026-12-17T14:50:19.266898+00:00",
-  "josad_software": "2026-12-17T14:50:19.266898+00:00",
-  "michujobs": "2026-12-17T14:50:19.266898+00:00",
-  "ngojobethiopia": "2026-12-17T14:50:19.266898+00:00",
-  "ngovacancy": "2026-12-17T14:50:19.266898+00:00",
-  "vacancy3": "2026-12-17T14:50:19.266898+00:00",
-  "melat_nigussie_16": "2026-12-17T14:50:19.266898+00:00"
+  "etcareersjobs": "2026-12-17T15:10:16.324094+00:00",
+  "ethiojobsofficial": "2026-12-17T15:10:16.324094+00:00",
+  "ethreporterjobs": "2026-12-17T15:10:16.324094+00:00",
+  "freelance_ethio": "2026-12-17T15:10:16.324094+00:00",
+  "geezjobs_ethiopia": "2026-12-17T15:10:16.324094+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T15:10:16.324094+00:00",
+  "Ethiojobs2000": "2026-12-17T15:10:16.324094+00:00",
+  "Ethiojobshubs": "2026-12-17T15:10:16.324094+00:00",
+  "ethio_job_vacancy1": "2026-12-17T15:10:16.324094+00:00",
+  "sera7": "2026-12-17T15:10:16.324094+00:00",
+  "vacancyforallethio": "2026-12-17T15:10:16.324094+00:00",
+  "josad_software": "2026-12-17T15:10:16.324094+00:00",
+  "michujobs": "2026-12-17T15:10:16.324094+00:00",
+  "ngojobethiopia": "2026-12-17T15:10:16.324094+00:00",
+  "ngovacancy": "2026-12-17T15:10:16.324094+00:00",
+  "vacancy3": "2026-12-17T15:10:16.324094+00:00",
+  "melat_nigussie_16": "2026-12-17T15:10:16.324094+00:00"
  },
  "alerted": {}
 }
