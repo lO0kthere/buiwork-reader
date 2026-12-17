@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3697,
+  "etcareersjobs": 3698,
   "ethiojobsofficial": 18615,
   "ethreporterjobs": 4085,
   "freelance_ethio": 109344,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "new jobs by kerchanshe trading company jobs opportunity dec 14 2026",
-   "bn": "new jobs by kerchanshe trading company jobs opportunity dec 14 2026 1 cashier 2 cashier accountant 3 senior multimedia designer 4 meat live animal export operations specialist 5 livestock procurement and sourcing expert how to apply https elelanjobs com job kerchanshe trading company jobs opportunity dec 14 2026 deadline december 19 2026",
-   "ln": [
-    "cashier accountant",
-    "livestock procurement and sourcing expert",
-    "meat live animal export operations specialist",
-    "senior multimedia designer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "new jobs by ramar trading plc jobs opportunity dec 14 2026",
@@ -5840,26 +5826,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T10:00:25.386512+00:00",
+   "tn": "yegna microfinance institution 5 job vacancies",
+   "bn": "yegna microfinance institution 5 job vacancies location addis ababa available positions 1 digital risk fraud officer 2 credit marketing officer 3 contact center supervisor 4 sales officer contractual 5 motorist deadline december 26 2026 apply see details https etcareers com jobs yegna microfinance institution 5 job vacancies in ethiopia 6e2da166",
+   "ln": [
+    "available positions",
+    "contact center supervisor",
+    "credit marketing officer",
+    "digital risk fraud officer",
+    "sales officer contractual"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T09:50:17.233132+00:00",
-  "ethiojobsofficial": "2026-12-17T09:50:17.233132+00:00",
-  "ethreporterjobs": "2026-12-17T09:50:17.233132+00:00",
-  "freelance_ethio": "2026-12-17T09:50:17.233132+00:00",
-  "geezjobs_ethiopia": "2026-12-17T09:50:17.233132+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T09:50:17.233132+00:00",
-  "Ethiojobs2000": "2026-12-17T09:50:17.233132+00:00",
-  "Ethiojobshubs": "2026-12-17T09:50:17.233132+00:00",
-  "ethio_job_vacancy1": "2026-12-17T09:50:17.233132+00:00",
-  "sera7": "2026-12-17T09:50:17.233132+00:00",
-  "vacancyforallethio": "2026-12-17T09:50:17.233132+00:00",
-  "josad_software": "2026-12-17T09:50:17.233132+00:00",
-  "michujobs": "2026-12-17T09:50:17.233132+00:00",
-  "ngojobethiopia": "2026-12-17T09:50:17.233132+00:00",
-  "ngovacancy": "2026-12-17T09:50:17.233132+00:00",
-  "vacancy3": "2026-12-17T09:50:17.233132+00:00",
-  "melat_nigussie_16": "2026-12-17T09:50:17.233132+00:00"
+  "etcareersjobs": "2026-12-17T10:00:25.386512+00:00",
+  "ethiojobsofficial": "2026-12-17T10:00:25.386512+00:00",
+  "ethreporterjobs": "2026-12-17T10:00:25.386512+00:00",
+  "freelance_ethio": "2026-12-17T10:00:25.386512+00:00",
+  "geezjobs_ethiopia": "2026-12-17T10:00:25.386512+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T10:00:25.386512+00:00",
+  "Ethiojobs2000": "2026-12-17T10:00:25.386512+00:00",
+  "Ethiojobshubs": "2026-12-17T10:00:25.386512+00:00",
+  "ethio_job_vacancy1": "2026-12-17T10:00:25.386512+00:00",
+  "sera7": "2026-12-17T10:00:25.386512+00:00",
+  "vacancyforallethio": "2026-12-17T10:00:25.386512+00:00",
+  "josad_software": "2026-12-17T10:00:25.386512+00:00",
+  "michujobs": "2026-12-17T10:00:25.386512+00:00",
+  "ngojobethiopia": "2026-12-17T10:00:25.386512+00:00",
+  "ngovacancy": "2026-12-17T10:00:25.386512+00:00",
+  "vacancy3": "2026-12-17T10:00:25.386512+00:00",
+  "melat_nigussie_16": "2026-12-17T10:00:25.386512+00:00"
  },
  "alerted": {}
 }
