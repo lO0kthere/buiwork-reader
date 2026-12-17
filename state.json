@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18603,
+  "ethiojobsofficial": 18604,
   "ethreporterjobs": 4084,
   "freelance_ethio": 109320,
   "geezjobs_ethiopia": 26671,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67047,
-  "Ethiojobshubs": 33863,
+  "Ethiojobshubs": 33865,
   "ethio_job_vacancy1": 22953,
   "sera7": 28729,
   "vacancyforallethio": 14542,
@@ -19,40 +19,6 @@
   "melat_nigussie_16": 2866
  },
  "posted": [
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "100 data collectors are needed at clinton",
-   "bn": "100 data collectors are needed at clinton application link https clintonhealth app box com s 42fbwcd8pd4ol52eequaxn28h94ex9v1 after finalising the application send your cv to chai ethiopiahr clintonhealthaccess org",
-   "ln": [
-    "100 data collectors are needed at clinton"
-   ],
-   "ct": [
-    "chai-ethiopiahr@clintonhealthaccess.org"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-13T19:41:37.719920+00:00",
-   "tn": "hawassa university job vacancy announcement",
-   "bn": "hawassa university job vacancy announcement required number 36 position 1 clinical pharmacy specialist i i position 2 pharmaceutical supply chain specialist i i position 3 surgical nurse specialist i i position 4 biomedical engineer position 5 physiotherapy specialist i i position 6 speech and language therapy specialist position 7 level 4 health informatics technician ii 4 ii position 8 level 4 biomedical equipment technician 4 position 9 level 4 autoclave sterilization technician 4 position 10",
-   "ln": [
-    "1 clinical pharmacy specialist i i",
-    "10 level 4 optometry technician 4",
-    "2 pharmaceutical supply chain specialist i i",
-    "3 surgical nurse specialist i i",
-    "4 biomedical engineer",
-    "5 physiotherapy specialist i i",
-    "6 speech and language therapy specialist",
-    "7 level 4 health informatics technician ii 4 ii",
-    "8 level 4 biomedical equipment technician 4",
-    "9 level 4 autoclave sterilization technician 4",
-    "required number 36"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-13T19:41:37.719920+00:00",
    "tn": "kerchanshe trading company job vacancy announcement",
@@ -5855,26 +5821,52 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:30:18.987661+00:00",
+   "tn": "junior accountant",
+   "bn": "junior accountant at helmes general trading plc categories accounting finance location addis ababa ethiopia deadline jan 01 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements bachelor s degree in accounting finance or a related field strong attention to detail and accuracy in data entry and record keeping proficiency in microsoft excel and accounting software e g quickbooks strong communication skills both written and verbal ability to wo",
+   "ln": [
+    "at helmes general trading plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance",
+    "junior accountant",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T07:30:18.987661+00:00",
+   "tn": "fresh grauates and exp jobs by digicom intelligent system plc jobs opportunity dec 17 2026",
+   "bn": "fresh grauates and exp jobs by digicom intelligent system plc jobs opportunity dec 17 2026 must be a fresh graduate with a bachelor s degree in business administration management office management or a related field bachelor s degree in business administration management information systems accounting or a related field account executives how to apply https elelanjobs com job digicom intelligent system plc jobs opportunity dec 17 2026 deadline january 16th 2027",
+   "ln": [
+    "account executives"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T07:20:16.847189+00:00",
-  "ethiojobsofficial": "2026-12-17T07:20:16.847189+00:00",
-  "ethreporterjobs": "2026-12-17T07:20:16.847189+00:00",
-  "freelance_ethio": "2026-12-17T07:20:16.847189+00:00",
-  "geezjobs_ethiopia": "2026-12-17T07:20:16.847189+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T07:20:16.847189+00:00",
-  "Ethiojobs2000": "2026-12-17T07:20:16.847189+00:00",
-  "Ethiojobshubs": "2026-12-17T07:20:16.847189+00:00",
-  "ethio_job_vacancy1": "2026-12-17T07:20:16.847189+00:00",
-  "sera7": "2026-12-17T07:20:16.847189+00:00",
-  "vacancyforallethio": "2026-12-17T07:20:16.847189+00:00",
-  "josad_software": "2026-12-17T07:20:16.847189+00:00",
-  "michujobs": "2026-12-17T07:20:16.847189+00:00",
-  "ngojobethiopia": "2026-12-17T07:20:16.847189+00:00",
-  "ngovacancy": "2026-12-17T07:20:16.847189+00:00",
-  "vacancy3": "2026-12-17T07:20:16.847189+00:00",
-  "melat_nigussie_16": "2026-12-17T07:20:16.847189+00:00"
+  "etcareersjobs": "2026-12-17T07:30:18.987661+00:00",
+  "ethiojobsofficial": "2026-12-17T07:30:18.987661+00:00",
+  "ethreporterjobs": "2026-12-17T07:30:18.987661+00:00",
+  "freelance_ethio": "2026-12-17T07:30:18.987661+00:00",
+  "geezjobs_ethiopia": "2026-12-17T07:30:18.987661+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T07:30:18.987661+00:00",
+  "Ethiojobs2000": "2026-12-17T07:30:18.987661+00:00",
+  "Ethiojobshubs": "2026-12-17T07:30:18.987661+00:00",
+  "ethio_job_vacancy1": "2026-12-17T07:30:18.987661+00:00",
+  "sera7": "2026-12-17T07:30:18.987661+00:00",
+  "vacancyforallethio": "2026-12-17T07:30:18.987661+00:00",
+  "josad_software": "2026-12-17T07:30:18.987661+00:00",
+  "michujobs": "2026-12-17T07:30:18.987661+00:00",
+  "ngojobethiopia": "2026-12-17T07:30:18.987661+00:00",
+  "ngovacancy": "2026-12-17T07:30:18.987661+00:00",
+  "vacancy3": "2026-12-17T07:30:18.987661+00:00",
+  "melat_nigussie_16": "2026-12-17T07:30:18.987661+00:00"
  },
  "alerted": {}
 }
