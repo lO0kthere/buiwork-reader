@@ -1,139 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3699,
-  "ethiojobsofficial": 18629,
+  "ethiojobsofficial": 18634,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109357,
+  "freelance_ethio": 109361,
   "geezjobs_ethiopia": 26678,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67049,
-  "Ethiojobshubs": 33871,
+  "Ethiojobshubs": 33874,
   "ethio_job_vacancy1": 22957,
   "sera7": 28731,
-  "vacancyforallethio": 14549,
+  "vacancyforallethio": 14550,
   "josad_software": 5908,
   "michujobs": 8325,
-  "ngojobethiopia": 1299,
+  "ngojobethiopia": 1301,
   "ngovacancy": 28,
   "vacancy3": 23149,
   "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "it officer",
-   "bn": "it officer at teklehaimanot general hospital categories it computerscience softwareengineering location somale tera addis ababa deadline dec 30 2026 career level mid level 3 5 years experience level 1 3 years number of people required 1 requirements required skills demonstrated ability to conduct data analysis and interpretation proven experience in managing information systems effectively strong attention to detail in performing tasks and troubleshooting experience in implementing and supportin",
-   "ln": [
-    "at teklehaimanot general hospital",
-    "career level mid level 3 5 years",
-    "categories it computerscience softwareengineering",
-    "it officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "nurse",
-   "bn": "nurse at pioneer diagnostic center plc categories healthcare location jijiga deadline jan 14 2027 career level entry level fresh graduate experience level 0 1 years number of people required 1 requirements required qualifications5 1 educationdiploma or degree in clinical nurse5 2 experiencezero year work experience clinical nurse 5 3 license requiredrenewed license in clinical nurse 5 4 training requiredattend monthly trainings take courses or attend seminar that develop personal and professiona",
-   "ln": [
-    "at pioneer diagnostic center plc",
-    "career level entry level fresh graduate",
-    "categories healthcare",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "store coordinator",
-   "bn": "store coordinator at pioneer diagnostic center plc categories business administration logistics transport supplychain location addis ababa deadline jan 14 2027 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements qualificationbachelor s degree in supply chain management procurement and supply management logistics business administration accounting or related fields minimum of three 3 years of relevant work experience in store management warehouse o",
-   "ln": [
-    "at pioneer diagnostic center plc",
-    "career level mid level 3 5 years",
-    "categories business administration logistics transport supplychain",
-    "number of people required 1",
-    "store coordinator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "retail sales territory manager at totalenergies marketing ethiopia s c",
-   "bn": "retail sales territory manager at totalenergies marketing ethiopia s c at totalenergies marketing ethiopia s c categories retail wholesale distribution location addis ababa deadline dec 24 2026 career level mid level 3 5 years number of people required 1 requirements what we re looking for educational background bsc degree in mechanical engineering experience minimum of 3 years relevant experienceskills strong interpersonal communication analytical and problem solving ability and negotiation ski",
-   "ln": [
-    "at totalenergies marketing ethiopia s c",
-    "career level mid level 3 5 years",
-    "categories retail wholesale distribution",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "senior it administrator",
-   "bn": "senior it administrator at repi soap detergent plc categories management fmcg manufacturing technology telecommunications location addis ababa deadline jan 14 2027 career level senior 5 8 years number of people required 1 requirements requirementseducation bachelor s degree in computer science computer engineering communications engineering software engineering information technology information systems or a related field experience minimum of 5 years of relevant experience in it infrastructure ",
-   "ln": [
-    "at repi soap detergent plc",
-    "career level senior 5 8 years",
-    "categories management fmcg manufacturing technology telecommunications",
-    "number of people required 1",
-    "senior it administrator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "procurement and logistics coordinator",
-   "bn": "procurement and logistics coordinator at maxam ethiopia explosive services plc categories business administration logistics transport supplychain purchasing procurement warehouse distribution location addis ababa ethiopia with frequent travel to the kurmuk gold project deadline jan 14 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experienceeducationbachelor s degree in logistics supply chain management business administration or a related field va",
-   "ln": [
-    "at maxam ethiopia explosive services plc",
-    "career level senior 5 8 years",
-    "number of people required 1",
-    "procurement and logistics coordinator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "head chef",
-   "bn": "head chef at chilalo food complex categories hotel hospitality management location addis ababa deadline dec 19 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements diploma or equivalent qualification in food preparation or a related field minimum of 5 years of relevant work experience as a head chef or in a similar position ability to prepare both local and international dishes proven experience in food preparation menu planning and kitchen manag",
-   "ln": [
-    "at chilalo food complex",
-    "career level senior 5 8 years",
-    "head chef",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T05:46:49.262760+00:00",
-   "tn": "facilities manager",
-   "bn": "facilities manager at cci ethiopia categories admin secretarial clerical logistics transport supplychain purchasing procurement travel tourism location addis ababa ethiopia deadline jan 14 2027 career level senior 5 8 years number of people required 1 requirements bachelor s degree in business administration engineering operations management supply chain management or a related field 5 years of relevant experience in facilities management administration physical security or site operations inclu",
-   "ln": [
-    "at cci ethiopia",
-    "career level senior 5 8 years",
-    "facilities manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T05:46:49.262760+00:00",
    "tn": "junior sales tender pharmacist",
@@ -5808,26 +5693,130 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "hr assistant",
+   "bn": "hr assistant at precise consult international plc categories humanresource recruitment management location addis ababa deadline dec 28 2026 career level mid level 3 5 years number of people required 1 requirements qualifications and experiencebachelor s degree in human resource management management business administration or a related field at least 2 years in hr personnel administration or office administration working knowledge of ethiopian labor law and basic hr administration procedures exp",
+   "ln": [
+    "at precise consult international plc",
+    "career level mid level 3 5 years",
+    "categories humanresource recruitment management",
+    "hr assistant",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "host content creator",
+   "bn": "job title host content creator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are hiring a host content creator employment type full time permanent work arrangement on site location addis ababa ethiopia compensation monthly salary are you confident energetic and see the original post for full details lifetime property trading plc verified company",
+   "ln": [
+    "employment type full time permanent",
+    "job title host content creator",
+    "job type on site permanent full time",
+    "lifetime property trading plc",
+    "we are hiring a host content creator",
+    "work arrangement on site"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "senior secretary",
+   "bn": "job title senior secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description job title senior secretary department executive office reports to office manager general manager location head office 1 job summary the senior secretary provides high level administrative secr see the original post for full details alta computec plc verified company",
+   "ln": [
+    "alta computec plc",
+    "applicants needed female",
+    "department executive office",
+    "job summary",
+    "job title senior secretary",
+    "job type on site permanent full time",
+    "reports to office manager general manager"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "junior marketing officer",
+   "bn": "job title junior marketing officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 31st 2026 description education requirement ba diploma tvet in marketing management transport management or related field relevant experience 0 year experience develop and implement effective mar see the original post for full details forward logistics and technologies plc verified company",
+   "ln": [
+    "applicants needed female",
+    "forward logistics and technologies plc",
+    "job title junior marketing officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "new jobs by bethzatha health service plc jobs opportunity dec 17 2026",
+   "bn": "new jobs by bethzatha health service plc jobs opportunity dec 17 2026 bsc in information technology computer science or other related fields how to apply https elelanjobs com job senior it officer jobs by bethzatha health service plc deadline january 17th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "new jobs by zamzam bank jobs opportunity dec 17 2026",
+   "bn": "new jobs by zamzam bank jobs opportunity dec 17 2026 bachelor s degree in management marketing economics banking and finance business administration or a related field master s degree is advantageous how to apply https elelanjobs com job zamzam bank jobs opportunity dec 17 2026 deadline december 23rd 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "ngo fresh graduates jobs by giz jobs opportunity dec 17 2026",
+   "bn": "ngo fresh graduates jobs by giz jobs opportunity dec 17 2026 jobs by deutsche gesellschaft f r internationale zusammenarbeit giz gmbh a degree in law public policy business administration finance accounting economics project management or a related field recent graduate of 2026 how to apply https elelanjobs com job giz jobs opportunity dec 17 2026 deadline december 19th 2026",
+   "ln": [
+    "recent graduate of 2026"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-17T12:20:18.684213+00:00",
+   "tn": "program analyst coordinator at canada embassy",
+   "bn": "program analyst coordinator at canada embassy salary usd 18 266 gross per annum contract type indeterminate full time location embassy of canada to ethiopia number of vacancies 1 closing date for application 21 december 2026 education this position requires a bachelor s degree or undergraduate diploma from a legally recognized post secondary institution in any field note candidates will be required to provide proof of their education language the following languages and proficiency levels are re",
+   "ln": [
+    "closing date for application 21 december 2026",
+    "contract type indeterminate full time",
+    "program analyst coordinator at canada embassy"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T12:00:26.063595+00:00",
-  "ethiojobsofficial": "2026-12-17T12:00:26.063595+00:00",
-  "ethreporterjobs": "2026-12-17T12:00:26.063595+00:00",
-  "freelance_ethio": "2026-12-17T12:00:26.063595+00:00",
-  "geezjobs_ethiopia": "2026-12-17T12:00:26.063595+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T12:00:26.063595+00:00",
-  "Ethiojobs2000": "2026-12-17T12:00:26.063595+00:00",
-  "Ethiojobshubs": "2026-12-17T12:00:26.063595+00:00",
-  "ethio_job_vacancy1": "2026-12-17T12:00:26.063595+00:00",
-  "sera7": "2026-12-17T12:00:26.063595+00:00",
-  "vacancyforallethio": "2026-12-17T12:00:26.063595+00:00",
-  "josad_software": "2026-12-17T12:00:26.063595+00:00",
-  "michujobs": "2026-12-17T12:00:26.063595+00:00",
-  "ngojobethiopia": "2026-12-17T12:00:26.063595+00:00",
-  "ngovacancy": "2026-12-17T12:00:26.063595+00:00",
-  "vacancy3": "2026-12-17T12:00:26.063595+00:00",
-  "melat_nigussie_16": "2026-12-17T12:00:26.063595+00:00"
+  "etcareersjobs": "2026-12-17T12:20:18.684213+00:00",
+  "ethiojobsofficial": "2026-12-17T12:20:18.684213+00:00",
+  "ethreporterjobs": "2026-12-17T12:20:18.684213+00:00",
+  "freelance_ethio": "2026-12-17T12:20:18.684213+00:00",
+  "geezjobs_ethiopia": "2026-12-17T12:20:18.684213+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T12:20:18.684213+00:00",
+  "Ethiojobs2000": "2026-12-17T12:20:18.684213+00:00",
+  "Ethiojobshubs": "2026-12-17T12:20:18.684213+00:00",
+  "ethio_job_vacancy1": "2026-12-17T12:20:18.684213+00:00",
+  "sera7": "2026-12-17T12:20:18.684213+00:00",
+  "vacancyforallethio": "2026-12-17T12:20:18.684213+00:00",
+  "josad_software": "2026-12-17T12:20:18.684213+00:00",
+  "michujobs": "2026-12-17T12:20:18.684213+00:00",
+  "ngojobethiopia": "2026-12-17T12:20:18.684213+00:00",
+  "ngovacancy": "2026-12-17T12:20:18.684213+00:00",
+  "vacancy3": "2026-12-17T12:20:18.684213+00:00",
+  "melat_nigussie_16": "2026-12-17T12:20:18.684213+00:00"
  },
  "alerted": {}
 }
