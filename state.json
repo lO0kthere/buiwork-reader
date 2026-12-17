@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3697,
-  "ethiojobsofficial": 18612,
+  "ethiojobsofficial": 18613,
   "ethreporterjobs": 4085,
-  "freelance_ethio": 109339,
+  "freelance_ethio": 109340,
   "geezjobs_ethiopia": 26675,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67048,
@@ -16,26 +16,9 @@
   "ngojobethiopia": 1299,
   "ngovacancy": 28,
   "vacancy3": 23149,
-  "melat_nigussie_16": 2870
+  "melat_nigussie_16": 2872
  },
  "posted": [
-  {
-   "t": "2026-12-14T08:48:09.160472+00:00",
-   "tn": "forklift operator butajira",
-   "bn": "job title forklift operator butajira job type on site permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline december 26th 2026 description 1 key duties and responsibilities operate forklifts safely and efficiently load and unload raw materials and finished products transport materials between production departments see the original post for full details blue elephant fiberboard manufacturing plc verified company",
-   "ln": [
-    "applicants needed male",
-    "blue elephant fiberboard manufacturing plc",
-    "job title forklift operator butajira",
-    "job type on site permanent full time",
-    "key duties and responsibilities",
-    "load and unload raw materials and finished products",
-    "operate forklifts safely and efficiently"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-14T08:48:09.160472+00:00",
    "tn": "warehouse keeper",
@@ -5848,26 +5831,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-17T09:20:18.746089+00:00",
+   "tn": "pre sales product manager datacom",
+   "bn": "pre sales product manager datacom at huawei technologies ethiopia plc categories it computerscience softwareengineering telecommunications location ethiopia deadline jan 17 2027 career level senior 5 8 years number of people required 2 requirements requirementsbachelor s degree or above in computer science network engineering telecommunications or a related field at least 5 year of relevant experience in datacom pre sales or product marketing good knowledge of tcp ip routing switching vxlan spin",
+   "ln": [
+    "at huawei technologies ethiopia plc",
+    "career level senior 5 8 years",
+    "categories it computerscience softwareengineering telecommunications",
+    "number of people required 2",
+    "pre sales product manager datacom"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-17T09:10:26.084605+00:00",
-  "ethiojobsofficial": "2026-12-17T09:10:26.084605+00:00",
-  "ethreporterjobs": "2026-12-17T09:10:26.084605+00:00",
-  "freelance_ethio": "2026-12-17T09:10:26.084605+00:00",
-  "geezjobs_ethiopia": "2026-12-17T09:10:26.084605+00:00",
-  "Ethiojob1Vacancy": "2026-12-17T09:10:26.084605+00:00",
-  "Ethiojobs2000": "2026-12-17T09:10:26.084605+00:00",
-  "Ethiojobshubs": "2026-12-17T09:10:26.084605+00:00",
-  "ethio_job_vacancy1": "2026-12-17T09:10:26.084605+00:00",
-  "sera7": "2026-12-17T09:10:26.084605+00:00",
-  "vacancyforallethio": "2026-12-17T09:10:26.084605+00:00",
-  "josad_software": "2026-12-17T09:10:26.084605+00:00",
-  "michujobs": "2026-12-17T09:10:26.084605+00:00",
-  "ngojobethiopia": "2026-12-17T09:10:26.084605+00:00",
-  "ngovacancy": "2026-12-17T09:10:26.084605+00:00",
-  "vacancy3": "2026-12-17T09:10:26.084605+00:00",
-  "melat_nigussie_16": "2026-12-17T09:10:26.084605+00:00"
+  "etcareersjobs": "2026-12-17T09:20:18.746089+00:00",
+  "ethiojobsofficial": "2026-12-17T09:20:18.746089+00:00",
+  "ethreporterjobs": "2026-12-17T09:20:18.746089+00:00",
+  "freelance_ethio": "2026-12-17T09:20:18.746089+00:00",
+  "geezjobs_ethiopia": "2026-12-17T09:20:18.746089+00:00",
+  "Ethiojob1Vacancy": "2026-12-17T09:20:18.746089+00:00",
+  "Ethiojobs2000": "2026-12-17T09:20:18.746089+00:00",
+  "Ethiojobshubs": "2026-12-17T09:20:18.746089+00:00",
+  "ethio_job_vacancy1": "2026-12-17T09:20:18.746089+00:00",
+  "sera7": "2026-12-17T09:20:18.746089+00:00",
+  "vacancyforallethio": "2026-12-17T09:20:18.746089+00:00",
+  "josad_software": "2026-12-17T09:20:18.746089+00:00",
+  "michujobs": "2026-12-17T09:20:18.746089+00:00",
+  "ngojobethiopia": "2026-12-17T09:20:18.746089+00:00",
+  "ngovacancy": "2026-12-17T09:20:18.746089+00:00",
+  "vacancy3": "2026-12-17T09:20:18.746089+00:00",
+  "melat_nigussie_16": "2026-12-17T09:20:18.746089+00:00"
  },
  "alerted": {}
 }
