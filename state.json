@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3706,
-  "ethiojobsofficial": 18670,
+  "ethiojobsofficial": 18672,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109427,
-  "geezjobs_ethiopia": 26686,
+  "freelance_ethio": 109431,
+  "geezjobs_ethiopia": 26687,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67056,
   "Ethiojobshubs": 33880,
@@ -19,31 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "new jobs by hibret bank jobs opportunity dec 15 2026",
-   "bn": "new jobs by hibret bank jobs opportunity dec 15 2026 position 1 human capital officer i position 2 it system auditor i position 3 branch manager grade c position 4 branch manager grade d how to apply https elelanjobs com job hibret bank jobs opportunity dec 15 2026 deadline december 18th 2026",
-   "ln": [
-    "branch manager grade c",
-    "branch manager grade d",
-    "human capital officer i",
-    "it system auditor i"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "trainee banker",
-   "bn": "fresh graduates jobs by global bank ethiopia jobs opportunity dec 15 2026 position trainee banker education ba degree in accounting banking management or related fields experience no work experience required how to apply https elelanjobs com job global bank ethiopia jobs opportunity dec 15 2026 deadline december 19th 2026",
-   "ln": [
-    "trainee banker"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T08:21:24.103476+00:00",
    "tn": "new jobs by ethiopian roads administration jobs opportunity dec 15 2026",
@@ -5799,26 +5774,54 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-18T08:26:49.546050+00:00",
+   "tn": "senior it administrator",
+   "bn": "senior it administrator at repi soap detergent plc categories management fmcg manufacturing technology telecommunications location addis ababa deadline jan 14 2027 career level senior 5 8 years number of people required 1 requirements requirementseducation bachelor s degree in computer science computer engineering communications engineering software engineering information technology information systems or a related field experience minimum of 5 years of relevant experience in it infrastructure ",
+   "ln": [
+    "at repi soap detergent plc",
+    "career level senior 5 8 years",
+    "categories management fmcg manufacturing technology telecommunications",
+    "number of people required 1",
+    "senior it administrator"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T08:26:49.546050+00:00",
+   "tn": "ui ux designer",
+   "bn": "job title ui ux designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description softvalley technology plc is looking for a creative and motivated junior ui ux designer to join our growing technology team we are seeking an enthusiastic individual with a passion for designing user see the original post for full details soft valley technology plc verified company",
+   "ln": [
+    "job title ui ux designer",
+    "job type on site permanent full time",
+    "soft valley technology plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T08:10:54.235574+00:00",
-  "ethiojobsofficial": "2026-12-18T08:10:54.235574+00:00",
-  "ethreporterjobs": "2026-12-18T08:10:54.235574+00:00",
-  "freelance_ethio": "2026-12-18T08:10:54.235574+00:00",
-  "geezjobs_ethiopia": "2026-12-18T08:10:54.235574+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T08:10:54.235574+00:00",
-  "Ethiojobs2000": "2026-12-18T08:10:54.235574+00:00",
-  "Ethiojobshubs": "2026-12-18T08:10:54.235574+00:00",
-  "ethio_job_vacancy1": "2026-12-18T08:10:54.235574+00:00",
-  "sera7": "2026-12-18T08:10:54.235574+00:00",
-  "vacancyforallethio": "2026-12-18T08:10:54.235574+00:00",
-  "josad_software": "2026-12-18T08:10:54.235574+00:00",
-  "michujobs": "2026-12-18T08:10:54.235574+00:00",
-  "ngojobethiopia": "2026-12-18T08:10:54.235574+00:00",
-  "ngovacancy": "2026-12-18T08:10:54.235574+00:00",
-  "vacancy3": "2026-12-18T08:10:54.235574+00:00",
-  "melat_nigussie_16": "2026-12-18T08:10:54.235574+00:00"
+  "etcareersjobs": "2026-12-18T08:26:49.546050+00:00",
+  "ethiojobsofficial": "2026-12-18T08:26:49.546050+00:00",
+  "ethreporterjobs": "2026-12-18T08:26:49.546050+00:00",
+  "freelance_ethio": "2026-12-18T08:26:49.546050+00:00",
+  "geezjobs_ethiopia": "2026-12-18T08:26:49.546050+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T08:26:49.546050+00:00",
+  "Ethiojobs2000": "2026-12-18T08:26:49.546050+00:00",
+  "Ethiojobshubs": "2026-12-18T08:26:49.546050+00:00",
+  "ethio_job_vacancy1": "2026-12-18T08:26:49.546050+00:00",
+  "sera7": "2026-12-18T08:26:49.546050+00:00",
+  "vacancyforallethio": "2026-12-18T08:26:49.546050+00:00",
+  "josad_software": "2026-12-18T08:26:49.546050+00:00",
+  "michujobs": "2026-12-18T08:26:49.546050+00:00",
+  "ngojobethiopia": "2026-12-18T08:26:49.546050+00:00",
+  "ngovacancy": "2026-12-18T08:26:49.546050+00:00",
+  "vacancy3": "2026-12-18T08:26:49.546050+00:00",
+  "melat_nigussie_16": "2026-12-18T08:26:49.546050+00:00"
  },
  "alerted": {},
  "live": [
@@ -5977,6 +5980,58 @@
    "sc": "Ngojobethiopia",
    "pd": "18 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 255,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Senior IT Administrator",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 9,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Senior IT Administrator",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 93,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "UI/UX Designer",
+   "em": "SOFT VALLEY TECHNOLOGY PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 10,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "UI/UX Designer",
+   "em": "SOFT VALLEY TECHNOLOGY PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
