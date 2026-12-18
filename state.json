@@ -3,13 +3,13 @@
   "etcareersjobs": 3705,
   "ethiojobsofficial": 18669,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109401,
+  "freelance_ethio": 109405,
   "geezjobs_ethiopia": 26683,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67053,
+  "Ethiojobs2000": 67056,
   "Ethiojobshubs": 33880,
   "ethio_job_vacancy1": 22965,
-  "sera7": 28733,
+  "sera7": 28738,
   "vacancyforallethio": 14559,
   "josad_software": 5909,
   "michujobs": 8325,
@@ -19,63 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "freelance videographer video editor",
-   "bn": "job title freelance videographer video editor job type on site freelance work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description position freelance videographer video editor company hosea real estate location addis ababa ethiopia employment type freelance job summary hosea real estate is looking for a creative and experi see the original post for full details addis property marketing group plc verified company",
-   "ln": [
-    "addis property marketing group plc",
-    "employment type freelance",
-    "freelance videographer video editor",
-    "job summary",
-    "job title freelance videographer video editor",
-    "job type on site freelance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "senior accountant cost accountant",
-   "bn": "job title senior accountant cost accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 8th 2027 description job purpose to maintain reliable accounting records oversee assigned accounting activities prepare financial information analyze operational and product costs monitor budget variances and strength see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job purpose",
-    "job title senior accountant cost accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "human resource management",
-   "bn": "job title human resource management job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description 1 job perpose to lead the company s human resource function and ensure effective workforce planning recruitiment employee development performance management employee relations personnel admin see the original post for full details",
-   "ln": [
-    "job perpose",
-    "job title human resource management",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "marketing business development",
-   "bn": "job title marketing business development job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description 1 job purpose to develop implement and manage the companys marketing and business strategies its brand and market position identify new markets and contribute to sustainable revenue growth 1 see the original post for full details",
-   "ln": [
-    "job purpose",
-    "job title marketing business development",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T08:21:24.103476+00:00",
    "tn": "digital marketing officer",
@@ -5774,26 +5717,82 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-18T06:30:49.037995+00:00",
+   "tn": "graphics designer and social media manager",
+   "bn": "job title graphics designer and social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 30th 2026 description job vacancy graphic designer social media manager work location addis ababa ethiopia kehaiskepe adverting verified company",
+   "ln": [
+    "job title graphics designer and social media manager",
+    "job type on site permanent full time",
+    "kehaiskepe adverting"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T06:30:49.037995+00:00",
+   "tn": "accounting assistant junior accountant",
+   "bn": "job title accounting assistant junior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description profile recent graduates in accounting and finance or individuals with limited practical experience can work with close supervision structured training and mentoring to build a strong foundation see the original post for full details anhui antai technology co ltd verified company",
+   "ln": [
+    "anhui antai technology co ltd",
+    "job title accounting assistant junior accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T06:30:49.037995+00:00",
+   "tn": "zamzam bank job vacancy announcement",
+   "bn": "zamzam bank job vacancy announcement position 1 district digital banking officer ii minimum qualification and work experience b a degree in economics management accounting or other business related fields with 3 years of banking experience of which 2 year as digital banking officer in digital banking area place of work dire dawa district position 2 branch manager minimum qualification and work experience ba degree in economics management accounting or other business related fields with 5 years o",
+   "ln": [
+    "1 district digital banking officer ii",
+    "2 branch manager",
+    "3 banking business officer i",
+    "application letter",
+    "application procedure",
+    "knowledge of ifb is advantageous",
+    "language knowledge of local language is advantageous",
+    "place of work badessa and melka rafu",
+    "place of work dire dawa district",
+    "place of work dire dawa harar and chiro",
+    "updated cv"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T06:30:49.037995+00:00",
+   "tn": "bahir dar automotive engineering is looking to recruit qualified candidates to fill the",
+   "bn": "job vacancy announcement bahir dar automotive engineering is looking to recruit qualified candidates to fill the vacant position mentioned above therefore we would like to inform those who meet the requirements that they can register at the main office",
+   "ln": [],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T06:20:23.187042+00:00",
-  "ethiojobsofficial": "2026-12-18T06:20:23.187042+00:00",
-  "ethreporterjobs": "2026-12-18T06:20:23.187042+00:00",
-  "freelance_ethio": "2026-12-18T06:20:23.187042+00:00",
-  "geezjobs_ethiopia": "2026-12-18T06:20:23.187042+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T06:20:23.187042+00:00",
-  "Ethiojobs2000": "2026-12-18T06:20:23.187042+00:00",
-  "Ethiojobshubs": "2026-12-18T06:20:23.187042+00:00",
-  "ethio_job_vacancy1": "2026-12-18T06:20:23.187042+00:00",
-  "sera7": "2026-12-18T06:20:23.187042+00:00",
-  "vacancyforallethio": "2026-12-18T06:20:23.187042+00:00",
-  "josad_software": "2026-12-18T06:20:23.187042+00:00",
-  "michujobs": "2026-12-18T06:20:23.187042+00:00",
-  "ngojobethiopia": "2026-12-18T06:20:23.187042+00:00",
-  "ngovacancy": "2026-12-18T06:20:23.187042+00:00",
-  "vacancy3": "2026-12-18T06:20:23.187042+00:00",
-  "melat_nigussie_16": "2026-12-18T06:20:23.187042+00:00"
+  "etcareersjobs": "2026-12-18T06:30:49.037995+00:00",
+  "ethiojobsofficial": "2026-12-18T06:30:49.037995+00:00",
+  "ethreporterjobs": "2026-12-18T06:30:49.037995+00:00",
+  "freelance_ethio": "2026-12-18T06:30:49.037995+00:00",
+  "geezjobs_ethiopia": "2026-12-18T06:30:49.037995+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T06:30:49.037995+00:00",
+  "Ethiojobs2000": "2026-12-18T06:30:49.037995+00:00",
+  "Ethiojobshubs": "2026-12-18T06:30:49.037995+00:00",
+  "ethio_job_vacancy1": "2026-12-18T06:30:49.037995+00:00",
+  "sera7": "2026-12-18T06:30:49.037995+00:00",
+  "vacancyforallethio": "2026-12-18T06:30:49.037995+00:00",
+  "josad_software": "2026-12-18T06:30:49.037995+00:00",
+  "michujobs": "2026-12-18T06:30:49.037995+00:00",
+  "ngojobethiopia": "2026-12-18T06:30:49.037995+00:00",
+  "ngovacancy": "2026-12-18T06:30:49.037995+00:00",
+  "vacancy3": "2026-12-18T06:30:49.037995+00:00",
+  "melat_nigussie_16": "2026-12-18T06:30:49.037995+00:00"
  },
  "alerted": {}
 }
