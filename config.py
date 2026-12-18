@@ -271,6 +271,16 @@ CARD_ORIGINAL_QUOTE = True     # keep the original post in a collapsed quote at 
 # Second row of buttons under every post, e.g. [("BUIWORK Hub", "https://t.me/buiwork_hub")] ; [] = none
 EXTRA_BUTTONS = []
 
-# Your brand handle shown in the footer of every post: "Source: @source | @your_hub | #buiwork"
-# Use "buiwork_hub" while testing, change to "buiwork" when the Hub takes the main name. "" = hide.
-BRAND_HANDLE = "buiwork_hub"
+
+# ---------------------------------------------------------------------------
+# 10. HUB FEED AND EXPIRY
+# ---------------------------------------------------------------------------
+# Every job is also posted in the Hub, with an extra "View similar jobs" button that opens the job's
+# own field channel. Set HUB_CHAT = "" to turn the Hub feed off.
+HUB_CHAT = "@buiwork_hub"
+SIMILAR_BUTTON_TEXT = "View similar jobs"
+
+# After the deadline (East Africa Time) a post is edited into a compact EXPIRED card.
+EXPIRE_ENABLED = True
+MAX_EDITS_PER_RUN = 40
+SECONDS_BETWEEN_EDITS = 3.5
