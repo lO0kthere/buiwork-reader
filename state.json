@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3705,
+  "etcareersjobs": 3706,
   "ethiojobsofficial": 18669,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109414,
+  "freelance_ethio": 109416,
   "geezjobs_ethiopia": 26685,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67056,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "world vision ethiopia vacancy announcement",
-   "bn": "world vision ethiopia vacancy announcement world vision ethiopia would like to invites competent and interested candidates for the following position position 1 distribution supervisor position 2 meal officer position 3 community engagement and early warning officer position 4 store keeper how to apply for details use the link below and apply https sewaseweth com world vision ethiopia job 15 deadline december 18th 2026",
-   "ln": [
-    "community engagement and early warning officer",
-    "distribution supervisor",
-    "meal officer",
-    "store keeper"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "health"
-  },
   {
    "t": "2026-12-15T08:21:24.103476+00:00",
    "tn": "chilalo food complex vacancy announcement",
@@ -5772,26 +5758,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T07:10:21.609220+00:00",
+   "tn": "ethiopian skylight hotel 2 job vacancies",
+   "bn": "ethiopian skylight hotel 2 job vacancies ethiopian skylight hotel is hiring for the following positions 1 outlet supervisor 2 outlet manager location addis ababa qualifications ba degree or relevant diploma certificate depending on the position experience 6 9 years depending on qualifications and position deadline december 22 2026 how to apply submit your application in person to ethiopian skylight hotel human resources office apply see details https etcareers com jobs outlet supervisor and outl",
+   "ln": [
+    "outlet manager",
+    "outlet supervisor"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T07:00:29.578033+00:00",
-  "ethiojobsofficial": "2026-12-18T07:00:29.578033+00:00",
-  "ethreporterjobs": "2026-12-18T07:00:29.578033+00:00",
-  "freelance_ethio": "2026-12-18T07:00:29.578033+00:00",
-  "geezjobs_ethiopia": "2026-12-18T07:00:29.578033+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T07:00:29.578033+00:00",
-  "Ethiojobs2000": "2026-12-18T07:00:29.578033+00:00",
-  "Ethiojobshubs": "2026-12-18T07:00:29.578033+00:00",
-  "ethio_job_vacancy1": "2026-12-18T07:00:29.578033+00:00",
-  "sera7": "2026-12-18T07:00:29.578033+00:00",
-  "vacancyforallethio": "2026-12-18T07:00:29.578033+00:00",
-  "josad_software": "2026-12-18T07:00:29.578033+00:00",
-  "michujobs": "2026-12-18T07:00:29.578033+00:00",
-  "ngojobethiopia": "2026-12-18T07:00:29.578033+00:00",
-  "ngovacancy": "2026-12-18T07:00:29.578033+00:00",
-  "vacancy3": "2026-12-18T07:00:29.578033+00:00",
-  "melat_nigussie_16": "2026-12-18T07:00:29.578033+00:00"
+  "etcareersjobs": "2026-12-18T07:10:21.609220+00:00",
+  "ethiojobsofficial": "2026-12-18T07:10:21.609220+00:00",
+  "ethreporterjobs": "2026-12-18T07:10:21.609220+00:00",
+  "freelance_ethio": "2026-12-18T07:10:21.609220+00:00",
+  "geezjobs_ethiopia": "2026-12-18T07:10:21.609220+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T07:10:21.609220+00:00",
+  "Ethiojobs2000": "2026-12-18T07:10:21.609220+00:00",
+  "Ethiojobshubs": "2026-12-18T07:10:21.609220+00:00",
+  "ethio_job_vacancy1": "2026-12-18T07:10:21.609220+00:00",
+  "sera7": "2026-12-18T07:10:21.609220+00:00",
+  "vacancyforallethio": "2026-12-18T07:10:21.609220+00:00",
+  "josad_software": "2026-12-18T07:10:21.609220+00:00",
+  "michujobs": "2026-12-18T07:10:21.609220+00:00",
+  "ngojobethiopia": "2026-12-18T07:10:21.609220+00:00",
+  "ngovacancy": "2026-12-18T07:10:21.609220+00:00",
+  "vacancy3": "2026-12-18T07:10:21.609220+00:00",
+  "melat_nigussie_16": "2026-12-18T07:10:21.609220+00:00"
  },
  "alerted": {}
 }
