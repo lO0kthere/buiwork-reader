@@ -9,7 +9,7 @@
   "Ethiojobs2000": 67053,
   "Ethiojobshubs": 33880,
   "ethio_job_vacancy1": 22965,
-  "sera7": 28731,
+  "sera7": 28733,
   "vacancyforallethio": 14558,
   "josad_software": 5909,
   "michujobs": 8325,
@@ -19,41 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "amg holding new job vacancy",
-   "bn": "amg holding new job vacancy amg steel factory would like to invite qualified and interested applicants for the following vacant positions position 1 junior mechanical engineer position 2 junior electrical engineer position 3 commercial director position 4 adjuster position 5 machinist position 6 auto electrician position 7 safety officer position 8 senior public relations expert how to apply https abayjobs com amg holdings jobs vacancy 6357 deadline december 15 2026 share forward for your belove",
-   "ln": [
-    "auto electrician",
-    "commercial director",
-    "junior electrical engineer",
-    "junior mechanical engineer",
-    "safety officer",
-    "senior public relations expert",
-    "share forward for your beloved"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "az plc new job vacancy",
-   "bn": "az plc new job vacancy az plc is a company that has been in trading business for over 30 years in ethiopian market position 1 junior tube miller machine operator position 2 product packer position 3 junior slitting machine operator position 4 junior electrician position 5 welder position 6 senior welder position 7 production maintenance supervisor position 8 marketing manager how to apply https abayjobs com az jobs vacancy 6359 deadline december 15 2026 share forward for your beloved",
-   "ln": [
-    "junior electrician",
-    "junior slitting machine operator",
-    "junior tube miller machine operator",
-    "marketing manager",
-    "product packer",
-    "production maintenance supervisor",
-    "senior welder",
-    "share forward for your beloved"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-15T06:07:48.117886+00:00",
    "tn": "ethio tebib general hospital job vacancy",
@@ -5796,26 +5761,60 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T05:50:21.487597+00:00",
+   "tn": "yegna microfinance job vacancy announcement",
+   "bn": "yegna microfinance job vacancy announcement positions 1 digital risk fraud officer educational background ba degree in finance risk management information technology or a related field certification in fraud examination or aml e g cfe cams is an advantage experience 1 minimum of 2 5 years of experience in fraud risk management aml cft or digital banking risk 2 experience with fraud monitoring tools and digital banking channels preferred duty station addis ababa positions 2 credit marketing offic",
+   "ln": [
+    "duty station addis ababa",
+    "s 1 digital risk fraud officer",
+    "s 2 credit marketing officer",
+    "s 3 contact center supervisor",
+    "s 4 sales officer contractual",
+    "s 5 motorist"
+   ],
+   "ct": [
+    "talent1@yegnamicrofinance.com"
+   ],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T05:50:21.487597+00:00",
+   "tn": "customer service officer maker",
+   "bn": "dashen bank job vacancy announcement position customer service officer maker job summary the customer service officer maker is responsible to make front office customer service support at the branch s he will handle account maintenance payment and collection transactions and respond to customer enquiries handle cash and non cash transactions and all customer requests at the branch academic and professional qualifications bachelor degree in a business related field e g marketing management accoun",
+   "ln": [
+    "2024 25 and 26 graduates only",
+    "customer service officer maker",
+    "gpa 2 5 and above",
+    "job summary",
+    "place of work branches under mekelle district",
+    "year of graduation"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T05:40:19.731262+00:00",
-  "ethiojobsofficial": "2026-12-18T05:40:19.731262+00:00",
-  "ethreporterjobs": "2026-12-18T05:40:19.731262+00:00",
-  "freelance_ethio": "2026-12-18T05:40:19.731262+00:00",
-  "geezjobs_ethiopia": "2026-12-18T05:40:19.731262+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T05:40:19.731262+00:00",
-  "Ethiojobs2000": "2026-12-18T05:40:19.731262+00:00",
-  "Ethiojobshubs": "2026-12-18T05:40:19.731262+00:00",
-  "ethio_job_vacancy1": "2026-12-18T05:40:19.731262+00:00",
-  "sera7": "2026-12-18T05:40:19.731262+00:00",
-  "vacancyforallethio": "2026-12-18T05:40:19.731262+00:00",
-  "josad_software": "2026-12-18T05:40:19.731262+00:00",
-  "michujobs": "2026-12-18T05:40:19.731262+00:00",
-  "ngojobethiopia": "2026-12-18T05:40:19.731262+00:00",
-  "ngovacancy": "2026-12-18T05:40:19.731262+00:00",
-  "vacancy3": "2026-12-18T05:40:19.731262+00:00",
-  "melat_nigussie_16": "2026-12-18T05:40:19.731262+00:00"
+  "etcareersjobs": "2026-12-18T05:50:21.487597+00:00",
+  "ethiojobsofficial": "2026-12-18T05:50:21.487597+00:00",
+  "ethreporterjobs": "2026-12-18T05:50:21.487597+00:00",
+  "freelance_ethio": "2026-12-18T05:50:21.487597+00:00",
+  "geezjobs_ethiopia": "2026-12-18T05:50:21.487597+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T05:50:21.487597+00:00",
+  "Ethiojobs2000": "2026-12-18T05:50:21.487597+00:00",
+  "Ethiojobshubs": "2026-12-18T05:50:21.487597+00:00",
+  "ethio_job_vacancy1": "2026-12-18T05:50:21.487597+00:00",
+  "sera7": "2026-12-18T05:50:21.487597+00:00",
+  "vacancyforallethio": "2026-12-18T05:50:21.487597+00:00",
+  "josad_software": "2026-12-18T05:50:21.487597+00:00",
+  "michujobs": "2026-12-18T05:50:21.487597+00:00",
+  "ngojobethiopia": "2026-12-18T05:50:21.487597+00:00",
+  "ngovacancy": "2026-12-18T05:50:21.487597+00:00",
+  "vacancy3": "2026-12-18T05:50:21.487597+00:00",
+  "melat_nigussie_16": "2026-12-18T05:50:21.487597+00:00"
  },
  "alerted": {}
 }
