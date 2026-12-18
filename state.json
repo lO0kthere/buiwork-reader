@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3706,
-  "ethiojobsofficial": 18672,
+  "ethiojobsofficial": 18673,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109435,
+  "freelance_ethio": 109439,
   "geezjobs_ethiopia": 26688,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67056,
@@ -19,53 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "ethiopian railways corporation has announced a vacancy for 22 positions across 17",
-   "bn": "ethiopian railways corporation has announced a vacancy for 22 positions across 17 different categories ethiopian railways corporation vacancy announcement 2026 the positions are available for candidates with diploma degree and master s qualifications in fields such as electrical engineering industrial electrical engineering control engineering management logistics supply chain management transport management business administration construction technology accounting finance purchasing economics ",
-   "ln": [],
-   "ct": [],
-   "src": "sera7",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-15T08:21:24.103476+00:00",
-   "tn": "kidus petros specialized hospital is seeking to hire qualified candidates for the",
-   "bn": "kidus petros specialized hospital is seeking to hire qualified candidates for the following open positions on a contract basis therefore we would like to inform interested applicants that those who meet the requirements listed below can register online through the hospital s website using the link provided starting from november 5 2019 and ending on november 9 2019 registration https forms gle mfgrhrx26wgyxhit7",
-   "ln": [],
-   "ct": [],
-   "src": "sera7",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T08:40:28.615001+00:00",
-   "tn": "general manager",
-   "bn": "general manager at east africa business group categories business administration management location addis ababa deadline jan 15 2027 career level executive vp director experience level 8 12 years number of people required 1 requirements educational qualificationsa minimum of a master s degree ma mba msc in business administration hospitality management hotel and tourism management event management or a related field a strong academic background in business administration management hospitality ",
-   "ln": [
-    "at east africa business group",
-    "career level executive vp director",
-    "categories business administration management",
-    "general manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T08:40:28.615001+00:00",
-   "tn": "development of the isa for lce adoption roadmap and delivery of sensitization workshops in ethiopia",
-   "bn": "development of the isa for lce adoption roadmap and delivery of sensitization workshops in ethiopia at expertise france categories accounting finance business administration economics location addis ababa deadline jan 01 2027 career level executive vp director number of people required 1 requirements required profile required expertise and profilenumber of experts per assignment expertise france seeks to contract one individual local expert an ethiopian national or a person legally resident and ",
-   "ln": [
-    "at expertise france",
-    "career level executive vp director",
-    "categories accounting finance business administration economics",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T08:40:28.615001+00:00",
    "tn": "general manager",
@@ -5767,26 +5720,85 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-18T08:50:24.647076+00:00",
+   "tn": "liaison officer",
+   "bn": "liaison officer at kerchanshe trading company categories legal communications media journalism location addis ababa deadline dec 24 2026 career level junior level 1 3 years number of people required 2 requirements qualificationba in public relations law management or related fields of studyexperience at least 2 years of relevant work experience strong experience in government relations and institutional coordination ability to establish and maintain effective relationships with government office",
+   "ln": [
+    "career level junior level 1 3 years",
+    "categories legal communications media journalism",
+    "liaison officer",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T08:50:24.647076+00:00",
+   "tn": "sales person",
+   "bn": "job title sales person job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description product knowledge demonstration customers registrations strives to meet customers need expectations complain reporting resolution order process daily sale report more moringa farms plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title sales person",
+    "job type on site permanent full time",
+    "moringa farms plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T08:50:24.647076+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description maintain petty cash records verify supporting financial documents record accounts payable and accounts receivable ensure proper documentation of every transaction prepare daily cash and bank repor see the original post for full details hope star buisness group plc verified company",
+   "ln": [
+    "ensure proper documentation of every transaction",
+    "hope star buisness group plc",
+    "job title accountant",
+    "job type on site permanent full time",
+    "maintain petty cash records",
+    "record accounts payable and accounts receivable",
+    "verify supporting financial documents"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T08:50:24.647076+00:00",
+   "tn": "food and beverage f b officer",
+   "bn": "job title food and beverage f b officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 2nd 2027 description job summary the food and beverage officer is responsible for monitoring and controlling food and beverage operations across all branches to ensure food quality service standards hygiene cost effic see the original post for full details chanoly smooth trading verified company",
+   "ln": [
+    "chanoly smooth trading",
+    "job summary",
+    "job title food and beverage f b officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T08:40:26.258958+00:00",
-  "ethiojobsofficial": "2026-12-18T08:40:26.258958+00:00",
-  "ethreporterjobs": "2026-12-18T08:40:26.258958+00:00",
-  "freelance_ethio": "2026-12-18T08:40:26.258958+00:00",
-  "geezjobs_ethiopia": "2026-12-18T08:40:26.258958+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T08:40:26.258958+00:00",
-  "Ethiojobs2000": "2026-12-18T08:40:26.258958+00:00",
-  "Ethiojobshubs": "2026-12-18T08:40:26.258958+00:00",
-  "ethio_job_vacancy1": "2026-12-18T08:40:26.258958+00:00",
-  "sera7": "2026-12-18T08:40:26.258958+00:00",
-  "vacancyforallethio": "2026-12-18T08:40:26.258958+00:00",
-  "josad_software": "2026-12-18T08:40:26.258958+00:00",
-  "michujobs": "2026-12-18T08:40:26.258958+00:00",
-  "ngojobethiopia": "2026-12-18T08:40:26.258958+00:00",
-  "ngovacancy": "2026-12-18T08:40:26.258958+00:00",
-  "vacancy3": "2026-12-18T08:40:26.258958+00:00",
-  "melat_nigussie_16": "2026-12-18T08:40:26.258958+00:00"
+  "etcareersjobs": "2026-12-18T08:50:24.647076+00:00",
+  "ethiojobsofficial": "2026-12-18T08:50:24.647076+00:00",
+  "ethreporterjobs": "2026-12-18T08:50:24.647076+00:00",
+  "freelance_ethio": "2026-12-18T08:50:24.647076+00:00",
+  "geezjobs_ethiopia": "2026-12-18T08:50:24.647076+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T08:50:24.647076+00:00",
+  "Ethiojobs2000": "2026-12-18T08:50:24.647076+00:00",
+  "Ethiojobshubs": "2026-12-18T08:50:24.647076+00:00",
+  "ethio_job_vacancy1": "2026-12-18T08:50:24.647076+00:00",
+  "sera7": "2026-12-18T08:50:24.647076+00:00",
+  "vacancyforallethio": "2026-12-18T08:50:24.647076+00:00",
+  "josad_software": "2026-12-18T08:50:24.647076+00:00",
+  "michujobs": "2026-12-18T08:50:24.647076+00:00",
+  "ngojobethiopia": "2026-12-18T08:50:24.647076+00:00",
+  "ngovacancy": "2026-12-18T08:50:24.647076+00:00",
+  "vacancy3": "2026-12-18T08:50:24.647076+00:00",
+  "melat_nigussie_16": "2026-12-18T08:50:24.647076+00:00"
  },
  "alerted": {},
  "live": [
@@ -6049,6 +6061,110 @@
    "sc": "geezjobs_ethiopia",
    "pd": "18 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 257,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Liaison Officer",
+   "em": "Kerchanshe Trading Company",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 13,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Liaison Officer",
+   "em": "Kerchanshe Trading Company",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 258,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Sales Person",
+   "em": "Moringa Farms plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 14,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Sales Person",
+   "em": "Moringa Farms plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 259,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Accountant",
+   "em": "HOPE STAR BUISNESS GROUP PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 15,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Accountant",
+   "em": "HOPE STAR BUISNESS GROUP PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 36,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Food and Beverage (F&B) Officer",
+   "em": "Chanoly smooth trading",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 16,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Food and Beverage (F&B) Officer",
+   "em": "Chanoly smooth trading",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
