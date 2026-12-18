@@ -3,14 +3,14 @@
   "etcareersjobs": 3704,
   "ethiojobsofficial": 18669,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109392,
+  "freelance_ethio": 109393,
   "geezjobs_ethiopia": 26683,
   "Ethiojob1Vacancy": 45694,
   "Ethiojobs2000": 67053,
   "Ethiojobshubs": 33880,
   "ethio_job_vacancy1": 22965,
   "sera7": 28733,
-  "vacancyforallethio": 14558,
+  "vacancyforallethio": 14559,
   "josad_software": 5909,
   "michujobs": 8325,
   "ngojobethiopia": 1306,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2874
  },
  "posted": [
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "ethio tebib general hospital job vacancy",
-   "bn": "ethio tebib general hospital job vacancy ethio tebib general hospital is one of the larger private hospitals in addis ababa ethiopia position 1 receptionist position 2 icu nurse position 3 phlebotomy position 4 senior dialysis nurse position 5 clinical pharmacy position 6 senior biomedical engineer position 7 hotel and tourism manager position 8 senior nurse professional how to apply https abayjobs com ethio tebib general hospitaljobs vacancy deadline december 15 2026 share forward for your belo",
-   "ln": [
-    "clinical pharmacy",
-    "icu nurse",
-    "senior biomedical engineer",
-    "senior dialysis nurse",
-    "senior nurse professional",
-    "share forward for your beloved"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "health"
-  },
   {
    "t": "2026-12-15T06:39:16.583389+00:00",
    "tn": "ehs officer",
@@ -5795,26 +5779,40 @@
    "ct": [],
    "src": "sera7",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-18T06:00:48.268339+00:00",
+   "tn": "store keeper",
+   "bn": "job title store keeper job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 24th 2026 description yoab trading plc is seeking an organized reliable and detail oriented store keeper to manage daily warehouse and store operations the ideal candidate will oversee the receiving storing issuing a see the original post for full details yoab trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title store keeper",
+    "job type on site permanent full time",
+    "yoab trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T05:50:21.487597+00:00",
-  "ethiojobsofficial": "2026-12-18T05:50:21.487597+00:00",
-  "ethreporterjobs": "2026-12-18T05:50:21.487597+00:00",
-  "freelance_ethio": "2026-12-18T05:50:21.487597+00:00",
-  "geezjobs_ethiopia": "2026-12-18T05:50:21.487597+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T05:50:21.487597+00:00",
-  "Ethiojobs2000": "2026-12-18T05:50:21.487597+00:00",
-  "Ethiojobshubs": "2026-12-18T05:50:21.487597+00:00",
-  "ethio_job_vacancy1": "2026-12-18T05:50:21.487597+00:00",
-  "sera7": "2026-12-18T05:50:21.487597+00:00",
-  "vacancyforallethio": "2026-12-18T05:50:21.487597+00:00",
-  "josad_software": "2026-12-18T05:50:21.487597+00:00",
-  "michujobs": "2026-12-18T05:50:21.487597+00:00",
-  "ngojobethiopia": "2026-12-18T05:50:21.487597+00:00",
-  "ngovacancy": "2026-12-18T05:50:21.487597+00:00",
-  "vacancy3": "2026-12-18T05:50:21.487597+00:00",
-  "melat_nigussie_16": "2026-12-18T05:50:21.487597+00:00"
+  "etcareersjobs": "2026-12-18T06:00:48.268339+00:00",
+  "ethiojobsofficial": "2026-12-18T06:00:48.268339+00:00",
+  "ethreporterjobs": "2026-12-18T06:00:48.268339+00:00",
+  "freelance_ethio": "2026-12-18T06:00:48.268339+00:00",
+  "geezjobs_ethiopia": "2026-12-18T06:00:48.268339+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T06:00:48.268339+00:00",
+  "Ethiojobs2000": "2026-12-18T06:00:48.268339+00:00",
+  "Ethiojobshubs": "2026-12-18T06:00:48.268339+00:00",
+  "ethio_job_vacancy1": "2026-12-18T06:00:48.268339+00:00",
+  "sera7": "2026-12-18T06:00:48.268339+00:00",
+  "vacancyforallethio": "2026-12-18T06:00:48.268339+00:00",
+  "josad_software": "2026-12-18T06:00:48.268339+00:00",
+  "michujobs": "2026-12-18T06:00:48.268339+00:00",
+  "ngojobethiopia": "2026-12-18T06:00:48.268339+00:00",
+  "ngovacancy": "2026-12-18T06:00:48.268339+00:00",
+  "vacancy3": "2026-12-18T06:00:48.268339+00:00",
+  "melat_nigussie_16": "2026-12-18T06:00:48.268339+00:00"
  },
  "alerted": {}
 }
