@@ -1,416 +1,24 @@
 {
  "last_id": {
-  "etcareersjobs": 3709,
+  "etcareersjobs": 3710,
   "ethiojobsofficial": 18727,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109483,
-  "geezjobs_ethiopia": 26688,
+  "freelance_ethio": 109491,
+  "geezjobs_ethiopia": 26697,
   "Ethiojob1Vacancy": 45694,
-  "Ethiojobs2000": 67056,
-  "Ethiojobshubs": 33880,
-  "ethio_job_vacancy1": 22967,
-  "sera7": 28738,
-  "vacancyforallethio": 14559,
-  "josad_software": 5909,
+  "Ethiojobs2000": 67059,
+  "Ethiojobshubs": 33894,
+  "ethio_job_vacancy1": 22976,
+  "sera7": 28758,
+  "vacancyforallethio": 14568,
+  "josad_software": 5914,
   "michujobs": 8325,
   "ngojobethiopia": 1307,
   "ngovacancy": 28,
   "vacancy3": 23151,
-  "melat_nigussie_16": 2874
+  "melat_nigussie_16": 2875
  },
  "posted": [
-  {
-   "t": "2026-12-15T11:10:19.211339+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation 15 500 etb monthly deadline december 23rd 2026 description accountant main role and responsibilities maintaining records of financial transactions by posting and verifying reconciling general ledger record and document company financial transactions see the original post for full details",
-   "ln": [
-    "job title accountant",
-    "job type on site permanent full time",
-    "main role and responsibilities",
-    "maintaining records of financial transactions by posting and verifying",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T11:10:19.211339+00:00",
-   "tn": "general practitioner",
-   "bn": "job title general practitioner job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 20th 2026 description we want a person who is interested in working as practitioner sante medical center verified company",
-   "ln": [
-    "job title general practitioner",
-    "job type on site permanent full time",
-    "sante medical center"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T11:20:30.180605+00:00",
-   "tn": "nurse",
-   "bn": "job title nurse job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 20th 2026 description the person should have a degree or diploma in nursing and valid nursing license sante medical center verified company",
-   "ln": [
-    "job title nurse",
-    "job type on site permanent full time",
-    "sante medical center"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T11:20:30.180605+00:00",
-   "tn": "parking and security supervisor",
-   "bn": "job title parking and security supervisor job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 31st 2026 description job purpose to supervise and coordinate all parking and security operations of redat healthcare ensuring the safety of patients visitors employees vehicles and organizational property the positi see the original post for full details redat health care plc verified company",
-   "ln": [
-    "applicants needed male",
-    "job purpose",
-    "job title parking and security supervisor",
-    "job type on site permanent full time",
-    "redat health care plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T11:30:30.745519+00:00",
-   "tn": "general service",
-   "bn": "job title general service job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 15th 2026 description diploma or degree in plumbing and maintenance the person must have hands on experience in plumbing and maintenanace sante medical center verified company",
-   "ln": [
-    "job title general service",
-    "job type on site permanent full time",
-    "sante medical center"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T11:30:30.745519+00:00",
-   "tn": "manager",
-   "bn": "job title manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 21st 2026 description 1 main roles and responsibilities oversee daily salon operations and ensure smooth workflow supervise coordinate and manage salon staff ensure excellent customer service and client satisfaction see the original post for full details el roi women s and men s salon verified company",
-   "ln": [
-    "el roi women s and men s salon",
-    "ensure excellent customer service and client satisfaction",
-    "job title manager",
-    "job type on site permanent full time",
-    "main roles and responsibilities",
-    "oversee daily salon operations and ensure smooth workflow",
-    "see the original post for full details",
-    "supervise coordinate and manage salon staff"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T11:50:17.021193+00:00",
-   "tn": "junior marketing officer",
-   "bn": "job title junior marketing officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 19th 2026 description ait technology is a fast growing ethiopian technology tech solutions job summary we are seeking an energetic detail oriented junior marketing officer to drive our b2b and b2c marketing efforts yo see the original post for full details ait technologies verified company",
-   "ln": [
-    "ait technologies",
-    "job summary",
-    "job title junior marketing officer",
-    "job type hybrid permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T11:50:17.021193+00:00",
-   "tn": "sales team leader",
-   "bn": "job title sales team leader job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 20th 2026 description dorina engineering is a growing supplier of a wide range of water pumps renewable power backup system and related electromechanical products and services the company is based in addis ababa and is see the original post for full details dorina engineering verified company",
-   "ln": [
-    "dorina engineering",
-    "job title sales team leader",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-15T11:50:17.021193+00:00",
-   "tn": "sales supervision",
-   "bn": "job title sales supervision job type on site permanent full time work location others ethiopia salary compensation monthly deadline december 21st 2026 description key responsibilities supervise guide and evaluate field sales representatives and route distribution crews to achieve established daily weekly and monthly sales volume and revenue targets see the original post for full details ok bottling and beverage sc verified company",
-   "ln": [
-    "job title sales supervision",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "ok bottling and beverage sc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T11:50:17.021193+00:00",
-   "tn": "",
-   "bn": "deadline 2026 12 21 enat bank s c invites qualified applicants for the senior vacant job positions position 1 general maintenance clerk requirements diploma or level iv certificates in general mechanics electricity and office equipment maintenance or in related field with two 2 years of relevant experience position 2 senior customer service specialist qualification ba in accounting finance banking finance management business management economics marketing management and any other related fields ",
-   "ln": [
-    "general maintenance clerk",
-    "senior customer service specialist"
-   ],
-   "ct": [
-    "0261221"
-   ],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:00:24.142415+00:00",
-   "tn": "business development officer",
-   "bn": "business development officer at mary joy ethiopia categories business administration businessdevelopment development projectmanagement economics management research socialsciences communityservice location addis ababa deadline jan 15 2027 career level mid level 3 5 years number of people required 1 requirements required qualifications and experiencebachelor s degree in business administration development studies economics management project management or a related field at least 3 years of relev",
-   "ln": [
-    "at mary joy ethiopia",
-    "business development officer",
-    "career level mid level 3 5 years",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:00:24.142415+00:00",
-   "tn": "junior business development officer",
-   "bn": "job title junior business development officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 19th 2026 description ait technology is a fast growing ethiopian technology tech solutions job summary we are seeking a driven target oriented junior business development officer to help expand our client base across bo see the original post for full details ait technologies verified company",
-   "ln": [
-    "ait technologies",
-    "job summary",
-    "job title junior business development officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:00:24.142415+00:00",
-   "tn": "business operations manager",
-   "bn": "job title business operations manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline december 29th 2026 description job overview we are looking for a responsible organized trustworthy and proactive business operations manager to oversee daily operations staff inventory customers sales and business performan see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job overview",
-    "job title business operations manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:00:24.142415+00:00",
-   "tn": "junior officers",
-   "bn": "fresh graduates jobs by ethiopian capital market authority jobs opportunity dec 15 2026 position junior officers bachelor s degree in economics law finance business administration management accounting and finance strategic management public policy it statistics journalism monitoring evaluation or a closely related field from an accredited institution how to apply https elelanjobs com job ethiopian capital market authority jobs opportunity dec 15 2026 deadline december 24th 2026",
-   "ln": [
-    "junior officers"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:00:24.142415+00:00",
-   "tn": "sales assistant",
-   "bn": "new jobs by alvima foods complex plc jobs opportunity dec 15 2026 position sales assistant educational qualification diploma or ba degree in marketing and sales or marketing management or accounting or any other related field how to apply https elelanjobs com job alvima foods complex plc jobs opportunity dec 15 2026 deadline december 21th 2026",
-   "ln": [
-    "sales assistant"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:10:22.405877+00:00",
-   "tn": "sino truck driver without trailer",
-   "bn": "sino truck driver without trailer at abbahawa trading plc categories naturalsciences socialsciences communityservice location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 4 requirements education qualification completion of grade 12 possession of a former valid level 5 driving license or level 3 dry cargo vehicle driving license experience minimum of 6 years of related driving experience",
-   "ln": [
-    "at abbahawa trading plc",
-    "career level senior 5 8 years",
-    "categories naturalsciences socialsciences communityservice",
-    "number of people required 4",
-    "sino truck driver without trailer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T12:10:22.405877+00:00",
-   "tn": "junior nurse",
-   "bn": "junior nurse at washington healthcare plc categories healthcare location addis ababa deadline dec 25 2026 career level junior level 1 3 years number of people required 2 requirements required minimum qualificationsdiploma or degree in nursing from an accredited institution valid nursing license registration to practice at least 1 year of clinical nursing experience in a hospital setting preferred bachelor s degree in nursing experience or rotations in inpatient wards and opd knowledge skills and",
-   "ln": [
-    "at washington healthcare plc",
-    "career level junior level 1 3 years",
-    "categories healthcare",
-    "junior nurse",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T12:10:22.405877+00:00",
-   "tn": "new jobs by ayat jobs opportunity dec 15 2026",
-   "bn": "new jobs by ayat jobs opportunity dec 15 2026 1 sanitary engineer bachelor s degree in sanitary engineering or relevant fields of study 2 data collector level 2 3 4 in construction management or related fields of study 3 site store clerk 10 3 or diploma equivalent in logistics warehouse management office management or related fields of study how to apply https elelanjobs com job ayat jobs opportunity dec 15 2026 deadline december 23th 2026",
-   "ln": [
-    "data collector",
-    "new jobs by ayat jobs opportunity dec 15 2026",
-    "sanitary engineer",
-    "site store clerk"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T12:30:24.716107+00:00",
-   "tn": "senior nurse",
-   "bn": "senior nurse at washington healthcare plc categories healthcare location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 3 requirements required minimum qualificationsdiploma or degree in nursing from an accredited institution valid nursing license registration to practice minimum 5 7 years of professional clinical nursing experience including experience across inpatient wards opd and other departments preferred bachelor s degree in nursing experience in ",
-   "ln": [
-    "at washington healthcare plc",
-    "career level senior 5 8 years",
-    "categories healthcare",
-    "number of people required 3",
-    "senior nurse"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T12:30:24.716107+00:00",
-   "tn": "live stream host anchors",
-   "bn": "job title live stream host anchors job type on site part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 12th 2027 description kokeb star media digital con production is looking for confident talented and energetic anchors to join our entertainment live streaming team if you love performing engaging with people and c see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title live stream host anchors",
-    "job type on site part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-15T12:30:24.716107+00:00",
-   "tn": "new jobs by enat bank jobs opportunity dec 15 2026",
-   "bn": "new jobs by enat bank jobs opportunity dec 15 2026 position 1 general maintenance clerk job requirements diploma or level iv certificates in general mechanics electricity and office equipment maintenance or in related field position 2 senior customer service specialist qualification ba in accounting finance banking finance management business management economics marketing management and any other related fields position 3 branch manager grade c job requirements ba in accounting finance banking ",
-   "ln": [
-    "branch manager grade c",
-    "general maintenance clerk",
-    "senior customer service specialist"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:40:18.248411+00:00",
-   "tn": "hr administration officer",
-   "bn": "hr administration officer at az pipe manufacturing categories humanresource recruitment location addis ababa deadline jan 15 2027 career level junior level 1 3 years number of people required 1 requirements second degree from a recognized university college in business management public administration organisational leadership business administration or another relevant field of study orfirst degree from a recognized university college in business management public administration organisational ",
-   "ln": [
-    "at az pipe manufacturing",
-    "career level junior level 1 3 years",
-    "categories humanresource recruitment",
-    "hr administration officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T12:40:18.248411+00:00",
-   "tn": "senior project manager",
-   "bn": "job title senior project manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description lead and manage construction projects from planning to completion oversee project budgets schedules quality and resource utilization coordinate consultants contractors engin see the original post for full details wb interior verified company",
-   "ln": [
-    "job title senior project manager",
-    "job type on site permanent full time",
-    "lead and manage construction projects from planning to completion",
-    "oversee project budgets schedules quality and resource utilization",
-    "wb interior"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-15T12:50:23.801036+00:00",
-   "tn": "camera man",
-   "bn": "camera man company geez stars film production employment fulltime permanent place of work addis ababa bole brass salary etb 15 000 25 000 net deadline date december 29 2026 14 days left job summary geez stars film production is seeking a skilled and creative cameraman to capture high quality video footage for film and production projects the ideal candidate should have practical camera operation experience a good eye for visual composition and the ability to produce engaging visual content video",
-   "ln": [
-    "camera man",
-    "employment fulltime permanent",
-    "job summary",
-    "place of work addis ababa bole brass",
-    "practical knowledge of camera equipment and video shooting techniques",
-    "video editing skills are highly preferred"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-15T13:00:20.529196+00:00",
-   "tn": "sales expert",
-   "bn": "job title sales expert job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description to apply https forms gle pfp4q8sbbqweqmq49 zergaw cloud is a leading cloud services provider in ethiopia established in 2019 by a team of experienced and passionate ict experts with a deep unders see the original post for full details zerga technology s c verified company",
-   "ln": [
-    "job title sales expert",
-    "job type on site permanent full time",
-    "zerga technology s c"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T13:00:20.529196+00:00",
-   "tn": "part time book sales",
-   "bn": "job title part time book sales job type remote part time work location addis ababa ethiopia salary compensation fixed one time deadline december 29th 2026 description we are seeking a part time specialist with deep knowledge of books and the book market experience working in a bookstore or book sales is strongly preferred note this is a unique non retail role l see the original post for full details",
-   "ln": [
-    "job title part time book sales",
-    "job type remote part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T13:10:19.551043+00:00",
-   "tn": "branch business manager i for adama fifb nur branch",
-   "bn": "branch business manager i for adama fifb nur branch at dashen bank s c categories banking insurance business administration location adama deadline dec 24 2026 career level senior 5 8 years number of people required 1 requirements academic and professional qualificationsbachelor degree in a business related field e g marketing management accounting management economics business administration information technology or any other equivalent fieldsexperience minimum of seven 7 years relevant experi",
-   "ln": [
-    "at dashen bank s c",
-    "branch business manager i for adama fifb nur branch",
-    "career level senior 5 8 years",
-    "categories banking insurance business administration",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-15T13:10:19.551043+00:00",
-   "tn": "human resource officer",
-   "bn": "human resource officer at ambaye general trading plc categories management socialsciences communityservice location adiss abeba deadline jan 15 2027 career level mid level 3 5 years number of people required 1 requirements ba in human resource management management or another related field of study",
-   "ln": [
-    "at ambaye general trading plc",
-    "career level mid level 3 5 years",
-    "categories management socialsciences communityservice",
-    "human resource officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-15T13:10:19.551043+00:00",
    "tn": "afriwork freelance ethiopia pinned job title supervisor job type on site permanent",
@@ -5774,26 +5382,396 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "ethio life and general insurance s c job vacancies 2026",
+   "bn": "ethio life and general insurance s c job vacancies 2026 ethio life and general insurance s c invites qualified applicants to apply for the following positions available positions 1 cashier secretary 2 underwriting officer i 3 branch manager i 4 takaful division manager locations addis ababa and gondar qualifications diploma ba bsc or ma msc in relevant fields depending on the position experience 1 8 years depending on the position deadline december 26 2026 apply see details https etcareers com j",
+   "ln": [
+    "available positions",
+    "branch manager i",
+    "cashier secretary",
+    "takaful division manager",
+    "underwriting officer i"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "surveyor",
+   "bn": "job title surveyor ci job type on site permanent full time work location harar ethiopia salary compensation monthly deadline january 1st 2027 description total station auto level gps gnss setting out coordinate elevation survey data see the original post for full details finot engineering and trading plc verified company",
+   "ln": [
+    "finot engineering and trading plc",
+    "job title surveyor ci",
+    "job type on site permanent full time",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "salesperson and host",
+   "bn": "job title salesperson and host job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 15th 2027 description qualifications requirements bachelor s degree or diploma in marketing business administration communication journalism media or a related field fresh graduates are welcome to apply ex see the original post for full details peniel training institute verified company",
+   "ln": [
+    "applicants needed female",
+    "ex see the original post for full details",
+    "job title salesperson and host",
+    "job type on site permanent full time",
+    "peniel training institute"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "social worker",
+   "bn": "social worker company maedot employment fulltime volunteer place of work addis ababa deadline date december 25 2026 7 days left job summary the social worker ssw serves as a frontline staff member responsible for coordinating overseeing and implementing comprehensive family centered orphans and vulnerable children ovc case management services for orphans and vulnerable children adolescents caregivers and hiv affected households priority populations include children and adolescents living with hi",
+   "ln": [
+    "employment fulltime volunteer",
+    "job summary",
+    "place of work addis ababa",
+    "social worker"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "female hvac engineer and male technians",
+   "bn": "job vacancy female hvac engineer altair manufacturing and trading plc a leading hvac and electromechanical engineering company is looking for a qualified female engineer to join our team position female hvac engineer and male technians required 2 female engineer a 5 male technians 2 guard man qualification female bsc in mechanical engineering or electromechanical engineering qualification male technians polytechnic diplom mechanical or electromechanical engineering industry hvac electromechanica",
+   "ln": [
+    "altair manufacturing and trading plc",
+    "female hvac engineer and male technians",
+    "for guard man please contact 0913573719",
+    "hvac manufacturing electromechanical engineering",
+    "industry hvac electromechanical engineering",
+    "polytechnic diplom mechanical or electromechanical engineering"
+   ],
+   "ct": [
+    "913573719"
+   ],
+   "src": "Ethiojobs2000",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "fresh graduates jobs by heineken ethiopia jobs opportunity dec 18 2026",
+   "bn": "fresh graduates jobs by heineken ethiopia jobs opportunity dec 18 2026 tvet background or high school completed recent graduate in business administration management logistics and supply chain management or a related field how to apply https elelanjobs com job heineken ethiopia jobs opportunity dec 18 2026 deadline december 24th 2026",
+   "ln": [
+    "tvet background or high school completed"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by coca cola jobs opportunity dec 18 2026",
+   "bn": "new jobs by coca cola jobs opportunity dec 18 2026 bachelor s degree in mechanical engineering industrial engineering electrical engineering or a related field how to apply https elelanjobs com job coca cola jobs opportunity dec 18 2026 deadline december 27th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by temer properties jobs opportunity dec 18 2026",
+   "bn": "new jobs by temer properties jobs opportunity dec 18 2026 education diploma or bachelor s degree in accounting and finance business administration marketing or related field of studies how to apply https elelanjobs com job collection officer jobs by temer properties deadline december 27th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by ethiopian human rights commission jobs opportunity dec 18 2026",
+   "bn": "new jobs by ethiopian human rights commission jobs opportunity dec 18 2026 education ma llb degree in law llm human rights law international law ba degree in accounting and finance ba degree in human resource management business administration management or related fields how to apply https elelanjobs com job ethiopian human rights commission jobs opportunity dec 18 2026 deadline january 17th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by dashen bank jobs opportunity dec 18 2026",
+   "bn": "new jobs by dashen bank jobs opportunity dec 18 2026 bachelor degree in a business related field e g marketing management accounting management economics business administration information technology or any other equivalent fields bachelor s degree in law how to apply https elelanjobs com job dashen bank jobs opportunity dec 18 2026 deadline december 25th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by national election board of ethiopia jobs opportunity dec 18 2026",
+   "bn": "new jobs by national election board of ethiopia jobs opportunity dec 18 2026 1 political parties liaison expert ma m sc ba in political science development studies human rights law or related field 2 executive assistant ba or ma degree in management secretarial and office management public administration law political science or related fields 3 deputy head hrm department ma degree or phd in hrm or management or business administration or business management or public administration and developm",
+   "ln": [
+    "deputy head hrm department",
+    "executive assistant",
+    "head regional office",
+    "junior finance expert ii",
+    "law political science human rights project management management",
+    "political parties liaison expert",
+    "political parties support expert"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by ethiopian airlines jobs opportunity dec 18 2026",
+   "bn": "new jobs by ethiopian airlines jobs opportunity dec 18 2026 1 position administrative assistant ba degree in management business management business administration management information system accounting accounting information system or any business related field of studies a minimum of college diploma 10 3 level iii iv certificate in secretarial science office management customer contact secretarial operation secretarial science or any business related field of study how to apply https elelanj",
+   "ln": [
+    "from december 21 2026 to december 25 2026",
+    "position administrative assistant"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "fresh graduates jobs by mesob jobs opportunity dec 18 2026",
+   "bn": "fresh graduates jobs by mesob jobs opportunity dec 18 2026 1 customer service volunteer how to apply https elelanjobs com job mesob center customer service volunteer recruitment announcement",
+   "ln": [
+    "customer service volunteer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by ethiopian skylight hotel jobs opportunity dec 18 2026",
+   "bn": "new jobs by ethiopian skylight hotel jobs opportunity dec 18 2026 ba degree in hotel management food and beverage service hotel management restaurant management hotels and tourism management cooperative business management property management management marketing management or a related field or college diploma 10 3 level iii certificate in hotel management property management marketing management economics business administration accounting economics and finance business administration and info",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "new jobs by awash bank jobs opportunity dec 18 2026",
+   "bn": "new jobs by awash bank jobs opportunity dec 18 2026 ba bsc in economics accounting and finance statistics management business administration information systems information technology software engineering or computing technology data science and analytics and other closely related disciplines how to apply https elelanjobs com job awash bank jobs opportunity dec 18 2026 deadline december 26 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "0 transsion manufacturing plc vacancy",
+   "bn": "0 transsion manufacturing plc vacancy deadline dec 31 2026 transsion manufacturing plc invites fresh graduates for the following job position position 1 junior commercial specialist position 2 graphic designer education bachelor s degree in business management accounting graphic design visual communication multimedia design or a related field fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com transsion manufacturing job 3",
+   "ln": [
+    "graphic designer",
+    "junior commercial specialist"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "assistant gse operator",
+   "bn": "deadline december 23 2026 ethiopian airlines group would like to invite qualified applicants for the following position position assistant gse operator qualification a minimum of 12th 10th grade complete per the old new curriculum with a minimum of taxi ii dry i public i auto driving license with minimum of three years driving experience in the known organization how to apply https ethiojobshub com ethiopian airlines job vacancy 6",
+   "ln": [
+    "assistant gse operator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "ghion gas plc job vacancy",
+   "bn": "ghion gas plc job vacancy deadline jan 17 2027 our company ghion gas plc requires qualified applicants position 1 furniture head position 2 accountant position 3 hr officer position 4 car painter position 5 painter finisher position 6 outdoor sales how to apply https ethiojobshub com ghion gas plc job vacancy 2",
+   "ln": [
+    "car painter",
+    "furniture head",
+    "hr officer",
+    "outdoor sales",
+    "painter finisher"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "0 teklehaimanot hospital job vacancy",
+   "bn": "0 teklehaimanot hospital job vacancy deadline december 30 2026 teklehaimanot hospital want to hire the following professionals position 1 jr environmental health officer position 2 marketing and brand officer gp position 3 junior nurse position 4 it officer position 5 central triage gp position 6 laundry head how to apply online https ethiojobshub com teklehaimanot general hospital job vacancy",
+   "ln": [
+    "central triage gp",
+    "it officer",
+    "jr environmental health officer",
+    "junior nurse",
+    "laundry head",
+    "marketing and brand officer gp",
+    "teklehaimanot hospital want to hire the following professionals"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "ethiopian skylight hotel vacancy",
+   "bn": "ethiopian skylight hotel vacancy deadline december 22 2026 ethiopian skylight hotel invites qualified applicants for the following positions position 1 outlet supervisor position 2 outlet manager how to apply https ethiojobshub com ethiopian skylight job vacancy 8",
+   "ln": [
+    "outlet manager",
+    "outlet supervisor"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "awash bank vacancy",
+   "bn": "awash bank vacancy awash bank invites competent and qualified candidates are invited to apply for the following positions 1 position branch manager class iv branch qualification experience ba degree in business administration management accounting banking finance and economics plus a minimum of eight 8 years of relevant banking experience of which three 3 years in a supervisory position job summary the job holder is responsible to plan organize lead and control the banking activities of a branch",
+   "ln": [
+    "awash bank",
+    "chief human capital management officer office",
+    "job summary",
+    "masters in a related course an added advantage",
+    "n b incomplete applications will not be considered",
+    "place of work",
+    "position branch manager class iv branch",
+    "position principal operational risk management officer",
+    "position senior financial risk management officer",
+    "term of employment permanent"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "dachi manufacturing plc job vacancy announcement",
+   "bn": "dachi manufacturing plc job vacancy announcement position 1 junior environmental hygiene health and safety ehhs officer education qualification bachelor of science bsc degree in environmental sciences environmental engineering occupational health and safety or related engineering science field experience 0 year or fresh graduate position 2 microbiologist education qualification bsc degree in microbiology food microbiology applied biology biotechnology or related fields experience 0 years of expe",
+   "ln": [
+    "1 junior environmental hygiene health and safety ehhs officer",
+    "2 microbiologist",
+    "3 quality inspector",
+    "4 quality assurance lead",
+    "place of work sheger city furi industry area"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "fdre audit service corporation job vacancy announcement",
+   "bn": "fdre audit service corporation job vacancy announcement 1 special assistant and advisor to the director general salary 153 950 etb 2 director professional quality practices and education directorate salary 183 958etb 3 assistant director special services directorate salary 145 404etb 4 senior manager audit quality assurance salary 133 206etb 5 senior audit manager special services salary 133 206 etb 6 audit manager special services salary 124 878etb 7 senior technical advisor for audit services ",
+   "ln": [
+    "assistant director special services directorate",
+    "audit manager special services",
+    "benefits with other attractive additional packages",
+    "manager human resource development and general services",
+    "manager strategic planning monitoring evaluation and change management",
+    "manager technology audit",
+    "senior audit manager special services",
+    "senior expert quality assurance and advisory services",
+    "senior manager audit quality assurance",
+    "senior manager information technology audit",
+    "senior technical advisor for audit services",
+    "special assistant and advisor to the director general"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "vertical solution engineer",
+   "bn": "vertical solution engineer company huawei technologies ethiopia plc deadline jan 18 2027 1 industry insight market development analyze industry policies development trends market dynamics and customer strategies in the education and healthcare sectors understand customer business needs and digital transformation priorities identify potential opportunities and high value scenarios and drive customer architecture evolution to e ethiojobs vertical solution engineer josad tech jobs",
+   "ln": [
+    "ethiojobs vertical solution engineer josad tech jobs",
+    "vertical solution engineer"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "machine learning engineer ethiopia",
+   "bn": "machine learning engineer ethiopia company last mile health this role was posted on december 18 2026 and applications close on january 04 2027 at 11 59 pm east africa time we read applications as they arrive and every application received by the deadline will be reviewed applications received after the deadline may not be considered about last mile health last mile health saves lives in the w linkedin machine learning engineer ethiopia josad tech jobs",
+   "ln": [
+    "about last mile health",
+    "last mile health saves lives in the w",
+    "linkedin machine learning engineer ethiopia josad tech jobs",
+    "machine learning engineer ethiopia"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "full stack developer web erp and crm 2 positions",
+   "bn": "full stack developer web erp and crm 2 positions company kefeta training and consulting plc deadline dec 30 2026 salary 15000 etb monthly job type full time about kefeta kefeta training and consulting plc is an enterprise transformation firm serving ethiopian msmes and institutions we are hiring two developers to build and run our own websites apps and services and the websites erp and crm systems we deliver to our clients key responsibilities web and app development build maintain and i freelan",
+   "ln": [
+    "about kefeta",
+    "full stack developer web erp and crm 2 positions",
+    "job type full time",
+    "key responsibilities",
+    "web and app development build maintain and i"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "founder associate future business leader",
+   "bn": "founder associate future business leader company dragonfly trading plc deadline jan 02 2027 salary monthly job type full time we re looking for an ambitious energetic curious individual to work directly with our founder to build businesses explore new opportunities solve problems and turn big ideas into reality this isn t your typical 9 to 5 job you ll be involved in real business decisions work across different projects meet interesting people and get a front r freelance ethio founder associate",
+   "ln": [
+    "founder associate future business leader",
+    "job type full time"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-18T22:55:33.905771+00:00",
+   "tn": "eaa digital",
+   "bn": "eaa digital ethio american international academy cmc figa nannies work experience atleast 6 months to one year education better if she trained in nanny teacher work experience atleast months to two years in teaching kg education diploma and above if possible the one who has pre school certificate http eaajob eaaapp et",
+   "ln": [
+    "eaa digital",
+    "ethio american international academy cmc figa"
+   ],
+   "ct": [],
+   "src": "melat_nigussie_16",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T19:05:45.912258+00:00",
-  "ethiojobsofficial": "2026-12-18T19:05:45.912258+00:00",
-  "ethreporterjobs": "2026-12-18T19:05:45.912258+00:00",
-  "freelance_ethio": "2026-12-18T19:05:45.912258+00:00",
-  "geezjobs_ethiopia": "2026-12-18T08:50:24.647076+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T08:50:24.647076+00:00",
-  "Ethiojobs2000": "2026-12-18T08:50:24.647076+00:00",
-  "Ethiojobshubs": "2026-12-18T08:50:24.647076+00:00",
-  "ethio_job_vacancy1": "2026-12-18T08:50:24.647076+00:00",
-  "sera7": "2026-12-18T08:50:24.647076+00:00",
-  "vacancyforallethio": "2026-12-18T08:50:24.647076+00:00",
-  "josad_software": "2026-12-18T08:50:24.647076+00:00",
-  "michujobs": "2026-12-18T08:50:24.647076+00:00",
-  "ngojobethiopia": "2026-12-18T08:50:24.647076+00:00",
-  "ngovacancy": "2026-12-18T08:50:24.647076+00:00",
-  "vacancy3": "2026-12-18T08:50:24.647076+00:00",
-  "melat_nigussie_16": "2026-12-18T08:50:24.647076+00:00"
+  "etcareersjobs": "2026-12-18T22:55:33.905771+00:00",
+  "ethiojobsofficial": "2026-12-18T22:55:33.905771+00:00",
+  "ethreporterjobs": "2026-12-18T22:55:33.905771+00:00",
+  "freelance_ethio": "2026-12-18T22:55:33.905771+00:00",
+  "geezjobs_ethiopia": "2026-12-18T22:55:33.905771+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T22:55:33.905771+00:00",
+  "Ethiojobs2000": "2026-12-18T22:55:33.905771+00:00",
+  "Ethiojobshubs": "2026-12-18T22:55:33.905771+00:00",
+  "ethio_job_vacancy1": "2026-12-18T22:55:33.905771+00:00",
+  "sera7": "2026-12-18T22:55:33.905771+00:00",
+  "vacancyforallethio": "2026-12-18T22:55:33.905771+00:00",
+  "josad_software": "2026-12-18T22:55:33.905771+00:00",
+  "michujobs": "2026-12-18T22:55:33.905771+00:00",
+  "ngojobethiopia": "2026-12-18T22:55:33.905771+00:00",
+  "ngovacancy": "2026-12-18T22:55:33.905771+00:00",
+  "vacancy3": "2026-12-18T22:55:33.905771+00:00",
+  "melat_nigussie_16": "2026-12-18T22:55:33.905771+00:00"
  },
  "alerted": {},
  "live": [
@@ -6654,6 +6632,604 @@
    "sc": "freelance_ethio",
    "pd": "18 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 269,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Ethio-Life and General Insurance S.C. – Job Vacancies | 2026",
+   "em": "Ethio-Life and General Insurance S.C. –",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 36,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Ethio-Life and General Insurance S.C. – Job Vacancies | 2026",
+   "em": "Ethio-Life and General Insurance S.C. –",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 103,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Surveyor",
+   "em": "Finot Engineering And Trading Plc",
+   "pl": "Harar",
+   "tg": "#Engineering #Other",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 37,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Surveyor",
+   "em": "Finot Engineering And Trading Plc",
+   "pl": "Harar",
+   "tg": "#Engineering #Other",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 270,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Salesperson and Host",
+   "em": "Peniel Training Institute",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 38,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Salesperson and Host",
+   "em": "Peniel Training Institute",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 66,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "SOCIAL WORKER",
+   "em": "Maedot",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 39,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "SOCIAL WORKER",
+   "em": "Maedot",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 104,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Female HVAC Engineer and Male Technians",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "Ethiojobs2000",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 40,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Female HVAC Engineer and Male Technians",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "Ethiojobs2000",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 271,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "[ Fresh Graduates ] Jobs by HEINEKEN ETHIOPIA | Jobs Opportunity Dec 18 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 41,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "[ Fresh Graduates ] Jobs by HEINEKEN ETHIOPIA | Jobs Opportunity Dec 18 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 105,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by Coca-Cola | Jobs Opportunity Dec 18 | 2026",
+   "em": "Coca-Cola",
+   "pl": "",
+   "tg": "#Mechanical",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 42,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by Coca-Cola | Jobs Opportunity Dec 18 | 2026",
+   "em": "Coca-Cola",
+   "pl": "",
+   "tg": "#Mechanical",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 272,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by Temer Properties | Jobs Opportunity Dec 18 | 2026",
+   "em": "Temer Properties",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 43,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by Temer Properties | Jobs Opportunity Dec 18 | 2026",
+   "em": "Temer Properties",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 273,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "[ New ] Jobs by Ethiopian Human Rights Commission | Jobs Opportunity Dec 18 | 2026",
+   "em": "Ethiopian Human Rights Commission",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 44,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "[ New ] Jobs by Ethiopian Human Rights Commission | Jobs Opportunity Dec 18 | 2026",
+   "em": "Ethiopian Human Rights Commission",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 274,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "[ New ] Jobs by Dashen Bank | Jobs Opportunity Dec 18 | 2026",
+   "em": "Dashen Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 45,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "[ New ] Jobs by Dashen Bank | Jobs Opportunity Dec 18 | 2026",
+   "em": "Dashen Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 275,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by National Election Board of Ethiopia | Jobs Opportunity Dec 18 | 2026",
+   "em": "National Election Board of Ethiopia",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 46,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by National Election Board of Ethiopia | Jobs Opportunity Dec 18 | 2026",
+   "em": "National Election Board of Ethiopia",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 39,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "[ New ] Jobs by Ethiopian Skylight Hotel | Jobs Opportunity Dec 18 | 2026",
+   "em": "Ethiopian Skylight Hotel",
+   "pl": "",
+   "tg": "#Hospitality",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 49,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "[ New ] Jobs by Ethiopian Skylight Hotel | Jobs Opportunity Dec 18 | 2026",
+   "em": "Ethiopian Skylight Hotel",
+   "pl": "",
+   "tg": "#Hospitality",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 278,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[ New ] Jobs by Awash Bank | Jobs Opportunity Dec 18 | 2026",
+   "em": "Awash Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 50,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[ New ] Jobs by Awash Bank | Jobs Opportunity Dec 18 | 2026",
+   "em": "Awash Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 106,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ 0 አመት እና በ ልምድ] የስራ ማስታወቂያ Transsion Manufacturing PLC Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] የስራ ማስታወቂያ Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 51,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ 0 አመት እና በ ልምድ] የስራ ማስታወቂያ Transsion Manufacturing PLC Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] የስራ ማስታወቂያ Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 40,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Assistant GSE Operator",
+   "em": "",
+   "pl": "",
+   "tg": "#Production",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 52,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Assistant GSE Operator",
+   "em": "",
+   "pl": "",
+   "tg": "#Production",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 41,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Ghion Gas PLC Job Vacancy",
+   "em": "Ghion Gas PLC",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 53,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Ghion Gas PLC Job Vacancy",
+   "em": "Ghion Gas PLC",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 67,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital Job Vacancy",
+   "em": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital",
+   "pl": "",
+   "tg": "#PublicHealth #Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 54,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital Job Vacancy",
+   "em": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital",
+   "pl": "",
+   "tg": "#PublicHealth #Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 279,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "የኢትዮጵያ ስካይላይት ሆቴል የስራ ማስታወቂያ [Ethiopian SkyLight Hotel Vacancy]",
+   "em": "የኢትዮጵያ ስካይላይት ሆቴል የስራ ማስታወቂያ [Ethiopian SkyLight Hotel",
+   "pl": "",
+   "tg": "#Management",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 55,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "የኢትዮጵያ ስካይላይት ሆቴል የስራ ማስታወቂያ [Ethiopian SkyLight Hotel Vacancy]",
+   "em": "የኢትዮጵያ ስካይላይት ሆቴል የስራ ማስታወቂያ [Ethiopian SkyLight Hotel",
+   "pl": "",
+   "tg": "#Management",
+   "sc": "ethio_job_vacancy1",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 68,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Dachi Manufacturing PLC Job Vacancy Announcement.",
+   "em": "Dachi Manufacturing PLC",
+   "pl": "Sheger",
+   "tg": "#PublicHealth #Other",
+   "sc": "vacancyforallethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 57,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Dachi Manufacturing PLC Job Vacancy Announcement.",
+   "em": "Dachi Manufacturing PLC",
+   "pl": "Sheger",
+   "tg": "#PublicHealth #Other",
+   "sc": "vacancyforallethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 281,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "FDRE Audit Service Corporation Job Vacancy Announcement.",
+   "em": "FDRE Audit Service Corporation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "vacancyforallethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 58,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "FDRE Audit Service Corporation Job Vacancy Announcement.",
+   "em": "FDRE Audit Service Corporation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "vacancyforallethio",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 107,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Vertical Solution Engineer",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 59,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Vertical Solution Engineer",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 109,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Full-Stack Developer (Web, ERP and CRM) - 2 Positions",
+   "em": "Kefeta Training and Consulting PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 61,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Full-Stack Developer (Web, ERP and CRM) - 2 Positions",
+   "em": "Kefeta Training and Consulting PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 282,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Founder Associate (Future Business Leader)",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "",
+   "tg": "#Business",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 62,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Founder Associate (Future Business Leader)",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "",
+   "tg": "#Business",
+   "sc": "josad_software",
+   "pd": "18 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
