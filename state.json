@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 22964,
   "sera7": 28731,
   "vacancyforallethio": 14554,
-  "josad_software": 5908,
+  "josad_software": 5909,
   "michujobs": 8325,
   "ngojobethiopia": 1306,
   "ngovacancy": 28,
@@ -19,24 +19,6 @@
   "melat_nigussie_16": 2873
  },
  "posted": [
-  {
-   "t": "2026-12-15T06:07:48.117886+00:00",
-   "tn": "job alert vawg response officer",
-   "bn": "job alert vawg response officer organization international medical corps imc location shire its surrounding idp sites level type mid level full time 2 positions deadline december 20 2026 key duties lead daily vawg prevention case management and psychosocial support supervise staff conduct training and mobilize local communities coordinate with unhcr unicef unfpa and government partners requirements ba ma in sociology social work public health or maternal health 3 4 years experience in vawg prote",
-   "ln": [
-    "coordinate with unhcr unicef unfpa and government partners",
-    "fluent in english local language strongly preferred",
-    "job alert vawg response officer",
-    "key duties",
-    "lead daily vawg prevention case management and psychosocial support",
-    "level type mid level full time 2 positions",
-    "organization international medical corps imc",
-    "supervise staff conduct training and mobilize local communities"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-15T06:07:48.117886+00:00",
    "tn": "100 plus data collectors 100 positions",
@@ -5801,26 +5783,42 @@
    ],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-18T01:20:46.815410+00:00",
+   "tn": "ai ml engineer",
+   "bn": "ai ml engineer company the cool company remote status fully remote employment type contract openings 10 job overview we are hiring 10 ai ml engineers in addis ababa ethiopia to join our data science team on a fully remote contract you ll own business critical features end to end from the first question about the data through design implementation release and ongoing linkedin ai ml engineer josad tech jobs",
+   "ln": [
+    "ai ml engineer",
+    "employment type",
+    "fully remote",
+    "job overview",
+    "linkedin ai ml engineer josad tech jobs",
+    "remote status"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-18T01:10:23.560729+00:00",
-  "ethiojobsofficial": "2026-12-18T01:10:23.560729+00:00",
-  "ethreporterjobs": "2026-12-18T01:10:23.560729+00:00",
-  "freelance_ethio": "2026-12-18T01:10:23.560729+00:00",
-  "geezjobs_ethiopia": "2026-12-18T01:10:23.560729+00:00",
-  "Ethiojob1Vacancy": "2026-12-18T01:10:23.560729+00:00",
-  "Ethiojobs2000": "2026-12-18T01:10:23.560729+00:00",
-  "Ethiojobshubs": "2026-12-18T01:10:23.560729+00:00",
-  "ethio_job_vacancy1": "2026-12-18T01:10:23.560729+00:00",
-  "sera7": "2026-12-18T01:10:23.560729+00:00",
-  "vacancyforallethio": "2026-12-18T01:10:23.560729+00:00",
-  "josad_software": "2026-12-18T01:10:23.560729+00:00",
-  "michujobs": "2026-12-18T01:10:23.560729+00:00",
-  "ngojobethiopia": "2026-12-18T01:10:23.560729+00:00",
-  "ngovacancy": "2026-12-18T01:10:23.560729+00:00",
-  "vacancy3": "2026-12-18T01:10:23.560729+00:00",
-  "melat_nigussie_16": "2026-12-18T01:10:23.560729+00:00"
+  "etcareersjobs": "2026-12-18T01:20:46.815410+00:00",
+  "ethiojobsofficial": "2026-12-18T01:20:46.815410+00:00",
+  "ethreporterjobs": "2026-12-18T01:20:46.815410+00:00",
+  "freelance_ethio": "2026-12-18T01:20:46.815410+00:00",
+  "geezjobs_ethiopia": "2026-12-18T01:20:46.815410+00:00",
+  "Ethiojob1Vacancy": "2026-12-18T01:20:46.815410+00:00",
+  "Ethiojobs2000": "2026-12-18T01:20:46.815410+00:00",
+  "Ethiojobshubs": "2026-12-18T01:20:46.815410+00:00",
+  "ethio_job_vacancy1": "2026-12-18T01:20:46.815410+00:00",
+  "sera7": "2026-12-18T01:20:46.815410+00:00",
+  "vacancyforallethio": "2026-12-18T01:20:46.815410+00:00",
+  "josad_software": "2026-12-18T01:20:46.815410+00:00",
+  "michujobs": "2026-12-18T01:20:46.815410+00:00",
+  "ngojobethiopia": "2026-12-18T01:20:46.815410+00:00",
+  "ngovacancy": "2026-12-18T01:20:46.815410+00:00",
+  "vacancy3": "2026-12-18T01:20:46.815410+00:00",
+  "melat_nigussie_16": "2026-12-18T01:20:46.815410+00:00"
  },
  "alerted": {}
 }
