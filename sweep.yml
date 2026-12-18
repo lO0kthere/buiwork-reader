@@ -1,0 +1,46 @@
+name: Expire old posts
+
+on:
+  schedule:
+    - cron: "40 21 * * *"          # 00:40 East Africa Time, every night
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = only list what would change"
+        default: "true"
+      days:
+        description: "How many days back to look"
+        default: "21"
+      chat:
+        description: "Only this channel, for example @buiwork_tech (empty = all)"
+        default: ""
+      max_edits:
+        description: "Most posts to change in one run"
+        default: "150"
+
+concurrency:
+  group: buiwork-sweep
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Mark expired posts
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          DAYS: ${{ github.event.inputs.days || '21' }}
+          CHAT: ${{ github.event.inputs.chat || '' }}
+          MAX_EDITS: ${{ github.event.inputs.max_edits || '150' }}
+        run: python expire_sweep.py --days "$DAYS" --chat "$CHAT" --max-edits "$MAX_EDITS"
