@@ -1,109 +1,24 @@
 {
  "last_id": {
-  "etcareersjobs": 3720,
+  "etcareersjobs": 3722,
   "ethiojobsofficial": 18754,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109551,
+  "freelance_ethio": 109557,
   "geezjobs_ethiopia": 26703,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67070,
   "Ethiojobshubs": 33907,
-  "ethio_job_vacancy1": 22997,
+  "ethio_job_vacancy1": 23000,
   "sera7": 28771,
   "vacancyforallethio": 14580,
-  "josad_software": 5917,
+  "josad_software": 5918,
   "michujobs": 8325,
   "ngojobethiopia": 1307,
   "ngovacancy": 28,
-  "vacancy3": 23151,
-  "melat_nigussie_16": 2882
+  "vacancy3": 23154,
+  "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T07:10:19.827963+00:00",
-   "tn": "junior supervisor",
-   "bn": "job title junior supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description tutu noodles junior restaurant supervisor 2 00 12 30 tutu noodles see the original post for full details tutu noodles verified company",
-   "ln": [
-    "2 00 12 30",
-    "job title junior supervisor",
-    "job type on site permanent full time",
-    "junior restaurant supervisor",
-    "tutu noodles",
-    "tutu noodles see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T07:10:19.827963+00:00",
-   "tn": "material engineer concrete batching plant",
-   "bn": "job title material engineer concrete batching plant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are looking for a qualified and experienced material engineer to manage and supervise material quality control concrete mix design laboratory testing and quality assurance activities with bachel see the original post for full details master builders engineering plc verified company",
-   "ln": [
-    "job title material engineer concrete batching plant",
-    "job type on site permanent full time",
-    "master builders engineering plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T07:30:33.299383+00:00",
-   "tn": "veterinary drug technical manager",
-   "bn": "veterinary drug technical manager at markos pvt ltd co categories healthcare naturalsciences veterinaryservices location addis ababa deadline dec 22 2026 career level mid level 3 5 years number of people required 1 requirements educationdoctrate degree in veterinary medicinework experience 4years above experience in veterinary pharmaceutical importation",
-   "ln": [
-    "at markos pvt ltd co",
-    "career level mid level 3 5 years",
-    "categories healthcare naturalsciences veterinaryservices",
-    "number of people required 1",
-    "veterinary drug technical manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T07:40:19.637525+00:00",
-   "tn": "sales assistant",
-   "bn": "alvima foods complex vacancy 2026 deadline dec 21 2026 alvima foods complex invites qualified employee for the following job position position sales assistant qualifications ba degree or diploma in marketing and sales marketing management accounting or related fields salary benefits negotiable attractive how to apply online https ethiojobshub com alvima foods complex vacancy 2",
-   "ln": [
-    "sales assistant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T07:50:16.682900+00:00",
-   "tn": "sales merchant onboarding representatives",
-   "bn": "job title sales merchant onboarding representatives job type hybrid permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline january 5th 2027 description about merri local merri local is a fast growing local commerce and discovery platform connecting shoppers across addis ababa with trusted neighborhood businesses from caf s restaurants and salons t see the original post for full details merri technologies p l c verified company",
-   "ln": [
-    "about merri local",
-    "job title sales merchant onboarding representatives",
-    "job type hybrid permanent full time",
-    "merri technologies p l c"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T07:50:16.682900+00:00",
-   "tn": "time keeper",
-   "bn": "job title time keeper job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 20th 2026 description reports to project manager job purpose to maintain accurate records of employee attendance working hours overtime and manpower deployment for effective workforce and payroll management key respo see the original post for full details kirubel hiruy verified company",
-   "ln": [
-    "applicants needed female",
-    "job title time keeper",
-    "job type on site permanent full time",
-    "key respo see the original post for full details",
-    "kirubel hiruy",
-    "reports to project manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-16T07:50:16.682900+00:00",
    "tn": "finance officer",
@@ -5818,26 +5733,102 @@
    ],
    "src": "melat_nigussie_16",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "haron computer plc 20 job vacancies 2026",
+   "bn": "haron computer plc 20 job vacancies 2026 haron computer plc is hiring for the following positions in addis ababa 1 pre sales support 10 vacancies 2 marketing and sales 10 vacancies qualification relevant bachelor s degree experience 0 2 years location haron tower addis ababa deadline december 26 2026 apply see details https etcareers com jobs 20 job vacancies for fresh graduates ae656d55",
+   "ln": [],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "cool ai 10 ai ml engineer vacancies remote",
+   "bn": "cool ai 10 ai ml engineer vacancies remote cool ai is hiring 10 ai ml engineers to join its data science team in ethiopia key skills python sql machine learning agentic ai llms background computer science software engineering it or data science location remote ethiopia employment type contract working hours primarily us eastern time et requirements practical ai ml experience including at least two substantial hands on projects apply see details https etcareers com jobs ai ml engineer c411e01e",
+   "ln": [
+    "background computer science software engineering it or data science",
+    "employment type contract",
+    "key skills python sql machine learning agentic ai llms",
+    "working hours primarily us eastern time et"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "sales and content creator",
+   "bn": "job title sales and content creator job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description tiktok video daily live 3 see the original post for full details",
+   "ln": [
+    "3 see the original post for full details",
+    "applicants needed female",
+    "daily live",
+    "job title sales and content creator",
+    "job type on site permanent full time",
+    "tiktok video"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "administrative assistant",
+   "bn": "deadline december 25 2026 ethiopian airlines group would like to invite qualified applicants for the following position position administrative assistant qualification ba degree in management business management business administration management information system accounting accounting information system or any business related field of studies with a minimum of three years experience in known organization in administrative secretarial activities or a minimum of college diploma 10 3 level iii i",
+   "ln": [
+    "administrative assistant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "video clippers content creators",
+   "bn": "job title video clippers content creators we are looking for reliable people to join our clipping team the role involves taking short moments from selected videos and posting them as clips on your own social media accounts clips must follow the guidelines we give for each campaign we are looking for people who own an active tiktok youtube instagram or facebook account can post regularly follow rules and deadlines are willing to learn experience is not required training and campaign details are p",
+   "ln": [
+    "are willing to learn",
+    "can post regularly",
+    "job title video clippers content creators",
+    "own an active tiktok youtube instagram or facebook account",
+    "we are looking for people who"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-20T18:57:07.682391+00:00",
+   "tn": "legal officer",
+   "bn": "deadline december 24 2026 digaf micro credit provider invites applicants for the following job position position legal officer requirements llb degree in law 1 3 years of relevant work experience location hawassa hossana arba minch ambo wolkite yirgalem how to apply online https ethiojobshub com digaf microcredit job vacancy 7",
+   "ln": [
+    "legal officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-20T14:55:47.073144+00:00",
-  "ethiojobsofficial": "2026-12-20T14:55:47.073144+00:00",
-  "ethreporterjobs": "2026-12-20T14:55:47.073144+00:00",
-  "freelance_ethio": "2026-12-20T14:55:47.073144+00:00",
-  "geezjobs_ethiopia": "2026-12-20T14:55:47.073144+00:00",
-  "Ethiojob1Vacancy": "2026-12-20T14:55:47.073144+00:00",
-  "Ethiojobs2000": "2026-12-20T14:55:47.073144+00:00",
-  "Ethiojobshubs": "2026-12-20T14:55:47.073144+00:00",
-  "ethio_job_vacancy1": "2026-12-20T14:55:47.073144+00:00",
-  "sera7": "2026-12-20T14:55:47.073144+00:00",
-  "vacancyforallethio": "2026-12-20T14:55:47.073144+00:00",
-  "josad_software": "2026-12-20T14:55:47.073144+00:00",
-  "michujobs": "2026-12-20T14:55:47.073144+00:00",
-  "ngojobethiopia": "2026-12-20T14:55:47.073144+00:00",
-  "ngovacancy": "2026-12-20T14:55:47.073144+00:00",
-  "vacancy3": "2026-12-20T14:55:47.073144+00:00",
-  "melat_nigussie_16": "2026-12-20T14:55:47.073144+00:00"
+  "etcareersjobs": "2026-12-20T18:57:07.682391+00:00",
+  "ethiojobsofficial": "2026-12-20T18:57:07.682391+00:00",
+  "ethreporterjobs": "2026-12-20T18:57:07.682391+00:00",
+  "freelance_ethio": "2026-12-20T18:57:07.682391+00:00",
+  "geezjobs_ethiopia": "2026-12-20T18:57:07.682391+00:00",
+  "Ethiojob1Vacancy": "2026-12-20T18:57:07.682391+00:00",
+  "Ethiojobs2000": "2026-12-20T18:57:07.682391+00:00",
+  "Ethiojobshubs": "2026-12-20T18:57:07.682391+00:00",
+  "ethio_job_vacancy1": "2026-12-20T18:57:07.682391+00:00",
+  "sera7": "2026-12-20T18:57:07.682391+00:00",
+  "vacancyforallethio": "2026-12-20T18:57:07.682391+00:00",
+  "josad_software": "2026-12-20T18:57:07.682391+00:00",
+  "michujobs": "2026-12-20T18:57:07.682391+00:00",
+  "ngojobethiopia": "2026-12-20T18:57:07.682391+00:00",
+  "ngovacancy": "2026-12-20T18:57:07.682391+00:00",
+  "vacancy3": "2026-12-20T18:57:07.682391+00:00",
+  "melat_nigussie_16": "2026-12-20T18:57:07.682391+00:00"
  },
  "alerted": {},
  "live": [
@@ -9142,6 +9133,110 @@
    "sc": "melat_nigussie_16",
    "pd": "20 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 327,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Haron Computer PLC – 20 Job Vacancies | 2026",
+   "em": "Haron Computer PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 143,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Haron Computer PLC – 20 Job Vacancies | 2026",
+   "em": "Haron Computer PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 128,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Sales and content creator",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 145,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Sales and content creator",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 328,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Administrative Assistant",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 146,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Administrative Assistant",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 329,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Legal Officer",
+   "em": "Digaf Micro Credit provider",
+   "pl": "Hawassa",
+   "tg": "#Legal #Hawassa",
+   "sc": "ethio_job_vacancy1",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 148,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Legal Officer",
+   "em": "Digaf Micro Credit provider",
+   "pl": "Hawassa",
+   "tg": "#Legal #Hawassa",
+   "sc": "ethio_job_vacancy1",
+   "pd": "20 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
