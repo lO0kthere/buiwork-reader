@@ -3,13 +3,13 @@
   "etcareersjobs": 3724,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109674,
-  "geezjobs_ethiopia": 26723,
+  "freelance_ethio": 109676,
+  "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23009,
-  "sera7": 28783,
+  "sera7": 28784,
   "vacancyforallethio": 14598,
   "josad_software": 5920,
   "michujobs": 8325,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T09:30:47.567059+00:00",
-   "tn": "afriwork freelance ethiopia pinned job title senior accountant job type on site",
-   "bn": "afriwork freelance ethiopia pinned job title senior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 18th 2026 description key responsibilities financial reporting",
-   "ln": [],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T09:30:47.567059+00:00",
-   "tn": "junior purchaser",
-   "bn": "job title junior purchaser job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 14th 2027 description we re hiring junior purchaser start your career build your expertise grow with us are you a recent graduate in supply chain management procurement or a related field eager to turn your academ see the original post for full details madot computer solution plc verified company",
-   "ln": [
-    "job title junior purchaser",
-    "job type on site permanent full time",
-    "madot computer solution plc",
-    "start your career build your expertise grow with us",
-    "we re hiring junior purchaser"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T09:30:47.567059+00:00",
-   "tn": "showroom sales representative",
-   "bn": "job title showroom sales representative job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline december 23rd 2026 description company mega lighting position showroom sales representative working hours monday saturday 8 00 am 6 30 pm work location urael addis ababa job summary we are looking for a responsible frie see the original post for full details mega lighting verified company",
-   "ln": [
-    "applicants needed female",
-    "job summary",
-    "job title showroom sales representative",
-    "job type on site permanent full time",
-    "mega lighting",
-    "showroom sales representative"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T09:50:17.233132+00:00",
    "tn": "invitation for the provision of external audit service",
@@ -5789,26 +5749,69 @@
    ],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T14:50:23.508727+00:00",
+   "tn": "people operations associate",
+   "bn": "job title people operations associate job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities support daily people operations activities and ensure efficient execution of hr processes assist with employee onboarding orientation and integration respo see the original post for full details modeth outsource p l c verified company",
+   "ln": [
+    "assist with employee onboarding orientation and integration",
+    "job title people operations associate",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "modeth outsource p l c",
+    "respo see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T14:50:23.508727+00:00",
+   "tn": "people operations liaison",
+   "bn": "job title people operations liaison job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description responsibilities assist the people operations team with daily hr administrative activities serve as the first point of contact for employees regarding general hr inquiries and support see the original post for full details modeth outsource p l c verified company",
+   "ln": [
+    "job title people operations liaison",
+    "job type on site permanent full time",
+    "modeth outsource p l c",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T14:50:23.508727+00:00",
+   "tn": "devops and site reliability expert",
+   "bn": "devops and site reliability expert company safaricom ethiopia employment fulltime permanent place of work addis ababa deadline date december 28 2026 7 days left must have technical professional qualifications graduate degree in computer science information technology or engineering 2 years experience in windows linux server environment administration exposure to cloud infrastructure monitoring solutions i e splunk elk prometheus and grafana others good understanding of system administration tech",
+   "ln": [
+    "devops and site reliability expert",
+    "employment fulltime permanent",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T14:40:20.806846+00:00",
-  "ethiojobsofficial": "2026-12-21T14:40:20.806846+00:00",
-  "ethreporterjobs": "2026-12-21T14:40:20.806846+00:00",
-  "freelance_ethio": "2026-12-21T14:40:20.806846+00:00",
-  "geezjobs_ethiopia": "2026-12-21T14:40:20.806846+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T14:40:20.806846+00:00",
-  "Ethiojobs2000": "2026-12-21T14:40:20.806846+00:00",
-  "Ethiojobshubs": "2026-12-21T14:40:20.806846+00:00",
-  "ethio_job_vacancy1": "2026-12-21T14:40:20.806846+00:00",
-  "sera7": "2026-12-21T14:40:20.806846+00:00",
-  "vacancyforallethio": "2026-12-21T14:40:20.806846+00:00",
-  "josad_software": "2026-12-21T14:40:20.806846+00:00",
-  "michujobs": "2026-12-21T14:40:20.806846+00:00",
-  "ngojobethiopia": "2026-12-21T14:40:20.806846+00:00",
-  "ngovacancy": "2026-12-21T14:40:20.806846+00:00",
-  "vacancy3": "2026-12-21T14:40:20.806846+00:00",
-  "melat_nigussie_16": "2026-12-21T14:40:20.806846+00:00"
+  "etcareersjobs": "2026-12-21T14:50:23.508727+00:00",
+  "ethiojobsofficial": "2026-12-21T14:50:23.508727+00:00",
+  "ethreporterjobs": "2026-12-21T14:50:23.508727+00:00",
+  "freelance_ethio": "2026-12-21T14:50:23.508727+00:00",
+  "geezjobs_ethiopia": "2026-12-21T14:50:23.508727+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T14:50:23.508727+00:00",
+  "Ethiojobs2000": "2026-12-21T14:50:23.508727+00:00",
+  "Ethiojobshubs": "2026-12-21T14:50:23.508727+00:00",
+  "ethio_job_vacancy1": "2026-12-21T14:50:23.508727+00:00",
+  "sera7": "2026-12-21T14:50:23.508727+00:00",
+  "vacancyforallethio": "2026-12-21T14:50:23.508727+00:00",
+  "josad_software": "2026-12-21T14:50:23.508727+00:00",
+  "michujobs": "2026-12-21T14:50:23.508727+00:00",
+  "ngojobethiopia": "2026-12-21T14:50:23.508727+00:00",
+  "ngovacancy": "2026-12-21T14:50:23.508727+00:00",
+  "vacancy3": "2026-12-21T14:50:23.508727+00:00",
+  "melat_nigussie_16": "2026-12-21T14:50:23.508727+00:00"
  },
  "alerted": {},
  "live": [
@@ -12909,6 +12912,84 @@
    "sc": "vacancyforallethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 427,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "People Operations Associate",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 296,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "People Operations Associate",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 428,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "People Operations Liaison",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 297,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "People Operations Liaison",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 159,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "DevOps And Site Reliability Expert",
+   "em": "Safaricom Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 298,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "DevOps And Site Reliability Expert",
+   "em": "Safaricom Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
