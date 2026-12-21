@@ -3,7 +3,7 @@
   "etcareersjobs": 3725,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109683,
+  "freelance_ethio": 109684,
   "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
@@ -19,15 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T10:30:46.012876+00:00",
-   "tn": "new jobs by the embassy of canada to ethiopia jobs opportunity dec 17 2026",
-   "bn": "new jobs by the embassy of canada to ethiopia jobs opportunity dec 17 2026 salary usd 18 266 gross per annum a bachelor s degree or undergraduate diploma from a legally recognized post secondary institution in any field how to apply https elelanjobs com job jobs by the embassy of canada to ethiopia deadline december 21st 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T10:40:15.740144+00:00",
    "tn": "unity university 18 job vacancies",
@@ -5795,26 +5786,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T16:00:50.810508+00:00",
+   "tn": "arabic speaking customer care",
+   "bn": "job title arabic speaking customer care job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description we are looking for a professional and customer oriented arabic speaking customer care officer to assist clients with saudi visa processing and related services requirements must be fluent in ara see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title arabic speaking customer care",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T15:50:24.735010+00:00",
-  "ethiojobsofficial": "2026-12-21T15:50:24.735010+00:00",
-  "ethreporterjobs": "2026-12-21T15:50:24.735010+00:00",
-  "freelance_ethio": "2026-12-21T15:50:24.735010+00:00",
-  "geezjobs_ethiopia": "2026-12-21T15:50:24.735010+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T15:50:24.735010+00:00",
-  "Ethiojobs2000": "2026-12-21T15:50:24.735010+00:00",
-  "Ethiojobshubs": "2026-12-21T15:50:24.735010+00:00",
-  "ethio_job_vacancy1": "2026-12-21T15:50:24.735010+00:00",
-  "sera7": "2026-12-21T15:50:24.735010+00:00",
-  "vacancyforallethio": "2026-12-21T15:50:24.735010+00:00",
-  "josad_software": "2026-12-21T15:50:24.735010+00:00",
-  "michujobs": "2026-12-21T15:50:24.735010+00:00",
-  "ngojobethiopia": "2026-12-21T15:50:24.735010+00:00",
-  "ngovacancy": "2026-12-21T15:50:24.735010+00:00",
-  "vacancy3": "2026-12-21T15:50:24.735010+00:00",
-  "melat_nigussie_16": "2026-12-21T15:50:24.735010+00:00"
+  "etcareersjobs": "2026-12-21T16:00:50.810508+00:00",
+  "ethiojobsofficial": "2026-12-21T16:00:50.810508+00:00",
+  "ethreporterjobs": "2026-12-21T16:00:50.810508+00:00",
+  "freelance_ethio": "2026-12-21T16:00:50.810508+00:00",
+  "geezjobs_ethiopia": "2026-12-21T16:00:50.810508+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T16:00:50.810508+00:00",
+  "Ethiojobs2000": "2026-12-21T16:00:50.810508+00:00",
+  "Ethiojobshubs": "2026-12-21T16:00:50.810508+00:00",
+  "ethio_job_vacancy1": "2026-12-21T16:00:50.810508+00:00",
+  "sera7": "2026-12-21T16:00:50.810508+00:00",
+  "vacancyforallethio": "2026-12-21T16:00:50.810508+00:00",
+  "josad_software": "2026-12-21T16:00:50.810508+00:00",
+  "michujobs": "2026-12-21T16:00:50.810508+00:00",
+  "ngojobethiopia": "2026-12-21T16:00:50.810508+00:00",
+  "ngovacancy": "2026-12-21T16:00:50.810508+00:00",
+  "vacancy3": "2026-12-21T16:00:50.810508+00:00",
+  "melat_nigussie_16": "2026-12-21T16:00:50.810508+00:00"
  },
  "alerted": {},
  "live": [
@@ -13094,6 +13098,32 @@
    "em": "360Ground",
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 431,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Arabic-Speaking Customer Care",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 303,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Arabic-Speaking Customer Care",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
