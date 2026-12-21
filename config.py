@@ -267,7 +267,7 @@ WEAK_SUBFIELDS = ["Management", "Admin", "Engineering"]
 # ---------------------------------------------------------------------------
 # 9. POST DESIGN
 # ---------------------------------------------------------------------------
-CARD_ORIGINAL_QUOTE = True     # keep the original post in a collapsed quote at the bottom
+CARD_ORIGINAL_QUOTE = False    # True = also keep the original post in a collapsed quote at the bottom
 # Second row of buttons under every post, e.g. [("BUIWORK Hub", "https://t.me/buiwork_hub")] ; [] = none
 EXTRA_BUTTONS = []
 
@@ -284,3 +284,8 @@ SIMILAR_BUTTON_TEXT = "View similar jobs"
 EXPIRE_ENABLED = True
 MAX_EDITS_PER_RUN = 40
 SECONDS_BETWEEN_EDITS = 3.5
+
+# Show Open Positions, Key Responsibilities and Requirements when the source has them (False = only About the Role)
+CARD_SHOW_DETAILS = True
+# Coloured buttons: Apply = green, View similar jobs = blue (needs a current Telegram app to show the colours)
+BUTTON_COLORS = True
