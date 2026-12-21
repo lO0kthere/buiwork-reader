@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18836,
+  "ethiojobsofficial": 18838,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109668,
+  "freelance_ethio": 109671,
   "geezjobs_ethiopia": 26723,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23007,
-  "sera7": 28781,
+  "ethio_job_vacancy1": 23008,
+  "sera7": 28782,
   "vacancyforallethio": 14597,
   "josad_software": 5920,
   "michujobs": 8325,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T08:50:19.339975+00:00",
-   "tn": "senior and junior accountant",
-   "bn": "job title senior and junior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description geotraco p l c 1 senior accountant accoun see the original post for full details",
-   "ln": [
-    "geotraco p l c",
-    "job title senior and junior accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T08:50:19.339975+00:00",
    "tn": "customer services and accountant",
@@ -5787,26 +5774,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T14:10:23.988901+00:00",
+   "tn": "microsoft dynamics erp support staff",
+   "bn": "microsoft dynamics erp support staff at national oil ethiopia noc categories accounting finance it computerscience softwareengineering location addis ababa deadline dec 31 2026 career level mid level 3 5 years experience level 0 1 years number of people required 1 requirements requirementsminimum bachelor s degree in information systems computer science accounting or a related field professional experience2 4 years hands on experience supporting or implementing microsoft dynamics erp in a produc",
+   "ln": [
+    "at national oil ethiopia noc",
+    "career level mid level 3 5 years",
+    "categories accounting finance it computerscience softwareengineering",
+    "microsoft dynamics erp support staff",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T14:00:29.257155+00:00",
-  "ethiojobsofficial": "2026-12-21T14:00:29.257155+00:00",
-  "ethreporterjobs": "2026-12-21T14:00:29.257155+00:00",
-  "freelance_ethio": "2026-12-21T14:00:29.257155+00:00",
-  "geezjobs_ethiopia": "2026-12-21T14:00:29.257155+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T14:00:29.257155+00:00",
-  "Ethiojobs2000": "2026-12-21T14:00:29.257155+00:00",
-  "Ethiojobshubs": "2026-12-21T14:00:29.257155+00:00",
-  "ethio_job_vacancy1": "2026-12-21T14:00:29.257155+00:00",
-  "sera7": "2026-12-21T14:00:29.257155+00:00",
-  "vacancyforallethio": "2026-12-21T14:00:29.257155+00:00",
-  "josad_software": "2026-12-21T14:00:29.257155+00:00",
-  "michujobs": "2026-12-21T14:00:29.257155+00:00",
-  "ngojobethiopia": "2026-12-21T14:00:29.257155+00:00",
-  "ngovacancy": "2026-12-21T14:00:29.257155+00:00",
-  "vacancy3": "2026-12-21T14:00:29.257155+00:00",
-  "melat_nigussie_16": "2026-12-21T14:00:29.257155+00:00"
+  "etcareersjobs": "2026-12-21T14:10:23.988901+00:00",
+  "ethiojobsofficial": "2026-12-21T14:10:23.988901+00:00",
+  "ethreporterjobs": "2026-12-21T14:10:23.988901+00:00",
+  "freelance_ethio": "2026-12-21T14:10:23.988901+00:00",
+  "geezjobs_ethiopia": "2026-12-21T14:10:23.988901+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T14:10:23.988901+00:00",
+  "Ethiojobs2000": "2026-12-21T14:10:23.988901+00:00",
+  "Ethiojobshubs": "2026-12-21T14:10:23.988901+00:00",
+  "ethio_job_vacancy1": "2026-12-21T14:10:23.988901+00:00",
+  "sera7": "2026-12-21T14:10:23.988901+00:00",
+  "vacancyforallethio": "2026-12-21T14:10:23.988901+00:00",
+  "josad_software": "2026-12-21T14:10:23.988901+00:00",
+  "michujobs": "2026-12-21T14:10:23.988901+00:00",
+  "ngojobethiopia": "2026-12-21T14:10:23.988901+00:00",
+  "ngovacancy": "2026-12-21T14:10:23.988901+00:00",
+  "vacancy3": "2026-12-21T14:10:23.988901+00:00",
+  "melat_nigussie_16": "2026-12-21T14:10:23.988901+00:00"
  },
  "alerted": {},
  "live": [
@@ -12645,6 +12647,32 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 419,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Microsoft Dynamics ERP Support Staff",
+   "em": "National Oil Ethiopia(NOC)",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 286,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Microsoft Dynamics ERP Support Staff",
+   "em": "National Oil Ethiopia(NOC)",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
