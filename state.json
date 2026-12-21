@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18781,
+  "ethiojobsofficial": 18783,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109615,
+  "freelance_ethio": 109617,
   "geezjobs_ethiopia": 26714,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
@@ -19,44 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T13:30:21.403105+00:00",
-   "tn": "organization m decins sans fronti res msf operational centre amsterdam oca",
-   "bn": "job opportunity recruiter m decins sans fronti res msf holland organization m decins sans fronti res msf operational centre amsterdam oca duty station addis ababa ethiopia employment type contract 12 months with possibility of extension career level mid level 3 5 years number of positions 1 monthly base salary usd 1 210 payable in etb application deadline 25 december 2026 msf holland is seeking a qualified recruiter to support recruitment and selection processes across its ethiopia mission ensur",
-   "ln": [
-    "career level mid level 3 5 years",
-    "coordinate recruitment and selection processes across the country programme",
-    "duty station addis ababa ethiopia",
-    "employment type contract 12 months with possibility of extension",
-    "fluency in english and amharic",
-    "good knowledge of microsoft office and relevant recruitment software",
-    "implement safe recruitment and safeguarding measures",
-    "key responsibilities",
-    "maintain recruitment trackers candidate databases and recruitment records",
-    "number of positions 1",
-    "promote diversity equity and inclusion in recruitment",
-    "review cvs and prepare candidate longlists",
-    "support competency based interviews tests and recruitment assessments",
-    "support hiring managers throughout recruitment and selection"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T13:40:19.261138+00:00",
-   "tn": "marketing business development manager",
-   "bn": "job title marketing business development manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description we are looking for marketing business development manager the marketing business development manager is responsible for growing the company s revenue market share and brand presence across two bu see the original post for full details estech business p l c verified company",
-   "ln": [
-    "estech business p l c",
-    "job title marketing business development manager",
-    "job type on site permanent full time",
-    "we are looking for marketing business development manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-16T13:50:18.763634+00:00",
    "tn": "general service supervisor yekatit paper converting plc",
@@ -5828,26 +5790,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T09:10:23.354291+00:00",
+   "tn": "junior lodge supervisor",
+   "bn": "junior lodge supervisor at bible international army church relief and development organization categories hotel hospitality travel tourism location dilla deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements qualifications education bachelor s degree or diploma with strong experience for the experienced position in hotel management tourism hospitality management hospitality operations or related hospitality fields experience junior fresh lodge supervis",
+   "ln": [
+    "at bible international army church relief and development organization",
+    "career level junior level 1 3 years",
+    "junior lodge supervisor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T09:10:23.354291+00:00",
+   "tn": "female english voiceover artist",
+   "bn": "job title female english voiceover artist job type remote part time work location addis ababa ethiopia applicants needed female salary compensation 3500 etb monthly deadline december 30th 2026 description stw media is looking for talented english voiceover artist to join our team on a part time freelance basis requirements clear and fluent english pronunciation natural engaging and confident see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "clear and fluent english pronunciation",
+    "job title female english voiceover artist",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T09:00:27.876612+00:00",
-  "ethiojobsofficial": "2026-12-21T09:00:27.876612+00:00",
-  "ethreporterjobs": "2026-12-21T09:00:27.876612+00:00",
-  "freelance_ethio": "2026-12-21T09:00:27.876612+00:00",
-  "geezjobs_ethiopia": "2026-12-21T09:00:27.876612+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T09:00:27.876612+00:00",
-  "Ethiojobs2000": "2026-12-21T09:00:27.876612+00:00",
-  "Ethiojobshubs": "2026-12-21T09:00:27.876612+00:00",
-  "ethio_job_vacancy1": "2026-12-21T09:00:27.876612+00:00",
-  "sera7": "2026-12-21T09:00:27.876612+00:00",
-  "vacancyforallethio": "2026-12-21T09:00:27.876612+00:00",
-  "josad_software": "2026-12-21T09:00:27.876612+00:00",
-  "michujobs": "2026-12-21T09:00:27.876612+00:00",
-  "ngojobethiopia": "2026-12-21T09:00:27.876612+00:00",
-  "ngovacancy": "2026-12-21T09:00:27.876612+00:00",
-  "vacancy3": "2026-12-21T09:00:27.876612+00:00",
-  "melat_nigussie_16": "2026-12-21T09:00:27.876612+00:00"
+  "etcareersjobs": "2026-12-21T09:10:23.354291+00:00",
+  "ethiojobsofficial": "2026-12-21T09:10:23.354291+00:00",
+  "ethreporterjobs": "2026-12-21T09:10:23.354291+00:00",
+  "freelance_ethio": "2026-12-21T09:10:23.354291+00:00",
+  "geezjobs_ethiopia": "2026-12-21T09:10:23.354291+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T09:10:23.354291+00:00",
+  "Ethiojobs2000": "2026-12-21T09:10:23.354291+00:00",
+  "Ethiojobshubs": "2026-12-21T09:10:23.354291+00:00",
+  "ethio_job_vacancy1": "2026-12-21T09:10:23.354291+00:00",
+  "sera7": "2026-12-21T09:10:23.354291+00:00",
+  "vacancyforallethio": "2026-12-21T09:10:23.354291+00:00",
+  "josad_software": "2026-12-21T09:10:23.354291+00:00",
+  "michujobs": "2026-12-21T09:10:23.354291+00:00",
+  "ngojobethiopia": "2026-12-21T09:10:23.354291+00:00",
+  "ngovacancy": "2026-12-21T09:10:23.354291+00:00",
+  "vacancy3": "2026-12-21T09:10:23.354291+00:00",
+  "melat_nigussie_16": "2026-12-21T09:10:23.354291+00:00"
  },
  "alerted": {},
  "live": [
@@ -10868,6 +10858,58 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 56,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Lodge Supervisor",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Dilla",
+   "tg": "#Hospitality #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 216,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Lodge Supervisor",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Dilla",
+   "tg": "#Hospitality #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 371,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Female English Voiceover Artist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 217,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Female English Voiceover Artist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
