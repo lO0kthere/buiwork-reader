@@ -1,94 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18779,
+  "ethiojobsofficial": 18781,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109609,
+  "freelance_ethio": 109614,
   "geezjobs_ethiopia": 26713,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
   "Ethiojobshubs": 33913,
   "ethio_job_vacancy1": 23004,
   "sera7": 28781,
-  "vacancyforallethio": 14591,
+  "vacancyforallethio": 14592,
   "josad_software": 5920,
   "michujobs": 8325,
   "ngojobethiopia": 1312,
   "ngovacancy": 28,
-  "vacancy3": 23154,
+  "vacancy3": 23176,
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T13:10:22.622494+00:00",
-   "tn": "senior network engineering officer",
-   "bn": "senior network engineering officer at amg holdings categories it computerscience softwareengineering location adiss abeba deadline dec 26 2026 career level senior 5 8 years number of people required 1 requirements education levelbsc msc degree in computer science information technology software engineering web development telecommunications or cybersecurity or in any related field of study relevant experienceminimum 5 years of relevant experience in enterprise network engineering and infrastruct",
-   "ln": [
-    "at amg holdings",
-    "career level senior 5 8 years",
-    "categories it computerscience softwareengineering",
-    "number of people required 1",
-    "senior network engineering officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T13:10:22.622494+00:00",
-   "tn": "junior auditor",
-   "bn": "junior auditor at amg holdings categories accounting finance socialsciences communityservice location adiss abeba deadline dec 26 2026 career level mid level 3 5 years number of people required 1 requirements education levelba degree in accounting and finance accounting or in any related field of study relevant experienceminimum of 2 years relevant experience preferably with in manufacturing arearequired skillbasic manufacturing cost accounting audit working paper preparation basic erp and accou",
-   "ln": [
-    "at amg holdings",
-    "career level mid level 3 5 years",
-    "categories accounting finance socialsciences communityservice",
-    "junior auditor",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T13:10:22.622494+00:00",
-   "tn": "automotive engineering",
-   "bn": "job title automotive engineering job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 16th 2026 description as an automotive engineer spare parts technical specialist at beemnet trading plc you will bridge the gap between engineering standards manufacturing quality and commercial spare parts operations see the original post for full details beemnet trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "beemnet trading plc",
-    "job title automotive engineering",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T13:10:22.622494+00:00",
-   "tn": "natural resource officer at international rescue committee irc",
-   "bn": "natural resource officer at international rescue committee irc job requirements educational requirements postgraduate degree first degree or college diploma degree in natural resource management environmental science forestry water resources management soil and water conservation agriculture climate change irrigation engineering environmental engineering rural development or a related field master s degree in a relevant discipline is an added advantage professional training in climate change ada",
-   "ln": [
-    "natural resource officer at international rescue committee irc"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T13:30:21.403105+00:00",
-   "tn": "sales representative",
-   "bn": "sales representative at alvima foods complex plc categories accounting finance sales marketing socialsciences communityservice location addis ababa deadline dec 22 2026 career level junior level 1 3 years number of people required 1 requirements level of education ba degree in marketing and sales or marketing management or accounting or any other related field work experience 2 two years and above experience preferably in a food manufacturing or water bottling industry",
-   "ln": [
-    "at alvima foods complex plc",
-    "career level junior level 1 3 years",
-    "categories accounting finance sales marketing socialsciences communityservice",
-    "number of people required 1",
-    "sales representative"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-16T13:30:21.403105+00:00",
    "tn": "call center",
@@ -5823,26 +5753,102 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:50:46.715074+00:00",
+   "tn": "dairy farm supervisor",
+   "bn": "dairy farm supervisor at bible international army church relief and development organization categories agriculture veterinaryservices location addis ababa deadline dec 31 2026 career level mid level 3 5 years number of people required 1 requirements requirements bachelor s degree or diploma with strong experience in animal science dairy science veterinary science food science quality assurance agribusiness or a related field minimum of four 4 to five 5 years of proven experience managing or sup",
+   "ln": [
+    "at bible international army church relief and development organization",
+    "career level mid level 3 5 years",
+    "categories agriculture veterinaryservices",
+    "dairy farm supervisor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T08:50:46.715074+00:00",
+   "tn": "marketing officer",
+   "bn": "job title marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description marketing officer qualifications bachelor s degree in business administration marketing management engineering or a related field experience formal or informal experience in marketing and sales see the original post for full details moresafe ethiopia electrical equpment import verified company",
+   "ln": [
+    "job title marketing officer",
+    "job type on site permanent full time",
+    "marketing officer",
+    "moresafe ethiopia electrical equpment import"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:50:46.715074+00:00",
+   "tn": "live host and office operationswith bonus incentives",
+   "bn": "job title live host and office operationswith bonus incentives job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline december 22nd 2026 description job position tiktok live host office operations assistant with bonus based on sales 1 essential skills qualities 1 confidence on camera communication comfortable speaking in front of a see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "confidence on camera communication",
+    "essential skills qualities",
+    "job title live host and office operationswith bonus incentives",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T08:50:46.715074+00:00",
+   "tn": "female social media host",
+   "bn": "job title female social media host job type on site part time work location addis ababa ethiopia applicants needed female salary compensation 5000 etb monthly deadline january 4th 2027 description boxart makes unique gifts tailored to each customer and sells them through social media we re looking for a confident hardworking woman to be the face of boxart et on tiktok instagram facebook an see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title female social media host",
+    "job type on site part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:50:46.715074+00:00",
+   "tn": "the company is inviting qualified applicants for the following positions",
+   "bn": "job vacancies b b engineering plc the company is inviting qualified applicants for the following positions 1 office engineer vacancies 2 gender female qualification bsc in civil engineering or construction technology and management ctm experience minimum 4 years work location addis ababa employment type permanent full time 2 general foreman vacancies 2 gender male qualification diploma or above in building construction experience minimum 4 years work location addis ababa employment type permanen",
+   "ln": [
+    "application address",
+    "bbengineering officeengineer generalforeman engineeringjobs constructionjobs ethiopiajobs",
+    "contact 251 11 462 58 91",
+    "employment type permanent full time",
+    "general foreman",
+    "office engineer"
+   ],
+   "ct": [
+    "114625891",
+    "bandbtender@gmail.com"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T08:40:24.458058+00:00",
-  "ethiojobsofficial": "2026-12-21T08:40:24.458058+00:00",
-  "ethreporterjobs": "2026-12-21T08:40:24.458058+00:00",
-  "freelance_ethio": "2026-12-21T08:40:24.458058+00:00",
-  "geezjobs_ethiopia": "2026-12-21T08:40:24.458058+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T08:40:24.458058+00:00",
-  "Ethiojobs2000": "2026-12-21T08:40:24.458058+00:00",
-  "Ethiojobshubs": "2026-12-21T08:40:24.458058+00:00",
-  "ethio_job_vacancy1": "2026-12-21T08:40:24.458058+00:00",
-  "sera7": "2026-12-21T08:40:24.458058+00:00",
-  "vacancyforallethio": "2026-12-21T08:40:24.458058+00:00",
-  "josad_software": "2026-12-21T08:40:24.458058+00:00",
-  "michujobs": "2026-12-21T08:40:24.458058+00:00",
-  "ngojobethiopia": "2026-12-21T08:40:24.458058+00:00",
-  "ngovacancy": "2026-12-21T08:40:24.458058+00:00",
-  "vacancy3": "2026-12-21T08:40:24.458058+00:00",
-  "melat_nigussie_16": "2026-12-21T08:40:24.458058+00:00"
+  "etcareersjobs": "2026-12-21T08:50:46.715074+00:00",
+  "ethiojobsofficial": "2026-12-21T08:50:46.715074+00:00",
+  "ethreporterjobs": "2026-12-21T08:50:46.715074+00:00",
+  "freelance_ethio": "2026-12-21T08:50:46.715074+00:00",
+  "geezjobs_ethiopia": "2026-12-21T08:50:46.715074+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T08:50:46.715074+00:00",
+  "Ethiojobs2000": "2026-12-21T08:50:46.715074+00:00",
+  "Ethiojobshubs": "2026-12-21T08:50:46.715074+00:00",
+  "ethio_job_vacancy1": "2026-12-21T08:50:46.715074+00:00",
+  "sera7": "2026-12-21T08:50:46.715074+00:00",
+  "vacancyforallethio": "2026-12-21T08:50:46.715074+00:00",
+  "josad_software": "2026-12-21T08:50:46.715074+00:00",
+  "michujobs": "2026-12-21T08:50:46.715074+00:00",
+  "ngojobethiopia": "2026-12-21T08:50:46.715074+00:00",
+  "ngovacancy": "2026-12-21T08:50:46.715074+00:00",
+  "vacancy3": "2026-12-21T08:50:46.715074+00:00",
+  "melat_nigussie_16": "2026-12-21T08:50:46.715074+00:00"
  },
  "alerted": {},
  "live": [
@@ -10707,6 +10713,136 @@
    "sc": "ethio_job_vacancy1",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 55,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Dairy Farm Supervisor",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 210,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Dairy Farm Supervisor",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 369,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Marketing Officer",
+   "em": "MORESAFE ETHIOPIA ELECTRICAL EQUPMENT IMPORT",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 211,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Marketing Officer",
+   "em": "MORESAFE ETHIOPIA ELECTRICAL EQUPMENT IMPORT",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 142,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "Live host and office operationswith bonus incentives",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 212,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "Live host and office operationswith bonus incentives",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 370,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Female Social Media Host",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 213,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Female Social Media Host",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 143,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "The company is inviting qualified applicants for the following positions",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 214,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "The company is inviting qualified applicants for the following positions",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
