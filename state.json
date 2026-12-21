@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3726,
+  "etcareersjobs": 3727,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109688,
@@ -13,39 +13,12 @@
   "vacancyforallethio": 14598,
   "josad_software": 5923,
   "michujobs": 8325,
-  "ngojobethiopia": 1313,
+  "ngojobethiopia": 1314,
   "ngovacancy": 28,
   "vacancy3": 23176,
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "mnave industrial plc senior sales account executive sales officer animal feed premix",
-   "bn": "mnave industrial plc senior sales account executive sales officer animal feed premix at worksimple software categories sales marketing location addis ababa deadline jan 07 2027 career level mid level 3 5 years requirements senior sales account executive bachelor s degree in marketing business agricultural economics animal science food science or a related field at least 5 years selling flour or other food products animal feed or farm inputs including at least 2 years leading a sales team or mana",
-   "ln": [
-    "at worksimple software",
-    "career level mid level 3 5 years",
-    "categories sales marketing"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "project coordinator",
-   "bn": "job title project coordinator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description title project coordinator about us we are a professional landscape design construction and maintenance company established in 2015 gc to create beautiful private and community outdoor spaces in an see the original post for full details zana landscape design and contractor plc verified company",
-   "ln": [
-    "job title project coordinator",
-    "job type on site permanent full time",
-    "title project coordinator",
-    "zana landscape design and contractor plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-17T11:40:20.674688+00:00",
    "tn": "logistics coordinator",
@@ -5787,26 +5760,56 @@
    "ct": [],
    "src": "melat_nigussie_16",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T17:10:27.076573+00:00",
+   "tn": "dashen bank multiple job vacancies 2026",
+   "bn": "dashen bank multiple job vacancies 2026 available positions 1 control room operator 2 cash service attendant qualifications diploma level iv 10 3 relevant fields experience minimum 2 years locations addis ababa wolaita district branches deadline december 31 2026 apply see details https etcareers com jobs dashen bank job vacancy 2026 multiple positions 6aa32e70",
+   "ln": [
+    "available positions",
+    "cash service attendant",
+    "control room operator"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T17:10:27.076573+00:00",
+   "tn": "ethiopian red cross society ercs job vacancy announcement",
+   "bn": "ethiopian red cross society ercs job vacancy announcement position 1 administration procurement assistance for ccdhs qualification requirements second degree first degree in human resource management management procurement supply chain management 4 6 years relevant work experience terms of employment permanent after probation period place of work addis ababa salary as per the organization salary scale how to apply we invite candidates meeting the required qualifications to fill out online employ",
+   "ln": [
+    "1 administration procurement assistance for ccdhs",
+    "2 accountant for ccdhs",
+    "3 assistant store keeper warehouse clerk",
+    "place of work addis ababa",
+    "skills and competencies",
+    "terms of employment permanent after probation period",
+    "training in accounting software application"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T17:00:30.070563+00:00",
-  "ethiojobsofficial": "2026-12-21T17:00:30.070563+00:00",
-  "ethreporterjobs": "2026-12-21T17:00:30.070563+00:00",
-  "freelance_ethio": "2026-12-21T17:00:30.070563+00:00",
-  "geezjobs_ethiopia": "2026-12-21T17:00:30.070563+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T17:00:30.070563+00:00",
-  "Ethiojobs2000": "2026-12-21T17:00:30.070563+00:00",
-  "Ethiojobshubs": "2026-12-21T17:00:30.070563+00:00",
-  "ethio_job_vacancy1": "2026-12-21T17:00:30.070563+00:00",
-  "sera7": "2026-12-21T17:00:30.070563+00:00",
-  "vacancyforallethio": "2026-12-21T17:00:30.070563+00:00",
-  "josad_software": "2026-12-21T17:00:30.070563+00:00",
-  "michujobs": "2026-12-21T17:00:30.070563+00:00",
-  "ngojobethiopia": "2026-12-21T17:00:30.070563+00:00",
-  "ngovacancy": "2026-12-21T17:00:30.070563+00:00",
-  "vacancy3": "2026-12-21T17:00:30.070563+00:00",
-  "melat_nigussie_16": "2026-12-21T17:00:30.070563+00:00"
+  "etcareersjobs": "2026-12-21T17:10:27.076573+00:00",
+  "ethiojobsofficial": "2026-12-21T17:10:27.076573+00:00",
+  "ethreporterjobs": "2026-12-21T17:10:27.076573+00:00",
+  "freelance_ethio": "2026-12-21T17:10:27.076573+00:00",
+  "geezjobs_ethiopia": "2026-12-21T17:10:27.076573+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T17:10:27.076573+00:00",
+  "Ethiojobs2000": "2026-12-21T17:10:27.076573+00:00",
+  "Ethiojobshubs": "2026-12-21T17:10:27.076573+00:00",
+  "ethio_job_vacancy1": "2026-12-21T17:10:27.076573+00:00",
+  "sera7": "2026-12-21T17:10:27.076573+00:00",
+  "vacancyforallethio": "2026-12-21T17:10:27.076573+00:00",
+  "josad_software": "2026-12-21T17:10:27.076573+00:00",
+  "michujobs": "2026-12-21T17:10:27.076573+00:00",
+  "ngojobethiopia": "2026-12-21T17:10:27.076573+00:00",
+  "ngovacancy": "2026-12-21T17:10:27.076573+00:00",
+  "vacancy3": "2026-12-21T17:10:27.076573+00:00",
+  "melat_nigussie_16": "2026-12-21T17:10:27.076573+00:00"
  },
  "alerted": {},
  "live": [
@@ -13297,6 +13300,58 @@
    "sc": "josad_software",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 433,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Dashen Bank – Multiple Job Vacancies | 2026",
+   "em": "Dashen Bank – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 312,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Dashen Bank – Multiple Job Vacancies | 2026",
+   "em": "Dashen Bank – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 93,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Ethiopian Red Cross Society (ERCS) Job Vacancy Announcement.",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Warehouse #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 313,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Ethiopian Red Cross Society (ERCS) Job Vacancy Announcement.",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Warehouse #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
