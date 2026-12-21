@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18813,
+  "ethiojobsofficial": 18814,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109642,
   "geezjobs_ethiopia": 26720,
@@ -19,26 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-17T06:40:18.675239+00:00",
-   "tn": "company electromechanical engineering electrical installation",
-   "bn": "company electromechanical engineering electrical installation job location addis ababa employment type full time application deadline january 05 2027 gender male our company is seeking qualified and motivated professionals to join our team for the following positions 1 deputy manager education b sc in electrical engineering optional alternative b sc in management with proven experience working as a deputy manager in an electrical engineering company experience minimum 5 years of experience in a ",
-   "ln": [
-    "assist in preparing operational reports budgets and staffing plans",
-    "contract administrator",
-    "deputy manager",
-    "employment type full time",
-    "enforce health safety and environmental hse practices on site",
-    "key responsibilities",
-    "maintain organized contract documentation and correspondence logs",
-    "only shortlisted candidates will be contacted",
-    "site engineer",
-    "t me jaferelectromechanical"
-   ],
-   "ct": [],
-   "src": "Ethiojobs2000",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T06:40:18.675239+00:00",
    "tn": "0 coffeenet trading plc job vacancy",
@@ -5807,11 +5787,25 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T12:20:21.906003+00:00",
+   "tn": "project analyst industry oda",
+   "bn": "project analyst industry oda at embassy of the republic of korea to the federal democratic republic of ethiopia categories economics location addis ababa deadline dec 27 2026 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements job requirementsvisa status ethiopian citizen or holder of working residence permit in ethiopiaeducation master s degree in economics from a recognized university is required fluency in english written and spoken required",
+   "ln": [
+    "career level junior level 1 3 years",
+    "categories economics",
+    "number of people required 1",
+    "project analyst industry oda"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T12:10:24.889457+00:00",
-  "ethiojobsofficial": "2026-12-21T12:10:24.889457+00:00",
+  "etcareersjobs": "2026-12-21T12:20:21.906003+00:00",
+  "ethiojobsofficial": "2026-12-21T12:20:21.906003+00:00",
   "ethreporterjobs": "2026-12-21T12:10:24.889457+00:00",
   "freelance_ethio": "2026-12-21T12:10:24.889457+00:00",
   "geezjobs_ethiopia": "2026-12-21T12:10:24.889457+00:00",
@@ -11833,6 +11827,32 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 394,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Project Analyst (Industry ODA)",
+   "em": "Embassy of the Republic of Korea to the Federal Democratic R",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 254,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Project Analyst (Industry ODA)",
+   "em": "Embassy of the Republic of Korea to the Federal Democratic R",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
