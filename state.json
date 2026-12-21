@@ -3,15 +3,15 @@
   "etcareersjobs": 3726,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109686,
+  "freelance_ethio": 109688,
   "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23009,
+  "ethio_job_vacancy1": 23010,
   "sera7": 28789,
   "vacancyforallethio": 14598,
-  "josad_software": 5922,
+  "josad_software": 5923,
   "michujobs": 8325,
   "ngojobethiopia": 1313,
   "ngovacancy": 28,
@@ -19,49 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T10:40:15.740144+00:00",
-   "tn": "digital marketing manager",
-   "bn": "job title digital marketing manager job type on site permanent full time work location addis ababa ethiopia salary compensation 48 000 etb monthly deadline december 30th 2026 description we are looking for a sharp creative and data driven digital marketing manager to lead user acquisition and growth marketing for our company in this role you will be responsible for crafting our p see the original post for full details aynet trading plc verified company",
-   "ln": [
-    "aynet trading plc",
-    "job title digital marketing manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T11:30:23.791790+00:00",
-   "tn": "program manager",
-   "bn": "program manager at precise consult international plc categories accounting finance economics location addis ababa deadline dec 28 2026 career level executive vp director number of people required 1 requirements qualifications and experiencemaster s degree in business administration finance economics or a related field at least 10 years of relevant experience including at least 5 years leading donor funded or investment programs in agriculture or finance demonstrated experience managing transacti",
-   "ln": [
-    "at precise consult international plc",
-    "career level executive vp director",
-    "categories accounting finance economics",
-    "number of people required 1",
-    "program manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "value chain portfolio lead",
-   "bn": "value chain portfolio lead at precise consult international plc categories agriculture business administration economics location addis ababa deadline dec 28 2026 career level senior 5 8 years number of people required 1 requirements qualifications and experiencemaster s degree in agribusiness economics business administration or a related field at least 8 years of experience in agricultural trade agro processing exports or value chain development programs demonstrated experience identifying and",
-   "ln": [
-    "at precise consult international plc",
-    "career level senior 5 8 years",
-    "categories agriculture business administration economics",
-    "number of people required 1",
-    "value chain portfolio lead"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T11:40:20.674688+00:00",
    "tn": "earthmoving equipment operator level 3 wheel",
@@ -5795,26 +5752,64 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T16:50:21.261907+00:00",
+   "tn": "mern stack ai integration technical coach",
+   "bn": "job title mern stack ai integration technical coach job type remote part time work location from anywhere remote in ethiopia salary compensation monthly deadline january 19th 2027 description i am seeking an experienced mern stack developer and ai integration specialist for one on one coaching this is a hands on mentorship role not a lecture you will teach me by building real projects see the original post for full details",
+   "ln": [
+    "job title mern stack ai integration technical coach",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T16:50:21.261907+00:00",
+   "tn": "junior communication specialist",
+   "bn": "giz ngo new job vacancy announcement deadline december 23 2026 deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants position junior communication specialist qualification university degree minimum bachelor s degree in communications media journalism graphic design visual communication or a related field combined with relevant professional experience professional experience 0 1 year of professional experience in communications graphic design visual communication or",
+   "ln": [
+    "deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants",
+    "junior communication specialist"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-21T16:50:21.261907+00:00",
+   "tn": "mern stack ai integration technical coach",
+   "bn": "mern stack ai integration technical coach deadline jan 19 2027 salary monthly job type part time i am seeking an experienced mern stack developer and ai integration specialist for one on one coaching this is a hands on mentorship role not a lecture you will teach me by building real projects with me reviewing my code and ensuring i can ship production quality work independently engagement structure two live sessions per week 1 5 2 ho freelance ethio mern stack ai integration technical coach josa",
+   "ln": [
+    "engagement structure",
+    "job type part time",
+    "mern stack ai integration technical coach",
+    "two live sessions per week 1 5 2 ho"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T16:30:27.296904+00:00",
-  "ethiojobsofficial": "2026-12-21T16:30:27.296904+00:00",
-  "ethreporterjobs": "2026-12-21T16:30:27.296904+00:00",
-  "freelance_ethio": "2026-12-21T16:30:27.296904+00:00",
-  "geezjobs_ethiopia": "2026-12-21T16:30:27.296904+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T16:30:27.296904+00:00",
-  "Ethiojobs2000": "2026-12-21T16:30:27.296904+00:00",
-  "Ethiojobshubs": "2026-12-21T16:30:27.296904+00:00",
-  "ethio_job_vacancy1": "2026-12-21T16:30:27.296904+00:00",
-  "sera7": "2026-12-21T16:30:27.296904+00:00",
-  "vacancyforallethio": "2026-12-21T16:30:27.296904+00:00",
-  "josad_software": "2026-12-21T16:30:27.296904+00:00",
-  "michujobs": "2026-12-21T16:30:27.296904+00:00",
-  "ngojobethiopia": "2026-12-21T16:30:27.296904+00:00",
-  "ngovacancy": "2026-12-21T16:30:27.296904+00:00",
-  "vacancy3": "2026-12-21T16:30:27.296904+00:00",
-  "melat_nigussie_16": "2026-12-21T16:30:27.296904+00:00"
+  "etcareersjobs": "2026-12-21T16:50:21.261907+00:00",
+  "ethiojobsofficial": "2026-12-21T16:50:21.261907+00:00",
+  "ethreporterjobs": "2026-12-21T16:50:21.261907+00:00",
+  "freelance_ethio": "2026-12-21T16:50:21.261907+00:00",
+  "geezjobs_ethiopia": "2026-12-21T16:50:21.261907+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T16:50:21.261907+00:00",
+  "Ethiojobs2000": "2026-12-21T16:50:21.261907+00:00",
+  "Ethiojobshubs": "2026-12-21T16:50:21.261907+00:00",
+  "ethio_job_vacancy1": "2026-12-21T16:50:21.261907+00:00",
+  "sera7": "2026-12-21T16:50:21.261907+00:00",
+  "vacancyforallethio": "2026-12-21T16:50:21.261907+00:00",
+  "josad_software": "2026-12-21T16:50:21.261907+00:00",
+  "michujobs": "2026-12-21T16:50:21.261907+00:00",
+  "ngojobethiopia": "2026-12-21T16:50:21.261907+00:00",
+  "ngovacancy": "2026-12-21T16:50:21.261907+00:00",
+  "vacancy3": "2026-12-21T16:50:21.261907+00:00",
+  "melat_nigussie_16": "2026-12-21T16:50:21.261907+00:00"
  },
  "alerted": {},
  "live": [
@@ -13224,6 +13219,84 @@
    "em": "",
    "pl": "Addis Ababa",
    "tg": "#Software #AddisAbaba",
+   "sc": "josad_software",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 164,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "MERN Stack + AI Integration Technical Coach",
+   "em": "",
+   "pl": "from Anywhere/remote in Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 308,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "MERN Stack + AI Integration Technical Coach",
+   "em": "",
+   "pl": "from Anywhere/remote in Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 92,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Junior Communication Specialist",
+   "em": "",
+   "pl": "",
+   "tg": "#NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 309,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Junior Communication Specialist",
+   "em": "",
+   "pl": "",
+   "tg": "#NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 165,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "MERN Stack + AI Integration Technical Coach",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 310,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "MERN Stack + AI Integration Technical Coach",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
    "sc": "josad_software",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
