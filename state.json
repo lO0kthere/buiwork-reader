@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3725,
+  "etcareersjobs": 3726,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109684,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T10:40:15.740144+00:00",
-   "tn": "unity university 18 job vacancies",
-   "bn": "unity university 18 job vacancies locations addis ababa burayu available opportunities include lecturers 3 positions primary school teachers assistant teachers student counseling officer it laboratory technicians secretary nanny other positions salary as per university scale deadline december 20 2026 apply see details https etcareers com jobs unity university 18 job vacancies in ethiopia 540ddffb",
-   "ln": [
-    "assistant teachers",
-    "available opportunities include",
-    "it laboratory technicians",
-    "lecturers 3 positions",
-    "primary school teachers",
-    "secretary nanny other positions",
-    "student counseling officer"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T10:40:15.740144+00:00",
    "tn": "female social media host",
@@ -5799,26 +5782,43 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T16:10:22.022792+00:00",
+   "tn": "kb academy multiple job vacancies 2026",
+   "bn": "kb academy multiple job vacancies 2026 kb academy is hiring for teaching and administrative positions in addis ababa available positions 1 assistant teachers 20 fresh graduates 2 kg main teachers 2 3 cashier 4 elementary english teacher 5 social science teacher 6 self contained teachers 2 7 laboratory technician location addis ababa deadline december 30 2026 apply see details https etcareers com jobs kb academy multiple job vacancies in addis ababa de11994e",
+   "ln": [
+    "assistant teachers 20 fresh graduates",
+    "available positions",
+    "elementary english teacher",
+    "kg main teachers 2",
+    "laboratory technician",
+    "self contained teachers 2",
+    "social science teacher"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T16:00:50.810508+00:00",
-  "ethiojobsofficial": "2026-12-21T16:00:50.810508+00:00",
-  "ethreporterjobs": "2026-12-21T16:00:50.810508+00:00",
-  "freelance_ethio": "2026-12-21T16:00:50.810508+00:00",
-  "geezjobs_ethiopia": "2026-12-21T16:00:50.810508+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T16:00:50.810508+00:00",
-  "Ethiojobs2000": "2026-12-21T16:00:50.810508+00:00",
-  "Ethiojobshubs": "2026-12-21T16:00:50.810508+00:00",
-  "ethio_job_vacancy1": "2026-12-21T16:00:50.810508+00:00",
-  "sera7": "2026-12-21T16:00:50.810508+00:00",
-  "vacancyforallethio": "2026-12-21T16:00:50.810508+00:00",
-  "josad_software": "2026-12-21T16:00:50.810508+00:00",
-  "michujobs": "2026-12-21T16:00:50.810508+00:00",
-  "ngojobethiopia": "2026-12-21T16:00:50.810508+00:00",
-  "ngovacancy": "2026-12-21T16:00:50.810508+00:00",
-  "vacancy3": "2026-12-21T16:00:50.810508+00:00",
-  "melat_nigussie_16": "2026-12-21T16:00:50.810508+00:00"
+  "etcareersjobs": "2026-12-21T16:10:22.022792+00:00",
+  "ethiojobsofficial": "2026-12-21T16:10:22.022792+00:00",
+  "ethreporterjobs": "2026-12-21T16:10:22.022792+00:00",
+  "freelance_ethio": "2026-12-21T16:10:22.022792+00:00",
+  "geezjobs_ethiopia": "2026-12-21T16:10:22.022792+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T16:10:22.022792+00:00",
+  "Ethiojobs2000": "2026-12-21T16:10:22.022792+00:00",
+  "Ethiojobshubs": "2026-12-21T16:10:22.022792+00:00",
+  "ethio_job_vacancy1": "2026-12-21T16:10:22.022792+00:00",
+  "sera7": "2026-12-21T16:10:22.022792+00:00",
+  "vacancyforallethio": "2026-12-21T16:10:22.022792+00:00",
+  "josad_software": "2026-12-21T16:10:22.022792+00:00",
+  "michujobs": "2026-12-21T16:10:22.022792+00:00",
+  "ngojobethiopia": "2026-12-21T16:10:22.022792+00:00",
+  "ngovacancy": "2026-12-21T16:10:22.022792+00:00",
+  "vacancy3": "2026-12-21T16:10:22.022792+00:00",
+  "melat_nigussie_16": "2026-12-21T16:10:22.022792+00:00"
  },
  "alerted": {},
  "live": [
@@ -13127,6 +13127,32 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 160,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "KB Academy – Multiple Job Vacancies | 2026",
+   "em": "KB Academy – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 304,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "KB Academy – Multiple Job Vacancies | 2026",
+   "em": "KB Academy – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
