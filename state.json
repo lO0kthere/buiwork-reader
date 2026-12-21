@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3723,
-  "ethiojobsofficial": 18795,
+  "ethiojobsofficial": 18796,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109622,
   "geezjobs_ethiopia": 26717,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T14:20:16.199730+00:00",
-   "tn": "video editor content creator",
-   "bn": "job title video editor content creator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description video editor content creator oly is a printing design and packaging company in addis ababa we are looking for a video editor content creator who shoots edits and publishes short form video that see the original post for full details oly technologies verified company",
-   "ln": [
-    "job title video editor content creator",
-    "job type on site permanent full time",
-    "oly technologies",
-    "video editor content creator"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-16T14:40:42.179291+00:00",
    "tn": "senior solar energy sales manager",
@@ -5815,26 +5801,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T10:50:22.190922+00:00",
+   "tn": "cashier accountant sarbet shola tikur anbessa bole",
+   "bn": "cashier accountant sarbet shola tikur anbessa bole at droga group categories accounting finance location addis ababa deadline jan 21 2027 career level junior level 1 3 years experience level 1 3 years number of people required 5 requirements b sc degree or diploma in accounting and finance from a recognized university or college0 1 year experience",
+   "ln": [
+    "at droga group",
+    "career level junior level 1 3 years",
+    "cashier accountant sarbet shola tikur anbessa bole",
+    "categories accounting finance",
+    "number of people required 5"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T10:40:47.709510+00:00",
-  "ethiojobsofficial": "2026-12-21T10:40:47.709510+00:00",
-  "ethreporterjobs": "2026-12-21T10:40:47.709510+00:00",
-  "freelance_ethio": "2026-12-21T10:40:47.709510+00:00",
-  "geezjobs_ethiopia": "2026-12-21T10:40:47.709510+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T10:40:47.709510+00:00",
-  "Ethiojobs2000": "2026-12-21T10:40:47.709510+00:00",
-  "Ethiojobshubs": "2026-12-21T10:40:47.709510+00:00",
-  "ethio_job_vacancy1": "2026-12-21T10:40:47.709510+00:00",
-  "sera7": "2026-12-21T10:40:47.709510+00:00",
-  "vacancyforallethio": "2026-12-21T10:40:47.709510+00:00",
-  "josad_software": "2026-12-21T10:40:47.709510+00:00",
-  "michujobs": "2026-12-21T10:40:47.709510+00:00",
-  "ngojobethiopia": "2026-12-21T10:40:47.709510+00:00",
-  "ngovacancy": "2026-12-21T10:40:47.709510+00:00",
-  "vacancy3": "2026-12-21T10:40:47.709510+00:00",
-  "melat_nigussie_16": "2026-12-21T10:40:47.709510+00:00"
+  "etcareersjobs": "2026-12-21T10:50:22.190922+00:00",
+  "ethiojobsofficial": "2026-12-21T10:50:22.190922+00:00",
+  "ethreporterjobs": "2026-12-21T10:50:22.190922+00:00",
+  "freelance_ethio": "2026-12-21T10:50:22.190922+00:00",
+  "geezjobs_ethiopia": "2026-12-21T10:50:22.190922+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T10:50:22.190922+00:00",
+  "Ethiojobs2000": "2026-12-21T10:50:22.190922+00:00",
+  "Ethiojobshubs": "2026-12-21T10:50:22.190922+00:00",
+  "ethio_job_vacancy1": "2026-12-21T10:50:22.190922+00:00",
+  "sera7": "2026-12-21T10:50:22.190922+00:00",
+  "vacancyforallethio": "2026-12-21T10:50:22.190922+00:00",
+  "josad_software": "2026-12-21T10:50:22.190922+00:00",
+  "michujobs": "2026-12-21T10:50:22.190922+00:00",
+  "ngojobethiopia": "2026-12-21T10:50:22.190922+00:00",
+  "ngovacancy": "2026-12-21T10:50:22.190922+00:00",
+  "vacancy3": "2026-12-21T10:50:22.190922+00:00",
+  "melat_nigussie_16": "2026-12-21T10:50:22.190922+00:00"
  },
  "alerted": {},
  "live": [
@@ -11193,6 +11194,32 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 378,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Cashier Accountant - Sarbet, Shola, Tikur Anbessa, Bole",
+   "em": "Droga Group",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 229,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Cashier Accountant - Sarbet, Shola, Tikur Anbessa, Bole",
+   "em": "Droga Group",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
