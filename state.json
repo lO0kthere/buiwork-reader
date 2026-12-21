@@ -1,15 +1,15 @@
 {
  "last_id": {
-  "etcareersjobs": 3724,
+  "etcareersjobs": 3725,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109677,
+  "freelance_ethio": 109682,
   "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23009,
-  "sera7": 28784,
+  "sera7": 28785,
   "vacancyforallethio": 14598,
   "josad_software": 5920,
   "michujobs": 8325,
@@ -19,57 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T09:50:17.233132+00:00",
-   "tn": "invitation for the provision of external audit service",
-   "bn": "invitation for the provision of external audit service at emmanuel development association eda categories accounting finance location addis ababa deadline dec 23 2026 career level mid level 3 5 years requirements interested qualified auditors must meet the following minimum eligibility and qualification requirements must hold a valid public auditor license issued by the accounting and auditing board of ethiopia aabe authorizing the firm to provide external audit services have practicing certific",
-   "ln": [
-    "at emmanuel development association eda",
-    "career level mid level 3 5 years",
-    "categories accounting finance",
-    "invitation for the provision of external audit service"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T10:00:25.386512+00:00",
-   "tn": "yegna microfinance institution 5 job vacancies",
-   "bn": "yegna microfinance institution 5 job vacancies location addis ababa available positions 1 digital risk fraud officer 2 credit marketing officer 3 contact center supervisor 4 sales officer contractual 5 motorist deadline december 26 2026 apply see details https etcareers com jobs yegna microfinance institution 5 job vacancies in ethiopia 6e2da166",
-   "ln": [
-    "available positions",
-    "contact center supervisor",
-    "credit marketing officer",
-    "digital risk fraud officer",
-    "sales officer contractual"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T10:10:37.724425+00:00",
-   "tn": "0 digicom intelligent system plc job vacancy",
-   "bn": "0 digicom intelligent system plc job vacancy deadline january 16 2027 digicom intelligent system plc invites qualified applicants for the following positions position 1 executive assistant position 2 accounts executive position 3 operating coordinator qualifications bachelor s degree in business administration management office management marketing information system accounting or a related field how to apply online https ethiojobshub com digicom intelligent vacancy",
-   "ln": [
-    "accounts executive",
-    "executive assistant",
-    "operating coordinator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T10:30:46.012876+00:00",
-   "tn": "new jobs by ethio friends foundation for reefuges jobs opportunity dec 17 2026",
-   "bn": "new jobs by ethio friends foundation for reefuges jobs opportunity dec 17 2026 bachelor s degree in journalism mass communication media studies film production multimedia digital communications or a related field how to apply https elelanjobs com job jobs by ethio friends foundation for reefuges deadline december 24th 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-17T10:30:46.012876+00:00",
    "tn": "new jobs by the embassy of canada to ethiopia jobs opportunity dec 17 2026",
@@ -5792,26 +5741,80 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T15:10:22.554922+00:00",
+   "tn": "zamzam bank internship program 2026 50 positions",
+   "bn": "zamzam bank internship program 2026 50 positions qualification bachelor s degree any field minimum cgpa 2 5 graduates last 3 calendar years experience not required location addis ababa area branches deadline december 28 2026 apply see details https etcareers com jobs internship program 50 positions fresh graduates 41ca5d73",
+   "ln": [
+    "graduates last 3 calendar years",
+    "minimum cgpa 2 5",
+    "zamzam bank internship program 2026 50 positions"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T15:10:22.554922+00:00",
+   "tn": "injera production operations manager",
+   "bn": "job title injera production operations manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description mash injera is an injera manufacturing company we are tproducing clean consistent good quality injera at scale for supermarkets hotels restaurants and institutions and later for export we are l see the original post for full details blue pixel trading plc verified company",
+   "ln": [
+    "blue pixel trading plc",
+    "job title injera production operations manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T15:10:22.554922+00:00",
+   "tn": "welder metal fabricator",
+   "bn": "job title welder metal fabricator job type on site contractual work location addis ababa ethiopia applicants needed male salary compensation fixed one time deadline december 25th 2026 description welder metal fabricator ethio furniture quat plc contract warehouse racking see the original post for full details ethio furniture quat plc verified company",
+   "ln": [
+    "applicants needed male",
+    "ethio furniture quat plc",
+    "job title welder metal fabricator",
+    "job type on site contractual",
+    "see the original post for full details",
+    "warehouse racking",
+    "welder metal fabricator"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T15:10:22.554922+00:00",
+   "tn": "junior accountant zero years experience",
+   "bn": "job title junior accountant zero years experience job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description see full details apply here https forms gle xzft8tk64gd7cu1s7 important please do not apply here we only accept applications submitted via the google form link above 360ground verified company",
+   "ln": [
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T15:00:30.960869+00:00",
-  "ethiojobsofficial": "2026-12-21T15:00:30.960869+00:00",
-  "ethreporterjobs": "2026-12-21T15:00:30.960869+00:00",
-  "freelance_ethio": "2026-12-21T15:00:30.960869+00:00",
-  "geezjobs_ethiopia": "2026-12-21T15:00:30.960869+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T15:00:30.960869+00:00",
-  "Ethiojobs2000": "2026-12-21T15:00:30.960869+00:00",
-  "Ethiojobshubs": "2026-12-21T15:00:30.960869+00:00",
-  "ethio_job_vacancy1": "2026-12-21T15:00:30.960869+00:00",
-  "sera7": "2026-12-21T15:00:30.960869+00:00",
-  "vacancyforallethio": "2026-12-21T15:00:30.960869+00:00",
-  "josad_software": "2026-12-21T15:00:30.960869+00:00",
-  "michujobs": "2026-12-21T15:00:30.960869+00:00",
-  "ngojobethiopia": "2026-12-21T15:00:30.960869+00:00",
-  "ngovacancy": "2026-12-21T15:00:30.960869+00:00",
-  "vacancy3": "2026-12-21T15:00:30.960869+00:00",
-  "melat_nigussie_16": "2026-12-21T15:00:30.960869+00:00"
+  "etcareersjobs": "2026-12-21T15:10:22.554922+00:00",
+  "ethiojobsofficial": "2026-12-21T15:10:22.554922+00:00",
+  "ethreporterjobs": "2026-12-21T15:10:22.554922+00:00",
+  "freelance_ethio": "2026-12-21T15:10:22.554922+00:00",
+  "geezjobs_ethiopia": "2026-12-21T15:10:22.554922+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T15:10:22.554922+00:00",
+  "Ethiojobs2000": "2026-12-21T15:10:22.554922+00:00",
+  "Ethiojobshubs": "2026-12-21T15:10:22.554922+00:00",
+  "ethio_job_vacancy1": "2026-12-21T15:10:22.554922+00:00",
+  "sera7": "2026-12-21T15:10:22.554922+00:00",
+  "vacancyforallethio": "2026-12-21T15:10:22.554922+00:00",
+  "josad_software": "2026-12-21T15:10:22.554922+00:00",
+  "michujobs": "2026-12-21T15:10:22.554922+00:00",
+  "ngojobethiopia": "2026-12-21T15:10:22.554922+00:00",
+  "ngovacancy": "2026-12-21T15:10:22.554922+00:00",
+  "vacancy3": "2026-12-21T15:10:22.554922+00:00",
+  "melat_nigussie_16": "2026-12-21T15:10:22.554922+00:00"
  },
  "alerted": {},
  "live": [
@@ -12990,6 +12993,110 @@
    "sc": "geezjobs_ethiopia",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 429,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "ZamZam Bank Internship Program 2026 – 50 Positions",
+   "em": "ZamZam Bank Internship Program 2026",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 299,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "ZamZam Bank Internship Program 2026 – 50 Positions",
+   "em": "ZamZam Bank Internship Program 2026",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 58,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Injera Production Operations Manager",
+   "em": "Blue Pixel Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 300,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Injera Production Operations Manager",
+   "em": "Blue Pixel Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 59,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Welder & Metal Fabricator",
+   "em": "Ethio-furniture Quat PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 301,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Welder & Metal Fabricator",
+   "em": "Ethio-furniture Quat PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 430,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior Accountant (Zero Years Experience)",
+   "em": "360Ground",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 302,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior Accountant (Zero Years Experience)",
+   "em": "360Ground",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
