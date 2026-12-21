@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18838,
+  "ethiojobsofficial": 18841,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109671,
+  "freelance_ethio": 109672,
   "geezjobs_ethiopia": 26723,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23008,
-  "sera7": 28782,
+  "sera7": 28783,
   "vacancyforallethio": 14597,
   "josad_software": 5920,
   "michujobs": 8325,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T08:50:19.339975+00:00",
-   "tn": "customer services and accountant",
-   "bn": "job title customer services and accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 500 etb monthly deadline december 22nd 2026 description zion real estate is seeking a qualified professional and cusomer oriented customer service and accountant to manage front office operation handle client relations and follow ups monitor apartmen see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title customer services and accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T09:00:23.275588+00:00",
    "tn": "senior accountant",
@@ -5789,26 +5776,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T14:20:25.307428+00:00",
+   "tn": "senior human resource officer",
+   "bn": "senior human resource officer at misrak food complex pvt ltd co categories humanresource recruitment management location addis ababa ethiopia deadline jan 15 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements educational qualification and work experience bachelor s degree in business management business administration human resource management or other related fields with a minimum of 6 years of relevant work experience ordiploma in business ma",
+   "ln": [
+    "at misrak food complex pvt ltd co",
+    "career level senior 5 8 years",
+    "categories humanresource recruitment management",
+    "number of people required 1",
+    "senior human resource officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T14:10:23.988901+00:00",
-  "ethiojobsofficial": "2026-12-21T14:10:23.988901+00:00",
-  "ethreporterjobs": "2026-12-21T14:10:23.988901+00:00",
-  "freelance_ethio": "2026-12-21T14:10:23.988901+00:00",
-  "geezjobs_ethiopia": "2026-12-21T14:10:23.988901+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T14:10:23.988901+00:00",
-  "Ethiojobs2000": "2026-12-21T14:10:23.988901+00:00",
-  "Ethiojobshubs": "2026-12-21T14:10:23.988901+00:00",
-  "ethio_job_vacancy1": "2026-12-21T14:10:23.988901+00:00",
-  "sera7": "2026-12-21T14:10:23.988901+00:00",
-  "vacancyforallethio": "2026-12-21T14:10:23.988901+00:00",
-  "josad_software": "2026-12-21T14:10:23.988901+00:00",
-  "michujobs": "2026-12-21T14:10:23.988901+00:00",
-  "ngojobethiopia": "2026-12-21T14:10:23.988901+00:00",
-  "ngovacancy": "2026-12-21T14:10:23.988901+00:00",
-  "vacancy3": "2026-12-21T14:10:23.988901+00:00",
-  "melat_nigussie_16": "2026-12-21T14:10:23.988901+00:00"
+  "etcareersjobs": "2026-12-21T14:20:25.307428+00:00",
+  "ethiojobsofficial": "2026-12-21T14:20:25.307428+00:00",
+  "ethreporterjobs": "2026-12-21T14:20:25.307428+00:00",
+  "freelance_ethio": "2026-12-21T14:20:25.307428+00:00",
+  "geezjobs_ethiopia": "2026-12-21T14:20:25.307428+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T14:20:25.307428+00:00",
+  "Ethiojobs2000": "2026-12-21T14:20:25.307428+00:00",
+  "Ethiojobshubs": "2026-12-21T14:20:25.307428+00:00",
+  "ethio_job_vacancy1": "2026-12-21T14:20:25.307428+00:00",
+  "sera7": "2026-12-21T14:20:25.307428+00:00",
+  "vacancyforallethio": "2026-12-21T14:20:25.307428+00:00",
+  "josad_software": "2026-12-21T14:20:25.307428+00:00",
+  "michujobs": "2026-12-21T14:20:25.307428+00:00",
+  "ngojobethiopia": "2026-12-21T14:20:25.307428+00:00",
+  "ngovacancy": "2026-12-21T14:20:25.307428+00:00",
+  "vacancy3": "2026-12-21T14:20:25.307428+00:00",
+  "melat_nigussie_16": "2026-12-21T14:20:25.307428+00:00"
  },
  "alerted": {},
  "live": [
@@ -12672,6 +12674,32 @@
    "em": "National Oil Ethiopia(NOC)",
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 420,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Human Resource officer",
+   "em": "Misrak Food Complex PVT.Ltd.Co",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 287,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Human Resource officer",
+   "em": "Misrak Food Complex PVT.Ltd.Co",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
    "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
