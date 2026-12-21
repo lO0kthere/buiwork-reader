@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18757,
+  "ethiojobsofficial": 18759,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109564,
+  "freelance_ethio": 109566,
   "geezjobs_ethiopia": 26707,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67073,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T09:50:15.285120+00:00",
-   "tn": "graphic motion graphics designer",
-   "bn": "graphic motion graphics designer at visionary media communication group categories it computerscience softwareengineering naturalsciences socialsciences communityservice location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements requirements1 3 years of relevant design experience proficiency in adobe photoshop and illustrator working knowledge of after effects including keyframing and basic animation strong understanding of typography c",
-   "ln": [
-    "at visionary media communication group",
-    "career level junior level 1 3 years",
-    "categories it computerscience softwareengineering naturalsciences socialsciences communityservice",
-    "graphic motion graphics designer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T09:50:15.285120+00:00",
-   "tn": "digital marketing manager",
-   "bn": "digital marketing manager at visionary media communication group categories naturalsciences sales marketing socialsciences communityservice location addis ababa deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements requirementsrelevant experience in digital marketing and social media management practical knowledge of meta ads google ads and analytics tools strong planning communication and project management skills ability to translate audience insights into",
-   "ln": [
-    "at visionary media communication group",
-    "career level senior 5 8 years",
-    "categories naturalsciences sales marketing socialsciences communityservice",
-    "digital marketing manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T09:50:15.285120+00:00",
-   "tn": "at medecins sans frontieres belgium msf belgium",
-   "bn": "at medecins sans frontieres belgium msf belgium categories healthcare location korem deadline dec 22 2026 career level senior 5 8 years experience level 3 5 years number of people required 1 requirements educationessential bachelor s in science of nursing desirable master s in public health specialization or training in tropical medicine would be also an asset experienceessential proven working experience of at least 3 three years in nursing management activities related jobs desirable working e",
-   "ln": [
-    "at medecins sans frontieres belgium msf belgium",
-    "career level senior 5 8 years",
-    "categories healthcare",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-16T10:00:24.218284+00:00",
    "tn": "finance officer",
@@ -5804,13 +5760,58 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:30:43.373964+00:00",
+   "tn": "pharmaceutical sales officer",
+   "bn": "pharmaceutical sales officer at annam marketing solution plc categories pharmaceutical location addis ababa deadline dec 28 2026 career level junior level 1 3 years number of people required 3 requirements qualificationexperiencediploma or bsc degree in pharmacyminimum 1 year of experience in pharmaceutical sales or store management",
+   "ln": [
+    "at annam marketing solution plc",
+    "career level junior level 1 3 years",
+    "categories pharmaceutical",
+    "number of people required 3",
+    "pharmaceutical sales officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-21T06:30:43.373964+00:00",
+   "tn": "",
+   "bn": "job title job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description financial accounting and reporting record daily transactions maintain the general ledger perform monthly reconciliations process accounts payable and receivable prepare bank reconciliations and s see the original post for full details",
+   "ln": [
+    "financial accounting and reporting",
+    "job title",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:30:43.373964+00:00",
+   "tn": "real estate sales",
+   "bn": "job title real estate sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description real estate sales agent key responsibilities market and promote properties generate and follow up on potential clients present properties to prospective buyers arrange site visits and client m see the original post for full details",
+   "ln": [
+    "generate and follow up on potential clients",
+    "job title real estate sales",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "market and promote properties",
+    "present properties to prospective buyers",
+    "real estate sales agent"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T06:20:23.651646+00:00",
-  "ethiojobsofficial": "2026-12-21T06:20:23.651646+00:00",
-  "ethreporterjobs": "2026-12-21T06:20:23.651646+00:00",
-  "freelance_ethio": "2026-12-21T06:20:23.651646+00:00",
+  "etcareersjobs": "2026-12-21T06:30:43.373964+00:00",
+  "ethiojobsofficial": "2026-12-21T06:30:43.373964+00:00",
+  "ethreporterjobs": "2026-12-21T06:30:43.373964+00:00",
+  "freelance_ethio": "2026-12-21T06:30:43.373964+00:00",
   "geezjobs_ethiopia": "2026-12-21T06:20:23.651646+00:00",
   "Ethiojob1Vacancy": "2026-12-21T06:20:23.651646+00:00",
   "Ethiojobs2000": "2026-12-21T06:20:23.651646+00:00",
@@ -9568,6 +9569,84 @@
    "pl": "",
    "tg": "#Finance",
    "sc": "Ethiojobshubs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 83,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Pharmaceutical Sales Officer",
+   "em": "AnnAm Marketing Solution PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 164,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Pharmaceutical Sales Officer",
+   "em": "AnnAm Marketing Solution PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 338,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "አካውንታንት",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 165,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "አካውንታንት",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 339,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "REAL ESTATE SALES",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 166,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "REAL ESTATE SALES",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
