@@ -566,7 +566,9 @@ def find_employer(raw, body, title):
 
 
 def _emp(s):
-    s = re.sub(r"\s+", " ", EMOJI.sub("", s)).strip(" .,:;-|")
+    s = re.sub(r"\s+", " ", EMOJI.sub("", s)).strip(" ,:;-|")
+    if s.endswith(".") and not re.search(r"(?:\b[A-Za-z]\.){2,}$", s):
+        s = s.rstrip(". ")
     s = re.sub(r"^(the|at)\s+", "", s, flags=re.I)
     if re.search(r"\w-\s+[A-Z]", s):
         first, last = re.split(r"\w-\s+(?=[A-Z])", s, maxsplit=1)[0], re.split(r"-\s+", s)[-1]
@@ -612,6 +614,22 @@ def find_apply(ctext, handle):
     pm = re.search(r"(?<!\d)(?:\+?251[\s\-]?|0)\d[\d\s\-]{7,12}\d(?!\d)", ctext)
     phone = re.sub(r"\s+", " ", pm.group(0)).strip() if pm else None
     return url, email, phone
+
+
+def _clean_about(about, employer):
+    """Remove leftovers that sources glue onto descriptions: company name, Verified Company, Summary of Job."""
+    if not about:
+        return about
+    a = re.sub(r"(?i)\bverified company\b\s*", "", about)
+    if employer:
+        a = re.sub(r"(?i)\s*%s\s*$" % re.escape(employer), "", a)
+        a = re.sub(r"(?i)\s*%s\s*(\.{3}|\u2026)?\s*$" % re.escape(employer), "", a)
+    m = re.search(r"(?i)\b(summary of job|job summary|position summary)\s*:?\s*", a[:260])
+    if m and m.start() < 230:
+        a = a[m.end():]
+    a = re.sub(r"(?i)^position title\b[^.]{0,80}?\bwork unit\s*:\s*[^.]{0,80}?\s+(?=[A-Z])", "", a)
+    a = re.sub(r"\s+", " ", a).strip(" .\u2026")
+    return _sentences(a, 320) if len(a) >= 25 else ""
 
 
 def extract_card(raw, body, title, handle, place):
@@ -667,7 +685,7 @@ def extract_card(raw, body, title, handle, place):
         if secs["about"]:
             about = _sentences(" ".join(secs["about"]))
         else:
-            prose = [f for f in free if len(f) >= 50 and not f.endswith(":")
+            prose = [f for f in free if len(f) >= 50 and not f.endswith(":") and not re.match(r"^at\s+\S", f, re.I)
                      and not re.search(r"\b(e-?mail|apply|send your|submit|subject line|curriculum|cover letter)\b", f, re.I)]
             if prose:
                 about = _sentences(" ".join(prose[:2]))
@@ -693,7 +711,9 @@ def extract_card(raw, body, title, handle, place):
             wm = lab
             break
     url, email, phone = find_apply(body, handle)
-    return {"employer": find_employer(raw, work, title), "job_type": jt, "work_mode": wm,
+    employer = find_employer(raw, work, title)
+    about = _clean_about(about, employer)
+    return {"employer": employer, "job_type": jt, "work_mode": wm,
             "deadline": find_deadline(raw), "salary": find_salary(raw), "about": about, "resp": resp, "req": req,
             "positions": positions, "apply_url": url, "apply_email": email, "apply_phone": phone,
             "verified": bool(re.search(r"verified company", raw, re.I)), "truncated": truncated}
@@ -728,79 +748,104 @@ def _bullets(items):
     return "\n".join("\u2022 %s" % esc(i) for i in items)
 
 
+def pretty_field(tag):
+    """SewingOperator -> Sewing Operator (acronyms such as ICT or HR stay as they are)."""
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", tag)
+
+
+def long_date(d):
+    return "%s %d, %d" % (d.strftime("%B"), d.day, d.year)
+
+
 def build_text(job, limit, route_note=""):
-    """Job card: title, employer/place, chips, about, responsibilities, requirements, footer, original post."""
+    """Job card in the BUIWORK layout: title, field | place, employer, labelled lines, about, tags, source, date."""
     c = job["card"]
     blocks = ["%s<b>%s</b>" % (route_note, esc(job["title"]))]
-    meta = []
-    if c["employer"]:
-        meta.append("\U0001F3E2 " + esc(c["employer"]))
+    head = []
+    if job["fields"]:
+        head.append(esc(pretty_field(job["fields"][0])))
     if job["place"] != "Not stated":
-        meta.append("\U0001F4CD " + esc(job["place"]))
-    if meta:
-        blocks[0] += "\n" + "   ".join(meta)
-    chips = []
-    if c["job_type"]:
-        chips.append("\U0001F552 " + c["job_type"])
-    if c["work_mode"]:
-        chips.append("\U0001F3E0 " + c["work_mode"])
-    if c["deadline"]:
-        chips.append("\U0001F4C5 Deadline: " + fmt_short_date(c["deadline"]))
-    if c["salary"]:
-        chips.append("\U0001F4B0 " + esc(c["salary"]))
-    if chips:
-        blocks[0] += "\n" + "  \u00b7  ".join(chips)
+        head.append(esc(job["place"]))
+    if head:
+        blocks.append(" | ".join(head))
+    if c["employer"]:
+        blocks.append("<b>%s</b>" % esc(c["employer"]))
     if c["verified"]:
-        blocks[0] += "\n\u2705 Verified company"
-    if c["positions"]:
+        blocks.append("\u2705 Verified company (per source)")
+    loc = esc(job["place"]) if job["place"] != "Not stated" else ""
+    if c["work_mode"]:
+        loc = ("%s (%s)" % (loc, c["work_mode"])) if loc else c["work_mode"]
+    if loc:
+        blocks.append("\U0001F4CD Location: " + loc)
+    if c["deadline"]:
+        blocks.append("\U0001F5D3 Deadline: " + long_date(c["deadline"]))
+    if c["job_type"]:
+        blocks.append("\u23F0 Job Type: " + c["job_type"])
+    if c["salary"]:
+        blocks.append("\U0001F4B0 Salary: " + esc(c["salary"]))
+    details = getattr(C, "CARD_SHOW_DETAILS", True)
+    if details and c["positions"]:
         shown = c["positions"][:8]
         more = len(c["positions"]) - len(shown)
-        txt = "\U0001F4CB <b>Open positions</b>\n" + _bullets(shown)
+        txt = "\U0001F4CB Open Positions:\n" + _bullets(shown)
         if more > 0:
             txt += "\n\u2022 +%d more in the original post" % more
         blocks.append(txt)
     if c["about"]:
-        blocks.append("\u2139\uFE0F <b>About the role</b>\n" + esc(c["about"]))
-    if c["resp"]:
-        blocks.append("\u2705 <b>Key responsibilities</b>\n" + _bullets(c["resp"]))
-    if c["req"]:
-        blocks.append("\U0001F393 <b>Candidate requirements</b>\n" + _bullets(c["req"]))
-    if c["truncated"]:
-        blocks.append("<i>The source shortened this post. Full details are in the original vacancy.</i>")
+        about = c["about"]
+        if c["truncated"] and not about.endswith((".", "!", "?", "...")):
+            about += "..."
+        blocks.append("\u2139\uFE0F About the Role:\n" + esc(about))
+    if details and c["resp"]:
+        blocks.append("\u2705 Key Responsibilities:\n" + _bullets(c["resp"]))
+    if details and c["req"]:
+        blocks.append("\U0001F393 Requirements:\n" + _bullets(c["req"]))
     if not c["apply_url"]:
-        how = []
-        if c["apply_email"]:
-            how.append(esc(c["apply_email"]))
-        if c["apply_phone"]:
-            how.append(esc(c["apply_phone"]))
+        how = [esc(x) for x in (c["apply_email"], c["apply_phone"]) if x]
         if how:
-            blocks.append("\U0001F4E9 <b>How to apply:</b> " + "  \u00b7  ".join(how))
-    footer = "\U0001F5D3 Posted %s  \u00b7  Source: <a href=\"https://t.me/%s\">@%s</a>" % (
-        fmt_date(job["date"]), job["chan"], job["chan"])
-    if job["tags"]:
-        footer += "\n" + " ".join(job["tags"])
-    blocks.append(footer)
+            blocks.append("\U0001F4E9 How to Apply: " + "  \u00b7  ".join(how))
+    if c["truncated"]:
+        blocks.append("<i>The source shortened this post. See the original for full details.</i>")
+    src = 'Source: <a href="https://t.me/%s">@%s</a>' % (job["chan"], job["chan"])
+    hub = getattr(C, "HUB_CHAT", "").strip()
+    if hub:
+        src += ' | <a href="https://t.me/%s">%s</a>' % (hub.lstrip("@"), esc(hub))
+    src += " | #buiwork"
+    blocks.append((" ".join(job["tags"]) + "\n" if job["tags"] else "") + src)
+    blocks.append("Posted: %s" % fmt_date(job["date"]))
     text = "\n\n".join(blocks)
-    if getattr(C, "CARD_ORIGINAL_QUOTE", True):
+    if getattr(C, "CARD_ORIGINAL_QUOTE", False):
         room = limit - vis_len(text) - 60
         if room >= 250:
             text += "\n\n\U0001F4C4 <b>Original post</b>\n<blockquote expandable>%s</blockquote>" % esc(trim(job["body"], room))
     return text
 
 
+def _btn(text, url, style=None):
+    b = {"text": text, "url": url}
+    if style and getattr(C, "BUTTON_COLORS", True):
+        b["style"] = style          # "success" = green, "primary" = blue
+    return b
+
+
+def strip_styles(markup):
+    return {"inline_keyboard": [[{k: v for k, v in b.items() if k != "style"} for b in row]
+                                for row in markup["inline_keyboard"]]}
+
+
 def build_markup(job, hub=False):
     url = "https://t.me/%s/%d" % (job["chan"], job["id"])
     rows = []
     if job["card"]["apply_url"]:
-        rows.append([{"text": "Apply Now", "url": job["card"]["apply_url"]}])
-        rows.append([{"text": "View Original Vacancy", "url": url}])
+        rows.append([_btn("Apply Now", job["card"]["apply_url"], "success")])
+        rows.append([_btn("View Original Vacancy", url)])
     else:
-        rows.append([{"text": "View original & apply", "url": url}])
+        rows.append([_btn("View original & apply", url, "success")])
     if hub:
         target = C.CHANNELS[job["channel"]].lstrip("@")
-        rows.append([{"text": getattr(C, "SIMILAR_BUTTON_TEXT", "View similar jobs"), "url": "https://t.me/%s" % target}])
+        rows.append([_btn(getattr(C, "SIMILAR_BUTTON_TEXT", "View similar jobs"), "https://t.me/%s" % target, "primary")])
     else:
-        extra = [{"text": t, "url": u} for t, u in getattr(C, "EXTRA_BUTTONS", [])]
+        extra = [_btn(t, u) for t, u in getattr(C, "EXTRA_BUTTONS", [])]
         if extra:
             rows.append(extra)
     return {"inline_keyboard": rows}
@@ -838,13 +883,16 @@ def expire_edit(token, e, dl):
     if not photo:
         payload["disable_web_page_preview"] = True
     if e.get("f"):
-        payload["reply_markup"] = {"inline_keyboard": [[{
-            "text": getattr(C, "SIMILAR_BUTTON_TEXT", "View similar jobs"), "url": "https://t.me/%s" % e["f"].lstrip("@")}]]}
+        payload["reply_markup"] = {"inline_keyboard": [[_btn(
+            getattr(C, "SIMILAR_BUTTON_TEXT", "View similar jobs"), "https://t.me/%s" % e["f"].lstrip("@"), "primary")]]}
     for _ in range(2):
         ok, data = tg_call(token, "editMessageCaption" if photo else "editMessageText", payload)
         desc = data.get("description", "") or ""
         if ok or "not modified" in desc:
             return True, "edited"
+        if "style" in desc.lower() and payload.get("reply_markup"):
+            payload["reply_markup"] = strip_styles(payload["reply_markup"])
+            continue
         if data.get("error_code") == 429:
             time.sleep(data.get("parameters", {}).get("retry_after", 5) + 1)
             continue
@@ -969,23 +1017,34 @@ def preflight(token, chats):
 def post_job(token, chat, job, route_note="", hub=False):
     """Posts one job. Returns (message_id, "text" or "photo")."""
     markup = build_markup(job, hub)
+
+    def send(method, payload):
+        nonlocal markup
+        try:
+            return tg(token, method, dict(payload, reply_markup=markup))
+        except RuntimeError as e:
+            if "style" in str(e).lower():                 # old Bot API: send plain buttons instead
+                markup = strip_styles(markup)
+                return tg(token, method, dict(payload, reply_markup=markup))
+            raise
+
     if job["photo"]:
         caption = build_text(job, 1000, route_note)
         if vis_len(caption) <= 1020:
             try:
-                data = tg(token, "sendPhoto", {"chat_id": chat, "photo": job["photo"], "caption": caption,
-                                               "parse_mode": "HTML", "reply_markup": markup})
+                data = send("sendPhoto", {"chat_id": chat, "photo": job["photo"], "caption": caption, "parse_mode": "HTML"})
                 return data["result"]["message_id"], "photo"
             except RuntimeError as e:
                 print("    photo post failed, sending text only (%s)" % e)
+    text_payload = lambda: {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
+                            "disable_web_page_preview": True}
     try:
-        data = tg(token, "sendMessage", {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
-                                         "disable_web_page_preview": True, "reply_markup": markup})
+        data = send("sendMessage", text_payload())
     except RuntimeError as e:
         if "BUTTON_URL_INVALID" in str(e) and job["card"]["apply_url"]:
             job["card"]["apply_url"] = None        # a bad apply link must not stop the post
-            data = tg(token, "sendMessage", {"chat_id": chat, "text": build_text(job, 3900, route_note), "parse_mode": "HTML",
-                                             "disable_web_page_preview": True, "reply_markup": build_markup(job, hub)})
+            markup = build_markup(job, hub)
+            data = send("sendMessage", text_payload())
         else:
             raise
     return data["result"]["message_id"], "text"
