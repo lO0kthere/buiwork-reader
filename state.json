@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18825,
+  "ethiojobsofficial": 18835,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109661,
+  "freelance_ethio": 109664,
   "geezjobs_ethiopia": 26722,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67083,
+  "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23007,
   "sera7": 28781,
-  "vacancyforallethio": 14594,
+  "vacancyforallethio": 14597,
   "josad_software": 5920,
   "michujobs": 8325,
   "ngojobethiopia": 1313,
@@ -19,80 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T08:20:19.163379+00:00",
-   "tn": "real estate sales consultant",
-   "bn": "job title real estate sales consultant job type on site permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline january 5th 2027 description requirements minimum 1 year of sales experience proven track record of at least 5 successful sales excellent communication and negotiation skills target oriented and results driven compen see the original post for full details lifetime property trading plc verified company",
-   "ln": [
-    "compen see the original post for full details",
-    "excellent communication and negotiation skills",
-    "job title real estate sales consultant",
-    "job type on site permanent full time",
-    "lifetime property trading plc",
-    "proven track record of at least 5 successful sales",
-    "target oriented and results driven"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T08:30:22.054829+00:00",
-   "tn": "afaan oromo translator voice over artist",
-   "bn": "job title afaan oromo translator voice over artist job type remote freelance work location addis ababa ethiopia applicants needed male salary compensation fixed one time deadline january 9th 2027 description we are looking for a native afaan oromo speaker to help us add afaan oromo language support to an existing bingo game that currently supports english and amharic both in text and audio responsibilit see the original post for full details",
-   "ln": [
-    "applicants needed male",
-    "job title afaan oromo translator voice over artist",
-    "job type remote freelance",
-    "responsibilit see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-17T08:30:22.054829+00:00",
-   "tn": "logistics officer",
-   "bn": "we are hiring position logistics officer qualifications requirements ba degree or relevant qualification in logistics supply chain management or a related field more than 1 year of relevant work experience strong organizational and coordination skills in supply and movement operations note female applicants are strongly encouraged to apply how to apply interested and qualified candidates should state the position title and submit their updated cv along with relevant credentials via telegram to m",
-   "ln": [
-    "logistics officer",
-    "we are hiring"
-   ],
-   "ct": [],
-   "src": "melat_nigussie_16",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T08:30:22.054829+00:00",
-   "tn": "advanced microsoft excel skills",
-   "bn": "advanced microsoft excel skills high attention to detail and accuracy strong communication coordination and interpersonal skills ability to work independently manage deadlines and handle multiple responsibilities high level of integrity accountability and professional ethics how to apply interested and qualified candidates are invited to submit their updated cv and relevant supporting documents through email yyonatan jayjaytextile com only shortlisted candidates will be contacted",
-   "ln": [
-    "advanced microsoft excel skills",
-    "high attention to detail and accuracy",
-    "high level of integrity accountability and professional ethics",
-    "only shortlisted candidates will be contacted",
-    "strong communication coordination and interpersonal skills"
-   ],
-   "ct": [
-    "yyonatan@jayjaytextile.com"
-   ],
-   "src": "melat_nigussie_16",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T08:40:20.613175+00:00",
-   "tn": "digital marketer and social media manager",
-   "bn": "job title digital marketer and social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline december 25th 2026 description key responsibilities social media management plan create schedule and publish engaging content posts reels graphics and copy across key platforms linkedin facebook instagram tiktok see the original post for full details kefeta training and consulting plc verified company",
-   "ln": [
-    "job title digital marketer and social media manager",
-    "job type on site permanent full time",
-    "kefeta training and consulting plc",
-    "key responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T08:40:20.613175+00:00",
    "tn": "jambo construction plc",
@@ -5783,26 +5709,102 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T13:40:27.961284+00:00",
+   "tn": "counsellor",
+   "bn": "counsellor at dr agarwals super specialized eye hospital categories education location bole deadline dec 21 2026 career level mid level 3 5 years number of people required 1 requirements job title position counsellor department operation",
+   "ln": [
+    "at dr agarwals super specialized eye hospital",
+    "career level mid level 3 5 years",
+    "department operation",
+    "job title",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-21T13:40:27.961284+00:00",
+   "tn": "senior officer for fundraising donation mobilization services",
+   "bn": "senior officer for fundraising donation mobilization services at ethiopian red cross society ercs categories business administration businessdevelopment development projectmanagement economics management sales marketing location addis ababa deadline dec 29 2026 career level mid level 3 5 years number of people required 1 requirements qualification requirements second first degree in business administration development studies economics management marketing management business development partner",
+   "ln": [
+    "at ethiopian red cross society ercs",
+    "career level mid level 3 5 years",
+    "number of people required 1",
+    "senior officer for fundraising donation mobilization services"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-21T13:40:27.961284+00:00",
+   "tn": "administration procurement assistance for ccdhs",
+   "bn": "administration procurement assistance for ccdhs at ethiopian red cross society ercs categories humanresource recruitment logistics transport supplychain management location addis ababa deadline dec 28 2026 career level senior 5 8 years number of people required 1 requirements qualification requirements second degree first degree in human resource management management procurement supply chain management 4 6 years relevant work experience",
+   "ln": [
+    "administration procurement assistance for ccdhs",
+    "at ethiopian red cross society ercs",
+    "career level senior 5 8 years",
+    "categories humanresource recruitment logistics transport supplychain management",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T13:40:27.961284+00:00",
+   "tn": "real estate sales representatives",
+   "bn": "job title real estate sales representatives job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description we re hiring position real estate sales representative location addis abeba ethiopia employment type full time deadline december 20 2026 about the role we are seeking energetic ambitious see the original post for full details kabod property marketing verified company",
+   "ln": [
+    "about the role",
+    "employment type full time",
+    "job title real estate sales representatives",
+    "job type on site permanent full time",
+    "kabod property marketing",
+    "real estate sales representative",
+    "we re hiring"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T13:40:27.961284+00:00",
+   "tn": "internship program",
+   "bn": "internship at zamzam bank job vacancy announcement position internship program minimum academic qualification bachelor s degree in any social and natural science field from a recognized higher education institution with a minimum cgpa of 2 5 or equivalent graduation recentness graduated within the last three 3 calendar years national exit examination successful completion of the national exit examination for domestic graduates work experience prior work experience is not mandatory this opportuni",
+   "ln": [
+    "important notice",
+    "internship program",
+    "no of required 50",
+    "only shortlisted candidates will be contacted",
+    "place of work addis ababa and area branches"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T13:20:49.458379+00:00",
-  "ethiojobsofficial": "2026-12-21T13:20:49.458379+00:00",
-  "ethreporterjobs": "2026-12-21T13:20:49.458379+00:00",
-  "freelance_ethio": "2026-12-21T13:20:49.458379+00:00",
-  "geezjobs_ethiopia": "2026-12-21T13:20:49.458379+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T13:20:49.458379+00:00",
-  "Ethiojobs2000": "2026-12-21T13:20:49.458379+00:00",
-  "Ethiojobshubs": "2026-12-21T13:20:49.458379+00:00",
-  "ethio_job_vacancy1": "2026-12-21T13:20:49.458379+00:00",
-  "sera7": "2026-12-21T13:20:49.458379+00:00",
-  "vacancyforallethio": "2026-12-21T13:20:49.458379+00:00",
-  "josad_software": "2026-12-21T13:20:49.458379+00:00",
-  "michujobs": "2026-12-21T13:20:49.458379+00:00",
-  "ngojobethiopia": "2026-12-21T13:20:49.458379+00:00",
-  "ngovacancy": "2026-12-21T13:20:49.458379+00:00",
-  "vacancy3": "2026-12-21T13:20:49.458379+00:00",
-  "melat_nigussie_16": "2026-12-21T13:20:49.458379+00:00"
+  "etcareersjobs": "2026-12-21T13:40:27.961284+00:00",
+  "ethiojobsofficial": "2026-12-21T13:40:27.961284+00:00",
+  "ethreporterjobs": "2026-12-21T13:40:27.961284+00:00",
+  "freelance_ethio": "2026-12-21T13:40:27.961284+00:00",
+  "geezjobs_ethiopia": "2026-12-21T13:40:27.961284+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T13:40:27.961284+00:00",
+  "Ethiojobs2000": "2026-12-21T13:40:27.961284+00:00",
+  "Ethiojobshubs": "2026-12-21T13:40:27.961284+00:00",
+  "ethio_job_vacancy1": "2026-12-21T13:40:27.961284+00:00",
+  "sera7": "2026-12-21T13:40:27.961284+00:00",
+  "vacancyforallethio": "2026-12-21T13:40:27.961284+00:00",
+  "josad_software": "2026-12-21T13:40:27.961284+00:00",
+  "michujobs": "2026-12-21T13:40:27.961284+00:00",
+  "ngojobethiopia": "2026-12-21T13:40:27.961284+00:00",
+  "ngovacancy": "2026-12-21T13:40:27.961284+00:00",
+  "vacancy3": "2026-12-21T13:40:27.961284+00:00",
+  "melat_nigussie_16": "2026-12-21T13:40:27.961284+00:00"
  },
  "alerted": {},
  "live": [
@@ -12459,6 +12461,136 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 90,
+   "k": "text",
+   "dl": "2026-12-21",
+   "ti": "Counsellor",
+   "em": "Dr. Agarwals Super Specialized Eye Hospital",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 279,
+   "k": "text",
+   "dl": "2026-12-21",
+   "ti": "Counsellor",
+   "em": "Dr. Agarwals Super Specialized Eye Hospital",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 91,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Senior Officer for Fundraising & Donation Mobilization Services",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 280,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Senior Officer for Fundraising & Donation Mobilization Services",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 414,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Administration & Procurement Assistance for CCDHS",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 281,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Administration & Procurement Assistance for CCDHS",
+   "em": "Ethiopian Red Cross Society (ERCS)",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 415,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Real estate sales representatives",
+   "em": "Kabod Property Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 282,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Real estate sales representatives",
+   "em": "Kabod Property Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 416,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Internship Program",
+   "em": "Proficiency in local languages",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 283,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Internship Program",
+   "em": "Proficiency in local languages",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
