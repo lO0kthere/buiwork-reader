@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23010,
   "sera7": 28791,
   "vacancyforallethio": 14598,
-  "josad_software": 5923,
+  "josad_software": 5924,
   "michujobs": 8325,
   "ngojobethiopia": 1314,
   "ngovacancy": 28,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "logistics coordinator",
-   "bn": "job title logistics coordinator job type on site permanent full time work location addis ababa ethiopia salary compensation 9000 etb monthly deadline december 24th 2026 description about the position we are looking for a motivated organized and responsible logistics coordinator to manage and support our daily delivery operations this opportunity is open to fresh graduates who see the original post for full details",
-   "ln": [
-    "about the position",
-    "job title logistics coordinator",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T11:40:20.674688+00:00",
    "tn": "0 al afia s c",
@@ -5790,26 +5777,40 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-21T17:30:26.658536+00:00",
+   "tn": "senior software engineer",
+   "bn": "senior software engineer company extreme technologies plc deadline dec 24 2026 hiring senior software engineer python django on site addis ababa a new software venture in addis ababa is building an enterprise platform for cyber security services we are looking for a senior engineer to join our team to build this platform from its core with security designed from the ground up what you will do design and buil linkedin senior software engineer josad tech jobs",
+   "ln": [
+    "design and buil",
+    "linkedin senior software engineer josad tech jobs",
+    "senior software engineer",
+    "what you will do"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T17:20:27.204267+00:00",
-  "ethiojobsofficial": "2026-12-21T17:20:27.204267+00:00",
-  "ethreporterjobs": "2026-12-21T17:20:27.204267+00:00",
-  "freelance_ethio": "2026-12-21T17:20:27.204267+00:00",
-  "geezjobs_ethiopia": "2026-12-21T17:20:27.204267+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T17:20:27.204267+00:00",
-  "Ethiojobs2000": "2026-12-21T17:20:27.204267+00:00",
-  "Ethiojobshubs": "2026-12-21T17:20:27.204267+00:00",
-  "ethio_job_vacancy1": "2026-12-21T17:20:27.204267+00:00",
-  "sera7": "2026-12-21T17:20:27.204267+00:00",
-  "vacancyforallethio": "2026-12-21T17:20:27.204267+00:00",
-  "josad_software": "2026-12-21T17:20:27.204267+00:00",
-  "michujobs": "2026-12-21T17:20:27.204267+00:00",
-  "ngojobethiopia": "2026-12-21T17:20:27.204267+00:00",
-  "ngovacancy": "2026-12-21T17:20:27.204267+00:00",
-  "vacancy3": "2026-12-21T17:20:27.204267+00:00",
-  "melat_nigussie_16": "2026-12-21T17:20:27.204267+00:00"
+  "etcareersjobs": "2026-12-21T17:30:26.658536+00:00",
+  "ethiojobsofficial": "2026-12-21T17:30:26.658536+00:00",
+  "ethreporterjobs": "2026-12-21T17:30:26.658536+00:00",
+  "freelance_ethio": "2026-12-21T17:30:26.658536+00:00",
+  "geezjobs_ethiopia": "2026-12-21T17:30:26.658536+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T17:30:26.658536+00:00",
+  "Ethiojobs2000": "2026-12-21T17:30:26.658536+00:00",
+  "Ethiojobshubs": "2026-12-21T17:30:26.658536+00:00",
+  "ethio_job_vacancy1": "2026-12-21T17:30:26.658536+00:00",
+  "sera7": "2026-12-21T17:30:26.658536+00:00",
+  "vacancyforallethio": "2026-12-21T17:30:26.658536+00:00",
+  "josad_software": "2026-12-21T17:30:26.658536+00:00",
+  "michujobs": "2026-12-21T17:30:26.658536+00:00",
+  "ngojobethiopia": "2026-12-21T17:30:26.658536+00:00",
+  "ngovacancy": "2026-12-21T17:30:26.658536+00:00",
+  "vacancy3": "2026-12-21T17:30:26.658536+00:00",
+  "melat_nigussie_16": "2026-12-21T17:30:26.658536+00:00"
  },
  "alerted": {},
  "live": [
@@ -13352,6 +13353,32 @@
    "sc": "Ngojobethiopia",
    "pd": "21 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 166,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Senior Software Engineer",
+   "em": "Extreme Technologies PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "josad_software",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 314,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Senior Software Engineer",
+   "em": "Extreme Technologies PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "josad_software",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
