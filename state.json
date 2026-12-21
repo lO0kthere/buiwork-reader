@@ -1,173 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18754,
+  "ethiojobsofficial": 18757,
   "ethreporterjobs": 4086,
-  "freelance_ethio": 109557,
-  "geezjobs_ethiopia": 26703,
+  "freelance_ethio": 109563,
+  "geezjobs_ethiopia": 26707,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67070,
+  "Ethiojobs2000": 67072,
   "Ethiojobshubs": 33907,
-  "ethio_job_vacancy1": 23000,
-  "sera7": 28771,
-  "vacancyforallethio": 14580,
+  "ethio_job_vacancy1": 23001,
+  "sera7": 28781,
+  "vacancyforallethio": 14582,
   "josad_software": 5918,
   "michujobs": 8325,
-  "ngojobethiopia": 1307,
+  "ngojobethiopia": 1308,
   "ngovacancy": 28,
   "vacancy3": 23154,
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T07:50:16.682900+00:00",
-   "tn": "finance officer",
-   "bn": "job title finance officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 20th 2026 description reports to general manager project manager job purpose to manage and control project financial transactions maintain accurate financial records and ensure effective financial management key resp see the original post for full details kirubel hiruy verified company",
-   "ln": [
-    "applicants needed female",
-    "job title finance officer",
-    "job type on site permanent full time",
-    "key resp see the original post for full details",
-    "kirubel hiruy",
-    "reports to general manager project manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T07:50:16.682900+00:00",
-   "tn": "partnerships and innovations intern",
-   "bn": "partnerships and innovations intern company unhcr employment parttime internship place of work addis ababa deadline date december 19 2026 3 days left job summary the partnerships and innovations intern will support unhcr s efforts to strengthen partnerships promote innovative solutions and advance refugee inclusion the role provides an opportunity to contribute to initiatives involving private sector engagement livelihoods digital and financial inclusion research and data management the intern w",
-   "ln": [
-    "employment parttime internship",
-    "job summary",
-    "partnerships and innovations intern",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T08:00:20.360206+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 21st 2026 description record keeping financial reporting planning cash flow management taxation regulatory compliance internal controls reporting other supporting",
-   "ln": [
-    "cash flow management",
-    "financial reporting planning",
-    "internal controls",
-    "job title accountant",
-    "job type on site permanent full time",
-    "record keeping",
-    "reporting other supporting",
-    "taxation regulatory compliance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T08:10:21.966206+00:00",
-   "tn": "junior dispatcher",
-   "bn": "job title junior dispatcher job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description key responsibilities coordinate the dispatch of company vehicles to ensure timely delivery of shipments collaborate with the logistics team to optimize delivery routes and schedules for maximum e see the original post for full details forward logistics and technologies plc verified company",
-   "ln": [
-    "forward logistics and technologies plc",
-    "job title junior dispatcher",
-    "job type on site permanent full time",
-    "key responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T08:40:15.382565+00:00",
-   "tn": "account manager",
-   "bn": "job title account manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description required qualifications bachelor s degree in marketing business administration management or a related field minimum 2 years of experience in account management sales marketing or event managem see the original post for full details wisdom plus events verified company",
-   "ln": [
-    "job title account manager",
-    "job type on site permanent full time",
-    "wisdom plus events"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T08:40:15.382565+00:00",
-   "tn": "marketing and sales officer",
-   "bn": "job title marketing and sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description position marketing and sales officer we are looking for a creative motivated and results oriented marketing and sales officer to promote our garment factory s products attract customers and incr see the original post for full details verified company",
-   "ln": [
-    "applicants needed female",
-    "job title marketing and sales officer",
-    "job type on site permanent full time",
-    "marketing and sales officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T08:40:15.382565+00:00",
-   "tn": "architect and interior designer",
-   "bn": "job title architect and interior designer job type hybrid permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline december 23rd 2026 description we are looking for creative committed technically competent and result oriented professionals who are passionate about design quality innovation and project delivery degree in architecture see the original post for full details sheeba interior design plc verified company",
-   "ln": [
-    "job title architect and interior designer",
-    "job type hybrid permanent full time",
-    "see the original post for full details",
-    "sheeba interior design plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T08:50:19.313714+00:00",
-   "tn": "medical laboratory technician zebidar",
-   "bn": "medical laboratory technician zebidar at bgi ethiopia categories healthcare fmcg manufacturing location gubre deadline jan 16 2027 career level junior level 1 3 years number of people required 1 requirements the position requires a minimum bachelor s degree in medical laboratory and a professional license from respective drug food and medicine authority 5 or 3 years respective professional experience in health care service especially hospital",
-   "ln": [
-    "at bgi ethiopia",
-    "career level junior level 1 3 years",
-    "categories healthcare fmcg manufacturing",
-    "medical laboratory technician zebidar",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T08:50:19.313714+00:00",
-   "tn": "front desk and documentation",
-   "bn": "job title front desk and documentation job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description company victory logistics trading plc position front desk documentation officer employment type full time location addis ababa ethiopia experience level fresh graduate 0 years of experience see the original post for full details victory logistic and trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "employment type full time",
-    "front desk documentation officer",
-    "job title front desk and documentation",
-    "job type on site permanent full time",
-    "victory logistic and trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T09:00:24.080742+00:00",
-   "tn": "junior laboratory technologist",
-   "bn": "job title junior laboratory technologist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description position junior laboratory technologist capital pediatric clinic is looking for a motivated and detail oriented junior laboratory technologist to join our growing team at ayat addis ababa requireme see the original post for full details capital health services plc verified company",
-   "ln": [
-    "capital health services plc",
-    "job title junior laboratory technologist",
-    "job type on site permanent full time",
-    "junior laboratory technologist",
-    "requireme see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-16T09:00:24.080742+00:00",
    "tn": "customer service order coordinator",
@@ -5809,26 +5660,165 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "dump truck driver",
+   "bn": "dump truck driver at reality share company categories automotive location addis ababa deadline dec 29 2026 career level junior level 1 3 years number of people required 1 requirements 2 educational qualification and work experiencecompletion of grade 8 grade 10 or an equivalent educational qualification is preferred possession of a valid ethiopian driving license appropriate for the assigned category of heavy vehicle a minimum of 2 3 years of relevant experience in dump truck operation experienc",
+   "ln": [
+    "career level junior level 1 3 years",
+    "categories automotive",
+    "dump truck driver",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "marketing manager",
+   "bn": "marketing manager at champion trading and properties plc categories businessdevelopment economics location addis ababa deadline jan 21 2027 career level senior 5 8 years number of people required 1 requirements qualifications requirements education bachelor s or master s degree in marketing management business administration economics real estate management or a related field experience 7 years of relevant experience 2 3 years in a managerial role in real estate marketing market research or busi",
+   "ln": [
+    "at champion trading and properties plc",
+    "career level senior 5 8 years",
+    "categories businessdevelopment economics",
+    "marketing manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "nurse",
+   "bn": "nurse at dream liyana healthcare plc categories healthcare naturalsciences location addis ababa deadline dec 25 2026 career level junior level 1 3 years number of people required 2 requirements qualifications and experiencebachelor of science in nursing bsc nurse one year and above of professional work experience job requirement 02 two workplace dream orthopedics trauma and spine centersalary competitive and attractive commensurate with qualifications and experience",
+   "ln": [
+    "at dream liyana healthcare plc",
+    "career level junior level 1 3 years",
+    "categories healthcare naturalsciences",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "jr accountant",
+   "bn": "job title jr accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 23rd 2026 description we are looking for a qualified and experienced accountant to join our company requirements minimum of 2 years of relevant work experience previous experience in the import export busi see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title jr accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "hr manager",
+   "bn": "hr manager company asset digitalization employment fulltime permanent place of work addis ababa deadline date january 01 2027 11 days left job summary the human resource manager is responsible for overseeing and managing the organization s human resource functions including recruitment employee relations performance management training and development compensation and compliance with labor laws and organizational policies the role focuses on developing effective hr strategies fostering a positiv",
+   "ln": [
+    "employment fulltime permanent",
+    "hr manager",
+    "job summary",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "camera man",
+   "bn": "camera man company geez stars film production employment fulltime permanent place of work addis ababa bole brass salary etb 15 000 25 000 net deadline date december 29 2026 8 days left job summary geez stars film production is seeking a skilled and creative cameraman to capture high quality video footage for film and production projects the ideal candidate should have practical camera operation experience a good eye for visual composition and the ability to produce engaging visual content video ",
+   "ln": [
+    "camera man",
+    "employment fulltime permanent",
+    "job summary",
+    "place of work addis ababa bole brass",
+    "practical knowledge of camera equipment and video shooting techniques",
+    "video editing skills are highly preferred"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "economic researcher",
+   "bn": "0 economic researcher boldkore consult plc deadline december 25 2026 boldkore consult plc is seeking a motivated analytical and detail oriented research economist to join its growing team position economic researcher education ma or ba in economics only candidates with a degree in economics are eligible to apply experience fresh graduates are highly encouraged to apply prior professional experience is not mandatory relevant academic research or consulting experience is an advantage how to apply ",
+   "ln": [
+    "0 economic researcher boldkore consult plc",
+    "economic researcher"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "akufada micro finance institution job vacancy announcement",
+   "bn": "akufada micro finance institution job vacancy announcement education all four roles require a bachelor s degree in management accounting economics marketing or a related field position 1 branch manager i at least 7 years of microfinance banking or related experience including 2 years in a supervisory role position 2 accountant i at least 2 years of relevant experience position 3 cashier i at least 1 year of relevant experience position 4 customer service officer at least 1 year of relevant exper",
+   "ln": [
+    "place of work assosa banking center",
+    "shortlisted candidates are contacted directly"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "senior procurement specialist",
+   "bn": "addis ababa water and sewerage authority aawsa job vacancy announcement 14 2019 position senior procurement specialist place of work head office branch offices grade 12 required number 13 employment type contract job requirements first second degree in procurement logistics supply management marketing management economics accounting or business administration with relevant 4 2 years relevant work experience how to apply register online via https aawsa gov et within 6 consecutive days of the anno",
+   "ln": [
+    "14 2019",
+    "employment type contract",
+    "grade 12",
+    "place of work head office branch offices",
+    "required number 13",
+    "senior procurement specialist"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T06:00:15.172300+00:00",
+   "tn": "orda ethiopia job vacancy announcement",
+   "bn": "orda ethiopia job vacancy announcement job title 1 child protection case worker salary 60 038 00 etb gender both education qualification m a b a degree in psychology social work sociology and gender studies with 4 6 years of work experience respectively experience with children especially knowledge of child rights child protection and participation previous ngo experience and an understanding of the neutral status of an international ngo background knowledge in child youth protection child right",
+   "ln": [
+    "duty station sekota irc project",
+    "job title 1 child protection case worker",
+    "join telegram channel t me ethiopost11"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T01:23:27.158633+00:00",
-  "ethiojobsofficial": "2026-12-21T01:23:27.158633+00:00",
-  "ethreporterjobs": "2026-12-21T01:23:27.158633+00:00",
-  "freelance_ethio": "2026-12-21T01:23:27.158633+00:00",
-  "geezjobs_ethiopia": "2026-12-21T01:23:27.158633+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T01:23:27.158633+00:00",
-  "Ethiojobs2000": "2026-12-21T01:23:27.158633+00:00",
-  "Ethiojobshubs": "2026-12-21T01:23:27.158633+00:00",
-  "ethio_job_vacancy1": "2026-12-21T01:23:27.158633+00:00",
-  "sera7": "2026-12-21T01:23:27.158633+00:00",
-  "vacancyforallethio": "2026-12-21T01:23:27.158633+00:00",
-  "josad_software": "2026-12-21T01:23:27.158633+00:00",
-  "michujobs": "2026-12-21T01:23:27.158633+00:00",
-  "ngojobethiopia": "2026-12-21T01:23:27.158633+00:00",
-  "ngovacancy": "2026-12-21T01:23:27.158633+00:00",
-  "vacancy3": "2026-12-21T01:23:27.158633+00:00",
-  "melat_nigussie_16": "2026-12-21T01:23:27.158633+00:00"
+  "etcareersjobs": "2026-12-21T06:00:15.172300+00:00",
+  "ethiojobsofficial": "2026-12-21T06:00:15.172300+00:00",
+  "ethreporterjobs": "2026-12-21T06:00:15.172300+00:00",
+  "freelance_ethio": "2026-12-21T06:00:15.172300+00:00",
+  "geezjobs_ethiopia": "2026-12-21T06:00:15.172300+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T06:00:15.172300+00:00",
+  "Ethiojobs2000": "2026-12-21T06:00:15.172300+00:00",
+  "Ethiojobshubs": "2026-12-21T06:00:15.172300+00:00",
+  "ethio_job_vacancy1": "2026-12-21T06:00:15.172300+00:00",
+  "sera7": "2026-12-21T06:00:15.172300+00:00",
+  "vacancyforallethio": "2026-12-21T06:00:15.172300+00:00",
+  "josad_software": "2026-12-21T06:00:15.172300+00:00",
+  "michujobs": "2026-12-21T06:00:15.172300+00:00",
+  "ngojobethiopia": "2026-12-21T06:00:15.172300+00:00",
+  "ngovacancy": "2026-12-21T06:00:15.172300+00:00",
+  "vacancy3": "2026-12-21T06:00:15.172300+00:00",
+  "melat_nigussie_16": "2026-12-21T06:00:15.172300+00:00"
  },
  "alerted": {},
  "live": [
@@ -9211,6 +9201,266 @@
    "sc": "ethio_job_vacancy1",
    "pd": "20 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 49,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Dump Truck Driver",
+   "em": "Reality Share Company",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 149,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Dump Truck Driver",
+   "em": "Reality Share Company",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 330,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Marketing Manager",
+   "em": "Champion Trading and Properties PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 150,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Marketing Manager",
+   "em": "Champion Trading and Properties PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 81,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Nurse",
+   "em": "Dream Liyana Healthcare PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 151,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Nurse",
+   "em": "Dream Liyana Healthcare PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 331,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Jr. Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 152,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Jr. Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 332,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "HR Manager",
+   "em": "Asset Digitalization",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 153,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "HR Manager",
+   "em": "Asset Digitalization",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 130,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Camera Man",
+   "em": "Geez Stars Film Production",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 154,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Camera Man",
+   "em": "Geez Stars Film Production",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 131,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Economic Researcher",
+   "em": "BoldKore Consult PLC",
+   "pl": "",
+   "tg": "#Research",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 155,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Economic Researcher",
+   "em": "BoldKore Consult PLC",
+   "pl": "",
+   "tg": "#Research",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 333,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Akufada Micro Finance Institution Job Vacancy Announcement.",
+   "em": "Akufada Micro Finance Institution",
+   "pl": "Assosa",
+   "tg": "#Finance #Other",
+   "sc": "sera7",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 156,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Akufada Micro Finance Institution Job Vacancy Announcement.",
+   "em": "Akufada Micro Finance Institution",
+   "pl": "Assosa",
+   "tg": "#Finance #Other",
+   "sc": "sera7",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 334,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Senior Procurement Specialist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "sera7",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 157,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Senior Procurement Specialist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "sera7",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 82,
+   "k": "text",
+   "dl": "2026-12-21",
+   "ti": "ORDA Ethiopia Job Vacancy Announcement.",
+   "em": "ORDA Ethiopia",
+   "pl": "Sekota IRC Project",
+   "tg": "#Humanitarian #NGO #Other",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 158,
+   "k": "text",
+   "dl": "2026-12-21",
+   "ti": "ORDA Ethiopia Job Vacancy Announcement.",
+   "em": "ORDA Ethiopia",
+   "pl": "Sekota IRC Project",
+   "tg": "#Humanitarian #NGO #Other",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
