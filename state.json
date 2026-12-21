@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18769,
+  "ethiojobsofficial": 18771,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109598,
+  "freelance_ethio": 109601,
   "geezjobs_ethiopia": 26713,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23003,
   "sera7": 28781,
   "vacancyforallethio": 14589,
-  "josad_software": 5919,
+  "josad_software": 5920,
   "michujobs": 8325,
   "ngojobethiopia": 1312,
   "ngovacancy": 28,
@@ -19,74 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T12:20:16.875223+00:00",
-   "tn": "sales expert",
-   "bn": "job title sales expert job type hybrid permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8500 etb monthly deadline january 3rd 2027 description job description greets and assists customers with a positive and professional ottitude build strong relationships with customers and provide excellent service promote and sel see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "build strong relationships with customers and provide excellent service",
-    "job description",
-    "job title sales expert",
-    "job type hybrid permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T12:20:16.875223+00:00",
-   "tn": "student counselor and customer service representative",
-   "bn": "job title student counselor and customer service representative job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description duties and responsibilities guide and consult clients toward better scholarship opportunities counsel students and parents based on academic backgrounds financial capacity and educati see the original post for full details yimaru academy plc verified company",
-   "ln": [
-    "applicants needed female",
-    "duties and responsibilities",
-    "guide and consult clients toward better scholarship opportunities",
-    "job title student counselor and customer service representative",
-    "job type on site permanent full time",
-    "yimaru academy plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T12:20:16.875223+00:00",
-   "tn": "new jobs by rainbow plastic and foam industry plc jobs opportunity dec 16 2026",
-   "bn": "new jobs by rainbow plastic and foam industry plc jobs opportunity dec 16 2026 ba diploma or certificate in sales marketing accounting or a related field how to apply https elelanjobs com job sales and cashier deadline december 25th 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-16T12:20:16.875223+00:00",
-   "tn": "gudina tumsa foundation",
-   "bn": "gudina tumsa foundation gita hojii project officer smart agriculture free career preparation support initiative by gudina tumsa foundation gtf addis ababa how to apply instructions for application interested applicants should submit their cvs cover letters education credentials and relevant supporting documents by friday december 26 2026 at 5 00 pm eat please send your application package to jobs gtfound org the email subject line should state clearly the position you are applying for any applic",
-   "ln": [
-    "addis ababa",
-    "gita hojii",
-    "gudina tumsa foundation",
-    "instructions for application",
-    "project officer smart agriculture"
-   ],
-   "ct": [
-    "jobs@gtfound.org"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-16T12:20:16.875223+00:00",
-   "tn": "role director of programs dop ethiopia at mercy corps",
-   "bn": "role director of programs dop ethiopia at mercy corps location addis ababa ethiopia national international up to 50 field travel deadline december 28 2026 level salary level 9 full time education master s degree in international development economics business public policy or related field experience 12 yrs leading donor funded humanitarian development portfolios 10 yrs in team building field work donor compliance usg sida fcdo duties lead 18 awards across market systems climate resilience peace",
-   "ln": [
-    "role director of programs dop ethiopia at mercy corps"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-16T12:30:20.810300+00:00",
    "tn": "component lead financial inclusion and access to finance for women led msmes in ethiopia m w",
@@ -5819,26 +5751,96 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:10:22.287502+00:00",
+   "tn": "junior site engineer",
+   "bn": "junior site engineer at bible international army church relief and development organization categories engineering location aleta wondo deadline dec 31 2026 career level mid level 3 5 years number of people required 2 requirements core requirementsbachelor s degree in civil engineering construction management or a related fieldconstruction supervision quality safety monitoring material progress tracking and technical reportingproficiency in microsoft officestrong organizational problem solving a",
+   "ln": [
+    "at bible international army church relief and development organization",
+    "career level mid level 3 5 years",
+    "categories engineering",
+    "junior site engineer",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T08:10:22.287502+00:00",
+   "tn": "production quality control technician",
+   "bn": "production quality control technician at repi soap detergent plc categories fmcg manufacturing location addis ababa deadline dec 28 2026 career level junior level 1 3 years experience level 3 5 years number of people required 1 requirements qualification requirementsbsc in applied chemistry industrial chemistry or other related field of study minimum 2 years experience in manufacturing industry preferably in soap and detergent industry competencies analytical abilityproblem solving and decision ",
+   "ln": [
+    "at repi soap detergent plc",
+    "career level junior level 1 3 years",
+    "categories fmcg manufacturing",
+    "number of people required 1",
+    "production quality control technician"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T08:10:22.287502+00:00",
+   "tn": "finance account department director",
+   "bn": "job title finance account department director job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description company name impression general trading plc location addis ababa ethiopia deadline within 6 consecutive working days from the date of this announcement impression general trading plc is looking see the original post for full details impression general trading plc verified company",
+   "ln": [
+    "impression general trading plc",
+    "job title finance account department director",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:10:22.287502+00:00",
+   "tn": "senior general accountant",
+   "bn": "job title senior general accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description vacancy announcement company name impression general trading plc location addis ababa ethiopia deadline within 6 consecutive working days from the date of this announcement impression general see the original post for full details impression general trading plc verified company",
+   "ln": [
+    "impression general see the original post for full details",
+    "impression general trading plc",
+    "job title senior general accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T08:10:22.287502+00:00",
+   "tn": "technical business operations associate full time expert only it background",
+   "bn": "technical business operations associate full time expert only it background company private employer deadline 24 12 2026 salary 20 000 etb monthly to start with performance based increases field tech about the role we are hiring a full time business operations associate to work directly with the owner on daily business operations this is a long term role not a side engagement or freelance gig you will turn brief instructions into complete verified results ready to use without a second pass this ",
+   "ln": [
+    "about the role",
+    "field tech",
+    "this is a technical role without codi"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T08:00:26.997210+00:00",
-  "ethiojobsofficial": "2026-12-21T08:00:26.997210+00:00",
-  "ethreporterjobs": "2026-12-21T08:00:26.997210+00:00",
-  "freelance_ethio": "2026-12-21T08:00:26.997210+00:00",
-  "geezjobs_ethiopia": "2026-12-21T08:00:26.997210+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T08:00:26.997210+00:00",
-  "Ethiojobs2000": "2026-12-21T08:00:26.997210+00:00",
-  "Ethiojobshubs": "2026-12-21T08:00:26.997210+00:00",
-  "ethio_job_vacancy1": "2026-12-21T08:00:26.997210+00:00",
-  "sera7": "2026-12-21T08:00:26.997210+00:00",
-  "vacancyforallethio": "2026-12-21T08:00:26.997210+00:00",
-  "josad_software": "2026-12-21T08:00:26.997210+00:00",
-  "michujobs": "2026-12-21T08:00:26.997210+00:00",
-  "ngojobethiopia": "2026-12-21T08:00:26.997210+00:00",
-  "ngovacancy": "2026-12-21T08:00:26.997210+00:00",
-  "vacancy3": "2026-12-21T08:00:26.997210+00:00",
-  "melat_nigussie_16": "2026-12-21T08:00:26.997210+00:00"
+  "etcareersjobs": "2026-12-21T08:10:22.287502+00:00",
+  "ethiojobsofficial": "2026-12-21T08:10:22.287502+00:00",
+  "ethreporterjobs": "2026-12-21T08:10:22.287502+00:00",
+  "freelance_ethio": "2026-12-21T08:10:22.287502+00:00",
+  "geezjobs_ethiopia": "2026-12-21T08:10:22.287502+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T08:10:22.287502+00:00",
+  "Ethiojobs2000": "2026-12-21T08:10:22.287502+00:00",
+  "Ethiojobshubs": "2026-12-21T08:10:22.287502+00:00",
+  "ethio_job_vacancy1": "2026-12-21T08:10:22.287502+00:00",
+  "sera7": "2026-12-21T08:10:22.287502+00:00",
+  "vacancyforallethio": "2026-12-21T08:10:22.287502+00:00",
+  "josad_software": "2026-12-21T08:10:22.287502+00:00",
+  "michujobs": "2026-12-21T08:10:22.287502+00:00",
+  "ngojobethiopia": "2026-12-21T08:10:22.287502+00:00",
+  "ngovacancy": "2026-12-21T08:10:22.287502+00:00",
+  "vacancy3": "2026-12-21T08:10:22.287502+00:00",
+  "melat_nigussie_16": "2026-12-21T08:10:22.287502+00:00"
  },
  "alerted": {},
  "live": [
@@ -10441,6 +10443,136 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 140,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Site Engineer",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Aleta Wondo",
+   "tg": "#Civil #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 200,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Site Engineer",
+   "em": "Bible International Army Church Relief and Development Organ",
+   "pl": "Aleta Wondo",
+   "tg": "#Civil #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 53,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Production Quality Control Technician",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 201,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Production Quality Control Technician",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 363,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Finance & Account Department Director",
+   "em": "Impression General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 202,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Finance & Account Department Director",
+   "em": "Impression General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 364,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Senior General Accountant",
+   "em": "Impression General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 203,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Senior General Accountant",
+   "em": "Impression General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 365,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Technical Business Operations Associate (Full-Time, Expert Only, IT Background )",
+   "em": "Private employer",
+   "pl": "",
+   "tg": "#Business",
+   "sc": "josad_software",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 204,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Technical Business Operations Associate (Full-Time, Expert Only, IT Background )",
+   "em": "Private employer",
+   "pl": "",
+   "tg": "#Business",
+   "sc": "josad_software",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
