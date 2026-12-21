@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18812,
+  "ethiojobsofficial": 18813,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109640,
+  "freelance_ethio": 109642,
   "geezjobs_ethiopia": 26720,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-17T06:40:18.675239+00:00",
-   "tn": "interior finishing technicians gypsum aluminum partition works",
-   "bn": "job title interior finishing technicians gypsum aluminum partition works job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 15th 2027 description wb interior design build is looking for skilled and experienced interior finishing technicians to join our team and support ongoing interior design and construction projects available specializatio see the original post for full details wb interior verified company",
-   "ln": [
-    "available specializatio see the original post for full details",
-    "job title interior finishing technicians gypsum aluminum partition works",
-    "job type on site permanent full time",
-    "wb interior"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-17T06:40:18.675239+00:00",
    "tn": "company electromechanical engineering electrical installation",
@@ -5806,26 +5792,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T12:10:24.889457+00:00",
+   "tn": "account executive b2b sales",
+   "bn": "job title account executive b2b sales job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description we are looking for a driven well connected corporate account executive to win new business manage key client relationships and grow our corporate and event accounts what you ll do prospect see the original post for full details wub print verified company",
+   "ln": [
+    "job title account executive b2b sales",
+    "job type hybrid permanent full time",
+    "prospect see the original post for full details",
+    "what you ll do",
+    "wub print"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T12:00:56.514675+00:00",
-  "ethiojobsofficial": "2026-12-21T12:00:56.514675+00:00",
-  "ethreporterjobs": "2026-12-21T12:00:56.514675+00:00",
-  "freelance_ethio": "2026-12-21T12:00:56.514675+00:00",
-  "geezjobs_ethiopia": "2026-12-21T12:00:56.514675+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T12:00:56.514675+00:00",
-  "Ethiojobs2000": "2026-12-21T12:00:56.514675+00:00",
-  "Ethiojobshubs": "2026-12-21T12:00:56.514675+00:00",
-  "ethio_job_vacancy1": "2026-12-21T12:00:56.514675+00:00",
-  "sera7": "2026-12-21T12:00:56.514675+00:00",
-  "vacancyforallethio": "2026-12-21T12:00:56.514675+00:00",
-  "josad_software": "2026-12-21T12:00:56.514675+00:00",
-  "michujobs": "2026-12-21T12:00:56.514675+00:00",
-  "ngojobethiopia": "2026-12-21T12:00:56.514675+00:00",
-  "ngovacancy": "2026-12-21T12:00:56.514675+00:00",
-  "vacancy3": "2026-12-21T12:00:56.514675+00:00",
-  "melat_nigussie_16": "2026-12-21T12:00:56.514675+00:00"
+  "etcareersjobs": "2026-12-21T12:10:24.889457+00:00",
+  "ethiojobsofficial": "2026-12-21T12:10:24.889457+00:00",
+  "ethreporterjobs": "2026-12-21T12:10:24.889457+00:00",
+  "freelance_ethio": "2026-12-21T12:10:24.889457+00:00",
+  "geezjobs_ethiopia": "2026-12-21T12:10:24.889457+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T12:10:24.889457+00:00",
+  "Ethiojobs2000": "2026-12-21T12:10:24.889457+00:00",
+  "Ethiojobshubs": "2026-12-21T12:10:24.889457+00:00",
+  "ethio_job_vacancy1": "2026-12-21T12:10:24.889457+00:00",
+  "sera7": "2026-12-21T12:10:24.889457+00:00",
+  "vacancyforallethio": "2026-12-21T12:10:24.889457+00:00",
+  "josad_software": "2026-12-21T12:10:24.889457+00:00",
+  "michujobs": "2026-12-21T12:10:24.889457+00:00",
+  "ngojobethiopia": "2026-12-21T12:10:24.889457+00:00",
+  "ngovacancy": "2026-12-21T12:10:24.889457+00:00",
+  "vacancy3": "2026-12-21T12:10:24.889457+00:00",
+  "melat_nigussie_16": "2026-12-21T12:10:24.889457+00:00"
  },
  "alerted": {},
  "live": [
@@ -11808,6 +11809,32 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 393,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Account Executive (B2B Sales)",
+   "em": "Wub Print",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 253,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Account Executive (B2B Sales)",
+   "em": "Wub Print",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
