@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3722,
-  "ethiojobsofficial": 18776,
+  "ethiojobsofficial": 18779,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109609,
   "geezjobs_ethiopia": 26713,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
   "Ethiojobshubs": 33913,
-  "ethio_job_vacancy1": 23003,
+  "ethio_job_vacancy1": 23004,
   "sera7": 28781,
   "vacancyforallethio": 14591,
   "josad_software": 5920,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T12:50:15.632124+00:00",
-   "tn": "new jobs by safe zone logistic plc jobs opportunity dec 16 2026",
-   "bn": "new jobs by safe zone logistic plc jobs opportunity dec 16 2026 ba degree in business administration management human resource management secretarial science office management or other related fields how to apply https elelanjobs com job jobs by safe zone logistic plc december 22th 2026",
-   "ln": [
-    "december 22th 2026"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-16T13:10:22.622494+00:00",
    "tn": "senior network engineering officer",
@@ -5820,26 +5809,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-21T08:40:24.458058+00:00",
+   "tn": "0 habtamu fekadu coffee supplier vacancy",
+   "bn": "0 habtamu fekadu coffee supplier vacancy deadline dec 28 2026 position 1 junior documentation officer position 2 junior accountant position 3 senior accountant position 4 marketing manager experience 0 year and above how to apply https ethiojobshub com habtamu fekadu coffee supplier vacancy",
+   "ln": [
+    "junior accountant",
+    "junior documentation officer",
+    "marketing manager",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T08:30:25.373141+00:00",
-  "ethiojobsofficial": "2026-12-21T08:30:25.373141+00:00",
-  "ethreporterjobs": "2026-12-21T08:30:25.373141+00:00",
-  "freelance_ethio": "2026-12-21T08:30:25.373141+00:00",
-  "geezjobs_ethiopia": "2026-12-21T08:30:25.373141+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T08:30:25.373141+00:00",
-  "Ethiojobs2000": "2026-12-21T08:30:25.373141+00:00",
-  "Ethiojobshubs": "2026-12-21T08:30:25.373141+00:00",
-  "ethio_job_vacancy1": "2026-12-21T08:30:25.373141+00:00",
-  "sera7": "2026-12-21T08:30:25.373141+00:00",
-  "vacancyforallethio": "2026-12-21T08:30:25.373141+00:00",
-  "josad_software": "2026-12-21T08:30:25.373141+00:00",
-  "michujobs": "2026-12-21T08:30:25.373141+00:00",
-  "ngojobethiopia": "2026-12-21T08:30:25.373141+00:00",
-  "ngovacancy": "2026-12-21T08:30:25.373141+00:00",
-  "vacancy3": "2026-12-21T08:30:25.373141+00:00",
-  "melat_nigussie_16": "2026-12-21T08:30:25.373141+00:00"
+  "etcareersjobs": "2026-12-21T08:40:24.458058+00:00",
+  "ethiojobsofficial": "2026-12-21T08:40:24.458058+00:00",
+  "ethreporterjobs": "2026-12-21T08:40:24.458058+00:00",
+  "freelance_ethio": "2026-12-21T08:40:24.458058+00:00",
+  "geezjobs_ethiopia": "2026-12-21T08:40:24.458058+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T08:40:24.458058+00:00",
+  "Ethiojobs2000": "2026-12-21T08:40:24.458058+00:00",
+  "Ethiojobshubs": "2026-12-21T08:40:24.458058+00:00",
+  "ethio_job_vacancy1": "2026-12-21T08:40:24.458058+00:00",
+  "sera7": "2026-12-21T08:40:24.458058+00:00",
+  "vacancyforallethio": "2026-12-21T08:40:24.458058+00:00",
+  "josad_software": "2026-12-21T08:40:24.458058+00:00",
+  "michujobs": "2026-12-21T08:40:24.458058+00:00",
+  "ngojobethiopia": "2026-12-21T08:40:24.458058+00:00",
+  "ngovacancy": "2026-12-21T08:40:24.458058+00:00",
+  "vacancy3": "2026-12-21T08:40:24.458058+00:00",
+  "melat_nigussie_16": "2026-12-21T08:40:24.458058+00:00"
  },
  "alerted": {},
  "live": [
@@ -10678,6 +10681,32 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 368,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[በ 0 አመት እና በ ልምድ] Habtamu Fekadu Coffee Supplier Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] Habtamu Fekadu Coffee Supplier",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 209,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[በ 0 አመት እና በ ልምድ] Habtamu Fekadu Coffee Supplier Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] Habtamu Fekadu Coffee Supplier",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
