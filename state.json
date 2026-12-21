@@ -9,31 +9,16 @@
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23010,
-  "sera7": 28789,
+  "sera7": 28790,
   "vacancyforallethio": 14598,
   "josad_software": 5923,
   "michujobs": 8325,
   "ngojobethiopia": 1313,
   "ngovacancy": 28,
   "vacancy3": 23176,
-  "melat_nigussie_16": 2884
+  "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "earthmoving equipment operator level 3 wheel",
-   "bn": "earthmoving equipment operator level 3 wheel at ethiopian construction works corporation ecwc categories business administration location addis ababa deadline dec 23 2026 career level mid level 3 5 years number of people required 1 requirements level 3 2 1 10 grade completed in technical and vocational diploma in general mechanic auto mechanic",
-   "ln": [
-    "at ethiopian construction works corporation ecwc",
-    "career level mid level 3 5 years",
-    "categories business administration",
-    "earthmoving equipment operator level 3 wheel",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T11:40:20.674688+00:00",
    "tn": "mnave industrial plc senior sales account executive sales officer animal feed premix",
@@ -5790,26 +5775,38 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T17:00:30.070563+00:00",
+   "tn": "accountant",
+   "bn": "vacancy annuncement company name maraki homes position accountant experience relevant work experience required mode of employment full time education degree in accounting loatinon around olompia dembel qualified candidates can send their cv to the following telegram account bejordanos",
+   "ln": [
+    "loatinon around olompia dembel",
+    "mode of employment full time"
+   ],
+   "ct": [],
+   "src": "melat_nigussie_16",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T16:50:21.261907+00:00",
-  "ethiojobsofficial": "2026-12-21T16:50:21.261907+00:00",
-  "ethreporterjobs": "2026-12-21T16:50:21.261907+00:00",
-  "freelance_ethio": "2026-12-21T16:50:21.261907+00:00",
-  "geezjobs_ethiopia": "2026-12-21T16:50:21.261907+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T16:50:21.261907+00:00",
-  "Ethiojobs2000": "2026-12-21T16:50:21.261907+00:00",
-  "Ethiojobshubs": "2026-12-21T16:50:21.261907+00:00",
-  "ethio_job_vacancy1": "2026-12-21T16:50:21.261907+00:00",
-  "sera7": "2026-12-21T16:50:21.261907+00:00",
-  "vacancyforallethio": "2026-12-21T16:50:21.261907+00:00",
-  "josad_software": "2026-12-21T16:50:21.261907+00:00",
-  "michujobs": "2026-12-21T16:50:21.261907+00:00",
-  "ngojobethiopia": "2026-12-21T16:50:21.261907+00:00",
-  "ngovacancy": "2026-12-21T16:50:21.261907+00:00",
-  "vacancy3": "2026-12-21T16:50:21.261907+00:00",
-  "melat_nigussie_16": "2026-12-21T16:50:21.261907+00:00"
+  "etcareersjobs": "2026-12-21T17:00:30.070563+00:00",
+  "ethiojobsofficial": "2026-12-21T17:00:30.070563+00:00",
+  "ethreporterjobs": "2026-12-21T17:00:30.070563+00:00",
+  "freelance_ethio": "2026-12-21T17:00:30.070563+00:00",
+  "geezjobs_ethiopia": "2026-12-21T17:00:30.070563+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T17:00:30.070563+00:00",
+  "Ethiojobs2000": "2026-12-21T17:00:30.070563+00:00",
+  "Ethiojobshubs": "2026-12-21T17:00:30.070563+00:00",
+  "ethio_job_vacancy1": "2026-12-21T17:00:30.070563+00:00",
+  "sera7": "2026-12-21T17:00:30.070563+00:00",
+  "vacancyforallethio": "2026-12-21T17:00:30.070563+00:00",
+  "josad_software": "2026-12-21T17:00:30.070563+00:00",
+  "michujobs": "2026-12-21T17:00:30.070563+00:00",
+  "ngojobethiopia": "2026-12-21T17:00:30.070563+00:00",
+  "ngovacancy": "2026-12-21T17:00:30.070563+00:00",
+  "vacancy3": "2026-12-21T17:00:30.070563+00:00",
+  "melat_nigussie_16": "2026-12-21T17:00:30.070563+00:00"
  },
  "alerted": {},
  "live": [
