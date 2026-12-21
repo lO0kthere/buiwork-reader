@@ -3,12 +3,12 @@
   "etcareersjobs": 3727,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109688,
+  "freelance_ethio": 109689,
   "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23010,
+  "ethio_job_vacancy1": 23011,
   "sera7": 28791,
   "vacancyforallethio": 14598,
   "josad_software": 5924,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T11:40:20.674688+00:00",
-   "tn": "0 al afia s c",
-   "bn": "0 al afia s c deadline jan 15 2027 al afia s c would like to invite fresh and competent applicants for the vacant position position 1 junior it officer position 2 finance department head position 3 scrub nurse position 4 customer experience officer position 5 senior midwife position 6 anesthetist position 7 laboratory technologist position 8 radiology experience 0 years and above location addis ababa how to apply online https ethiojobshub com al afia share company job vacancy",
-   "ln": [
-    "0 al afia s c",
-    "finance department head",
-    "junior it officer",
-    "laboratory technologist",
-    "scrub nurse",
-    "senior midwife"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T11:50:19.331490+00:00",
    "tn": "value chain analyst apiculture",
@@ -5791,26 +5775,38 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T17:40:24.108251+00:00",
+   "tn": "0 50 positions zamzam bank vacancy internship program",
+   "bn": "0 50 positions zamzam bank vacancy internship program deadline december 28 2026 we are seeking talented individuals to join our journey of sustainable growth and enhanced financial inclusion position internship program education bachelor s degree in any social science or natural science field from a recognized higher education institution with a minimum cgpa of 2 5 or equivalent experience no prior work experience is required no of people required 50 how to apply online https ethiojobshub com za",
+   "ln": [
+    "internship program",
+    "no of people required 50"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T17:30:26.658536+00:00",
-  "ethiojobsofficial": "2026-12-21T17:30:26.658536+00:00",
-  "ethreporterjobs": "2026-12-21T17:30:26.658536+00:00",
-  "freelance_ethio": "2026-12-21T17:30:26.658536+00:00",
-  "geezjobs_ethiopia": "2026-12-21T17:30:26.658536+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T17:30:26.658536+00:00",
-  "Ethiojobs2000": "2026-12-21T17:30:26.658536+00:00",
-  "Ethiojobshubs": "2026-12-21T17:30:26.658536+00:00",
-  "ethio_job_vacancy1": "2026-12-21T17:30:26.658536+00:00",
-  "sera7": "2026-12-21T17:30:26.658536+00:00",
-  "vacancyforallethio": "2026-12-21T17:30:26.658536+00:00",
-  "josad_software": "2026-12-21T17:30:26.658536+00:00",
-  "michujobs": "2026-12-21T17:30:26.658536+00:00",
-  "ngojobethiopia": "2026-12-21T17:30:26.658536+00:00",
-  "ngovacancy": "2026-12-21T17:30:26.658536+00:00",
-  "vacancy3": "2026-12-21T17:30:26.658536+00:00",
-  "melat_nigussie_16": "2026-12-21T17:30:26.658536+00:00"
+  "etcareersjobs": "2026-12-21T17:40:24.108251+00:00",
+  "ethiojobsofficial": "2026-12-21T17:40:24.108251+00:00",
+  "ethreporterjobs": "2026-12-21T17:40:24.108251+00:00",
+  "freelance_ethio": "2026-12-21T17:40:24.108251+00:00",
+  "geezjobs_ethiopia": "2026-12-21T17:40:24.108251+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T17:40:24.108251+00:00",
+  "Ethiojobs2000": "2026-12-21T17:40:24.108251+00:00",
+  "Ethiojobshubs": "2026-12-21T17:40:24.108251+00:00",
+  "ethio_job_vacancy1": "2026-12-21T17:40:24.108251+00:00",
+  "sera7": "2026-12-21T17:40:24.108251+00:00",
+  "vacancyforallethio": "2026-12-21T17:40:24.108251+00:00",
+  "josad_software": "2026-12-21T17:40:24.108251+00:00",
+  "michujobs": "2026-12-21T17:40:24.108251+00:00",
+  "ngojobethiopia": "2026-12-21T17:40:24.108251+00:00",
+  "ngovacancy": "2026-12-21T17:40:24.108251+00:00",
+  "vacancy3": "2026-12-21T17:40:24.108251+00:00",
+  "melat_nigussie_16": "2026-12-21T17:40:24.108251+00:00"
  },
  "alerted": {},
  "live": [
@@ -13379,6 +13375,32 @@
    "sc": "josad_software",
    "pd": "21 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 434,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[በ0 ዓመት - 50 Positions] ZamZam Bank Vacancy - Internship Program",
+   "em": "[በ0 ዓመት",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 315,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[በ0 ዓመት - 50 Positions] ZamZam Bank Vacancy - Internship Program",
+   "em": "[በ0 ዓመት",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
