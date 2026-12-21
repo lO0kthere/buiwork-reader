@@ -4,7 +4,7 @@
   "ethiojobsofficial": 18793,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109621,
-  "geezjobs_ethiopia": 26715,
+  "geezjobs_ethiopia": 26716,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
   "Ethiojobshubs": 33913,
@@ -13,27 +13,12 @@
   "vacancyforallethio": 14592,
   "josad_software": 5920,
   "michujobs": 8325,
-  "ngojobethiopia": 1312,
+  "ngojobethiopia": 1313,
   "ngovacancy": 28,
   "vacancy3": 23176,
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T14:20:16.199730+00:00",
-   "tn": "software sales outreach and marketing executive",
-   "bn": "job title software sales outreach and marketing executive job type hybrid permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline december 30th 2026 description about the role you will be the face of our software to clients you find new business follow every lead through to a signed deal and keep clients happy after the sale the role is client facing and see the original post for full details sweaven solutions plc verified c",
-   "ln": [
-    "about the role",
-    "applicants needed female",
-    "job title software sales outreach and marketing executive",
-    "job type hybrid permanent full time",
-    "sweaven solutions plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-16T14:20:16.199730+00:00",
    "tn": "field sales",
@@ -5818,26 +5803,39 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T10:00:28.908117+00:00",
+   "tn": "junior communication specialist giz au",
+   "bn": "junior communication specialist giz au location addis ababa office type full time deadline december 23 2026 contract until dec 31 2027 key details role support the sustainable economic growth sector with visual communications publications infographics and social media content education bachelor s degree in communications media journalism graphic design or related field experience 0 1 year in communications design experience with print digital and social media linkedin instagram skills adobe crea",
+   "ln": [
+    "junior communication specialist giz au",
+    "key details",
+    "submit your cv motivation letter via the application link"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T09:50:22.374102+00:00",
-  "ethiojobsofficial": "2026-12-21T09:50:22.374102+00:00",
-  "ethreporterjobs": "2026-12-21T09:50:22.374102+00:00",
-  "freelance_ethio": "2026-12-21T09:50:22.374102+00:00",
-  "geezjobs_ethiopia": "2026-12-21T09:50:22.374102+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T09:50:22.374102+00:00",
-  "Ethiojobs2000": "2026-12-21T09:50:22.374102+00:00",
-  "Ethiojobshubs": "2026-12-21T09:50:22.374102+00:00",
-  "ethio_job_vacancy1": "2026-12-21T09:50:22.374102+00:00",
-  "sera7": "2026-12-21T09:50:22.374102+00:00",
-  "vacancyforallethio": "2026-12-21T09:50:22.374102+00:00",
-  "josad_software": "2026-12-21T09:50:22.374102+00:00",
-  "michujobs": "2026-12-21T09:50:22.374102+00:00",
-  "ngojobethiopia": "2026-12-21T09:50:22.374102+00:00",
-  "ngovacancy": "2026-12-21T09:50:22.374102+00:00",
-  "vacancy3": "2026-12-21T09:50:22.374102+00:00",
-  "melat_nigussie_16": "2026-12-21T09:50:22.374102+00:00"
+  "etcareersjobs": "2026-12-21T10:00:28.908117+00:00",
+  "ethiojobsofficial": "2026-12-21T10:00:28.908117+00:00",
+  "ethreporterjobs": "2026-12-21T10:00:28.908117+00:00",
+  "freelance_ethio": "2026-12-21T10:00:28.908117+00:00",
+  "geezjobs_ethiopia": "2026-12-21T10:00:28.908117+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T10:00:28.908117+00:00",
+  "Ethiojobs2000": "2026-12-21T10:00:28.908117+00:00",
+  "Ethiojobshubs": "2026-12-21T10:00:28.908117+00:00",
+  "ethio_job_vacancy1": "2026-12-21T10:00:28.908117+00:00",
+  "sera7": "2026-12-21T10:00:28.908117+00:00",
+  "vacancyforallethio": "2026-12-21T10:00:28.908117+00:00",
+  "josad_software": "2026-12-21T10:00:28.908117+00:00",
+  "michujobs": "2026-12-21T10:00:28.908117+00:00",
+  "ngojobethiopia": "2026-12-21T10:00:28.908117+00:00",
+  "ngovacancy": "2026-12-21T10:00:28.908117+00:00",
+  "vacancy3": "2026-12-21T10:00:28.908117+00:00",
+  "melat_nigussie_16": "2026-12-21T10:00:28.908117+00:00"
  },
  "alerted": {},
  "live": [
@@ -11092,6 +11090,32 @@
    "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 85,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Junior Communication Specialist – GIZ (AU)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Design #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 225,
+   "k": "text",
+   "dl": "2026-12-23",
+   "ti": "Junior Communication Specialist – GIZ (AU)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Design #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
