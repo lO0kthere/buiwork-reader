@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18808,
+  "ethiojobsofficial": 18810,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109636,
-  "geezjobs_ethiopia": 26719,
+  "freelance_ethio": 109637,
+  "geezjobs_ethiopia": 26720,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67080,
   "Ethiojobshubs": 33913,
@@ -19,51 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-17T06:10:16.454187+00:00",
-   "tn": "junior commercial specialist",
-   "bn": "junior commercial specialist at transsion manufacturing plc categories banking insurance business administration logistics transport supplychain location addis abeba deadline jan 09 2027 career level entry level fresh graduate number of people required 1 requirements bachelor s degree in business management accounting or related fields 0 1 year of relevant experience fresh graduates are strongly encouraged to apply strong organizational and analytical skills ability to work collaboratively acros",
-   "ln": [
-    "at transsion manufacturing plc",
-    "career level entry level fresh graduate",
-    "categories banking insurance business administration logistics transport supplychain",
-    "junior commercial specialist",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T06:40:18.675239+00:00",
-   "tn": "medical outreach referral development officer",
-   "bn": "medical outreach referral development officer at new leaf medical complex nlmc categories healthcare location lebu musica sefer deadline jan 17 2027 career level entry level fresh graduate experience level 0 1 years number of people required 20 requirements qualifications experiencebachelor s degree or higher in medicine public health health officer health services management or another relevant healthcare related field relevant professional licence or registration where applicable experience in",
-   "ln": [
-    "at new leaf medical complex nlmc",
-    "career level entry level fresh graduate",
-    "categories healthcare",
-    "medical outreach referral development officer",
-    "number of people required 20"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T06:40:18.675239+00:00",
-   "tn": "senior laboratory technologist",
-   "bn": "senior laboratory technologist at alpha cardiac specialty clinic p l c categories healthcare naturalsciences location addis ababa deadline jan 09 2027 career level senior 5 8 years number of people required 1 requirements educational background bsc degree in laboratory technologistexperience 5 years of relevant experience and with proven ability",
-   "ln": [
-    "at alpha cardiac specialty clinic p l c",
-    "career level senior 5 8 years",
-    "categories healthcare naturalsciences",
-    "number of people required 1",
-    "senior laboratory technologist"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-17T06:40:18.675239+00:00",
    "tn": "at alpha cardiac specialty clinic p l c",
@@ -5803,26 +5758,68 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T11:50:24.512122+00:00",
+   "tn": "french speaker",
+   "bn": "french speaker at huawei technologies ethiopia plc categories it computerscience softwareengineering sales marketing telecommunications location ethiopia deadline jan 21 2027 career level mid level 3 5 years number of people required 5 requirements educational requirements bachelor s degree in management business administration marketing international relations languages or a related field language requirements",
+   "ln": [
+    "at huawei technologies ethiopia plc",
+    "career level mid level 3 5 years",
+    "categories it computerscience softwareengineering sales marketing telecommunications",
+    "french speaker",
+    "number of people required 5"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T11:50:24.512122+00:00",
+   "tn": "online english teacher",
+   "bn": "job title online english teacher job type remote permanent full time work location from anywhere remote in ethiopia salary compensation 60 000 etb monthly deadline january 4th 2027 description we are seeking highly proficient english speaker with notive level fluency to join our online teaching team applicants must have a reliable computer and a stable internet connection what we re looki see the original post for full details",
+   "ln": [
+    "job title online english teacher",
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-21T11:50:24.512122+00:00",
+   "tn": "brand promoter event facilitator",
+   "bn": "brand promoter event facilitator company komari beverage plc employment parttime contract place of work hawassa salary 1 000 birr deadline date january 11 2027 21 days left job summary the brand ambassador will represent the brand at events retail locations and promotional activities to strengthen consumer connections and enhance brand awareness the role involves demonstrating products or services responding to consumer inquiries distributing promotional materials and building positive relations",
+   "ln": [
+    "brand promoter event facilitator",
+    "employment parttime contract",
+    "high school diploma or equivalent",
+    "job summary",
+    "place of work hawassa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T11:40:22.466217+00:00",
-  "ethiojobsofficial": "2026-12-21T11:40:22.466217+00:00",
-  "ethreporterjobs": "2026-12-21T11:40:22.466217+00:00",
-  "freelance_ethio": "2026-12-21T11:40:22.466217+00:00",
-  "geezjobs_ethiopia": "2026-12-21T11:40:22.466217+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T11:40:22.466217+00:00",
-  "Ethiojobs2000": "2026-12-21T11:40:22.466217+00:00",
-  "Ethiojobshubs": "2026-12-21T11:40:22.466217+00:00",
-  "ethio_job_vacancy1": "2026-12-21T11:40:22.466217+00:00",
-  "sera7": "2026-12-21T11:40:22.466217+00:00",
-  "vacancyforallethio": "2026-12-21T11:40:22.466217+00:00",
-  "josad_software": "2026-12-21T11:40:22.466217+00:00",
-  "michujobs": "2026-12-21T11:40:22.466217+00:00",
-  "ngojobethiopia": "2026-12-21T11:40:22.466217+00:00",
-  "ngovacancy": "2026-12-21T11:40:22.466217+00:00",
-  "vacancy3": "2026-12-21T11:40:22.466217+00:00",
-  "melat_nigussie_16": "2026-12-21T11:40:22.466217+00:00"
+  "etcareersjobs": "2026-12-21T11:50:24.512122+00:00",
+  "ethiojobsofficial": "2026-12-21T11:50:24.512122+00:00",
+  "ethreporterjobs": "2026-12-21T11:50:24.512122+00:00",
+  "freelance_ethio": "2026-12-21T11:50:24.512122+00:00",
+  "geezjobs_ethiopia": "2026-12-21T11:50:24.512122+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T11:50:24.512122+00:00",
+  "Ethiojobs2000": "2026-12-21T11:50:24.512122+00:00",
+  "Ethiojobshubs": "2026-12-21T11:50:24.512122+00:00",
+  "ethio_job_vacancy1": "2026-12-21T11:50:24.512122+00:00",
+  "sera7": "2026-12-21T11:50:24.512122+00:00",
+  "vacancyforallethio": "2026-12-21T11:50:24.512122+00:00",
+  "josad_software": "2026-12-21T11:50:24.512122+00:00",
+  "michujobs": "2026-12-21T11:50:24.512122+00:00",
+  "ngojobethiopia": "2026-12-21T11:50:24.512122+00:00",
+  "ngovacancy": "2026-12-21T11:50:24.512122+00:00",
+  "vacancy3": "2026-12-21T11:50:24.512122+00:00",
+  "melat_nigussie_16": "2026-12-21T11:50:24.512122+00:00"
  },
  "alerted": {},
  "live": [
@@ -11673,6 +11670,84 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "ethio_job_vacancy1",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 390,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "French Speaker",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Sales #Ethiopia",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 248,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "French Speaker",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Sales #Ethiopia",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 154,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Online english teacher",
+   "em": "",
+   "pl": "from Anywhere/remote in Ethiopia",
+   "tg": "#Teaching #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 249,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Online english teacher",
+   "em": "",
+   "pl": "from Anywhere/remote in Ethiopia",
+   "tg": "#Teaching #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 391,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Brand Promoter & Event Facilitator",
+   "em": "Komari Beverage PLC",
+   "pl": "Hawassa",
+   "tg": "#Marketing #Hawassa",
+   "sc": "geezjobs_ethiopia",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 250,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Brand Promoter & Event Facilitator",
+   "em": "Komari Beverage PLC",
+   "pl": "Hawassa",
+   "tg": "#Marketing #Hawassa",
+   "sc": "geezjobs_ethiopia",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
