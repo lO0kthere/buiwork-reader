@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3724,
-  "ethiojobsofficial": 18835,
+  "ethiojobsofficial": 18836,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109664,
+  "freelance_ethio": 109668,
   "geezjobs_ethiopia": 26722,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2884
  },
  "posted": [
-  {
-   "t": "2026-12-17T08:40:20.613175+00:00",
-   "tn": "jambo construction plc",
-   "bn": "jambo construction plc deadline january 15 2027 jambo construction plc would like to invite fresh and competent applicants for the vacant positions position 1 junior purchaser position 2 purchaser position 3 storekeeper position 4 store supervisor education ba degree in business administration procurement and supplies chain management purchasing logistics business administration accounting management or related fields how to apply https ethiojobshub com jambo construction vacancy",
-   "ln": [
-    "jambo construction plc",
-    "junior purchaser",
-    "store supervisor"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-17T08:50:19.339975+00:00",
-   "tn": "assistant chef",
-   "bn": "job title assistant chef job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description job vacancy we are hiring an assistant chef to join our kitchen team requirements minimum 1 2 years of cooking experience good food preparation and cooking skills ability to p see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "good food preparation and cooking skills",
-    "job title assistant chef",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-17T08:50:19.339975+00:00",
    "tn": "senior and junior accountant",
@@ -5785,26 +5758,55 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T13:50:26.312689+00:00",
+   "tn": "area sales manager",
+   "bn": "area sales manager at habesha breweries sc categories sales marketing location gojam gondar adama deadline dec 31 2026 career level mid level 3 5 years number of people required 3 requirements this role is positioned at the managerial level and requires an experienced sales manager who will have the opportunity to develop their career further within a very progressive learning and development environment as well as a dynamic and exciting work atmosphere is required to have a ba degree in a relat",
+   "ln": [
+    "area sales manager",
+    "at habesha breweries sc",
+    "career level mid level 3 5 years",
+    "categories sales marketing",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T13:50:26.312689+00:00",
+   "tn": "cashier",
+   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 7000 etb monthly deadline january 4th 2027 description we are looking for friendly honest and quick cashier to join our ice cream and coffee shop team which is found in summit safari you will handle payments accurately provide excellent service main see the original post for full details sweet obsession verified company",
+   "ln": [
+    "applicants needed female",
+    "job title cashier",
+    "job type on site permanent full time",
+    "sweet obsession"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T13:40:27.961284+00:00",
-  "ethiojobsofficial": "2026-12-21T13:40:27.961284+00:00",
-  "ethreporterjobs": "2026-12-21T13:40:27.961284+00:00",
-  "freelance_ethio": "2026-12-21T13:40:27.961284+00:00",
-  "geezjobs_ethiopia": "2026-12-21T13:40:27.961284+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T13:40:27.961284+00:00",
-  "Ethiojobs2000": "2026-12-21T13:40:27.961284+00:00",
-  "Ethiojobshubs": "2026-12-21T13:40:27.961284+00:00",
-  "ethio_job_vacancy1": "2026-12-21T13:40:27.961284+00:00",
-  "sera7": "2026-12-21T13:40:27.961284+00:00",
-  "vacancyforallethio": "2026-12-21T13:40:27.961284+00:00",
-  "josad_software": "2026-12-21T13:40:27.961284+00:00",
-  "michujobs": "2026-12-21T13:40:27.961284+00:00",
-  "ngojobethiopia": "2026-12-21T13:40:27.961284+00:00",
-  "ngovacancy": "2026-12-21T13:40:27.961284+00:00",
-  "vacancy3": "2026-12-21T13:40:27.961284+00:00",
-  "melat_nigussie_16": "2026-12-21T13:40:27.961284+00:00"
+  "etcareersjobs": "2026-12-21T13:50:26.312689+00:00",
+  "ethiojobsofficial": "2026-12-21T13:50:26.312689+00:00",
+  "ethreporterjobs": "2026-12-21T13:50:26.312689+00:00",
+  "freelance_ethio": "2026-12-21T13:50:26.312689+00:00",
+  "geezjobs_ethiopia": "2026-12-21T13:50:26.312689+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T13:50:26.312689+00:00",
+  "Ethiojobs2000": "2026-12-21T13:50:26.312689+00:00",
+  "Ethiojobshubs": "2026-12-21T13:50:26.312689+00:00",
+  "ethio_job_vacancy1": "2026-12-21T13:50:26.312689+00:00",
+  "sera7": "2026-12-21T13:50:26.312689+00:00",
+  "vacancyforallethio": "2026-12-21T13:50:26.312689+00:00",
+  "josad_software": "2026-12-21T13:50:26.312689+00:00",
+  "michujobs": "2026-12-21T13:50:26.312689+00:00",
+  "ngojobethiopia": "2026-12-21T13:50:26.312689+00:00",
+  "ngovacancy": "2026-12-21T13:50:26.312689+00:00",
+  "vacancy3": "2026-12-21T13:50:26.312689+00:00",
+  "melat_nigussie_16": "2026-12-21T13:50:26.312689+00:00"
  },
  "alerted": {},
  "live": [
@@ -12591,6 +12593,58 @@
    "pl": "Addis Ababa",
    "tg": "#Banking #AddisAbaba",
    "sc": "vacancyforallethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 417,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Area Sales Manager",
+   "em": "Habesha Breweries SC",
+   "pl": "Adama",
+   "tg": "#Sales #Adama",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 284,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Area Sales Manager",
+   "em": "Habesha Breweries SC",
+   "pl": "Adama",
+   "tg": "#Sales #Adama",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 418,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Cashier",
+   "em": "Sweet Obsession",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 285,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Cashier",
+   "em": "Sweet Obsession",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
