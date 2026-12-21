@@ -75,12 +75,15 @@ def parse_own(text):
         return None
     emp = pl = ""
     for l in lines[:8]:
-        m = re.search(r"\U0001F3E2\s*(.*?)\s*(?=\U0001F4CD|$)", l)
+        m = re.search(r"\U0001F3E2\s*(.*?)\s*(?=\U0001F4CD|$)", l)          # older layout: employer and place on one line
         if m and not emp:
             emp = m.group(1).strip()
-        m = re.search(r"\U0001F4CD\s*(.+)$", l)
+        m = re.search(r"\U0001F4CD\s*(?:Location:\s*)?(.+)$", l)
         if m and not pl:
-            pl = m.group(1).strip()
+            pl = re.sub(r"\s*\((?:on-?site|hybrid|remote)\)\s*$", "", m.group(1).strip(), flags=re.I)
+    if not emp and len(lines) > 2 and "|" in lines[1] and not re.match(r"^[\U0001F000-\U0001FFFF\u2600-\u27BF]", lines[2]) \
+            and not R.is_hashtag_line(lines[2]):
+        emp = lines[2]                                                          # current layout: employer is the third line
     tags = next((l for l in lines[:16] if R.is_hashtag_line(l)), "")
     posted = re.search(r"Posted:?\s+(\d{1,2} [A-Za-z]{3} \d{4})", text)
     src = re.search(r"Source:\s*@(\w+)", text)
