@@ -1,7 +1,7 @@
 {
  "last_id": {
-  "etcareersjobs": 3722,
-  "ethiojobsofficial": 18787,
+  "etcareersjobs": 3723,
+  "ethiojobsofficial": 18789,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109621,
   "geezjobs_ethiopia": 26714,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2883
  },
  "posted": [
-  {
-   "t": "2026-12-16T14:20:16.199730+00:00",
-   "tn": "junior mechanical electrical engineer",
-   "bn": "junior mechanical electrical engineer at icmp ict solution plc categories engineering location addis ababa deadline dec 28 2026 career level junior level 1 3 years number of people required 3 requirements required qualificationsbachelor s degree in mechanical engineering or electrical engineering from a recognized university at least two years of relevant work experience in engineering projects including practical site work proficiency in autocad microsoft word and microsoft excel strong technic",
-   "ln": [
-    "at icmp ict solution plc",
-    "career level junior level 1 3 years",
-    "categories engineering",
-    "junior mechanical electrical engineer",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-16T14:20:16.199730+00:00",
-   "tn": "project manager",
-   "bn": "project manager at cesvi categories development projectmanagement location gode deadline dec 22 2026 career level senior executive c level number of people required 1 requirements essential requirementsuniversity degree in development studies humanitarian assistance project management agriculture food security public health or another relevant field at least five years of relevant experience in humanitarian or development project management within ngos ingos including at least two years in a pro",
-   "ln": [
-    "at cesvi",
-    "career level senior executive c level",
-    "categories development projectmanagement",
-    "number of people required 1",
-    "project manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-16T14:20:16.199730+00:00",
    "tn": "field finance officer",
@@ -5825,26 +5795,50 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-21T09:30:24.739721+00:00",
+   "tn": "audit service corporation asc 11 job vacancies 2026",
+   "bn": "audit service corporation asc 11 job vacancies 2026 audit service corporation invites qualified professionals to apply for 11 positions in auditing it accounting human resources strategic planning and management salary etb 104 220 153 958 allowances location addis ababa deadline december 24 2026 apply see details https etcareers com jobs audit service corporation asc job vacancies 11 positions a40b304a",
+   "ln": [],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-21T09:30:24.739721+00:00",
+   "tn": "territory sales manager tsm",
+   "bn": "territory sales manager tsm at komari beverage categories sales marketing location mekelle deadline jan 21 2027 career level mid level 3 5 years experience level 5 8 years number of people required 1 requirements qualifications and experience requirededucation ba degree in sales marketing or any other related field from a recognized university experience a minimum of four years of sales experience in the fmcg industry skills strong analytical skills results oriented quick learner strong leader w",
+   "ln": [
+    "at komari beverage",
+    "career level mid level 3 5 years",
+    "categories sales marketing",
+    "number of people required 1",
+    "territory sales manager tsm"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-21T09:20:30.612154+00:00",
-  "ethiojobsofficial": "2026-12-21T09:20:30.612154+00:00",
-  "ethreporterjobs": "2026-12-21T09:20:30.612154+00:00",
-  "freelance_ethio": "2026-12-21T09:20:30.612154+00:00",
-  "geezjobs_ethiopia": "2026-12-21T09:20:30.612154+00:00",
-  "Ethiojob1Vacancy": "2026-12-21T09:20:30.612154+00:00",
-  "Ethiojobs2000": "2026-12-21T09:20:30.612154+00:00",
-  "Ethiojobshubs": "2026-12-21T09:20:30.612154+00:00",
-  "ethio_job_vacancy1": "2026-12-21T09:20:30.612154+00:00",
-  "sera7": "2026-12-21T09:20:30.612154+00:00",
-  "vacancyforallethio": "2026-12-21T09:20:30.612154+00:00",
-  "josad_software": "2026-12-21T09:20:30.612154+00:00",
-  "michujobs": "2026-12-21T09:20:30.612154+00:00",
-  "ngojobethiopia": "2026-12-21T09:20:30.612154+00:00",
-  "ngovacancy": "2026-12-21T09:20:30.612154+00:00",
-  "vacancy3": "2026-12-21T09:20:30.612154+00:00",
-  "melat_nigussie_16": "2026-12-21T09:20:30.612154+00:00"
+  "etcareersjobs": "2026-12-21T09:30:24.739721+00:00",
+  "ethiojobsofficial": "2026-12-21T09:30:24.739721+00:00",
+  "ethreporterjobs": "2026-12-21T09:30:24.739721+00:00",
+  "freelance_ethio": "2026-12-21T09:30:24.739721+00:00",
+  "geezjobs_ethiopia": "2026-12-21T09:30:24.739721+00:00",
+  "Ethiojob1Vacancy": "2026-12-21T09:30:24.739721+00:00",
+  "Ethiojobs2000": "2026-12-21T09:30:24.739721+00:00",
+  "Ethiojobshubs": "2026-12-21T09:30:24.739721+00:00",
+  "ethio_job_vacancy1": "2026-12-21T09:30:24.739721+00:00",
+  "sera7": "2026-12-21T09:30:24.739721+00:00",
+  "vacancyforallethio": "2026-12-21T09:30:24.739721+00:00",
+  "josad_software": "2026-12-21T09:30:24.739721+00:00",
+  "michujobs": "2026-12-21T09:30:24.739721+00:00",
+  "ngojobethiopia": "2026-12-21T09:30:24.739721+00:00",
+  "ngovacancy": "2026-12-21T09:30:24.739721+00:00",
+  "vacancy3": "2026-12-21T09:30:24.739721+00:00",
+  "melat_nigussie_16": "2026-12-21T09:30:24.739721+00:00"
  },
  "alerted": {},
  "live": [
@@ -10993,6 +10987,58 @@
    "pl": "Addis Ababa",
    "tg": "#Secretary #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 374,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Audit Service Corporation (ASC) – 11 Job Vacancies | 2026",
+   "em": "Audit Service Corporation (ASC)",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 221,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Audit Service Corporation (ASC) – 11 Job Vacancies | 2026",
+   "em": "Audit Service Corporation (ASC)",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 375,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Territory Sales Manager (TSM)",
+   "em": "Komari Beverage",
+   "pl": "Mekelle",
+   "tg": "#Sales #Mekelle",
+   "sc": "ethiojobsofficial",
+   "pd": "21 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 222,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Territory Sales Manager (TSM)",
+   "em": "Komari Beverage",
+   "pl": "Mekelle",
+   "tg": "#Sales #Mekelle",
+   "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   }
