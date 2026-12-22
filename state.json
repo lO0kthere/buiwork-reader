@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18861,
+  "ethiojobsofficial": 18862,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109710,
+  "freelance_ethio": 109711,
   "geezjobs_ethiopia": 26726,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67094,
+  "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23014,
   "sera7": 28808,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "electrical engineer",
-   "bn": "job title electrical engineer job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 31st 2026 description our company is looking to hire an electrician to work in our factory located at gelan we are seeking a skilled detail oriented and proactive electrical engineer to design install maintain and tr see the original post for full details beritrade plc verified company",
-   "ln": [
-    "applicants needed male",
-    "beritrade plc",
-    "job title electrical engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "receptionist",
-   "bn": "job title receptionist job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description role overview we are looking for an experienced polished and hospitality driven receptionist to serve as the primary point of contact for residents guests and service providers at a premier luxury see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title receptionist",
-    "job type on site permanent full time",
-    "premier luxury see the original post for full details",
-    "role overview"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T13:20:19.034781+00:00",
    "tn": "reservation sales support officer",
@@ -5810,26 +5781,55 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T07:30:22.081624+00:00",
+   "tn": "administrative assistant",
+   "bn": "administrative assistant at manufacturing import and export categories admin secretarial clerical socialsciences communityservice location addis ababa deadline jan 07 2027 career level junior level 1 3 years number of people required 1 requirements requirements qualifications experience 2 to 3 years of proven experience in an administrative assistant or office support role education bachelor degree secretarial science and office management in business administration and related filed tech savvy ",
+   "ln": [
+    "administrative assistant",
+    "at manufacturing import and export",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T07:30:22.081624+00:00",
+   "tn": "freelance sales representative",
+   "bn": "job title freelance sales representative job type hybrid freelance work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 4th 2027 description trustview is a cybersecurity and technology consulting company specializing in security audits penetration testing and system development and implementation role responsibilities reach out to see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title freelance sales representative",
+    "job type hybrid freelance",
+    "role responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T07:20:24.082040+00:00",
-  "ethiojobsofficial": "2026-12-22T07:20:24.082040+00:00",
-  "ethreporterjobs": "2026-12-22T07:20:24.082040+00:00",
-  "freelance_ethio": "2026-12-22T07:20:24.082040+00:00",
-  "geezjobs_ethiopia": "2026-12-22T07:20:24.082040+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T07:20:24.082040+00:00",
-  "Ethiojobs2000": "2026-12-22T07:20:24.082040+00:00",
-  "Ethiojobshubs": "2026-12-22T07:20:24.082040+00:00",
-  "ethio_job_vacancy1": "2026-12-22T07:20:24.082040+00:00",
-  "sera7": "2026-12-22T07:20:24.082040+00:00",
-  "vacancyforallethio": "2026-12-22T07:20:24.082040+00:00",
-  "josad_software": "2026-12-22T07:20:24.082040+00:00",
-  "michujobs": "2026-12-22T07:20:24.082040+00:00",
-  "ngojobethiopia": "2026-12-22T07:20:24.082040+00:00",
-  "ngovacancy": "2026-12-22T07:20:24.082040+00:00",
-  "vacancy3": "2026-12-22T07:20:24.082040+00:00",
-  "melat_nigussie_16": "2026-12-22T07:20:24.082040+00:00"
+  "etcareersjobs": "2026-12-22T07:30:22.081624+00:00",
+  "ethiojobsofficial": "2026-12-22T07:30:22.081624+00:00",
+  "ethreporterjobs": "2026-12-22T07:30:22.081624+00:00",
+  "freelance_ethio": "2026-12-22T07:30:22.081624+00:00",
+  "geezjobs_ethiopia": "2026-12-22T07:30:22.081624+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T07:30:22.081624+00:00",
+  "Ethiojobs2000": "2026-12-22T07:30:22.081624+00:00",
+  "Ethiojobshubs": "2026-12-22T07:30:22.081624+00:00",
+  "ethio_job_vacancy1": "2026-12-22T07:30:22.081624+00:00",
+  "sera7": "2026-12-22T07:30:22.081624+00:00",
+  "vacancyforallethio": "2026-12-22T07:30:22.081624+00:00",
+  "josad_software": "2026-12-22T07:30:22.081624+00:00",
+  "michujobs": "2026-12-22T07:30:22.081624+00:00",
+  "ngojobethiopia": "2026-12-22T07:30:22.081624+00:00",
+  "ngovacancy": "2026-12-22T07:30:22.081624+00:00",
+  "vacancy3": "2026-12-22T07:30:22.081624+00:00",
+  "melat_nigussie_16": "2026-12-22T07:30:22.081624+00:00"
  },
  "alerted": {},
  "live": [
@@ -13840,6 +13840,58 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 447,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Administrative Assistant",
+   "em": "Manufacturing Import and Export",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 343,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Administrative Assistant",
+   "em": "Manufacturing Import and Export",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 448,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Freelance Sales Representative",
+   "em": "Trustview",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 344,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Freelance Sales Representative",
+   "em": "Trustview",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
