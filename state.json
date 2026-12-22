@@ -7,11 +7,11 @@
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
-  "Ethiojobshubs": 33933,
+  "Ethiojobshubs": 33935,
   "ethio_job_vacancy1": 23028,
   "sera7": 28809,
   "vacancyforallethio": 14632,
-  "josad_software": 5926,
+  "josad_software": 5927,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "new jobs by national election board of ethiopia jobs opportunity dec 18 2026",
-   "bn": "new jobs by national election board of ethiopia jobs opportunity dec 18 2026 1 political parties liaison expert ma m sc ba in political science development studies human rights law or related field 2 executive assistant ba or ma degree in management secretarial and office management public administration law political science or related fields 3 deputy head hrm department ma degree or phd in hrm or management or business administration or business management or public administration and developm",
-   "ln": [
-    "deputy head hrm department",
-    "executive assistant",
-    "head regional office",
-    "junior finance expert ii",
-    "law political science human rights project management management",
-    "political parties liaison expert",
-    "political parties support expert"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "new jobs by ethiopian airlines jobs opportunity dec 18 2026",
-   "bn": "new jobs by ethiopian airlines jobs opportunity dec 18 2026 1 position administrative assistant ba degree in management business management business administration management information system accounting accounting information system or any business related field of studies a minimum of college diploma 10 3 level iii iv certificate in secretarial science office management customer contact secretarial operation secretarial science or any business related field of study how to apply https elelanj",
-   "ln": [
-    "from december 21 2026 to december 25 2026",
-    "position administrative assistant"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "fresh graduates jobs by mesob jobs opportunity dec 18 2026",
-   "bn": "fresh graduates jobs by mesob jobs opportunity dec 18 2026 1 customer service volunteer how to apply https elelanjobs com job mesob center customer service volunteer recruitment announcement",
-   "ln": [
-    "customer service volunteer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "new jobs by ethiopian skylight hotel jobs opportunity dec 18 2026",
@@ -5845,26 +5805,77 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-22T18:20:25.363073+00:00",
+   "tn": "new jobs by global bank ethiopia jobs opportunity dec 22 2026",
+   "bn": "new jobs by global bank ethiopia jobs opportunity dec 22 2026 education ma mba msc or ba bsc in business management accounting business administration economics or a related field llb degree how to apply https elelanjobs com job global bank ethiopia jobs opportunity dec 22 2026 deadline december 26 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T18:20:25.363073+00:00",
+   "tn": "new jobs by yeka michael schools jobs opportunity dec 22 2026",
+   "bn": "new jobs by yeka michael schools jobs opportunity dec 22 2026 1 kg director 2 kg main teachers 3 principal 4 cashier 5 it web design teachers 6 self contained teacher 7 english teachers 8 chemistry teacher 9 economics marketing teacher 10 physics teacher 11 hpe teacher 12 biology teacher 13 history teacher 14 mathematics teacher 15 afan oromo teacher part timer 16 general science environmental science teacher 17 social study teacher 18 assistant teachers nanny caregiver 19 janitors messengers ho",
+   "ln": [
+    "afan oromo teacher part timer",
+    "assistant teachers nanny caregiver",
+    "biology teacher",
+    "chemistry teacher",
+    "economics marketing teacher",
+    "english teachers",
+    "general science environmental science teacher",
+    "history teacher",
+    "hpe teacher",
+    "it web design teachers",
+    "janitors messengers",
+    "kg director",
+    "kg main teachers",
+    "mathematics teacher",
+    "physics teacher",
+    "self contained teacher",
+    "social study teacher"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T18:20:25.363073+00:00",
+   "tn": "data engineer",
+   "bn": "data engineer company unverified client experience level mid senior job type remote full time working hours flexible working hours deadline december 31 2026 description hiring experienced data engineer remote data dash llc us data company build etl elt pipelines into snowflake transform with dbt orchestrate with airflow and deploy on aws azure with terraform ci cd stack python sql snowflake dbt airflow aws azure terraform ci cd 2 yrs data engineering strong sql p expressjobs",
+   "ln": [
+    "2 yrs data engineering",
+    "data engineer",
+    "job type remote full time",
+    "strong sql p",
+    "working hours flexible working hours"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T18:10:31.253175+00:00",
-  "ethiojobsofficial": "2026-12-22T18:10:31.253175+00:00",
-  "ethreporterjobs": "2026-12-22T18:10:31.253175+00:00",
-  "freelance_ethio": "2026-12-22T18:10:31.253175+00:00",
-  "geezjobs_ethiopia": "2026-12-22T18:10:31.253175+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T18:10:31.253175+00:00",
-  "Ethiojobs2000": "2026-12-22T18:10:31.253175+00:00",
-  "Ethiojobshubs": "2026-12-22T18:10:31.253175+00:00",
-  "ethio_job_vacancy1": "2026-12-22T18:10:31.253175+00:00",
-  "sera7": "2026-12-22T18:10:31.253175+00:00",
-  "vacancyforallethio": "2026-12-22T18:10:31.253175+00:00",
-  "josad_software": "2026-12-22T18:10:31.253175+00:00",
-  "michujobs": "2026-12-22T18:10:31.253175+00:00",
-  "ngojobethiopia": "2026-12-22T18:10:31.253175+00:00",
-  "ngovacancy": "2026-12-22T18:10:31.253175+00:00",
-  "vacancy3": "2026-12-22T18:10:31.253175+00:00",
-  "melat_nigussie_16": "2026-12-22T18:10:31.253175+00:00"
+  "etcareersjobs": "2026-12-22T18:20:25.363073+00:00",
+  "ethiojobsofficial": "2026-12-22T18:20:25.363073+00:00",
+  "ethreporterjobs": "2026-12-22T18:20:25.363073+00:00",
+  "freelance_ethio": "2026-12-22T18:20:25.363073+00:00",
+  "geezjobs_ethiopia": "2026-12-22T18:20:25.363073+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T18:20:25.363073+00:00",
+  "Ethiojobs2000": "2026-12-22T18:20:25.363073+00:00",
+  "Ethiojobshubs": "2026-12-22T18:20:25.363073+00:00",
+  "ethio_job_vacancy1": "2026-12-22T18:20:25.363073+00:00",
+  "sera7": "2026-12-22T18:20:25.363073+00:00",
+  "vacancyforallethio": "2026-12-22T18:20:25.363073+00:00",
+  "josad_software": "2026-12-22T18:20:25.363073+00:00",
+  "michujobs": "2026-12-22T18:20:25.363073+00:00",
+  "ngojobethiopia": "2026-12-22T18:20:25.363073+00:00",
+  "ngovacancy": "2026-12-22T18:20:25.363073+00:00",
+  "vacancy3": "2026-12-22T18:20:25.363073+00:00",
+  "melat_nigussie_16": "2026-12-22T18:20:25.363073+00:00"
  },
  "alerted": {},
  "live": [
@@ -16423,6 +16434,58 @@
    "sc": "Ethiojobshubs",
    "pd": "22 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 514,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[ New ] Jobs by Global Bank Ethiopia | Jobs Opportunity Dec 22 | 2026",
+   "em": "Global Bank Ethiopia",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 448,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[ New ] Jobs by Global Bank Ethiopia | Jobs Opportunity Dec 22 | 2026",
+   "em": "Global Bank Ethiopia",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 199,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Data Engineer",
+   "em": "Unverified Client",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 450,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Data Engineer",
+   "em": "Unverified Client",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
