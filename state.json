@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3729,
-  "ethiojobsofficial": 18910,
+  "ethiojobsofficial": 18911,
   "ethreporterjobs": 4089,
   "freelance_ethio": 109753,
   "geezjobs_ethiopia": 26748,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2889
  },
  "posted": [
-  {
-   "t": "2026-12-18T08:10:54.235574+00:00",
-   "tn": "sales representative sdr",
-   "bn": "job title sales representative sdr job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 31st 2026 description sales representative sdr company eyob demissie events and equipment rental department sales and business development sales job location kera gurdsholla addis ababa ethiopia employment type see the original post for full details eyob demissie event rental and tent work verified company",
-   "ln": [
-    "applicants needed female",
-    "department sales and business development sales",
-    "employment type see the original post for full details",
-    "eyob demissie event rental and tent work",
-    "job title sales representative sdr",
-    "job type on site permanent full time",
-    "sales representative sdr"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T08:10:54.235574+00:00",
    "tn": "warehouse and inventory management team lead",
@@ -5852,26 +5835,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-22T12:40:29.238572+00:00",
+   "tn": "project team leader",
+   "bn": "project team leader at the brooke hospital for animals categories business administration development projectmanagement location woliso jimma bahir dar deadline dec 31 2026 career level mid level 3 5 years number of people required 3 requirements knowledge and experience essentialdesirablefirst degree in an appropriate field such as development planning project management or relevant social science fields degree in veterinary and animal health with considerable experience in project management a",
+   "ln": [
+    "at the brooke hospital for animals",
+    "career level mid level 3 5 years",
+    "categories business administration development projectmanagement",
+    "number of people required 3",
+    "project team leader"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T12:30:27.931677+00:00",
-  "ethiojobsofficial": "2026-12-22T12:30:27.931677+00:00",
-  "ethreporterjobs": "2026-12-22T12:30:27.931677+00:00",
-  "freelance_ethio": "2026-12-22T12:30:27.931677+00:00",
-  "geezjobs_ethiopia": "2026-12-22T12:30:27.931677+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T12:30:27.931677+00:00",
-  "Ethiojobs2000": "2026-12-22T12:30:27.931677+00:00",
-  "Ethiojobshubs": "2026-12-22T12:30:27.931677+00:00",
-  "ethio_job_vacancy1": "2026-12-22T12:30:27.931677+00:00",
-  "sera7": "2026-12-22T12:30:27.931677+00:00",
-  "vacancyforallethio": "2026-12-22T12:30:27.931677+00:00",
-  "josad_software": "2026-12-22T12:30:27.931677+00:00",
-  "michujobs": "2026-12-22T12:30:27.931677+00:00",
-  "ngojobethiopia": "2026-12-22T12:30:27.931677+00:00",
-  "ngovacancy": "2026-12-22T12:30:27.931677+00:00",
-  "vacancy3": "2026-12-22T12:30:27.931677+00:00",
-  "melat_nigussie_16": "2026-12-22T12:30:27.931677+00:00"
+  "etcareersjobs": "2026-12-22T12:40:29.238572+00:00",
+  "ethiojobsofficial": "2026-12-22T12:40:29.238572+00:00",
+  "ethreporterjobs": "2026-12-22T12:40:29.238572+00:00",
+  "freelance_ethio": "2026-12-22T12:40:29.238572+00:00",
+  "geezjobs_ethiopia": "2026-12-22T12:40:29.238572+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T12:40:29.238572+00:00",
+  "Ethiojobs2000": "2026-12-22T12:40:29.238572+00:00",
+  "Ethiojobshubs": "2026-12-22T12:40:29.238572+00:00",
+  "ethio_job_vacancy1": "2026-12-22T12:40:29.238572+00:00",
+  "sera7": "2026-12-22T12:40:29.238572+00:00",
+  "vacancyforallethio": "2026-12-22T12:40:29.238572+00:00",
+  "josad_software": "2026-12-22T12:40:29.238572+00:00",
+  "michujobs": "2026-12-22T12:40:29.238572+00:00",
+  "ngojobethiopia": "2026-12-22T12:40:29.238572+00:00",
+  "ngovacancy": "2026-12-22T12:40:29.238572+00:00",
+  "vacancy3": "2026-12-22T12:40:29.238572+00:00",
+  "melat_nigussie_16": "2026-12-22T12:40:29.238572+00:00"
  },
  "alerted": {},
  "live": [
@@ -15442,6 +15440,32 @@
    "sc": "ethiojobsofficial",
    "pd": "22 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 484,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Project Team Leader",
+   "em": "Brooke Hospital for Animals",
+   "pl": "Bahir Dar",
+   "tg": "#Admin #BahirDar",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 406,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Project Team Leader",
+   "em": "Brooke Hospital for Animals",
+   "pl": "Bahir Dar",
+   "tg": "#Admin #BahirDar",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
