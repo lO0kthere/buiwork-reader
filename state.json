@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3729,
-  "ethiojobsofficial": 18929,
+  "ethiojobsofficial": 18930,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109774,
+  "freelance_ethio": 109775,
   "geezjobs_ethiopia": 26751,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -19,41 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "national election board of ethiopia nebe 9 job vacancies 2026",
-   "bn": "national election board of ethiopia nebe 9 job vacancies 2026 the national election board of ethiopia nebe is recruiting qualified professionals for 9 positions in addis ababa and mekelle available positions 1 executive assistant 2 junior finance expert ii 3 human resources and administration expert 4 logistics expert 5 political parties liaison expert 6 political parties support expert 7 political party affairs and election operation expert 8 head regional office 2 positions 9 head hrm departme",
-   "ln": [
-    "available positions",
-    "executive assistant",
-    "head hrm department",
-    "head regional office 2 positions",
-    "human resources and administration expert",
-    "junior finance expert ii",
-    "logistics expert",
-    "political parties liaison expert",
-    "political parties support expert",
-    "political party affairs and election operation expert"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "general accountant",
-   "bn": "general accountant at impression general trading plc categories accounting finance business administration economics location addis ababa deadline dec 27 2026 career level junior level 1 3 years number of people required 1 requirements educational qualification ba bsc or ma msc in accounting cost accounting or finance work experience at least 1 year with a ba bsc relevant internships may be considered for entry level recruitment experience in the construction industry is advantageous key skills ",
-   "ln": [
-    "at impression general trading plc",
-    "career level junior level 1 3 years",
-    "categories accounting finance business administration economics",
-    "general accountant",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T19:05:45.912258+00:00",
    "tn": "finance account department director",
@@ -5844,26 +5809,54 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T14:30:31.799703+00:00",
+   "tn": "monitoring evaluation accountability and learning manager",
+   "bn": "monitoring evaluation accountability and learning manager at finn church aid categories socialsciences communityservice location addis ababa deadline jan 04 2027 career level mid level 3 5 years number of people required 1 requirements competence experience skills knowledge neededpostgraduate study in monitoring and evaluation or any other advanced training in meal quantitative analysis or data base management bachelors degree in statistics social sciences social work development studies or a re",
+   "ln": [
+    "at finn church aid",
+    "career level mid level 3 5 years",
+    "categories socialsciences communityservice",
+    "monitoring evaluation accountability and learning manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T14:30:31.799703+00:00",
+   "tn": "",
+   "bn": "job title job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline december 30th 2026 description we encourage those who live near to our office or willing to relocate looking for real estate sales person who s willing to work with motivation and ambition please don t apply if you re looking for see the original post for full details sikar trading plc verified company",
+   "ln": [
+    "job title",
+    "job type on site permanent full time",
+    "sikar trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T14:20:21.246058+00:00",
-  "ethiojobsofficial": "2026-12-22T14:20:21.246058+00:00",
-  "ethreporterjobs": "2026-12-22T14:20:21.246058+00:00",
-  "freelance_ethio": "2026-12-22T14:20:21.246058+00:00",
-  "geezjobs_ethiopia": "2026-12-22T14:20:21.246058+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T14:20:21.246058+00:00",
-  "Ethiojobs2000": "2026-12-22T14:20:21.246058+00:00",
-  "Ethiojobshubs": "2026-12-22T14:20:21.246058+00:00",
-  "ethio_job_vacancy1": "2026-12-22T14:20:21.246058+00:00",
-  "sera7": "2026-12-22T14:20:21.246058+00:00",
-  "vacancyforallethio": "2026-12-22T14:20:21.246058+00:00",
-  "josad_software": "2026-12-22T14:20:21.246058+00:00",
-  "michujobs": "2026-12-22T14:20:21.246058+00:00",
-  "ngojobethiopia": "2026-12-22T14:20:21.246058+00:00",
-  "ngovacancy": "2026-12-22T14:20:21.246058+00:00",
-  "vacancy3": "2026-12-22T14:20:21.246058+00:00",
-  "melat_nigussie_16": "2026-12-22T14:20:21.246058+00:00"
+  "etcareersjobs": "2026-12-22T14:30:31.799703+00:00",
+  "ethiojobsofficial": "2026-12-22T14:30:31.799703+00:00",
+  "ethreporterjobs": "2026-12-22T14:30:31.799703+00:00",
+  "freelance_ethio": "2026-12-22T14:30:31.799703+00:00",
+  "geezjobs_ethiopia": "2026-12-22T14:30:31.799703+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T14:30:31.799703+00:00",
+  "Ethiojobs2000": "2026-12-22T14:30:31.799703+00:00",
+  "Ethiojobshubs": "2026-12-22T14:30:31.799703+00:00",
+  "ethio_job_vacancy1": "2026-12-22T14:30:31.799703+00:00",
+  "sera7": "2026-12-22T14:30:31.799703+00:00",
+  "vacancyforallethio": "2026-12-22T14:30:31.799703+00:00",
+  "josad_software": "2026-12-22T14:30:31.799703+00:00",
+  "michujobs": "2026-12-22T14:30:31.799703+00:00",
+  "ngojobethiopia": "2026-12-22T14:30:31.799703+00:00",
+  "ngovacancy": "2026-12-22T14:30:31.799703+00:00",
+  "vacancy3": "2026-12-22T14:30:31.799703+00:00",
+  "melat_nigussie_16": "2026-12-22T14:30:31.799703+00:00"
  },
  "alerted": {},
  "live": [
@@ -16006,6 +15999,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 498,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Monitoring,Evaluation,Accountability and Learning Manager",
+   "em": "Finn Church Aid",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 428,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Monitoring,Evaluation,Accountability and Learning Manager",
+   "em": "Finn Church Aid",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 499,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "የሪል እስቴት ሽያጭ ባለሙያ",
+   "em": "Sikar trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 429,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "የሪል እስቴት ሽያጭ ባለሙያ",
+   "em": "Sikar trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
