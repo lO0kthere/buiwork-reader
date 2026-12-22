@@ -3,7 +3,7 @@
   "etcareersjobs": 3728,
   "ethiojobsofficial": 18877,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109720,
+  "freelance_ethio": 109723,
   "geezjobs_ethiopia": 26730,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -13,36 +13,12 @@
   "vacancyforallethio": 14611,
   "josad_software": 5924,
   "michujobs": 8325,
-  "ngojobethiopia": 1315,
+  "ngojobethiopia": 1316,
   "ngovacancy": 28,
   "vacancy3": 23176,
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T15:10:16.324094+00:00",
-   "tn": "graduate intern",
-   "bn": "giz 0 internship ngo job vacancy deadline december 19 2026 deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants position graduate intern required qualification degree in law public policy business administration finance accounting economics project management or a related field 0 1 years fresh graduates are encouraged to apply how to apply online https ethiojobshub com giz vacancy for fresh graduates",
-   "ln": [
-    "deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants",
-    "graduate intern"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T16:10:31.765320+00:00",
-   "tn": "program analyst coordinator anticipatory",
-   "bn": "closing date december 21 2026 at 11 59 pm the embassy of canada in ethiopia would like to invite qualified and experienced candidates for the following position position program analyst coordinator anticipatory educational qualification bachelor s degree or undergraduate diploma from a legally recognized post secondary institution in any field experience minimum of 3 years of recent professional experience providing client service salary usd 18 266 gross per annum how to apply online https ethio",
-   "ln": [
-    "closing date december 21 2026 at 11 59 pm",
-    "program analyst coordinator anticipatory"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T16:30:25.114432+00:00",
    "tn": "business advisor intern",
@@ -5779,26 +5755,58 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-22T08:50:20.823324+00:00",
+   "tn": "junior sales and stock management",
+   "bn": "job title junior sales and stock management job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description a junior sales and stock management role involves supporting sales efforts and maintaining accurate inventory records this typically includes assisting with sales tasks managing stock levels and en see the original post for full details ayele feleke trading verified company",
+   "ln": [
+    "applicants needed female",
+    "ayele feleke trading",
+    "job title junior sales and stock management",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T08:50:20.823324+00:00",
+   "tn": "sales marketing representative",
+   "bn": "transsion manufacturing plc job vacancy announcement position sales marketing representative place of work asella metu assosa gambella harar addis ababa education experience requirements bachelor s degree in sales and marketing marketing business management business administration commerce or a related field 0 2 years of experience in sales marketing or a similar position fresh graduates are strongly encouraged to apply previous experience in mobile phone sales and mobile accessories is an added",
+   "ln": [
+    "ability to work independently and collaboratively within a team",
+    "basic proficiency in microsoft office word excel and powerpoint",
+    "good english communication skills both spoken and written",
+    "only shortlisted candidates will be contacted",
+    "sales marketing representative",
+    "strong communication negotiation and persuasion skills"
+   ],
+   "ct": [
+    "transsionmanufacturinghr@gmail.com"
+   ],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T08:40:26.840686+00:00",
-  "ethiojobsofficial": "2026-12-22T08:40:26.840686+00:00",
-  "ethreporterjobs": "2026-12-22T08:40:26.840686+00:00",
-  "freelance_ethio": "2026-12-22T08:40:26.840686+00:00",
-  "geezjobs_ethiopia": "2026-12-22T08:40:26.840686+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T08:40:26.840686+00:00",
-  "Ethiojobs2000": "2026-12-22T08:40:26.840686+00:00",
-  "Ethiojobshubs": "2026-12-22T08:40:26.840686+00:00",
-  "ethio_job_vacancy1": "2026-12-22T08:40:26.840686+00:00",
-  "sera7": "2026-12-22T08:40:26.840686+00:00",
-  "vacancyforallethio": "2026-12-22T08:40:26.840686+00:00",
-  "josad_software": "2026-12-22T08:40:26.840686+00:00",
-  "michujobs": "2026-12-22T08:40:26.840686+00:00",
-  "ngojobethiopia": "2026-12-22T08:40:26.840686+00:00",
-  "ngovacancy": "2026-12-22T08:40:26.840686+00:00",
-  "vacancy3": "2026-12-22T08:40:26.840686+00:00",
-  "melat_nigussie_16": "2026-12-22T08:40:26.840686+00:00"
+  "etcareersjobs": "2026-12-22T08:50:20.823324+00:00",
+  "ethiojobsofficial": "2026-12-22T08:50:20.823324+00:00",
+  "ethreporterjobs": "2026-12-22T08:50:20.823324+00:00",
+  "freelance_ethio": "2026-12-22T08:50:20.823324+00:00",
+  "geezjobs_ethiopia": "2026-12-22T08:50:20.823324+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T08:50:20.823324+00:00",
+  "Ethiojobs2000": "2026-12-22T08:50:20.823324+00:00",
+  "Ethiojobshubs": "2026-12-22T08:50:20.823324+00:00",
+  "ethio_job_vacancy1": "2026-12-22T08:50:20.823324+00:00",
+  "sera7": "2026-12-22T08:50:20.823324+00:00",
+  "vacancyforallethio": "2026-12-22T08:50:20.823324+00:00",
+  "josad_software": "2026-12-22T08:50:20.823324+00:00",
+  "michujobs": "2026-12-22T08:50:20.823324+00:00",
+  "ngojobethiopia": "2026-12-22T08:50:20.823324+00:00",
+  "ngovacancy": "2026-12-22T08:50:20.823324+00:00",
+  "vacancy3": "2026-12-22T08:50:20.823324+00:00",
+  "melat_nigussie_16": "2026-12-22T08:50:20.823324+00:00"
  },
  "alerted": {},
  "live": [
@@ -14353,6 +14361,58 @@
    "pl": "",
    "tg": "#Nurse",
    "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 460,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Junior Sales and Stock Management",
+   "em": "Ayele Feleke Trading",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 365,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Junior Sales and Stock Management",
+   "em": "Ayele Feleke Trading",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 100,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "SALES & MARKETING REPRESENTATIVE",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Sales #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 366,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "SALES & MARKETING REPRESENTATIVE",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #Sales #AddisAbaba",
+   "sc": "Ngojobethiopia",
    "pd": "22 Dec 2026",
    "f": "@buiwork_health"
   }
