@@ -1,14 +1,14 @@
 {
  "last_id": {
-  "etcareersjobs": 3729,
+  "etcareersjobs": 3730,
   "ethiojobsofficial": 18930,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109776,
+  "freelance_ethio": 109781,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
-  "Ethiojobshubs": 33919,
-  "ethio_job_vacancy1": 23024,
+  "Ethiojobshubs": 33920,
+  "ethio_job_vacancy1": 23026,
   "sera7": 28809,
   "vacancyforallethio": 14632,
   "josad_software": 5926,
@@ -19,76 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "senior cost contract engineer",
-   "bn": "job title senior cost contract engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description key responsibilities contract administration detailed cost breakdown boq tender preparation variation orders preparation of payment certificates and budget control education experience b see the original post for full details asharachen consulting architects engineers plc verified company",
-   "ln": [
-    "asharachen consulting architects engineers plc",
-    "job title senior cost contract engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "afriwork freelance ethiopia pinned job title growth marketing specialist job type",
-   "bn": "afriwork freelance ethiopia pinned job title growth marketing specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description we are looking for a creative energetic and data driven growth",
-   "ln": [],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "",
-   "bn": "job title job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 1st 2027 description 10 heavy equipment operation excavator operation tvet coc 5 see the original post for full details finot engineering and trading plc verified company",
-   "ln": [
-    "10 heavy equipment operation excavator operation tvet coc",
-    "5 see the original post for full details",
-    "finot engineering and trading plc",
-    "job title",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "office engineer",
-   "bn": "job title office engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 2nd 2027 description b sc autocad excel quantity take off boq material request technical documents autocad see the original post for full details finot engineering and trading plc verified company",
-   "ln": [
-    "autocad see the original post for full details",
-    "b sc",
-    "finot engineering and trading plc",
-    "job title office engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "senior woodworker",
-   "bn": "job title senior woodworker job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 8th 2027 description senior woodworker manufacturing production addis ababa ethiopia posted december 15 2026 job type on site full time deadline january 12 2027 vacancies 40 education qualif see the original post for full details sheger wedding store verified company",
-   "ln": [
-    "addis ababa ethiopia",
-    "applicants needed male",
-    "job title senior woodworker",
-    "job type on site full time",
-    "job type on site permanent full time",
-    "manufacturing production",
-    "senior woodworker",
-    "sheger wedding store"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "ethio life and general insurance s c job vacancies 2026",
@@ -5842,26 +5772,93 @@
    ],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T16:20:23.902388+00:00",
+   "tn": "sales marketing representative transsion manufacturing plc 6 positions",
+   "bn": "sales marketing representative transsion manufacturing plc 6 positions locations addis ababa asella metu assosa gambella harar qualification bachelor s degree in a relevant field experience 0 2 years fresh graduates welcome deadline january 22 2027 apply see details https etcareers com jobs sales marketing representative 6 fresh graduate positions cc6e6174",
+   "ln": [
+    "sales marketing representative transsion manufacturing plc 6 positions"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T16:20:23.902388+00:00",
+   "tn": "receptionist secretary",
+   "bn": "job title receptionist secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description education bachelor s degree or diploma in management information systems or any related discipline experience at least 2 years experience in relevant positions job summary responsible to handle see the original post for full details ethio medical pharmaceutical plc verified company",
+   "ln": [
+    "applicants needed female",
+    "ethio medical pharmaceutical plc",
+    "job title receptionist secretary",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T16:20:23.902388+00:00",
+   "tn": "sales development representatives",
+   "bn": "job title sales development representatives job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 24th 2026 description we re hiring sales development representatives click the link to view the full job description and apply https wkf ms 4yinrxs blackrock solutions plc verified company",
+   "ln": [
+    "applicants needed female",
+    "blackrock solutions plc",
+    "job title sales development representatives",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T16:20:23.902388+00:00",
+   "tn": "customer support agent",
+   "bn": "job title customer support agent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description zero experience full potential excellent english we re looking for motivated individuals to join our customer support team who we re looking for high school graduates with a certificate or univ see the original post for full details cci ethiopia verified company",
+   "ln": [
+    "cci ethiopia",
+    "job title customer support agent",
+    "job type on site permanent full time",
+    "who we re looking for"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T16:20:23.902388+00:00",
+   "tn": "marketing sales officer",
+   "bn": "job title marketing sales officer job type on site permanent full time work location addis ababa ethiopia salary compensation 8000 etb monthly deadline december 31st 2026 description job purpose the marketing sales officer will be responsible for promoting the company s target digital ekub platform acquiring new customers establishing new ekub memebers groups and increasing t see the original post for full details afriwork recruitment verified company",
+   "ln": [
+    "afriwork recruitment",
+    "job purpose",
+    "job title marketing sales officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T15:40:23.375115+00:00",
-  "ethiojobsofficial": "2026-12-22T15:40:23.375115+00:00",
-  "ethreporterjobs": "2026-12-22T15:40:23.375115+00:00",
-  "freelance_ethio": "2026-12-22T15:40:23.375115+00:00",
-  "geezjobs_ethiopia": "2026-12-22T15:40:23.375115+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T15:40:23.375115+00:00",
-  "Ethiojobs2000": "2026-12-22T15:40:23.375115+00:00",
-  "Ethiojobshubs": "2026-12-22T15:40:23.375115+00:00",
-  "ethio_job_vacancy1": "2026-12-22T15:40:23.375115+00:00",
-  "sera7": "2026-12-22T15:40:23.375115+00:00",
-  "vacancyforallethio": "2026-12-22T15:40:23.375115+00:00",
-  "josad_software": "2026-12-22T15:40:23.375115+00:00",
-  "michujobs": "2026-12-22T15:40:23.375115+00:00",
-  "ngojobethiopia": "2026-12-22T15:40:23.375115+00:00",
-  "ngovacancy": "2026-12-22T15:40:23.375115+00:00",
-  "vacancy3": "2026-12-22T15:40:23.375115+00:00",
-  "melat_nigussie_16": "2026-12-22T15:40:23.375115+00:00"
+  "etcareersjobs": "2026-12-22T16:20:23.902388+00:00",
+  "ethiojobsofficial": "2026-12-22T16:20:23.902388+00:00",
+  "ethreporterjobs": "2026-12-22T16:20:23.902388+00:00",
+  "freelance_ethio": "2026-12-22T16:20:23.902388+00:00",
+  "geezjobs_ethiopia": "2026-12-22T16:20:23.902388+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T16:20:23.902388+00:00",
+  "Ethiojobs2000": "2026-12-22T16:20:23.902388+00:00",
+  "Ethiojobshubs": "2026-12-22T16:20:23.902388+00:00",
+  "ethio_job_vacancy1": "2026-12-22T16:20:23.902388+00:00",
+  "sera7": "2026-12-22T16:20:23.902388+00:00",
+  "vacancyforallethio": "2026-12-22T16:20:23.902388+00:00",
+  "josad_software": "2026-12-22T16:20:23.902388+00:00",
+  "michujobs": "2026-12-22T16:20:23.902388+00:00",
+  "ngojobethiopia": "2026-12-22T16:20:23.902388+00:00",
+  "ngovacancy": "2026-12-22T16:20:23.902388+00:00",
+  "vacancy3": "2026-12-22T16:20:23.902388+00:00",
+  "melat_nigussie_16": "2026-12-22T16:20:23.902388+00:00"
  },
  "alerted": {},
  "live": [
@@ -16082,6 +16079,136 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 503,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Sales & Marketing Representative – TRANSSION Manufacturing PLC | 6 Positions",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 433,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Sales & Marketing Representative – TRANSSION Manufacturing PLC | 6 Positions",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 504,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Receptionist/secretary",
+   "em": "Ethio medical pharmaceutical plc",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 434,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Receptionist/secretary",
+   "em": "Ethio medical pharmaceutical plc",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 505,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Sales Development Representatives",
+   "em": "BlackRock Solutions PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 435,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "Sales Development Representatives",
+   "em": "BlackRock Solutions PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 506,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Customer Support Agent",
+   "em": "CCI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 436,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Customer Support Agent",
+   "em": "CCI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 507,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Marketing & Sales Officer",
+   "em": "Afriwork Recruitment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 437,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Marketing & Sales Officer",
+   "em": "Afriwork Recruitment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
