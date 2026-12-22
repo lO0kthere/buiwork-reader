@@ -7,8 +7,8 @@
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
-  "Ethiojobshubs": 33937,
-  "ethio_job_vacancy1": 23028,
+  "Ethiojobshubs": 33938,
+  "ethio_job_vacancy1": 23029,
   "sera7": 28809,
   "vacancyforallethio": 14632,
   "josad_software": 5927,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "0 transsion manufacturing plc vacancy",
-   "bn": "0 transsion manufacturing plc vacancy deadline dec 31 2026 transsion manufacturing plc invites fresh graduates for the following job position position 1 junior commercial specialist position 2 graphic designer education bachelor s degree in business management accounting graphic design visual communication multimedia design or a related field fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com transsion manufacturing job 3",
-   "ln": [
-    "graphic designer",
-    "junior commercial specialist"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "assistant gse operator",
-   "bn": "deadline december 23 2026 ethiopian airlines group would like to invite qualified applicants for the following position position assistant gse operator qualification a minimum of 12th 10th grade complete per the old new curriculum with a minimum of taxi ii dry i public i auto driving license with minimum of three years driving experience in the known organization how to apply https ethiojobshub com ethiopian airlines job vacancy 6",
-   "ln": [
-    "assistant gse operator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "ghion gas plc job vacancy",
@@ -5870,26 +5847,67 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T18:40:23.931150+00:00",
+   "tn": "new jobs by zamu company jobs opportunity dec 22 2026",
+   "bn": "new jobs by zamu company jobs opportunity dec 22 2026 1 mechanical engineer 2 injection machine operator 3 chemical engineer 4 quality control manager 5 paint chemist 6 foam chemist 7 civil engineer 8 marketing manager 9 accounting auditors and tax officers 10 senior accountants 11 senior store keeper 12 junior store keeper 13 sales manager paint 14 marketing manager paint 15 project manager paint 16 outdoor sales officer 17 junior importer 18 admin assistance 19 senior cashier 20 cost accountan",
+   "ln": [
+    "accounting auditors and tax officers",
+    "admin assistance",
+    "chemical engineer",
+    "civil engineer",
+    "cost accountant",
+    "foam chemist",
+    "injection machine operator",
+    "junior importer",
+    "junior store keeper",
+    "marketing manager",
+    "marketing manager paint",
+    "mechanical engineer",
+    "outdoor sales officer",
+    "paint chemist",
+    "project manager paint",
+    "quality control manager",
+    "sales manager paint",
+    "senior accountants",
+    "senior cashier",
+    "senior store keeper"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T18:40:23.931150+00:00",
+   "tn": "junior accountant and administration hr officer",
+   "bn": "0 getasew ayalew import export vacancy deadline december 31 2026 getasew ayalew import export invites fresh graduates and qualified applicants for the following job positions position junior accountant and administration hr officer education bachelor s degree or diploma in accounting marketing management business administration or related fields experience 0 1 year of experience in any field how to apply online https ethiojobshub com getasew ayalew import export vacancy 2",
+   "ln": [
+    "junior accountant and administration hr officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T18:30:30.168200+00:00",
-  "ethiojobsofficial": "2026-12-22T18:30:30.168200+00:00",
-  "ethreporterjobs": "2026-12-22T18:30:30.168200+00:00",
-  "freelance_ethio": "2026-12-22T18:30:30.168200+00:00",
-  "geezjobs_ethiopia": "2026-12-22T18:30:30.168200+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T18:30:30.168200+00:00",
-  "Ethiojobs2000": "2026-12-22T18:30:30.168200+00:00",
-  "Ethiojobshubs": "2026-12-22T18:30:30.168200+00:00",
-  "ethio_job_vacancy1": "2026-12-22T18:30:30.168200+00:00",
-  "sera7": "2026-12-22T18:30:30.168200+00:00",
-  "vacancyforallethio": "2026-12-22T18:30:30.168200+00:00",
-  "josad_software": "2026-12-22T18:30:30.168200+00:00",
-  "michujobs": "2026-12-22T18:30:30.168200+00:00",
-  "ngojobethiopia": "2026-12-22T18:30:30.168200+00:00",
-  "ngovacancy": "2026-12-22T18:30:30.168200+00:00",
-  "vacancy3": "2026-12-22T18:30:30.168200+00:00",
-  "melat_nigussie_16": "2026-12-22T18:30:30.168200+00:00"
+  "etcareersjobs": "2026-12-22T18:40:23.931150+00:00",
+  "ethiojobsofficial": "2026-12-22T18:40:23.931150+00:00",
+  "ethreporterjobs": "2026-12-22T18:40:23.931150+00:00",
+  "freelance_ethio": "2026-12-22T18:40:23.931150+00:00",
+  "geezjobs_ethiopia": "2026-12-22T18:40:23.931150+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T18:40:23.931150+00:00",
+  "Ethiojobs2000": "2026-12-22T18:40:23.931150+00:00",
+  "Ethiojobshubs": "2026-12-22T18:40:23.931150+00:00",
+  "ethio_job_vacancy1": "2026-12-22T18:40:23.931150+00:00",
+  "sera7": "2026-12-22T18:40:23.931150+00:00",
+  "vacancyforallethio": "2026-12-22T18:40:23.931150+00:00",
+  "josad_software": "2026-12-22T18:40:23.931150+00:00",
+  "michujobs": "2026-12-22T18:40:23.931150+00:00",
+  "ngojobethiopia": "2026-12-22T18:40:23.931150+00:00",
+  "ngovacancy": "2026-12-22T18:40:23.931150+00:00",
+  "vacancy3": "2026-12-22T18:40:23.931150+00:00",
+  "melat_nigussie_16": "2026-12-22T18:40:23.931150+00:00"
  },
  "alerted": {},
  "live": [
@@ -16500,6 +16518,32 @@
    "sc": "josad_software",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 517,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Accountant and Administration (HR) Officer",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 454,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Accountant and Administration (HR) Officer",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
