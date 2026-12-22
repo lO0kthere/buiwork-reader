@@ -3,12 +3,12 @@
   "etcareersjobs": 3727,
   "ethiojobsofficial": 18855,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109698,
+  "freelance_ethio": 109702,
   "geezjobs_ethiopia": 26726,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67093,
+  "Ethiojobs2000": 67094,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23013,
+  "ethio_job_vacancy1": 23014,
   "sera7": 28808,
   "vacancyforallethio": 14602,
   "josad_software": 5924,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:10:16.243022+00:00",
-   "tn": "english teacher ethio excellence academy",
-   "bn": "english teacher ethio excellence academy location addis ababa akaki alembank qualification bachelor s degree in education english or related field experience 3 years salary etb 18 000 25 000 month deadline january 16 2027 apply see details https etcareers com jobs english teacher 88990edf",
-   "ln": [
-    "english teacher ethio excellence academy"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T13:10:16.243022+00:00",
    "tn": "operational director",
@@ -5797,26 +5786,44 @@
    "ct": [],
    "src": "sera7",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T06:40:26.263147+00:00",
+   "tn": "ambassador garment and trade plc vacancy",
+   "bn": "ambassador garment and trade plc vacancy closing date december 30 2026 the company invites qualified and experienced applicants to apply for the following vacant positions position 1 junior hr officer position 2 receptionist front desk officer position 3 housekeeping supervisor position 4 technician general maintenance position 5 local purchaser local purchasing officer position 6 driver for founder president position 7 foreign procurement officer how to apply online https ethiojobshub com ambas",
+   "ln": [
+    "closing date december 30 2026",
+    "driver for founder president",
+    "foreign procurement officer",
+    "housekeeping supervisor",
+    "junior hr officer",
+    "local purchaser local purchasing officer",
+    "receptionist front desk officer",
+    "technician general maintenance"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T06:30:25.495063+00:00",
-  "ethiojobsofficial": "2026-12-22T06:30:25.495063+00:00",
-  "ethreporterjobs": "2026-12-22T06:30:25.495063+00:00",
-  "freelance_ethio": "2026-12-22T06:30:25.495063+00:00",
-  "geezjobs_ethiopia": "2026-12-22T06:30:25.495063+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T06:30:25.495063+00:00",
-  "Ethiojobs2000": "2026-12-22T06:30:25.495063+00:00",
-  "Ethiojobshubs": "2026-12-22T06:30:25.495063+00:00",
-  "ethio_job_vacancy1": "2026-12-22T06:30:25.495063+00:00",
-  "sera7": "2026-12-22T06:30:25.495063+00:00",
-  "vacancyforallethio": "2026-12-22T06:30:25.495063+00:00",
-  "josad_software": "2026-12-22T06:30:25.495063+00:00",
-  "michujobs": "2026-12-22T06:30:25.495063+00:00",
-  "ngojobethiopia": "2026-12-22T06:30:25.495063+00:00",
-  "ngovacancy": "2026-12-22T06:30:25.495063+00:00",
-  "vacancy3": "2026-12-22T06:30:25.495063+00:00",
-  "melat_nigussie_16": "2026-12-22T06:30:25.495063+00:00"
+  "etcareersjobs": "2026-12-22T06:40:26.263147+00:00",
+  "ethiojobsofficial": "2026-12-22T06:40:26.263147+00:00",
+  "ethreporterjobs": "2026-12-22T06:40:26.263147+00:00",
+  "freelance_ethio": "2026-12-22T06:40:26.263147+00:00",
+  "geezjobs_ethiopia": "2026-12-22T06:40:26.263147+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T06:40:26.263147+00:00",
+  "Ethiojobs2000": "2026-12-22T06:40:26.263147+00:00",
+  "Ethiojobshubs": "2026-12-22T06:40:26.263147+00:00",
+  "ethio_job_vacancy1": "2026-12-22T06:40:26.263147+00:00",
+  "sera7": "2026-12-22T06:40:26.263147+00:00",
+  "vacancyforallethio": "2026-12-22T06:40:26.263147+00:00",
+  "josad_software": "2026-12-22T06:40:26.263147+00:00",
+  "michujobs": "2026-12-22T06:40:26.263147+00:00",
+  "ngojobethiopia": "2026-12-22T06:40:26.263147+00:00",
+  "ngovacancy": "2026-12-22T06:40:26.263147+00:00",
+  "vacancy3": "2026-12-22T06:40:26.263147+00:00",
+  "melat_nigussie_16": "2026-12-22T06:40:26.263147+00:00"
  },
  "alerted": {},
  "live": [
@@ -13567,6 +13574,32 @@
    "sc": "sera7",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 443,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ambassador Garment and Trade PLC Vacancy",
+   "em": "Ambassador Garment and Trade PLC",
+   "pl": "",
+   "tg": "#Secretary",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 333,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ambassador Garment and Trade PLC Vacancy",
+   "em": "Ambassador Garment and Trade PLC",
+   "pl": "",
+   "tg": "#Secretary",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
