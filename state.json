@@ -3,14 +3,14 @@
   "etcareersjobs": 3729,
   "ethiojobsofficial": 18889,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109733,
+  "freelance_ethio": 109734,
   "geezjobs_ethiopia": 26744,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33919,
   "ethio_job_vacancy1": 23018,
   "sera7": 28809,
-  "vacancyforallethio": 14616,
+  "vacancyforallethio": 14619,
   "josad_software": 5925,
   "michujobs": 8325,
   "ngojobethiopia": 1316,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-18T06:20:23.187042+00:00",
-   "tn": "external audit manager",
-   "bn": "job title external audit manager job type remote permanent full time work location from anywhere remote in ethiopia salary compensation monthly deadline december 28th 2026 description about the role qualia solutions is hiring an external audit manager for a growing u s based cpa and advisory firm specializing in healthcare and nonprofit organizations you will lead external financ see the original post for full details",
-   "ln": [
-    "about the role",
-    "job title external audit manager",
-    "job type remote permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-18T06:20:23.187042+00:00",
    "tn": "senior electrician",
@@ -5819,26 +5806,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T11:00:30.284378+00:00",
+   "tn": "enat bank job vacancy announcement",
+   "bn": "enat bank job vacancy announcement 1 branch manager grade c requirements ma mba in banking finance accounting business administration economics management or related fields with 6 5 years experience male or 5 5 years female or ba in same fields with 8 5 years experience male or 7 5 years female in banking including 2 years as customer services manager grade b or 3 years as branch accounts administrator grade a location addis ababa dodola 2 associate civil engineer ii requirements bsc in civil en",
+   "ln": [
+    "associate civil engineer ii",
+    "branch accounts administrator grade b",
+    "branch manager grade c",
+    "manager relationship management division",
+    "senior customer service specialist"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T10:50:28.475857+00:00",
-  "ethiojobsofficial": "2026-12-22T10:50:28.475857+00:00",
-  "ethreporterjobs": "2026-12-22T10:50:28.475857+00:00",
-  "freelance_ethio": "2026-12-22T10:50:28.475857+00:00",
-  "geezjobs_ethiopia": "2026-12-22T10:50:28.475857+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T10:50:28.475857+00:00",
-  "Ethiojobs2000": "2026-12-22T10:50:28.475857+00:00",
-  "Ethiojobshubs": "2026-12-22T10:50:28.475857+00:00",
-  "ethio_job_vacancy1": "2026-12-22T10:50:28.475857+00:00",
-  "sera7": "2026-12-22T10:50:28.475857+00:00",
-  "vacancyforallethio": "2026-12-22T10:50:28.475857+00:00",
-  "josad_software": "2026-12-22T10:50:28.475857+00:00",
-  "michujobs": "2026-12-22T10:50:28.475857+00:00",
-  "ngojobethiopia": "2026-12-22T10:50:28.475857+00:00",
-  "ngovacancy": "2026-12-22T10:50:28.475857+00:00",
-  "vacancy3": "2026-12-22T10:50:28.475857+00:00",
-  "melat_nigussie_16": "2026-12-22T10:50:28.475857+00:00"
+  "etcareersjobs": "2026-12-22T11:00:30.284378+00:00",
+  "ethiojobsofficial": "2026-12-22T11:00:30.284378+00:00",
+  "ethreporterjobs": "2026-12-22T11:00:30.284378+00:00",
+  "freelance_ethio": "2026-12-22T11:00:30.284378+00:00",
+  "geezjobs_ethiopia": "2026-12-22T11:00:30.284378+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T11:00:30.284378+00:00",
+  "Ethiojobs2000": "2026-12-22T11:00:30.284378+00:00",
+  "Ethiojobshubs": "2026-12-22T11:00:30.284378+00:00",
+  "ethio_job_vacancy1": "2026-12-22T11:00:30.284378+00:00",
+  "sera7": "2026-12-22T11:00:30.284378+00:00",
+  "vacancyforallethio": "2026-12-22T11:00:30.284378+00:00",
+  "josad_software": "2026-12-22T11:00:30.284378+00:00",
+  "michujobs": "2026-12-22T11:00:30.284378+00:00",
+  "ngojobethiopia": "2026-12-22T11:00:30.284378+00:00",
+  "ngovacancy": "2026-12-22T11:00:30.284378+00:00",
+  "vacancy3": "2026-12-22T11:00:30.284378+00:00",
+  "melat_nigussie_16": "2026-12-22T11:00:30.284378+00:00"
  },
  "alerted": {},
  "live": [
@@ -14835,6 +14837,32 @@
    "pl": "",
    "tg": "#CustomerService",
    "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 473,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Enat Bank Job Vacancy Announcement",
+   "em": "Enat Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 384,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Enat Bank Job Vacancy Announcement",
+   "em": "Enat Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
   }
