@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18864,
+  "ethiojobsofficial": 18866,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109711,
+  "freelance_ethio": 109713,
   "geezjobs_ethiopia": 26727,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -19,49 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "secretary",
-   "bn": "job title secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description position summary under the direct supervision of managing principal a person holding the position of secretary is responsible for the efficient operation of secretarial activities of major functio see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title secretary",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T13:30:33.356303+00:00",
-   "tn": "quality assurance lead",
-   "bn": "quality assurance lead at dachi manufacturing plc categories naturalsciences location sheger city furi industry area deadline jan 17 2027 career level junior level 1 3 years number of people required 1 requirements education qualification bsc degree in food science and technology food process engineering food science and nutrition chemistry or related fields experience 1 2 years of relevant experience preferably within the food manufacturing industry including at least 1 year in a supervisory ro",
-   "ln": [
-    "at dachi manufacturing plc",
-    "career level junior level 1 3 years",
-    "categories naturalsciences",
-    "number of people required 1",
-    "quality assurance lead"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-17T13:40:16.898143+00:00",
-   "tn": "on site chinese translator",
-   "bn": "on site chinese translator at ccecc ethiopian branch categories communications media journalism location dire dawa deadline dec 25 2026 career level junior level 1 3 years number of people required 1 requirements qualifications and requirementsbachelor s degree in any filed translation or any related fieldproficient in spoken englishgood communication skillsmust be a local resident of dire dawawilling to work on site in field conditionsrelevant work experience is an advantage",
-   "ln": [
-    "at ccecc ethiopian branch",
-    "career level junior level 1 3 years",
-    "categories communications media journalism",
-    "number of people required 1",
-    "on site chinese translator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T13:40:16.898143+00:00",
    "tn": "nurse",
@@ -5804,26 +5761,70 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T07:50:38.268720+00:00",
+   "tn": "sales marketing representative asella metu assosa gambella harar addis ababa",
+   "bn": "sales marketing representative asella metu assosa gambella harar addis ababa at transsion manufacturing plc categories sales marketing location gambella asella metu assosa harar addis ababa deadline jan 22 2027 career level entry level fresh graduate number of people required 1 requirements education experience requirementsbachelor s degree in sales and marketing marketing business management business administration commerce or a related field 0 2 years of experience in sales marketing or a simi",
+   "ln": [
+    "at transsion manufacturing plc",
+    "career level entry level fresh graduate",
+    "categories sales marketing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T07:50:38.268720+00:00",
+   "tn": "junior accountant female candidate only",
+   "bn": "junior accountant female candidate only at zenova foreign employment agent plc categories accounting finance socialsciences communityservice location legetafo gari tera deadline jan 22 2027 career level entry level fresh graduate number of people required 1 requirements basic knowledge of accounting principles and financial procedures familiarity with microsoft excel and accounting software is an advantage good numerical analytical and problem solving skills strong attention to detail and organi",
+   "ln": [
+    "at zenova foreign employment agent plc",
+    "career level entry level fresh graduate",
+    "categories accounting finance socialsciences communityservice",
+    "junior accountant female candidate only",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T07:50:38.268720+00:00",
+   "tn": "management internship",
+   "bn": "job title management internship job type hybrid intern paid work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description management intern job summary the management intern will support the management team in daily operations administrative tasks reporting and project coordination the intern will gain practical exp see the original post for full details merryright trading plc verified company",
+   "ln": [
+    "job summary",
+    "job title management internship",
+    "job type hybrid intern paid",
+    "management intern",
+    "merryright trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T07:40:27.040037+00:00",
-  "ethiojobsofficial": "2026-12-22T07:40:27.040037+00:00",
-  "ethreporterjobs": "2026-12-22T07:40:27.040037+00:00",
-  "freelance_ethio": "2026-12-22T07:40:27.040037+00:00",
-  "geezjobs_ethiopia": "2026-12-22T07:40:27.040037+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T07:40:27.040037+00:00",
-  "Ethiojobs2000": "2026-12-22T07:40:27.040037+00:00",
-  "Ethiojobshubs": "2026-12-22T07:40:27.040037+00:00",
-  "ethio_job_vacancy1": "2026-12-22T07:40:27.040037+00:00",
-  "sera7": "2026-12-22T07:40:27.040037+00:00",
-  "vacancyforallethio": "2026-12-22T07:40:27.040037+00:00",
-  "josad_software": "2026-12-22T07:40:27.040037+00:00",
-  "michujobs": "2026-12-22T07:40:27.040037+00:00",
-  "ngojobethiopia": "2026-12-22T07:40:27.040037+00:00",
-  "ngovacancy": "2026-12-22T07:40:27.040037+00:00",
-  "vacancy3": "2026-12-22T07:40:27.040037+00:00",
-  "melat_nigussie_16": "2026-12-22T07:40:27.040037+00:00"
+  "etcareersjobs": "2026-12-22T07:50:38.268720+00:00",
+  "ethiojobsofficial": "2026-12-22T07:50:38.268720+00:00",
+  "ethreporterjobs": "2026-12-22T07:50:38.268720+00:00",
+  "freelance_ethio": "2026-12-22T07:50:38.268720+00:00",
+  "geezjobs_ethiopia": "2026-12-22T07:50:38.268720+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T07:50:38.268720+00:00",
+  "Ethiojobs2000": "2026-12-22T07:50:38.268720+00:00",
+  "Ethiojobshubs": "2026-12-22T07:50:38.268720+00:00",
+  "ethio_job_vacancy1": "2026-12-22T07:50:38.268720+00:00",
+  "sera7": "2026-12-22T07:50:38.268720+00:00",
+  "vacancyforallethio": "2026-12-22T07:50:38.268720+00:00",
+  "josad_software": "2026-12-22T07:50:38.268720+00:00",
+  "michujobs": "2026-12-22T07:50:38.268720+00:00",
+  "ngojobethiopia": "2026-12-22T07:50:38.268720+00:00",
+  "ngovacancy": "2026-12-22T07:50:38.268720+00:00",
+  "vacancy3": "2026-12-22T07:50:38.268720+00:00",
+  "melat_nigussie_16": "2026-12-22T07:50:38.268720+00:00"
  },
  "alerted": {},
  "live": [
@@ -13964,6 +13965,84 @@
    "sc": "ethio_job_vacancy1",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 450,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "SALES & MARKETING REPRESENTATIVE(Asella | Metu | Assosa | Gambella | Harar | Addis Ababa)",
+   "em": "Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 348,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "SALES & MARKETING REPRESENTATIVE(Asella | Metu | Assosa | Gambella | Harar | Addis Ababa)",
+   "em": "Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 451,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Junior Accountant (Female Candidate only)",
+   "em": "Zenova Foreign Employment Agent plc",
+   "pl": "Legetafo",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 349,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Junior Accountant (Female Candidate only)",
+   "em": "Zenova Foreign Employment Agent plc",
+   "pl": "Legetafo",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 452,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Management Internship",
+   "em": "MERRYRIGHT TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 350,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Management Internship",
+   "em": "MERRYRIGHT TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
