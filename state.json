@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
-  "Ethiojobshubs": 33935,
+  "Ethiojobshubs": 33937,
   "ethio_job_vacancy1": 23028,
   "sera7": 28809,
   "vacancyforallethio": 14632,
@@ -19,24 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "new jobs by ethiopian skylight hotel jobs opportunity dec 18 2026",
-   "bn": "new jobs by ethiopian skylight hotel jobs opportunity dec 18 2026 ba degree in hotel management food and beverage service hotel management restaurant management hotels and tourism management cooperative business management property management management marketing management or a related field or college diploma 10 3 level iii certificate in hotel management property management marketing management economics business administration accounting economics and finance business administration and info",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "new jobs by awash bank jobs opportunity dec 18 2026",
-   "bn": "new jobs by awash bank jobs opportunity dec 18 2026 ba bsc in economics accounting and finance statistics management business administration information systems information technology software engineering or computing technology data science and analytics and other closely related disciplines how to apply https elelanjobs com job awash bank jobs opportunity dec 18 2026 deadline december 26 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "0 transsion manufacturing plc vacancy",
@@ -5856,26 +5838,58 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T18:30:30.168200+00:00",
+   "tn": "new jobs by barko savings and credit cooperative societies jobs opportunity dec 22 2026",
+   "bn": "new jobs by barko savings and credit cooperative societies jobs opportunity dec 22 2026 fresh graduates and exp education bachelor s or master s degree in marketing management accounting and finance economics or other related fields how to apply https elelanjobs com job jobs by barko savings and credit cooperative societies",
+   "ln": [
+    "fresh graduates and exp"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T18:30:30.168200+00:00",
+   "tn": "new jobs by addis ababa city administration plan and development bureau jobs",
+   "bn": "new jobs by addis ababa city administration plan and development bureau jobs opportunity dec 22 2026 1 human resource administration expert iv 2 archive management officer document center iii 3 dispatch and mail clerk ii 4 procurement service officer iv 5 planning programmer iv 6 driver ii 7 administration and finance director 8 ict technician ii 9 strategic member and public relations director 10 strategic member and public relations officer iv 11 cameraman iii how to apply https elelanjobs com",
+   "ln": [
+    "administration and finance director",
+    "archive management officer document center iii",
+    "cameraman iii",
+    "dispatch and mail clerk ii",
+    "driver ii",
+    "human resource administration expert iv",
+    "ict technician ii",
+    "planning programmer iv",
+    "procurement service officer iv",
+    "strategic member and public relations director",
+    "strategic member and public relations officer iv"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T18:20:25.363073+00:00",
-  "ethiojobsofficial": "2026-12-22T18:20:25.363073+00:00",
-  "ethreporterjobs": "2026-12-22T18:20:25.363073+00:00",
-  "freelance_ethio": "2026-12-22T18:20:25.363073+00:00",
-  "geezjobs_ethiopia": "2026-12-22T18:20:25.363073+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T18:20:25.363073+00:00",
-  "Ethiojobs2000": "2026-12-22T18:20:25.363073+00:00",
-  "Ethiojobshubs": "2026-12-22T18:20:25.363073+00:00",
-  "ethio_job_vacancy1": "2026-12-22T18:20:25.363073+00:00",
-  "sera7": "2026-12-22T18:20:25.363073+00:00",
-  "vacancyforallethio": "2026-12-22T18:20:25.363073+00:00",
-  "josad_software": "2026-12-22T18:20:25.363073+00:00",
-  "michujobs": "2026-12-22T18:20:25.363073+00:00",
-  "ngojobethiopia": "2026-12-22T18:20:25.363073+00:00",
-  "ngovacancy": "2026-12-22T18:20:25.363073+00:00",
-  "vacancy3": "2026-12-22T18:20:25.363073+00:00",
-  "melat_nigussie_16": "2026-12-22T18:20:25.363073+00:00"
+  "etcareersjobs": "2026-12-22T18:30:30.168200+00:00",
+  "ethiojobsofficial": "2026-12-22T18:30:30.168200+00:00",
+  "ethreporterjobs": "2026-12-22T18:30:30.168200+00:00",
+  "freelance_ethio": "2026-12-22T18:30:30.168200+00:00",
+  "geezjobs_ethiopia": "2026-12-22T18:30:30.168200+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T18:30:30.168200+00:00",
+  "Ethiojobs2000": "2026-12-22T18:30:30.168200+00:00",
+  "Ethiojobshubs": "2026-12-22T18:30:30.168200+00:00",
+  "ethio_job_vacancy1": "2026-12-22T18:30:30.168200+00:00",
+  "sera7": "2026-12-22T18:30:30.168200+00:00",
+  "vacancyforallethio": "2026-12-22T18:30:30.168200+00:00",
+  "josad_software": "2026-12-22T18:30:30.168200+00:00",
+  "michujobs": "2026-12-22T18:30:30.168200+00:00",
+  "ngojobethiopia": "2026-12-22T18:30:30.168200+00:00",
+  "ngovacancy": "2026-12-22T18:30:30.168200+00:00",
+  "vacancy3": "2026-12-22T18:30:30.168200+00:00",
+  "melat_nigussie_16": "2026-12-22T18:30:30.168200+00:00"
  },
  "alerted": {},
  "live": [
