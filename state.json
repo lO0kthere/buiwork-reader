@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18868,
+  "ethiojobsofficial": 18869,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109715,
+  "freelance_ethio": 109717,
   "geezjobs_ethiopia": 26728,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -13,43 +13,12 @@
   "vacancyforallethio": 14610,
   "josad_software": 5924,
   "michujobs": 8325,
-  "ngojobethiopia": 1314,
+  "ngojobethiopia": 1315,
   "ngovacancy": 28,
   "vacancy3": 23176,
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:50:30.536768+00:00",
-   "tn": "sales executive beverage industry",
-   "bn": "job title sales executive beverage industry job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description we are looking for a results driven sales executive to grow our beverage sales and market presence you will manage a defined territory build strong relationships with customers and deliver monthly see the original post for full details etete business group plc verified company",
-   "ln": [
-    "etete business group plc",
-    "job title sales executive beverage industry",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T14:00:20.484394+00:00",
-   "tn": "real estate sales agent",
-   "bn": "job title real estate sales agent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description real estate sales agent department sales and marketing reports to sales manager employment type full time job location addis ababa job summary the real estate sales agent will be responsible for see the original post for full details smart investment plc verified company",
-   "ln": [
-    "department sales and marketing",
-    "employment type full time",
-    "job summary",
-    "job title real estate sales agent",
-    "job type on site permanent full time",
-    "real estate sales agent",
-    "reports to sales manager",
-    "smart investment plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T14:10:22.121629+00:00",
    "tn": "senior property advisor",
@@ -5802,26 +5771,50 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-22T08:20:26.078636+00:00",
+   "tn": "vice deputy manager",
+   "bn": "job title vice deputy manager job type on site permanent full time work location addis ababa ethiopia salary compensation 46 237 etb monthly deadline december 27th 2026 description job vacancy vice deputy manager location addis ababa kera on site employment type full time salary etb 46 237 gross per month plus commission department administration application deadline dec see the original post for full details fidel labs plc verified company",
+   "ln": [
+    "department administration",
+    "employment type full time",
+    "fidel labs plc",
+    "job title vice deputy manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T08:20:26.078636+00:00",
+   "tn": "job opportunities at marriott sheraton addis marriott executive apartments addis ababa",
+   "bn": "job opportunities at marriott sheraton addis marriott executive apartments addis ababa 1 guest experience expert education ba degree in hotel operation hotel management or a related field work experience at least 2 years of related work experience supervisory experience not required license certification not required 2 f b service expert education high school diploma or ged equivalent work experience less than 1 year of related work experience supervisory experience not required license certific",
+   "ln": [],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T08:10:21.206305+00:00",
-  "ethiojobsofficial": "2026-12-22T08:10:21.206305+00:00",
-  "ethreporterjobs": "2026-12-22T08:10:21.206305+00:00",
-  "freelance_ethio": "2026-12-22T08:10:21.206305+00:00",
-  "geezjobs_ethiopia": "2026-12-22T08:10:21.206305+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T08:10:21.206305+00:00",
-  "Ethiojobs2000": "2026-12-22T08:10:21.206305+00:00",
-  "Ethiojobshubs": "2026-12-22T08:10:21.206305+00:00",
-  "ethio_job_vacancy1": "2026-12-22T08:10:21.206305+00:00",
-  "sera7": "2026-12-22T08:10:21.206305+00:00",
-  "vacancyforallethio": "2026-12-22T08:10:21.206305+00:00",
-  "josad_software": "2026-12-22T08:10:21.206305+00:00",
-  "michujobs": "2026-12-22T08:10:21.206305+00:00",
-  "ngojobethiopia": "2026-12-22T08:10:21.206305+00:00",
-  "ngovacancy": "2026-12-22T08:10:21.206305+00:00",
-  "vacancy3": "2026-12-22T08:10:21.206305+00:00",
-  "melat_nigussie_16": "2026-12-22T08:10:21.206305+00:00"
+  "etcareersjobs": "2026-12-22T08:20:26.078636+00:00",
+  "ethiojobsofficial": "2026-12-22T08:20:26.078636+00:00",
+  "ethreporterjobs": "2026-12-22T08:20:26.078636+00:00",
+  "freelance_ethio": "2026-12-22T08:20:26.078636+00:00",
+  "geezjobs_ethiopia": "2026-12-22T08:20:26.078636+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T08:20:26.078636+00:00",
+  "Ethiojobs2000": "2026-12-22T08:20:26.078636+00:00",
+  "Ethiojobshubs": "2026-12-22T08:20:26.078636+00:00",
+  "ethio_job_vacancy1": "2026-12-22T08:20:26.078636+00:00",
+  "sera7": "2026-12-22T08:20:26.078636+00:00",
+  "vacancyforallethio": "2026-12-22T08:20:26.078636+00:00",
+  "josad_software": "2026-12-22T08:20:26.078636+00:00",
+  "michujobs": "2026-12-22T08:20:26.078636+00:00",
+  "ngojobethiopia": "2026-12-22T08:20:26.078636+00:00",
+  "ngovacancy": "2026-12-22T08:20:26.078636+00:00",
+  "vacancy3": "2026-12-22T08:20:26.078636+00:00",
+  "melat_nigussie_16": "2026-12-22T08:20:26.078636+00:00"
  },
  "alerted": {},
  "live": [
@@ -14144,6 +14137,32 @@
    "sc": "geezjobs_ethiopia",
    "pd": "22 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 454,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Vice/Deputy Manager",
+   "em": "FIDEL LABS PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 355,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Vice/Deputy Manager",
+   "em": "FIDEL LABS PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
