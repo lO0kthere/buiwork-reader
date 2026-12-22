@@ -3,14 +3,14 @@
   "etcareersjobs": 3729,
   "ethiojobsofficial": 18930,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109775,
+  "freelance_ethio": 109776,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33919,
-  "ethio_job_vacancy1": 23023,
+  "ethio_job_vacancy1": 23024,
   "sera7": 28809,
-  "vacancyforallethio": 14622,
+  "vacancyforallethio": 14625,
   "josad_software": 5926,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "finance account department director",
-   "bn": "finance account department director at impression general trading plc categories accounting finance business administration economics sales marketing location addis ababa deadline dec 27 2026 career level executive vp director number of people required 1 requirements educational qualification ba bsc in accounting finance business administration or economics ma msc mba in a relevant field is preferred work experience at least 10 years with a ba bsc 8 years with an ma msc or 6 years with a phd equ",
-   "ln": [
-    "at impression general trading plc",
-    "career level executive vp director",
-    "categories accounting finance business administration economics sales marketing",
-    "finance account department director",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "factory manager plant manager",
-   "bn": "factory manager plant manager at bilcor institute of leadership coaching and research categories architecture construction development projectmanagement engineering management fmcg manufacturing qualityassurance location addis ababa deadline jan 18 2027 career level senior 5 8 years number of people required 1 requirements bachelor s degree in industrial engineering mechanical engineering chemical engineering manufacturing or a related field a master s degree is an advantage minimum of 5 7 years",
-   "ln": [
-    "at bilcor institute of leadership coaching and research",
-    "career level senior 5 8 years",
-    "factory manager plant manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-18T19:05:45.912258+00:00",
    "tn": "ii",
@@ -5837,26 +5808,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T15:20:25.757411+00:00",
+   "tn": "senior architectural model makes",
+   "bn": "job title senior architectural model makes job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description job description senior architectural model maker company roha interior and architect plc position senior architectural model maker employment type full time location addis ababa ethiopia job ove see the original post for full details roha interior and architects plc verified company",
+   "ln": [
+    "employment type full time",
+    "job description senior architectural model maker",
+    "job ove see the original post for full details",
+    "job title senior architectural model makes",
+    "job type on site permanent full time",
+    "roha interior and architects plc",
+    "senior architectural model maker"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T15:20:25.757411+00:00",
+   "tn": "accountant",
+   "bn": "yemaryam import and export position accountant education ba degree or diploma in accounting finance or a related field how to apply online send your cv and relevant documents to samionline or contact 0940132976 within 5 working days from tomorrow",
+   "ln": [
+    "yemaryam import and export"
+   ],
+   "ct": [
+    "940132976"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T15:10:27.384897+00:00",
-  "ethiojobsofficial": "2026-12-22T15:10:27.384897+00:00",
-  "ethreporterjobs": "2026-12-22T15:10:27.384897+00:00",
-  "freelance_ethio": "2026-12-22T15:10:27.384897+00:00",
-  "geezjobs_ethiopia": "2026-12-22T15:10:27.384897+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T15:10:27.384897+00:00",
-  "Ethiojobs2000": "2026-12-22T15:10:27.384897+00:00",
-  "Ethiojobshubs": "2026-12-22T15:10:27.384897+00:00",
-  "ethio_job_vacancy1": "2026-12-22T15:10:27.384897+00:00",
-  "sera7": "2026-12-22T15:10:27.384897+00:00",
-  "vacancyforallethio": "2026-12-22T15:10:27.384897+00:00",
-  "josad_software": "2026-12-22T15:10:27.384897+00:00",
-  "michujobs": "2026-12-22T15:10:27.384897+00:00",
-  "ngojobethiopia": "2026-12-22T15:10:27.384897+00:00",
-  "ngovacancy": "2026-12-22T15:10:27.384897+00:00",
-  "vacancy3": "2026-12-22T15:10:27.384897+00:00",
-  "melat_nigussie_16": "2026-12-22T15:10:27.384897+00:00"
+  "etcareersjobs": "2026-12-22T15:20:25.757411+00:00",
+  "ethiojobsofficial": "2026-12-22T15:20:25.757411+00:00",
+  "ethreporterjobs": "2026-12-22T15:20:25.757411+00:00",
+  "freelance_ethio": "2026-12-22T15:20:25.757411+00:00",
+  "geezjobs_ethiopia": "2026-12-22T15:20:25.757411+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T15:20:25.757411+00:00",
+  "Ethiojobs2000": "2026-12-22T15:20:25.757411+00:00",
+  "Ethiojobshubs": "2026-12-22T15:20:25.757411+00:00",
+  "ethio_job_vacancy1": "2026-12-22T15:20:25.757411+00:00",
+  "sera7": "2026-12-22T15:20:25.757411+00:00",
+  "vacancyforallethio": "2026-12-22T15:20:25.757411+00:00",
+  "josad_software": "2026-12-22T15:20:25.757411+00:00",
+  "michujobs": "2026-12-22T15:20:25.757411+00:00",
+  "ngojobethiopia": "2026-12-22T15:20:25.757411+00:00",
+  "ngovacancy": "2026-12-22T15:20:25.757411+00:00",
+  "vacancy3": "2026-12-22T15:20:25.757411+00:00",
+  "melat_nigussie_16": "2026-12-22T15:20:25.757411+00:00"
  },
  "alerted": {},
  "live": [
@@ -16051,6 +16052,32 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 196,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Senior Architectural Model Makes",
+   "em": "ROHA Interior and Architect PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 430,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Senior Architectural Model Makes",
+   "em": "ROHA Interior and Architect PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
