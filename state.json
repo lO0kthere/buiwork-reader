@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18851,
+  "ethiojobsofficial": 18852,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109692,
-  "geezjobs_ethiopia": 26724,
+  "geezjobs_ethiopia": 26726,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67088,
+  "Ethiojobs2000": 67091,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23012,
+  "ethio_job_vacancy1": 23013,
   "sera7": 28802,
   "vacancyforallethio": 14599,
   "josad_software": 5924,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "senior secretary",
-   "bn": "job title senior secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description job title senior secretary department executive office reports to office manager general manager location head office 1 job summary the senior secretary provides high level administrative secr see the original post for full details alta computec plc verified company",
-   "ln": [
-    "alta computec plc",
-    "applicants needed female",
-    "department executive office",
-    "job summary",
-    "job title senior secretary",
-    "job type on site permanent full time",
-    "reports to office manager general manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "junior marketing officer",
-   "bn": "job title junior marketing officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 31st 2026 description education requirement ba diploma tvet in marketing management transport management or related field relevant experience 0 year experience develop and implement effective mar see the original post for full details forward logistics and technologies plc verified company",
-   "ln": [
-    "applicants needed female",
-    "forward logistics and technologies plc",
-    "job title junior marketing officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "new jobs by bethzatha health service plc jobs opportunity dec 17 2026",
-   "bn": "new jobs by bethzatha health service plc jobs opportunity dec 17 2026 bsc in information technology computer science or other related fields how to apply https elelanjobs com job senior it officer jobs by bethzatha health service plc deadline january 17th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T12:20:18.684213+00:00",
    "tn": "new jobs by zamzam bank jobs opportunity dec 17 2026",
@@ -5781,26 +5741,67 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T05:10:25.349932+00:00",
+   "tn": "junior accountant and administration hr officer",
+   "bn": "junior accountant and administration hr officer at getasew ayalew import export categories accounting finance humanresource recruitment location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements about youeducation bachelor s degree or diploma in accounting marketing management business administration or related fields experience0 1 year of experience in any field required skills and attributes strong analytical thinking clear communicat",
+   "ln": [
+    "at getasew ayalew import export",
+    "career level junior level 1 3 years",
+    "categories accounting finance humanresource recruitment",
+    "clear communication",
+    "junior accountant and administration hr officer",
+    "number of people required 1",
+    "strong analytical thinking"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T05:10:25.349932+00:00",
+   "tn": "specialist radio network optimization",
+   "bn": "specialist radio network optimization company safaricom ethiopia employment fulltime permanent place of work addis ababa deadline date december 28 2026 6 days left must have technical professional qualifications bsc honors degree in electrical electronic engineering with bias towards telecommunications minimum 5 years experience in radio access optimization excellent analytical skills and attention to detail communication and interpersonal skills excellent troubleshooting and problem solving ski",
+   "ln": [
+    "employment fulltime permanent",
+    "place of work addis ababa",
+    "specialist radio network optimization"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T05:10:25.349932+00:00",
+   "tn": "junior accountant",
+   "bn": "bgs poultry farm job vacancy deadline january 7 2027 bgs poultry farm with over a decade of experience bgs poultry farm stands as one of the leading poultry farming position junior accountant education experience bachelor s degree or diploma in accounting finance business administration or a related discipline 0 2 years of relevant experience in accounting bookkeeping or finance internships fresh graduates with strong academic credentials are encouraged to apply how to apply https ethiojobshub c",
+   "ln": [
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T04:50:20.786294+00:00",
-  "ethiojobsofficial": "2026-12-22T04:50:20.786294+00:00",
-  "ethreporterjobs": "2026-12-22T04:50:20.786294+00:00",
-  "freelance_ethio": "2026-12-22T04:50:20.786294+00:00",
-  "geezjobs_ethiopia": "2026-12-22T04:50:20.786294+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T04:50:20.786294+00:00",
-  "Ethiojobs2000": "2026-12-22T04:50:20.786294+00:00",
-  "Ethiojobshubs": "2026-12-22T04:50:20.786294+00:00",
-  "ethio_job_vacancy1": "2026-12-22T04:50:20.786294+00:00",
-  "sera7": "2026-12-22T04:50:20.786294+00:00",
-  "vacancyforallethio": "2026-12-22T04:50:20.786294+00:00",
-  "josad_software": "2026-12-22T04:50:20.786294+00:00",
-  "michujobs": "2026-12-22T04:50:20.786294+00:00",
-  "ngojobethiopia": "2026-12-22T04:50:20.786294+00:00",
-  "ngovacancy": "2026-12-22T04:50:20.786294+00:00",
-  "vacancy3": "2026-12-22T04:50:20.786294+00:00",
-  "melat_nigussie_16": "2026-12-22T04:50:20.786294+00:00"
+  "etcareersjobs": "2026-12-22T05:10:25.349932+00:00",
+  "ethiojobsofficial": "2026-12-22T05:10:25.349932+00:00",
+  "ethreporterjobs": "2026-12-22T05:10:25.349932+00:00",
+  "freelance_ethio": "2026-12-22T05:10:25.349932+00:00",
+  "geezjobs_ethiopia": "2026-12-22T05:10:25.349932+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T05:10:25.349932+00:00",
+  "Ethiojobs2000": "2026-12-22T05:10:25.349932+00:00",
+  "Ethiojobshubs": "2026-12-22T05:10:25.349932+00:00",
+  "ethio_job_vacancy1": "2026-12-22T05:10:25.349932+00:00",
+  "sera7": "2026-12-22T05:10:25.349932+00:00",
+  "vacancyforallethio": "2026-12-22T05:10:25.349932+00:00",
+  "josad_software": "2026-12-22T05:10:25.349932+00:00",
+  "michujobs": "2026-12-22T05:10:25.349932+00:00",
+  "ngojobethiopia": "2026-12-22T05:10:25.349932+00:00",
+  "ngovacancy": "2026-12-22T05:10:25.349932+00:00",
+  "vacancy3": "2026-12-22T05:10:25.349932+00:00",
+  "melat_nigussie_16": "2026-12-22T05:10:25.349932+00:00"
  },
  "alerted": {},
  "live": [
@@ -13317,6 +13318,84 @@
    "sc": "ethiojobsofficial",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 437,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Accountant and Administration (HR) Officer",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 322,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Accountant and Administration (HR) Officer",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 170,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Specialist – Radio Network Optimization",
+   "em": "Safaricom Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 323,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Specialist – Radio Network Optimization",
+   "em": "Safaricom Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 438,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Accountant",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 324,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Accountant",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
