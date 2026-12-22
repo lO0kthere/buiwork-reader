@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18850,
+  "ethiojobsofficial": 18851,
   "ethreporterjobs": 4087,
   "freelance_ethio": 109692,
   "geezjobs_ethiopia": 26724,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "host content creator",
-   "bn": "job title host content creator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are hiring a host content creator employment type full time permanent work arrangement on site location addis ababa ethiopia compensation monthly salary are you confident energetic and see the original post for full details lifetime property trading plc verified company",
-   "ln": [
-    "employment type full time permanent",
-    "job title host content creator",
-    "job type on site permanent full time",
-    "lifetime property trading plc",
-    "we are hiring a host content creator",
-    "work arrangement on site"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-17T12:20:18.684213+00:00",
    "tn": "senior secretary",
@@ -5781,26 +5765,42 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T04:40:23.159182+00:00",
+   "tn": "oil factory manager",
+   "bn": "oil factory manager at getasew ayalew import export categories business administration engineering naturalsciences location bahirdar deadline dec 30 2026 career level executive vp director number of people required 1 requirements qualifications and experiencebachelor s degree in food science technology engineering or business administrationmaster s degree in business administration mba with focus on operationsadvanced certification in edible oil technology or liquid sciencemanufacturing process ",
+   "ln": [
+    "at getasew ayalew import export",
+    "career level executive vp director",
+    "categories business administration engineering naturalsciences",
+    "erp mrp systems odoo preferred",
+    "number of people required 1",
+    "oil factory manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T04:30:28.382209+00:00",
-  "ethiojobsofficial": "2026-12-22T04:30:28.382209+00:00",
-  "ethreporterjobs": "2026-12-22T04:30:28.382209+00:00",
-  "freelance_ethio": "2026-12-22T04:30:28.382209+00:00",
-  "geezjobs_ethiopia": "2026-12-22T04:30:28.382209+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T04:30:28.382209+00:00",
-  "Ethiojobs2000": "2026-12-22T04:30:28.382209+00:00",
-  "Ethiojobshubs": "2026-12-22T04:30:28.382209+00:00",
-  "ethio_job_vacancy1": "2026-12-22T04:30:28.382209+00:00",
-  "sera7": "2026-12-22T04:30:28.382209+00:00",
-  "vacancyforallethio": "2026-12-22T04:30:28.382209+00:00",
-  "josad_software": "2026-12-22T04:30:28.382209+00:00",
-  "michujobs": "2026-12-22T04:30:28.382209+00:00",
-  "ngojobethiopia": "2026-12-22T04:30:28.382209+00:00",
-  "ngovacancy": "2026-12-22T04:30:28.382209+00:00",
-  "vacancy3": "2026-12-22T04:30:28.382209+00:00",
-  "melat_nigussie_16": "2026-12-22T04:30:28.382209+00:00"
+  "etcareersjobs": "2026-12-22T04:40:23.159182+00:00",
+  "ethiojobsofficial": "2026-12-22T04:40:23.159182+00:00",
+  "ethreporterjobs": "2026-12-22T04:40:23.159182+00:00",
+  "freelance_ethio": "2026-12-22T04:40:23.159182+00:00",
+  "geezjobs_ethiopia": "2026-12-22T04:40:23.159182+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T04:40:23.159182+00:00",
+  "Ethiojobs2000": "2026-12-22T04:40:23.159182+00:00",
+  "Ethiojobshubs": "2026-12-22T04:40:23.159182+00:00",
+  "ethio_job_vacancy1": "2026-12-22T04:40:23.159182+00:00",
+  "sera7": "2026-12-22T04:40:23.159182+00:00",
+  "vacancyforallethio": "2026-12-22T04:40:23.159182+00:00",
+  "josad_software": "2026-12-22T04:40:23.159182+00:00",
+  "michujobs": "2026-12-22T04:40:23.159182+00:00",
+  "ngojobethiopia": "2026-12-22T04:40:23.159182+00:00",
+  "ngovacancy": "2026-12-22T04:40:23.159182+00:00",
+  "vacancy3": "2026-12-22T04:40:23.159182+00:00",
+  "melat_nigussie_16": "2026-12-22T04:40:23.159182+00:00"
  },
  "alerted": {},
  "live": [
@@ -13289,6 +13289,32 @@
    "pl": "Addis Ababa",
    "tg": "#Teaching #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 169,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Oil Factory Manager",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "Bahir Dar",
+   "tg": "#Engineering #Management #BahirDar",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 321,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Oil Factory Manager",
+   "em": "Getasew Ayalew Import Export",
+   "pl": "Bahir Dar",
+   "tg": "#Engineering #Management #BahirDar",
+   "sc": "ethiojobsofficial",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
   }
