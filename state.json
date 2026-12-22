@@ -3,7 +3,7 @@
   "etcareersjobs": 3729,
   "ethiojobsofficial": 18911,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109753,
+  "freelance_ethio": 109754,
   "geezjobs_ethiopia": 26748,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2889
  },
  "posted": [
-  {
-   "t": "2026-12-18T08:10:54.235574+00:00",
-   "tn": "warehouse and inventory management team lead",
-   "bn": "job title warehouse and inventory management team lead job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description warehouse and inventory management team lead company eyob demissie events and equipment rental location addis ababa ethiopia job type on site permanent full time department logistics supply see the original post for full details eyob demissie event rental and tent work verified company",
-   "ln": [
-    "eyob demissie event rental and tent work",
-    "job title warehouse and inventory management team lead",
-    "job type on site permanent full time",
-    "warehouse and inventory management team lead"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-18T08:10:54.235574+00:00",
    "tn": "new job alert",
@@ -5850,13 +5836,26 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T13:00:58.764095+00:00",
+   "tn": "sales digital marketing spesialist",
+   "bn": "job title sales digital marketing spesialist job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description z tabor trading plc is looking for a professional sales digital marketing spesialist the sales digital marketing specialist will be responsible for supporting and coordinating digital sales activ see the original post for full details verified company",
+   "ln": [
+    "applicants needed female",
+    "job title sales digital marketing spesialist",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T12:40:29.238572+00:00",
-  "ethiojobsofficial": "2026-12-22T12:40:29.238572+00:00",
-  "ethreporterjobs": "2026-12-22T12:40:29.238572+00:00",
-  "freelance_ethio": "2026-12-22T12:40:29.238572+00:00",
+  "etcareersjobs": "2026-12-22T13:00:58.764095+00:00",
+  "ethiojobsofficial": "2026-12-22T13:00:58.764095+00:00",
+  "ethreporterjobs": "2026-12-22T13:00:58.764095+00:00",
+  "freelance_ethio": "2026-12-22T13:00:58.764095+00:00",
   "geezjobs_ethiopia": "2026-12-22T12:40:29.238572+00:00",
   "Ethiojob1Vacancy": "2026-12-22T12:40:29.238572+00:00",
   "Ethiojobs2000": "2026-12-22T12:40:29.238572+00:00",
@@ -15464,6 +15463,32 @@
    "pl": "Bahir Dar",
    "tg": "#Admin #BahirDar",
    "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 485,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "SALES & DIGITAL MARKETING SPESIALIST",
+   "em": "ዘ ታቦር ትሬዲንግ ኃላፊነቱ የተወሰነ የግል ማህበር",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 407,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "SALES & DIGITAL MARKETING SPESIALIST",
+   "em": "ዘ ታቦር ትሬዲንግ ኃላፊነቱ የተወሰነ የግል ማህበር",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
   }
