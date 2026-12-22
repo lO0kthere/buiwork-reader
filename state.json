@@ -3,14 +3,14 @@
   "etcareersjobs": 3729,
   "ethiojobsofficial": 18890,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109735,
-  "geezjobs_ethiopia": 26745,
+  "freelance_ethio": 109740,
+  "geezjobs_ethiopia": 26746,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33919,
   "ethio_job_vacancy1": 23018,
   "sera7": 28809,
-  "vacancyforallethio": 14619,
+  "vacancyforallethio": 14620,
   "josad_software": 5925,
   "michujobs": 8325,
   "ngojobethiopia": 1316,
@@ -19,32 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-18T06:20:23.187042+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 20th 2026 description takes on the role of head finance basic skills needed of an accountant excellent communication with government officials and bank officials the company mainly works on import and export of coffee see the original post for full details",
-   "ln": [
-    "job title accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T06:20:23.187042+00:00",
-   "tn": "shop sales",
-   "bn": "job title shop sales job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description job vacancy shop sales work location ambassador mall 4 kilo addis ababa we are looking for a motivated customer oriented and presentable sales representative to see the original post for full details kehaiskepe adverting verified company",
-   "ln": [
-    "applicants needed female",
-    "job title shop sales",
-    "job type on site permanent full time",
-    "kehaiskepe adverting"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T06:20:23.187042+00:00",
    "tn": "sales representative",
@@ -5822,26 +5796,59 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T11:20:25.354056+00:00",
+   "tn": "site supervisor",
+   "bn": "job title site supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description bsc in civil engineering or cotm has construction license boq preparation take off skill microsoft excel proficiency good communication skill and teamwork 1 year experience on constructi see the original post for full details majestic trading p l c verified company",
+   "ln": [
+    "boq preparation take off skill",
+    "bsc in civil engineering or cotm",
+    "good communication skill and teamwork",
+    "has construction license",
+    "job title site supervisor",
+    "job type on site permanent full time",
+    "majestic trading p l c",
+    "microsoft excel proficiency"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T11:20:25.354056+00:00",
+   "tn": "office manager",
+   "bn": "job title office manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 28th 2026 description about us kal psychological services is a psychology and psychotherapy practice in addis ababa we support individuals couples families and companies through therapy assessment online sessions cor see the original post for full details kal psychological services verified company",
+   "ln": [
+    "about us",
+    "applicants needed female",
+    "job title office manager",
+    "job type on site permanent full time",
+    "kal psychological services"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T11:10:23.447590+00:00",
-  "ethiojobsofficial": "2026-12-22T11:10:23.447590+00:00",
-  "ethreporterjobs": "2026-12-22T11:10:23.447590+00:00",
-  "freelance_ethio": "2026-12-22T11:10:23.447590+00:00",
-  "geezjobs_ethiopia": "2026-12-22T11:10:23.447590+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T11:10:23.447590+00:00",
-  "Ethiojobs2000": "2026-12-22T11:10:23.447590+00:00",
-  "Ethiojobshubs": "2026-12-22T11:10:23.447590+00:00",
-  "ethio_job_vacancy1": "2026-12-22T11:10:23.447590+00:00",
-  "sera7": "2026-12-22T11:10:23.447590+00:00",
-  "vacancyforallethio": "2026-12-22T11:10:23.447590+00:00",
-  "josad_software": "2026-12-22T11:10:23.447590+00:00",
-  "michujobs": "2026-12-22T11:10:23.447590+00:00",
-  "ngojobethiopia": "2026-12-22T11:10:23.447590+00:00",
-  "ngovacancy": "2026-12-22T11:10:23.447590+00:00",
-  "vacancy3": "2026-12-22T11:10:23.447590+00:00",
-  "melat_nigussie_16": "2026-12-22T11:10:23.447590+00:00"
+  "etcareersjobs": "2026-12-22T11:20:25.354056+00:00",
+  "ethiojobsofficial": "2026-12-22T11:20:25.354056+00:00",
+  "ethreporterjobs": "2026-12-22T11:20:25.354056+00:00",
+  "freelance_ethio": "2026-12-22T11:20:25.354056+00:00",
+  "geezjobs_ethiopia": "2026-12-22T11:20:25.354056+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T11:20:25.354056+00:00",
+  "Ethiojobs2000": "2026-12-22T11:20:25.354056+00:00",
+  "Ethiojobshubs": "2026-12-22T11:20:25.354056+00:00",
+  "ethio_job_vacancy1": "2026-12-22T11:20:25.354056+00:00",
+  "sera7": "2026-12-22T11:20:25.354056+00:00",
+  "vacancyforallethio": "2026-12-22T11:20:25.354056+00:00",
+  "josad_software": "2026-12-22T11:20:25.354056+00:00",
+  "michujobs": "2026-12-22T11:20:25.354056+00:00",
+  "ngojobethiopia": "2026-12-22T11:20:25.354056+00:00",
+  "ngovacancy": "2026-12-22T11:20:25.354056+00:00",
+  "vacancy3": "2026-12-22T11:20:25.354056+00:00",
+  "melat_nigussie_16": "2026-12-22T11:20:25.354056+00:00"
  },
  "alerted": {},
  "live": [
@@ -14918,6 +14925,58 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 186,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Site Supervisor",
+   "em": "Majestic Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 387,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Site Supervisor",
+   "em": "Majestic Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 475,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Office Manager",
+   "em": "KAL Psychological Services",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 388,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Office Manager",
+   "em": "KAL Psychological Services",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
