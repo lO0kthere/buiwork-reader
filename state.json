@@ -3,12 +3,12 @@
   "etcareersjobs": 3729,
   "ethiojobsofficial": 18889,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109730,
+  "freelance_ethio": 109733,
   "geezjobs_ethiopia": 26744,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33919,
-  "ethio_job_vacancy1": 23017,
+  "ethio_job_vacancy1": 23018,
   "sera7": 28809,
   "vacancyforallethio": 14616,
   "josad_software": 5925,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-18T06:00:48.268339+00:00",
-   "tn": "store keeper",
-   "bn": "job title store keeper job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 24th 2026 description yoab trading plc is seeking an organized reliable and detail oriented store keeper to manage daily warehouse and store operations the ideal candidate will oversee the receiving storing issuing a see the original post for full details yoab trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title store keeper",
-    "job type on site permanent full time",
-    "yoab trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-18T06:10:19.086308+00:00",
-   "tn": "zamzam bank s c 4 job vacancies",
-   "bn": "zamzam bank s c 4 job vacancies zamzam bank is recruiting for the following positions 1 banking business officer i 2 customer service supervisor 3 district digital banking officer ii 4 branch manager work locations badessa melka rafu harar dire dawa qualification ba degree in economics management accounting or related fields deadline december 24 2026 apply see details https etcareers com jobs zamzam bank s c 4 job vacancies 12f565ee",
-   "ln": [
-    "banking business officer i",
-    "branch manager",
-    "customer service supervisor",
-    "district digital banking officer ii",
-    "zamzam bank is recruiting for the following positions"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T06:20:23.187042+00:00",
    "tn": "external audit manager",
@@ -5819,26 +5790,55 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T10:50:28.475857+00:00",
+   "tn": "senior accountant",
+   "bn": "job title senior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description nomaq group plc is an import export and trading company dealing in a variety of products the company is seeking a qualified experienced and responsible senior accountant to oversee its daily accoun see the original post for full details nomaq group plc verified company",
+   "ln": [
+    "job title senior accountant",
+    "job type on site permanent full time",
+    "nomaq group plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T10:50:28.475857+00:00",
+   "tn": "0",
+   "bn": "0 deadline december 31 2026 yegna m f invites qualified applicants for the following positions position 1 trainee officer education ba degree in civil engineering mechanical engineering agribusiness agricultural economics information technology information systems or related fields experience no experience is required position 2 customer service officer position 3 senior customer service officer cash position 4 senior customer service officer position 5 customer service manager i position 6 bran",
+   "ln": [
+    "branch manager iii",
+    "customer service manager i",
+    "customer service officer",
+    "senior customer service officer",
+    "senior customer service officer cash",
+    "trainee officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T10:40:24.847161+00:00",
-  "ethiojobsofficial": "2026-12-22T10:40:24.847161+00:00",
-  "ethreporterjobs": "2026-12-22T10:40:24.847161+00:00",
-  "freelance_ethio": "2026-12-22T10:40:24.847161+00:00",
-  "geezjobs_ethiopia": "2026-12-22T10:40:24.847161+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T10:40:24.847161+00:00",
-  "Ethiojobs2000": "2026-12-22T10:40:24.847161+00:00",
-  "Ethiojobshubs": "2026-12-22T10:40:24.847161+00:00",
-  "ethio_job_vacancy1": "2026-12-22T10:40:24.847161+00:00",
-  "sera7": "2026-12-22T10:40:24.847161+00:00",
-  "vacancyforallethio": "2026-12-22T10:40:24.847161+00:00",
-  "josad_software": "2026-12-22T10:40:24.847161+00:00",
-  "michujobs": "2026-12-22T10:40:24.847161+00:00",
-  "ngojobethiopia": "2026-12-22T10:40:24.847161+00:00",
-  "ngovacancy": "2026-12-22T10:40:24.847161+00:00",
-  "vacancy3": "2026-12-22T10:40:24.847161+00:00",
-  "melat_nigussie_16": "2026-12-22T10:40:24.847161+00:00"
+  "etcareersjobs": "2026-12-22T10:50:28.475857+00:00",
+  "ethiojobsofficial": "2026-12-22T10:50:28.475857+00:00",
+  "ethreporterjobs": "2026-12-22T10:50:28.475857+00:00",
+  "freelance_ethio": "2026-12-22T10:50:28.475857+00:00",
+  "geezjobs_ethiopia": "2026-12-22T10:50:28.475857+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T10:50:28.475857+00:00",
+  "Ethiojobs2000": "2026-12-22T10:50:28.475857+00:00",
+  "Ethiojobshubs": "2026-12-22T10:50:28.475857+00:00",
+  "ethio_job_vacancy1": "2026-12-22T10:50:28.475857+00:00",
+  "sera7": "2026-12-22T10:50:28.475857+00:00",
+  "vacancyforallethio": "2026-12-22T10:50:28.475857+00:00",
+  "josad_software": "2026-12-22T10:50:28.475857+00:00",
+  "michujobs": "2026-12-22T10:50:28.475857+00:00",
+  "ngojobethiopia": "2026-12-22T10:50:28.475857+00:00",
+  "ngovacancy": "2026-12-22T10:50:28.475857+00:00",
+  "vacancy3": "2026-12-22T10:50:28.475857+00:00",
+  "melat_nigussie_16": "2026-12-22T10:50:28.475857+00:00"
  },
  "alerted": {},
  "live": [
@@ -14783,6 +14783,58 @@
    "pl": "Addis Ababa",
    "tg": "#Marketing #Media #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 471,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Senior Accountant",
+   "em": "Nomaq Group PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 382,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Senior Accountant",
+   "em": "Nomaq Group PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 472,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ0 አመት እና በልምድ]የኛ ማይክሮ ፋይናንስ አዲስ የስራ ማስታወቂያ",
+   "em": "Yegna M.F",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 383,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ0 አመት እና በልምድ]የኛ ማይክሮ ፋይናንስ አዲስ የስራ ማስታወቂያ",
+   "em": "Yegna M.F",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "ethio_job_vacancy1",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
   }
