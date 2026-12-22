@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3728,
-  "ethiojobsofficial": 18879,
+  "ethiojobsofficial": 18889,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109725,
+  "freelance_ethio": 109726,
   "geezjobs_ethiopia": 26739,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
@@ -19,70 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T18:00:30.180721+00:00",
-   "tn": "business advisor intern 2 positions technoserve",
-   "bn": "business advisor intern 2 positions technoserve bachelor s degree in business finance marketing economics or a related field experience no experience required fresh graduates can apply location addis ababa nifas silk akaki kality languages amharic and english deadline december 27 2026 apply see details https etcareers com jobs business advisor intern 2 positions 04480a01",
-   "ln": [
-    "business advisor intern 2 positions technoserve",
-    "languages amharic and english"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T18:00:30.180721+00:00",
-   "tn": "business advisor intern",
-   "bn": "new jobs by technoserve jobs opportunity dec 17 2026 position business advisor intern required qualifications and experience education bachelor s degree in business administration marketing finance accounting economics entrepreneurship project management or a closely related field work experience 0 year of experience how to apply https elelanjobs com job technoserve jobs opportunity dec 17 2026 deadline december 27th 2026",
-   "ln": [
-    "business advisor intern",
-    "new jobs by technoserve jobs opportunity dec 17 2026"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T18:20:17.720388+00:00",
-   "tn": "public health specialist surveillance",
-   "bn": "deadline 12 29 2026 u s mission in addis ababa ethiopia is seeking eligible and qualified applicants position public health specialist surveillance education requirements master s degree or host country equivalent in public health health policy or epidemiology is required three years of mid to senior level public health experience in developing implementing and evaluating public health programs salary 27 171 per year how to apply online https ethiojobshub com usa embassy addis ababa vacancy 4",
-   "ln": [
-    "public health specialist surveillance"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T18:30:30.011602+00:00",
-   "tn": "altium pcb design engineer night shift",
-   "bn": "job title altium pcb design engineer night shift job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description gebeta technology trading plc is hiring an altium pcb design engineer to turn complex circuit designs into reliable production ready boards location addis ababa ethiopia onsite schedule night s see the original post for full details gebeta tech verified company",
-   "ln": [
-    "gebeta tech",
-    "job title altium pcb design engineer night shift",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-17T19:50:17.054114+00:00",
-   "tn": "collar machine operator",
-   "bn": "job title collar machine operator job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description cv is mandatory on dlmplc recruitment gmail com minimum of 2 years of experience a collar machine operator sets up runs and maintains specialized machinery that knits molds or forms collars mo see the original post for full details dlm plc verified company",
-   "ln": [
-    "applicants needed male",
-    "dlm plc",
-    "job title collar machine operator",
-    "job type on site permanent full time"
-   ],
-   "ct": [
-    "dlmplc.recruitment@gmail.com"
-   ],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-18T01:20:46.815410+00:00",
    "tn": "ai ml engineer",
@@ -5810,26 +5746,99 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T09:50:25.872382+00:00",
+   "tn": "hr officer",
+   "bn": "hr officer at new flower general trading plc categories humanresource recruitment management location burayu deadline dec 30 2026 career level junior level 1 3 years number of people required 1 requirements educational qualification and work expriencebachelor s degree in human resource management management business administration public administration or related fields minimum of 1 years of relevant work experience speaking and writing oromic language is mandatoryrequired skills and competencie",
+   "ln": [
+    "at new flower general trading plc",
+    "career level junior level 1 3 years",
+    "categories humanresource recruitment management",
+    "hr officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T09:50:25.872382+00:00",
+   "tn": "ev plant manager",
+   "bn": "ev plant manager at new flower general trading plc categories engineering location burayu deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements qualifications experience bachelor s degree in mechanical engineering electrical engineering automotive engineering industrial engineering or a related field minimum 6 years of professional and similar work experience in ev plant factory mana or senior production manager and atleast two years proven experience in man",
+   "ln": [
+    "at new flower general trading plc",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "ev plant manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T09:50:25.872382+00:00",
+   "tn": "general manager mk steel manufacturing plc",
+   "bn": "general manager mk steel manufacturing plc at talent search ethiojobs categories business administration businessdevelopment logistics transport supplychain management fmcg manufacturing location addis ababa with visits to manufacturing facilities deadline jan 01 2027 career level executive vp director experience level above 12 years requirements master s degree in business administration management engineering management or a related field is preferred bachelor s degree in business administrati",
+   "ln": [
+    "at talent search ethiojobs",
+    "career level executive vp director",
+    "general manager mk steel manufacturing plc"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T09:50:25.872382+00:00",
+   "tn": "junior liaison officer driver",
+   "bn": "junior liaison officer driver at dodai manufacturing plc categories logistics transport supplychain location addis abeba deadline jan 01 2027 career level mid level 3 5 years number of people required 2 requirements required qualificationsvalid ethiopian driver s license with a clean driving record minimum of 3 years of professional driving experience in a corporate ngo or similar environment good knowledge of addis ababa roads traffic regulations and major government and business locations abil",
+   "ln": [
+    "at dodai manufacturing plc",
+    "career level mid level 3 5 years",
+    "categories logistics transport supplychain",
+    "junior liaison officer driver",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T09:50:25.872382+00:00",
+   "tn": "female sales outbound customer service officer",
+   "bn": "job title female sales outbound customer service officer job type on site permanent full time work location addis ababa ethiopia salary compensation 16 000 etb monthly deadline january 4th 2027 description join the seri team female sales outbound customer service officer are you confident in communication are you passionate about sales can you turn a simple conversation into a successful business see the original post for full details seri skill center trading plc verified company",
+   "ln": [
+    "female sales outbound customer service officer",
+    "job title female sales outbound customer service officer",
+    "job type on site permanent full time",
+    "join the seri team",
+    "seri skill center trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T09:30:28.421979+00:00",
-  "ethiojobsofficial": "2026-12-22T09:30:28.421979+00:00",
-  "ethreporterjobs": "2026-12-22T09:30:28.421979+00:00",
-  "freelance_ethio": "2026-12-22T09:30:28.421979+00:00",
-  "geezjobs_ethiopia": "2026-12-22T09:30:28.421979+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T09:30:28.421979+00:00",
-  "Ethiojobs2000": "2026-12-22T09:30:28.421979+00:00",
-  "Ethiojobshubs": "2026-12-22T09:30:28.421979+00:00",
-  "ethio_job_vacancy1": "2026-12-22T09:30:28.421979+00:00",
-  "sera7": "2026-12-22T09:30:28.421979+00:00",
-  "vacancyforallethio": "2026-12-22T09:30:28.421979+00:00",
-  "josad_software": "2026-12-22T09:30:28.421979+00:00",
-  "michujobs": "2026-12-22T09:30:28.421979+00:00",
-  "ngojobethiopia": "2026-12-22T09:30:28.421979+00:00",
-  "ngovacancy": "2026-12-22T09:30:28.421979+00:00",
-  "vacancy3": "2026-12-22T09:30:28.421979+00:00",
-  "melat_nigussie_16": "2026-12-22T09:30:28.421979+00:00"
+  "etcareersjobs": "2026-12-22T09:50:25.872382+00:00",
+  "ethiojobsofficial": "2026-12-22T09:50:25.872382+00:00",
+  "ethreporterjobs": "2026-12-22T09:50:25.872382+00:00",
+  "freelance_ethio": "2026-12-22T09:50:25.872382+00:00",
+  "geezjobs_ethiopia": "2026-12-22T09:50:25.872382+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T09:50:25.872382+00:00",
+  "Ethiojobs2000": "2026-12-22T09:50:25.872382+00:00",
+  "Ethiojobshubs": "2026-12-22T09:50:25.872382+00:00",
+  "ethio_job_vacancy1": "2026-12-22T09:50:25.872382+00:00",
+  "sera7": "2026-12-22T09:50:25.872382+00:00",
+  "vacancyforallethio": "2026-12-22T09:50:25.872382+00:00",
+  "josad_software": "2026-12-22T09:50:25.872382+00:00",
+  "michujobs": "2026-12-22T09:50:25.872382+00:00",
+  "ngojobethiopia": "2026-12-22T09:50:25.872382+00:00",
+  "ngovacancy": "2026-12-22T09:50:25.872382+00:00",
+  "vacancy3": "2026-12-22T09:50:25.872382+00:00",
+  "melat_nigussie_16": "2026-12-22T09:50:25.872382+00:00"
  },
  "alerted": {},
  "live": [
@@ -14513,6 +14522,136 @@
    "em": "Nomaq Group PLC",
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 463,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "HR officer",
+   "em": "New Flower General Trading PLC",
+   "pl": "Burayu",
+   "tg": "#HR #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 371,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "HR officer",
+   "em": "New Flower General Trading PLC",
+   "pl": "Burayu",
+   "tg": "#HR #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 183,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "EV Plant Manager",
+   "em": "New Flower General Trading PLC",
+   "pl": "Burayu",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 372,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "EV Plant Manager",
+   "em": "New Flower General Trading PLC",
+   "pl": "Burayu",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 464,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "GENERAL MANAGER-MK STEEL MANUFACTURING PLC",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 373,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "GENERAL MANAGER-MK STEEL MANUFACTURING PLC",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 465,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Junior Liaison Officer (Driver)",
+   "em": "Dodai Manufacturing Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 374,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Junior Liaison Officer (Driver)",
+   "em": "Dodai Manufacturing Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 466,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "FEMALE SALES & OUTBOUND CUSTOMER SERVICE OFFICER",
+   "em": "Seri Skill Center Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 375,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "FEMALE SALES & OUTBOUND CUSTOMER SERVICE OFFICER",
+   "em": "Seri Skill Center Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
