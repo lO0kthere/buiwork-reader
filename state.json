@@ -3,7 +3,7 @@
   "etcareersjobs": 3727,
   "ethiojobsofficial": 18850,
   "ethreporterjobs": 4087,
-  "freelance_ethio": 109691,
+  "freelance_ethio": 109692,
   "geezjobs_ethiopia": 26724,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67088,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "hr assistant",
-   "bn": "hr assistant at precise consult international plc categories humanresource recruitment management location addis ababa deadline dec 28 2026 career level mid level 3 5 years number of people required 1 requirements qualifications and experiencebachelor s degree in human resource management management business administration or a related field at least 2 years in hr personnel administration or office administration working knowledge of ethiopian labor law and basic hr administration procedures exp",
-   "ln": [
-    "at precise consult international plc",
-    "career level mid level 3 5 years",
-    "categories humanresource recruitment management",
-    "hr assistant",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T12:20:18.684213+00:00",
    "tn": "host content creator",
@@ -5783,26 +5768,39 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T04:30:28.382209+00:00",
+   "tn": "junior accounting and finance instructor",
+   "bn": "job title junior accounting and finance instructor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description we are seeking a highly motivated and dedicated junior accounting and finance instructor to join our team qualifications bachelor s degree ba in accounting and finance with a minimum cumulative see the original post for full details sage training institute verified company",
+   "ln": [
+    "job title junior accounting and finance instructor",
+    "job type on site permanent full time",
+    "sage training institute"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T04:20:41.284605+00:00",
-  "ethiojobsofficial": "2026-12-22T04:20:41.284605+00:00",
-  "ethreporterjobs": "2026-12-22T04:20:41.284605+00:00",
-  "freelance_ethio": "2026-12-22T04:20:41.284605+00:00",
-  "geezjobs_ethiopia": "2026-12-22T04:20:41.284605+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T04:20:41.284605+00:00",
-  "Ethiojobs2000": "2026-12-22T04:20:41.284605+00:00",
-  "Ethiojobshubs": "2026-12-22T04:20:41.284605+00:00",
-  "ethio_job_vacancy1": "2026-12-22T04:20:41.284605+00:00",
-  "sera7": "2026-12-22T04:20:41.284605+00:00",
-  "vacancyforallethio": "2026-12-22T04:20:41.284605+00:00",
-  "josad_software": "2026-12-22T04:20:41.284605+00:00",
-  "michujobs": "2026-12-22T04:20:41.284605+00:00",
-  "ngojobethiopia": "2026-12-22T04:20:41.284605+00:00",
-  "ngovacancy": "2026-12-22T04:20:41.284605+00:00",
-  "vacancy3": "2026-12-22T04:20:41.284605+00:00",
-  "melat_nigussie_16": "2026-12-22T04:20:41.284605+00:00"
+  "etcareersjobs": "2026-12-22T04:30:28.382209+00:00",
+  "ethiojobsofficial": "2026-12-22T04:30:28.382209+00:00",
+  "ethreporterjobs": "2026-12-22T04:30:28.382209+00:00",
+  "freelance_ethio": "2026-12-22T04:30:28.382209+00:00",
+  "geezjobs_ethiopia": "2026-12-22T04:30:28.382209+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T04:30:28.382209+00:00",
+  "Ethiojobs2000": "2026-12-22T04:30:28.382209+00:00",
+  "Ethiojobshubs": "2026-12-22T04:30:28.382209+00:00",
+  "ethio_job_vacancy1": "2026-12-22T04:30:28.382209+00:00",
+  "sera7": "2026-12-22T04:30:28.382209+00:00",
+  "vacancyforallethio": "2026-12-22T04:30:28.382209+00:00",
+  "josad_software": "2026-12-22T04:30:28.382209+00:00",
+  "michujobs": "2026-12-22T04:30:28.382209+00:00",
+  "ngojobethiopia": "2026-12-22T04:30:28.382209+00:00",
+  "ngovacancy": "2026-12-22T04:30:28.382209+00:00",
+  "vacancy3": "2026-12-22T04:30:28.382209+00:00",
+  "melat_nigussie_16": "2026-12-22T04:30:28.382209+00:00"
  },
  "alerted": {},
  "live": [
@@ -13267,6 +13265,32 @@
    "sc": "vacancyforallethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 167,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Junior Accounting and Finance Instructor",
+   "em": "Sage Training Institute",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 319,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Junior Accounting and Finance Instructor",
+   "em": "Sage Training Institute",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
