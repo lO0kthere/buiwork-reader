@@ -3,10 +3,10 @@
   "etcareersjobs": 3727,
   "ethiojobsofficial": 18855,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109692,
+  "freelance_ethio": 109696,
   "geezjobs_ethiopia": 26726,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67091,
+  "Ethiojobs2000": 67092,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23013,
   "sera7": 28802,
@@ -19,45 +19,6 @@
   "melat_nigussie_16": 2885
  },
  "posted": [
-  {
-   "t": "2026-12-17T12:20:18.684213+00:00",
-   "tn": "program analyst coordinator at canada embassy",
-   "bn": "program analyst coordinator at canada embassy salary usd 18 266 gross per annum contract type indeterminate full time location embassy of canada to ethiopia number of vacancies 1 closing date for application 21 december 2026 education this position requires a bachelor s degree or undergraduate diploma from a legally recognized post secondary institution in any field note candidates will be required to provide proof of their education language the following languages and proficiency levels are re",
-   "ln": [
-    "closing date for application 21 december 2026",
-    "contract type indeterminate full time",
-    "program analyst coordinator at canada embassy"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T12:40:37.137175+00:00",
-   "tn": "program analyst coordinator embassy of canada",
-   "bn": "program analyst coordinator embassy of canada addis ababa full time indeterminate bachelor s degree usd 18 266 gross per year deadline december 21 2026 apply see details",
-   "ln": [
-    "addis ababa",
-    "full time indeterminate",
-    "program analyst coordinator embassy of canada",
-    "usd 18 266 gross per year"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T12:40:37.137175+00:00",
-   "tn": "food for the hungry ngo vacancy",
-   "bn": "food for the hungry ngo vacancy business development manager africa qualifications bachelor s degree in a relevant field with at least 5 years of relevant experience a master s degree is a plus extensive knowledge of and experience with business development for large complex funders such as the us government is required knowledge and experience pursuing funding from diverse public and private funders is a plus ability to travel up to 30 of time per year willingness to sometimes work outside of t",
-   "ln": [
-    "business development manager africa",
-    "fluency in english is required"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-17T12:50:18.830240+00:00",
    "tn": "graduate intern giz ethiopia",
@@ -5791,26 +5752,66 @@
    "ct": [],
    "src": "ethreporterjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T06:10:27.275640+00:00",
+   "tn": "call agent",
+   "bn": "job title call agent job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8500 etb monthly deadline january 5th 2027 description bike taxi and delivery would like to hire call agents of an entry level call agents with roles and responsibilities below 1 handling incoming and outgoing calls 2 connecting requests with dri see the original post for full details bike taxi transport and logistics service p l c verified company",
+   "ln": [
+    "applicants needed female",
+    "bike taxi transport and logistics service p l c",
+    "handling incoming and outgoing calls",
+    "job title call agent",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T06:10:27.275640+00:00",
+   "tn": "junior cameraman video editor",
+   "bn": "job title junior cameraman video editor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description junior cameraman video editor company benod consulting architects engineers brands benod interiors benod furniture location ayertena addis ababa office based field work employment type see the original post for full details benod consulting architects and engineers verified company",
+   "ln": [
+    "benod consulting architects and engineers",
+    "brands benod interiors benod furniture",
+    "employment type see the original post for full details",
+    "job title junior cameraman video editor",
+    "job type on site permanent full time",
+    "junior cameraman video editor"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T06:10:27.275640+00:00",
+   "tn": "afriwork freelance ethiopia pinned job title senior sales officer job type on site",
+   "bn": "afriwork freelance ethiopia pinned job title senior sales officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 22nd 2026 description on behalf of our client raval steel manufacturing plc we are inviting",
+   "ln": [],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T06:00:26.940940+00:00",
-  "ethiojobsofficial": "2026-12-22T06:00:26.940940+00:00",
-  "ethreporterjobs": "2026-12-22T06:00:26.940940+00:00",
-  "freelance_ethio": "2026-12-22T06:00:26.940940+00:00",
-  "geezjobs_ethiopia": "2026-12-22T06:00:26.940940+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T06:00:26.940940+00:00",
-  "Ethiojobs2000": "2026-12-22T06:00:26.940940+00:00",
-  "Ethiojobshubs": "2026-12-22T06:00:26.940940+00:00",
-  "ethio_job_vacancy1": "2026-12-22T06:00:26.940940+00:00",
-  "sera7": "2026-12-22T06:00:26.940940+00:00",
-  "vacancyforallethio": "2026-12-22T06:00:26.940940+00:00",
-  "josad_software": "2026-12-22T06:00:26.940940+00:00",
-  "michujobs": "2026-12-22T06:00:26.940940+00:00",
-  "ngojobethiopia": "2026-12-22T06:00:26.940940+00:00",
-  "ngovacancy": "2026-12-22T06:00:26.940940+00:00",
-  "vacancy3": "2026-12-22T06:00:26.940940+00:00",
-  "melat_nigussie_16": "2026-12-22T06:00:26.940940+00:00"
+  "etcareersjobs": "2026-12-22T06:10:27.275640+00:00",
+  "ethiojobsofficial": "2026-12-22T06:10:27.275640+00:00",
+  "ethreporterjobs": "2026-12-22T06:10:27.275640+00:00",
+  "freelance_ethio": "2026-12-22T06:10:27.275640+00:00",
+  "geezjobs_ethiopia": "2026-12-22T06:10:27.275640+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T06:10:27.275640+00:00",
+  "Ethiojobs2000": "2026-12-22T06:10:27.275640+00:00",
+  "Ethiojobshubs": "2026-12-22T06:10:27.275640+00:00",
+  "ethio_job_vacancy1": "2026-12-22T06:10:27.275640+00:00",
+  "sera7": "2026-12-22T06:10:27.275640+00:00",
+  "vacancyforallethio": "2026-12-22T06:10:27.275640+00:00",
+  "josad_software": "2026-12-22T06:10:27.275640+00:00",
+  "michujobs": "2026-12-22T06:10:27.275640+00:00",
+  "ngojobethiopia": "2026-12-22T06:10:27.275640+00:00",
+  "ngovacancy": "2026-12-22T06:10:27.275640+00:00",
+  "vacancy3": "2026-12-22T06:10:27.275640+00:00",
+  "melat_nigussie_16": "2026-12-22T06:10:27.275640+00:00"
  },
  "alerted": {},
  "live": [
@@ -13431,6 +13432,84 @@
    "sc": "ethiojobsofficial",
    "pd": "22 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 440,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Call Agent",
+   "em": "Bike Taxi Transport and Logistics service P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 327,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Call Agent",
+   "em": "Bike Taxi Transport and Logistics service P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 171,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Junior Cameraman & Video Editor",
+   "em": "Benod Consulting Architects & Engineers",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 328,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Junior Cameraman & Video Editor",
+   "em": "Benod Consulting Architects & Engineers",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 441,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: Senior Sales Officer Job Type: On-site...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 329,
+   "k": "text",
+   "dl": "2026-12-22",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: Senior Sales Officer Job Type: On-site...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
