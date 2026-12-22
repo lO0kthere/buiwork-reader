@@ -3,12 +3,12 @@
   "etcareersjobs": 3730,
   "ethiojobsofficial": 18930,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109781,
+  "freelance_ethio": 109784,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
-  "Ethiojobshubs": 33920,
-  "ethio_job_vacancy1": 23026,
+  "Ethiojobshubs": 33923,
+  "ethio_job_vacancy1": 23027,
   "sera7": 28809,
   "vacancyforallethio": 14632,
   "josad_software": 5926,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "ethio life and general insurance s c job vacancies 2026",
-   "bn": "ethio life and general insurance s c job vacancies 2026 ethio life and general insurance s c invites qualified applicants to apply for the following positions available positions 1 cashier secretary 2 underwriting officer i 3 branch manager i 4 takaful division manager locations addis ababa and gondar qualifications diploma ba bsc or ma msc in relevant fields depending on the position experience 1 8 years depending on the position deadline december 26 2026 apply see details https etcareers com j",
-   "ln": [
-    "available positions",
-    "branch manager i",
-    "cashier secretary",
-    "takaful division manager",
-    "underwriting officer i"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "surveyor",
-   "bn": "job title surveyor ci job type on site permanent full time work location harar ethiopia salary compensation monthly deadline january 1st 2027 description total station auto level gps gnss setting out coordinate elevation survey data see the original post for full details finot engineering and trading plc verified company",
-   "ln": [
-    "finot engineering and trading plc",
-    "job title surveyor ci",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "salesperson and host",
@@ -5839,26 +5810,58 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T17:10:27.315279+00:00",
+   "tn": "growth marketing specialist",
+   "bn": "job title growth marketing specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description we are looking for a creative energetic and data driven growth marketing specialist to take our digital presence to the next level we re building a platform in the gold market and we need someon see the original post for full details dragonfly trading plc verified company",
+   "ln": [
+    "dragonfly trading plc",
+    "job title growth marketing specialist",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T17:10:27.315279+00:00",
+   "tn": "new hope academy elementary school",
+   "bn": "vacancy announcement new hope academy elementary school new hope academy is seeking a qualified school principal to lead its elementary school in torhayloch addis ababa qualifications a degree in education educational leadership or a related field experience in teaching and school leadership fluency in spoken and written english is mandatory experience working at an international school is preferred key responsibilities lead teaching learning and school improvement support teachers and staff mon",
+   "ln": [
+    "fluency in spoken and written english is mandatory",
+    "for more information 251 902 574 777",
+    "key responsibilities",
+    "lead teaching learning and school improvement",
+    "new hope academy elementary school",
+    "oversee daily school operations and student safety",
+    "work closely with parents and guardians"
+   ],
+   "ct": [
+    "902574777"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T16:40:26.432068+00:00",
-  "ethiojobsofficial": "2026-12-22T16:40:26.432068+00:00",
-  "ethreporterjobs": "2026-12-22T16:40:26.432068+00:00",
-  "freelance_ethio": "2026-12-22T16:40:26.432068+00:00",
-  "geezjobs_ethiopia": "2026-12-22T16:40:26.432068+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T16:40:26.432068+00:00",
-  "Ethiojobs2000": "2026-12-22T16:40:26.432068+00:00",
-  "Ethiojobshubs": "2026-12-22T16:40:26.432068+00:00",
-  "ethio_job_vacancy1": "2026-12-22T16:40:26.432068+00:00",
-  "sera7": "2026-12-22T16:40:26.432068+00:00",
-  "vacancyforallethio": "2026-12-22T16:40:26.432068+00:00",
-  "josad_software": "2026-12-22T16:40:26.432068+00:00",
-  "michujobs": "2026-12-22T16:40:26.432068+00:00",
-  "ngojobethiopia": "2026-12-22T16:40:26.432068+00:00",
-  "ngovacancy": "2026-12-22T16:40:26.432068+00:00",
-  "vacancy3": "2026-12-22T16:40:26.432068+00:00",
-  "melat_nigussie_16": "2026-12-22T16:40:26.432068+00:00"
+  "etcareersjobs": "2026-12-22T17:10:27.315279+00:00",
+  "ethiojobsofficial": "2026-12-22T17:10:27.315279+00:00",
+  "ethreporterjobs": "2026-12-22T17:10:27.315279+00:00",
+  "freelance_ethio": "2026-12-22T17:10:27.315279+00:00",
+  "geezjobs_ethiopia": "2026-12-22T17:10:27.315279+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T17:10:27.315279+00:00",
+  "Ethiojobs2000": "2026-12-22T17:10:27.315279+00:00",
+  "Ethiojobshubs": "2026-12-22T17:10:27.315279+00:00",
+  "ethio_job_vacancy1": "2026-12-22T17:10:27.315279+00:00",
+  "sera7": "2026-12-22T17:10:27.315279+00:00",
+  "vacancyforallethio": "2026-12-22T17:10:27.315279+00:00",
+  "josad_software": "2026-12-22T17:10:27.315279+00:00",
+  "michujobs": "2026-12-22T17:10:27.315279+00:00",
+  "ngojobethiopia": "2026-12-22T17:10:27.315279+00:00",
+  "ngovacancy": "2026-12-22T17:10:27.315279+00:00",
+  "vacancy3": "2026-12-22T17:10:27.315279+00:00",
+  "melat_nigussie_16": "2026-12-22T17:10:27.315279+00:00"
  },
  "alerted": {},
  "live": [
@@ -16206,6 +16209,32 @@
    "em": "Afriwork Recruitment",
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 508,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Growth & Marketing Specialist",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 438,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Growth & Marketing Specialist",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
