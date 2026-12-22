@@ -3,8 +3,8 @@
   "etcareersjobs": 3728,
   "ethiojobsofficial": 18889,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109726,
-  "geezjobs_ethiopia": 26739,
+  "freelance_ethio": 109727,
+  "geezjobs_ethiopia": 26740,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33919,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-18T01:20:46.815410+00:00",
-   "tn": "ai ml engineer",
-   "bn": "ai ml engineer company the cool company remote status fully remote employment type contract openings 10 job overview we are hiring 10 ai ml engineers in addis ababa ethiopia to join our data science team on a fully remote contract you ll own business critical features end to end from the first question about the data through design implementation release and ongoing linkedin ai ml engineer josad tech jobs",
-   "ln": [
-    "ai ml engineer",
-    "employment type",
-    "fully remote",
-    "job overview",
-    "linkedin ai ml engineer josad tech jobs",
-    "remote status"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-18T05:20:22.112543+00:00",
    "tn": "new jobs by zoskal global trading jobs opportunity dec 18 2026",
@@ -5819,26 +5803,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T10:00:26.174668+00:00",
+   "tn": "civil engineer",
+   "bn": "job title civil engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description structural modeling and design assist in structural modeling analysis design and the preparation of accurate engineering drawings and technical specifications quantity surveying an see the original post for full details beam consulting architects and engineers plc verified company",
+   "ln": [
+    "beam consulting architects and engineers plc",
+    "job title civil engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T09:50:25.872382+00:00",
-  "ethiojobsofficial": "2026-12-22T09:50:25.872382+00:00",
-  "ethreporterjobs": "2026-12-22T09:50:25.872382+00:00",
-  "freelance_ethio": "2026-12-22T09:50:25.872382+00:00",
-  "geezjobs_ethiopia": "2026-12-22T09:50:25.872382+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T09:50:25.872382+00:00",
-  "Ethiojobs2000": "2026-12-22T09:50:25.872382+00:00",
-  "Ethiojobshubs": "2026-12-22T09:50:25.872382+00:00",
-  "ethio_job_vacancy1": "2026-12-22T09:50:25.872382+00:00",
-  "sera7": "2026-12-22T09:50:25.872382+00:00",
-  "vacancyforallethio": "2026-12-22T09:50:25.872382+00:00",
-  "josad_software": "2026-12-22T09:50:25.872382+00:00",
-  "michujobs": "2026-12-22T09:50:25.872382+00:00",
-  "ngojobethiopia": "2026-12-22T09:50:25.872382+00:00",
-  "ngovacancy": "2026-12-22T09:50:25.872382+00:00",
-  "vacancy3": "2026-12-22T09:50:25.872382+00:00",
-  "melat_nigussie_16": "2026-12-22T09:50:25.872382+00:00"
+  "etcareersjobs": "2026-12-22T10:00:26.174668+00:00",
+  "ethiojobsofficial": "2026-12-22T10:00:26.174668+00:00",
+  "ethreporterjobs": "2026-12-22T10:00:26.174668+00:00",
+  "freelance_ethio": "2026-12-22T10:00:26.174668+00:00",
+  "geezjobs_ethiopia": "2026-12-22T10:00:26.174668+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T10:00:26.174668+00:00",
+  "Ethiojobs2000": "2026-12-22T10:00:26.174668+00:00",
+  "Ethiojobshubs": "2026-12-22T10:00:26.174668+00:00",
+  "ethio_job_vacancy1": "2026-12-22T10:00:26.174668+00:00",
+  "sera7": "2026-12-22T10:00:26.174668+00:00",
+  "vacancyforallethio": "2026-12-22T10:00:26.174668+00:00",
+  "josad_software": "2026-12-22T10:00:26.174668+00:00",
+  "michujobs": "2026-12-22T10:00:26.174668+00:00",
+  "ngojobethiopia": "2026-12-22T10:00:26.174668+00:00",
+  "ngovacancy": "2026-12-22T10:00:26.174668+00:00",
+  "vacancy3": "2026-12-22T10:00:26.174668+00:00",
+  "melat_nigussie_16": "2026-12-22T10:00:26.174668+00:00"
  },
  "alerted": {},
  "live": [
@@ -14655,6 +14652,32 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 184,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Civil Engineer",
+   "em": "BEAM Consulting Architects and Engineers plc",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 376,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Civil Engineer",
+   "em": "BEAM Consulting Architects and Engineers plc",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
