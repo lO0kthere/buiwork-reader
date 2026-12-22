@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33919,
   "ethio_job_vacancy1": 23024,
   "sera7": 28809,
-  "vacancyforallethio": 14625,
+  "vacancyforallethio": 14632,
   "josad_software": 5926,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T19:05:45.912258+00:00",
-   "tn": "ii",
-   "bn": "job title ii job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description 5 accounts payable and receivable bank reconciliation cash management financial reports tax see the original post for full details finot engineering and trading plc verified company",
-   "ln": [
-    "finot engineering and trading plc",
-    "job title ii",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-18T19:05:45.912258+00:00",
    "tn": "senior cost contract engineer",
@@ -5838,26 +5825,43 @@
    ],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T15:30:26.589155+00:00",
+   "tn": "population services international psi",
+   "bn": "population services international psi manager business development and sustainability addis ababa master s degree in business administration mba business management health administration health economics public health healthcare management or other relevant fields at least five years of demonstrated professional experience in healthcare facility management healthcare business development business management or related fields at least 7 years including at least 3 years in a senior facility manage",
+   "ln": [
+    "addis ababa",
+    "by following our 3 step application process",
+    "institutionalization in the subject line",
+    "manager business development and sustainability",
+    "population services international psi"
+   ],
+   "ct": [
+    "recruitment@psiet.org"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T15:20:25.757411+00:00",
-  "ethiojobsofficial": "2026-12-22T15:20:25.757411+00:00",
-  "ethreporterjobs": "2026-12-22T15:20:25.757411+00:00",
-  "freelance_ethio": "2026-12-22T15:20:25.757411+00:00",
-  "geezjobs_ethiopia": "2026-12-22T15:20:25.757411+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T15:20:25.757411+00:00",
-  "Ethiojobs2000": "2026-12-22T15:20:25.757411+00:00",
-  "Ethiojobshubs": "2026-12-22T15:20:25.757411+00:00",
-  "ethio_job_vacancy1": "2026-12-22T15:20:25.757411+00:00",
-  "sera7": "2026-12-22T15:20:25.757411+00:00",
-  "vacancyforallethio": "2026-12-22T15:20:25.757411+00:00",
-  "josad_software": "2026-12-22T15:20:25.757411+00:00",
-  "michujobs": "2026-12-22T15:20:25.757411+00:00",
-  "ngojobethiopia": "2026-12-22T15:20:25.757411+00:00",
-  "ngovacancy": "2026-12-22T15:20:25.757411+00:00",
-  "vacancy3": "2026-12-22T15:20:25.757411+00:00",
-  "melat_nigussie_16": "2026-12-22T15:20:25.757411+00:00"
+  "etcareersjobs": "2026-12-22T15:30:26.589155+00:00",
+  "ethiojobsofficial": "2026-12-22T15:30:26.589155+00:00",
+  "ethreporterjobs": "2026-12-22T15:30:26.589155+00:00",
+  "freelance_ethio": "2026-12-22T15:30:26.589155+00:00",
+  "geezjobs_ethiopia": "2026-12-22T15:30:26.589155+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T15:30:26.589155+00:00",
+  "Ethiojobs2000": "2026-12-22T15:30:26.589155+00:00",
+  "Ethiojobshubs": "2026-12-22T15:30:26.589155+00:00",
+  "ethio_job_vacancy1": "2026-12-22T15:30:26.589155+00:00",
+  "sera7": "2026-12-22T15:30:26.589155+00:00",
+  "vacancyforallethio": "2026-12-22T15:30:26.589155+00:00",
+  "josad_software": "2026-12-22T15:30:26.589155+00:00",
+  "michujobs": "2026-12-22T15:30:26.589155+00:00",
+  "ngojobethiopia": "2026-12-22T15:30:26.589155+00:00",
+  "ngovacancy": "2026-12-22T15:30:26.589155+00:00",
+  "vacancy3": "2026-12-22T15:30:26.589155+00:00",
+  "melat_nigussie_16": "2026-12-22T15:30:26.589155+00:00"
  },
  "alerted": {},
  "live": [
