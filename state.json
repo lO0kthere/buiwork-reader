@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18862,
+  "ethiojobsofficial": 18864,
   "ethreporterjobs": 4088,
   "freelance_ethio": 109711,
-  "geezjobs_ethiopia": 26726,
+  "geezjobs_ethiopia": 26727,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33917,
-  "ethio_job_vacancy1": 23014,
+  "ethio_job_vacancy1": 23015,
   "sera7": 28808,
-  "vacancyforallethio": 14602,
+  "vacancyforallethio": 14603,
   "josad_software": 5924,
   "michujobs": 8325,
   "ngojobethiopia": 1314,
@@ -19,53 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "reservation sales support officer",
-   "bn": "job title reservation sales support officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 23rd 2026 description key responsibilities process hotel and travel reservations handle booking confirmations amendments and cancellations communicate with suppliers and clients regarding reservations maintain accura see the original post for full details busiva tour and travel plc verified company",
-   "ln": [
-    "applicants needed female",
-    "busiva tour and travel plc",
-    "communicate with suppliers and clients regarding reservations",
-    "handle booking confirmations amendments and cancellations",
-    "job title reservation sales support officer",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "maintain accura see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "import export documentation officer",
-   "bn": "job title import export documentation officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description we are looking for a detail oriented import export documentation officer to prepare verify and track all documents for our import and export shipments you will make sure every shipment moves through see the original post for full details etete business group plc verified company",
-   "ln": [
-    "etete business group plc",
-    "job title import export documentation officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T13:20:19.034781+00:00",
-   "tn": "junior hr",
-   "bn": "job title junior hr job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 010 etb fixed one time deadline january 3rd 2027 description job summary we are looking for a motivated and detail oriented junior hr officer to support the human resources department in daily hr operations and administrative activities key responsibilities see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job summary",
-    "job title junior hr",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-17T13:20:19.034781+00:00",
    "tn": "secretary",
@@ -5810,26 +5763,67 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T07:40:27.040037+00:00",
+   "tn": "maintenance planner",
+   "bn": "maintenance planner at repi soap detergent plc categories engineering fmcg manufacturing location addis ababa deadline dec 28 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements qualification requirementsbsc msc degree mechanical or electrical engineering degree or equivalent degree3 6 years experience in a maintenance planner or maintenance role within manufacturing or fmcg industry",
+   "ln": [
+    "at repi soap detergent plc",
+    "career level mid level 3 5 years",
+    "categories engineering fmcg manufacturing",
+    "maintenance planner",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-22T07:40:27.040037+00:00",
+   "tn": "deputy chief financial officer deputy cfo",
+   "bn": "deputy chief financial officer deputy cfo at kerchanshe trading company categories accounting finance location addis ababa deadline dec 28 2026 career level senior executive c level number of people required 1 requirements qualification and skillseducationmaster s degree in accounting finance financial management business administration or a related field bachelor s degree in accounting finance or a related discipline experienceminimum of 12 15 years of progressive professional experience in fin",
+   "ln": [
+    "career level senior executive c level",
+    "categories accounting finance",
+    "deputy chief financial officer deputy cfo",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T07:40:27.040037+00:00",
+   "tn": "alem group job vacancy announcement",
+   "bn": "alem group job vacancy announcement deadline january 10 2027 alem group invites qualified competent and motivated candidates to apply for the following vacant positions position 1 senior accountant qualifications bachelor s degree in accounting finance or a related field minimum of 5 years of relevant work experience preferably in a senior accounting role position 2 it officer qualifications bachelor s degree in information technology computer science software engineering or a related field mini",
+   "ln": [
+    "it officer",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T07:30:22.081624+00:00",
-  "ethiojobsofficial": "2026-12-22T07:30:22.081624+00:00",
-  "ethreporterjobs": "2026-12-22T07:30:22.081624+00:00",
-  "freelance_ethio": "2026-12-22T07:30:22.081624+00:00",
-  "geezjobs_ethiopia": "2026-12-22T07:30:22.081624+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T07:30:22.081624+00:00",
-  "Ethiojobs2000": "2026-12-22T07:30:22.081624+00:00",
-  "Ethiojobshubs": "2026-12-22T07:30:22.081624+00:00",
-  "ethio_job_vacancy1": "2026-12-22T07:30:22.081624+00:00",
-  "sera7": "2026-12-22T07:30:22.081624+00:00",
-  "vacancyforallethio": "2026-12-22T07:30:22.081624+00:00",
-  "josad_software": "2026-12-22T07:30:22.081624+00:00",
-  "michujobs": "2026-12-22T07:30:22.081624+00:00",
-  "ngojobethiopia": "2026-12-22T07:30:22.081624+00:00",
-  "ngovacancy": "2026-12-22T07:30:22.081624+00:00",
-  "vacancy3": "2026-12-22T07:30:22.081624+00:00",
-  "melat_nigussie_16": "2026-12-22T07:30:22.081624+00:00"
+  "etcareersjobs": "2026-12-22T07:40:27.040037+00:00",
+  "ethiojobsofficial": "2026-12-22T07:40:27.040037+00:00",
+  "ethreporterjobs": "2026-12-22T07:40:27.040037+00:00",
+  "freelance_ethio": "2026-12-22T07:40:27.040037+00:00",
+  "geezjobs_ethiopia": "2026-12-22T07:40:27.040037+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T07:40:27.040037+00:00",
+  "Ethiojobs2000": "2026-12-22T07:40:27.040037+00:00",
+  "Ethiojobshubs": "2026-12-22T07:40:27.040037+00:00",
+  "ethio_job_vacancy1": "2026-12-22T07:40:27.040037+00:00",
+  "sera7": "2026-12-22T07:40:27.040037+00:00",
+  "vacancyforallethio": "2026-12-22T07:40:27.040037+00:00",
+  "josad_software": "2026-12-22T07:40:27.040037+00:00",
+  "michujobs": "2026-12-22T07:40:27.040037+00:00",
+  "ngojobethiopia": "2026-12-22T07:40:27.040037+00:00",
+  "ngovacancy": "2026-12-22T07:40:27.040037+00:00",
+  "vacancy3": "2026-12-22T07:40:27.040037+00:00",
+  "melat_nigussie_16": "2026-12-22T07:40:27.040037+00:00"
  },
  "alerted": {},
  "live": [
@@ -13892,6 +13886,84 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 177,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Maintenance Planner",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 345,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Maintenance Planner",
+   "em": "Repi Soap & Detergent PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 449,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Deputy Chief Financial Officer (Deputy CFO)",
+   "em": "Kerchanshe Trading Company",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 346,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Deputy Chief Financial Officer (Deputy CFO)",
+   "em": "Kerchanshe Trading Company",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 178,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Alem Group Job Vacancy Announcement",
+   "em": "Alem Group",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 347,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Alem Group Job Vacancy Announcement",
+   "em": "Alem Group",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
