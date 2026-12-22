@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3727,
-  "ethiojobsofficial": 18866,
+  "ethiojobsofficial": 18868,
   "ethreporterjobs": 4088,
-  "freelance_ethio": 109713,
+  "freelance_ethio": 109715,
   "geezjobs_ethiopia": 26727,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67095,
   "Ethiojobshubs": 33917,
   "ethio_job_vacancy1": 23015,
   "sera7": 28808,
-  "vacancyforallethio": 14603,
+  "vacancyforallethio": 14610,
   "josad_software": 5924,
   "michujobs": 8325,
   "ngojobethiopia": 1314,
@@ -19,51 +19,6 @@
   "melat_nigussie_16": 2886
  },
  "posted": [
-  {
-   "t": "2026-12-17T13:40:16.898143+00:00",
-   "tn": "nurse",
-   "bn": "job title nurse job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description chairside workflow support infection control safety patient comfort reassurance",
-   "ln": [
-    "applicants needed female",
-    "chairside workflow support",
-    "infection control safety",
-    "job title nurse",
-    "job type on site permanent full time",
-    "patient comfort reassurance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-17T13:40:16.898143+00:00",
-   "tn": "client success account executive",
-   "bn": "job title client success account executive job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description about revo solutions plc revo solutions plc provides branding marketing digital technology creative video event and printing services we seek a proactive client focused client success accou see the original post for full details revo solutions plc verified company",
-   "ln": [
-    "about revo solutions plc",
-    "job title client success account executive",
-    "job type on site permanent full time",
-    "revo solutions plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-17T13:50:30.536768+00:00",
-   "tn": "jr environmental health officer",
-   "bn": "jr environmental health officer at teklehaimanot general hospital categories healthcare location somale tera addis ababa deadline dec 30 2026 career level entry level fresh graduate experience level 0 1 years number of people required 1 requirements qualifications bsc environmental health and related fieldsexperiences 0 year and above work experience",
-   "ln": [
-    "at teklehaimanot general hospital",
-    "career level entry level fresh graduate",
-    "categories healthcare",
-    "jr environmental health officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-17T13:50:30.536768+00:00",
    "tn": "executive secretary",
@@ -5805,26 +5760,68 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-22T08:00:30.482894+00:00",
+   "tn": "senior sales and marketing officer",
+   "bn": "job title senior sales and marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description key responsibilities develop and implement effective sales and marketing strategies identify new market opportunities and expand the customer base promote the company s manufactu see the original post for full details sinega manufacturing plc verified company",
+   "ln": [
+    "develop and implement effective sales and marketing strategies",
+    "identify new market opportunities and expand the customer base",
+    "job title senior sales and marketing officer",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "sinega manufacturing plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-22T08:00:30.482894+00:00",
+   "tn": "project accountant",
+   "bn": "position project accountant salary 51 863 required number 2 gender both place of work debre berhan chageni stream cluster required qualifications education experience degrees msc ma bsc or ba in accounting accounting and finance or financial management experience 3 years for msc ma or 5 years for bsc ba of relevant experience in a non governmental organization ngo or donor funded project environment mandatory requirement at least 2 years of direct ngo experience is required deadline december 28 ",
+   "ln": [
+    "place of work debre berhan chageni stream cluster",
+    "project accountant",
+    "required number 2"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-22T08:00:30.482894+00:00",
+   "tn": "internal and external vacancy announcement",
+   "bn": "internal and external vacancy announcement engineering corporation of oromia would like to invite qualified and competent professionals on the following positions 1 project manager pm 01 2 senior geotechnical engineer sge 02 3 resident engineer re 03 deadline december 26 2026 positions detail and to apply visit eco corporate careers website https careers ecoet org",
+   "ln": [
+    "project manager pm 01",
+    "resident engineer re 03",
+    "senior geotechnical engineer sge 02"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-22T07:50:38.268720+00:00",
-  "ethiojobsofficial": "2026-12-22T07:50:38.268720+00:00",
-  "ethreporterjobs": "2026-12-22T07:50:38.268720+00:00",
-  "freelance_ethio": "2026-12-22T07:50:38.268720+00:00",
-  "geezjobs_ethiopia": "2026-12-22T07:50:38.268720+00:00",
-  "Ethiojob1Vacancy": "2026-12-22T07:50:38.268720+00:00",
-  "Ethiojobs2000": "2026-12-22T07:50:38.268720+00:00",
-  "Ethiojobshubs": "2026-12-22T07:50:38.268720+00:00",
-  "ethio_job_vacancy1": "2026-12-22T07:50:38.268720+00:00",
-  "sera7": "2026-12-22T07:50:38.268720+00:00",
-  "vacancyforallethio": "2026-12-22T07:50:38.268720+00:00",
-  "josad_software": "2026-12-22T07:50:38.268720+00:00",
-  "michujobs": "2026-12-22T07:50:38.268720+00:00",
-  "ngojobethiopia": "2026-12-22T07:50:38.268720+00:00",
-  "ngovacancy": "2026-12-22T07:50:38.268720+00:00",
-  "vacancy3": "2026-12-22T07:50:38.268720+00:00",
-  "melat_nigussie_16": "2026-12-22T07:50:38.268720+00:00"
+  "etcareersjobs": "2026-12-22T08:00:30.482894+00:00",
+  "ethiojobsofficial": "2026-12-22T08:00:30.482894+00:00",
+  "ethreporterjobs": "2026-12-22T08:00:30.482894+00:00",
+  "freelance_ethio": "2026-12-22T08:00:30.482894+00:00",
+  "geezjobs_ethiopia": "2026-12-22T08:00:30.482894+00:00",
+  "Ethiojob1Vacancy": "2026-12-22T08:00:30.482894+00:00",
+  "Ethiojobs2000": "2026-12-22T08:00:30.482894+00:00",
+  "Ethiojobshubs": "2026-12-22T08:00:30.482894+00:00",
+  "ethio_job_vacancy1": "2026-12-22T08:00:30.482894+00:00",
+  "sera7": "2026-12-22T08:00:30.482894+00:00",
+  "vacancyforallethio": "2026-12-22T08:00:30.482894+00:00",
+  "josad_software": "2026-12-22T08:00:30.482894+00:00",
+  "michujobs": "2026-12-22T08:00:30.482894+00:00",
+  "ngojobethiopia": "2026-12-22T08:00:30.482894+00:00",
+  "ngovacancy": "2026-12-22T08:00:30.482894+00:00",
+  "vacancy3": "2026-12-22T08:00:30.482894+00:00",
+  "melat_nigussie_16": "2026-12-22T08:00:30.482894+00:00"
  },
  "alerted": {},
  "live": [
@@ -14043,6 +14040,84 @@
    "sc": "freelance_ethio",
    "pd": "22 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 453,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Senior Sales and Marketing Officer",
+   "em": "SINEGA MANUFACTURING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 351,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Senior Sales and Marketing Officer",
+   "em": "SINEGA MANUFACTURING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 95,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Project Accountant",
+   "em": "",
+   "pl": "Debre Berhan & Chageni stream Cluster",
+   "tg": "#NGO #Accounting #Other",
+   "sc": "vacancyforallethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 352,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Project Accountant",
+   "em": "",
+   "pl": "Debre Berhan & Chageni stream Cluster",
+   "tg": "#NGO #Accounting #Other",
+   "sc": "vacancyforallethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 96,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Internal and External Vacancy Announcement",
+   "em": "Internal and External",
+   "pl": "",
+   "tg": "#Program",
+   "sc": "vacancyforallethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 353,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Internal and External Vacancy Announcement",
+   "em": "Internal and External",
+   "pl": "",
+   "tg": "#Program",
+   "sc": "vacancyforallethio",
+   "pd": "22 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
