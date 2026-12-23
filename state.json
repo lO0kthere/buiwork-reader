@@ -3,7 +3,7 @@
   "etcareersjobs": 3737,
   "ethiojobsofficial": 18993,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109857,
+  "freelance_ethio": 109858,
   "geezjobs_ethiopia": 26766,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "new jobs by nyala insurance share company jobs opportunity dec 21 2026",
-   "bn": "new jobs by nyala insurance share company jobs opportunity dec 21 2026 position 1 librarian position 2 senior officer asset management position 3 assistant cx hub manager grade v life health position 4 manager cx hub grade v life health how to apply https elelanjobs com job nyala insurance share company jobs opportunity dec 21 2026 deadline december 26 2026",
-   "ln": [
-    "assistant cx hub manager grade v life health",
-    "manager cx hub grade v life health",
-    "senior officer asset management"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T06:40:22.340554+00:00",
    "tn": "new jobs by nib international bank jobs opportunity dec 21 2026",
@@ -5826,26 +5813,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T17:30:25.765161+00:00",
+   "tn": "field sales officer merchant acquisition",
+   "bn": "job title field sales officer merchant acquisition job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description about lehisab lehisab is a growing ethiopian technology company based in bole addis ababa we help businesses accept digital payments track their sales and run their operations with confidence we r see the original post for full details lehisab technologies verified company",
+   "ln": [
+    "about lehisab",
+    "job title field sales officer merchant acquisition",
+    "job type hybrid permanent full time",
+    "lehisab technologies",
+    "we r see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T17:10:26.524566+00:00",
-  "ethiojobsofficial": "2026-12-23T17:10:26.524566+00:00",
-  "ethreporterjobs": "2026-12-23T17:10:26.524566+00:00",
-  "freelance_ethio": "2026-12-23T17:10:26.524566+00:00",
-  "geezjobs_ethiopia": "2026-12-23T17:10:26.524566+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T17:10:26.524566+00:00",
-  "Ethiojobs2000": "2026-12-23T17:10:26.524566+00:00",
-  "Ethiojobshubs": "2026-12-23T17:10:26.524566+00:00",
-  "ethio_job_vacancy1": "2026-12-23T17:10:26.524566+00:00",
-  "sera7": "2026-12-23T17:10:26.524566+00:00",
-  "vacancyforallethio": "2026-12-23T17:10:26.524566+00:00",
-  "josad_software": "2026-12-23T17:10:26.524566+00:00",
-  "michujobs": "2026-12-23T17:10:26.524566+00:00",
-  "ngojobethiopia": "2026-12-23T17:10:26.524566+00:00",
-  "ngovacancy": "2026-12-23T17:10:26.524566+00:00",
-  "vacancy3": "2026-12-23T17:10:26.524566+00:00",
-  "melat_nigussie_16": "2026-12-23T17:10:26.524566+00:00"
+  "etcareersjobs": "2026-12-23T17:30:25.765161+00:00",
+  "ethiojobsofficial": "2026-12-23T17:30:25.765161+00:00",
+  "ethreporterjobs": "2026-12-23T17:30:25.765161+00:00",
+  "freelance_ethio": "2026-12-23T17:30:25.765161+00:00",
+  "geezjobs_ethiopia": "2026-12-23T17:30:25.765161+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T17:30:25.765161+00:00",
+  "Ethiojobs2000": "2026-12-23T17:30:25.765161+00:00",
+  "Ethiojobshubs": "2026-12-23T17:30:25.765161+00:00",
+  "ethio_job_vacancy1": "2026-12-23T17:30:25.765161+00:00",
+  "sera7": "2026-12-23T17:30:25.765161+00:00",
+  "vacancyforallethio": "2026-12-23T17:30:25.765161+00:00",
+  "josad_software": "2026-12-23T17:30:25.765161+00:00",
+  "michujobs": "2026-12-23T17:30:25.765161+00:00",
+  "ngojobethiopia": "2026-12-23T17:30:25.765161+00:00",
+  "ngovacancy": "2026-12-23T17:30:25.765161+00:00",
+  "vacancy3": "2026-12-23T17:30:25.765161+00:00",
+  "melat_nigussie_16": "2026-12-23T17:30:25.765161+00:00"
  },
  "alerted": {},
  "live": [
@@ -19158,6 +19160,32 @@
    "pl": "",
    "tg": "#Accounting",
    "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 586,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Field Sales Officer (Merchant Acquisition)",
+   "em": "Lehisab Technologies",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 577,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Field Sales Officer (Merchant Acquisition)",
+   "em": "Lehisab Technologies",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
   }
