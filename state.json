@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33951,
-  "ethio_job_vacancy1": 23042,
+  "ethio_job_vacancy1": 23043,
   "sera7": 28831,
   "vacancyforallethio": 14647,
   "josad_software": 5937,
@@ -19,24 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "operations manager general trading business",
-   "bn": "job title operations manager general trading business job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 4th 2027 description position operations manager general trading business development industry general trading import distribution number of vacancies 1 experience required minimum 5 years job summary we are see the original post for full details domino marketing solutions verified company",
-   "ln": [
-    "applicants needed male",
-    "domino marketing solutions",
-    "industry general trading import distribution",
-    "job summary",
-    "job title operations manager general trading business",
-    "job type on site permanent full time",
-    "operations manager general trading business development",
-    "we are see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T06:40:22.340554+00:00",
    "tn": "plumbing electrician technician",
@@ -5834,26 +5816,38 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T16:00:37.846005+00:00",
+   "tn": "junior legal officer",
+   "bn": "0 deadline december 26 2026 global insurance wants to recruit the following professionals position junior legal officer education ba in law llb experience fresh graduates are encouraged to apply no prior work experience is required how to apply online https ethiojobshub com global insurance vacancy fresh graduates 6",
+   "ln": [
+    "global insurance wants to recruit the following professionals",
+    "junior legal officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T15:40:26.336965+00:00",
-  "ethiojobsofficial": "2026-12-23T15:40:26.336965+00:00",
-  "ethreporterjobs": "2026-12-23T15:40:26.336965+00:00",
-  "freelance_ethio": "2026-12-23T15:40:26.336965+00:00",
-  "geezjobs_ethiopia": "2026-12-23T15:40:26.336965+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T15:40:26.336965+00:00",
-  "Ethiojobs2000": "2026-12-23T15:40:26.336965+00:00",
-  "Ethiojobshubs": "2026-12-23T15:40:26.336965+00:00",
-  "ethio_job_vacancy1": "2026-12-23T15:40:26.336965+00:00",
-  "sera7": "2026-12-23T15:40:26.336965+00:00",
-  "vacancyforallethio": "2026-12-23T15:40:26.336965+00:00",
-  "josad_software": "2026-12-23T15:40:26.336965+00:00",
-  "michujobs": "2026-12-23T15:40:26.336965+00:00",
-  "ngojobethiopia": "2026-12-23T15:40:26.336965+00:00",
-  "ngovacancy": "2026-12-23T15:40:26.336965+00:00",
-  "vacancy3": "2026-12-23T15:40:26.336965+00:00",
-  "melat_nigussie_16": "2026-12-23T15:40:26.336965+00:00"
+  "etcareersjobs": "2026-12-23T16:00:37.846005+00:00",
+  "ethiojobsofficial": "2026-12-23T16:00:37.846005+00:00",
+  "ethreporterjobs": "2026-12-23T16:00:37.846005+00:00",
+  "freelance_ethio": "2026-12-23T16:00:37.846005+00:00",
+  "geezjobs_ethiopia": "2026-12-23T16:00:37.846005+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T16:00:37.846005+00:00",
+  "Ethiojobs2000": "2026-12-23T16:00:37.846005+00:00",
+  "Ethiojobshubs": "2026-12-23T16:00:37.846005+00:00",
+  "ethio_job_vacancy1": "2026-12-23T16:00:37.846005+00:00",
+  "sera7": "2026-12-23T16:00:37.846005+00:00",
+  "vacancyforallethio": "2026-12-23T16:00:37.846005+00:00",
+  "josad_software": "2026-12-23T16:00:37.846005+00:00",
+  "michujobs": "2026-12-23T16:00:37.846005+00:00",
+  "ngojobethiopia": "2026-12-23T16:00:37.846005+00:00",
+  "ngovacancy": "2026-12-23T16:00:37.846005+00:00",
+  "vacancy3": "2026-12-23T16:00:37.846005+00:00",
+  "melat_nigussie_16": "2026-12-23T16:00:37.846005+00:00"
  },
  "alerted": {},
  "live": [
@@ -19010,6 +19004,32 @@
    "pl": "Hawassa",
    "tg": "#Accounting #Hawassa",
    "sc": "vacancyforallethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 583,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior Legal Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 571,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior Legal Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "ethio_job_vacancy1",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
   }
