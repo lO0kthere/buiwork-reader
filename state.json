@@ -1,17 +1,17 @@
 {
  "last_id": {
   "etcareersjobs": 3734,
-  "ethiojobsofficial": 18958,
+  "ethiojobsofficial": 18960,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109825,
+  "freelance_ethio": 109826,
   "geezjobs_ethiopia": 26761,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33949,
-  "ethio_job_vacancy1": 23034,
+  "ethio_job_vacancy1": 23035,
   "sera7": 28831,
-  "vacancyforallethio": 14641,
-  "josad_software": 5932,
+  "vacancyforallethio": 14642,
+  "josad_software": 5933,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
@@ -19,45 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "medical outreach referral development officer",
-   "bn": "new leaf medical complex job vacancy deadline january 17 2027 new leaf medical complex nlmc is a fast growing multidisciplinary healthcare institution position medical outreach referral development officer education bachelor s degree or higher in medicine public health health officer health services management or another relevant healthcare related field experience 0 1 year of experience experience in healthcare marketing medical outreach business development referral coordination public health ",
-   "ln": [
-    "employment type contract 3 months renewable based on performance",
-    "medical outreach referral development officer",
-    "required no 20"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "world vision ethiopia job vacancies",
-   "bn": "world vision ethiopia job vacancies location afar tigray and sekota sekota zuria deadline december 20 2026 1 multi purpose cash assistance officer afar 2 multi purpose cash assistance officer tigray 3 education in emergency officer 4 social worker 5 child protection and gender based violence officer more info apply https hagerejobs com ethiopia job type ethiopia q world",
-   "ln": [
-    "multi purpose cash assistance officer afar",
-    "multi purpose cash assistance officer tigray",
-    "social worker"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "plan international ethiopia job vacancies",
-   "bn": "plan international ethiopia job vacancies location afar and somali regional state deadline december 23 2026 1 senior tsfp technical facilitator 2 logistics assistant warehouse and asset 3 finance assistant more info apply https hagerejobs com ethiopia job type ethiopia q plan",
-   "ln": [
-    "finance assistant",
-    "logistics assistant warehouse and asset",
-    "senior tsfp technical facilitator"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-19T20:38:30.887417+00:00",
    "tn": "new jobs by seed microfinance institution jobs opportunity dec 19 2026",
@@ -5852,26 +5813,81 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T11:30:31.581382+00:00",
+   "tn": "developer",
+   "bn": "job title developer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description job vacancy software web developer we are hiring a skilled developer to develop and maintain websites software applications and business management systems requirements degree in computer see the original post for full details",
+   "ln": [
+    "job title developer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T11:30:31.581382+00:00",
+   "tn": "1 main teachers",
+   "bn": "we are hiring 1 main teachers minimum of 1 year of teaching experience in early years education good knowledge of phonics and early literacy development excellent english communication skills mandatory child friendly patient caring and enthusiastic strong classroom management skills ability to deliver creative interactive play based lessons 2 assistant teachers no previous teaching experience required excellent english communication skills mandatory young energetic creative and enthusiastic natu",
+   "ln": [
+    "a professional and well prepared cv is required",
+    "ability to deliver creative interactive play based lessons",
+    "addis ababa bisrate gabriel abo street",
+    "assistant teachers",
+    "child friendly patient caring and enthusiastic",
+    "december 27 2026",
+    "excellent english communication skills mandatory",
+    "female applicants only",
+    "good knowledge of phonics and early literacy development",
+    "main teachers",
+    "naturally child friendly caring and patient",
+    "passion for working with young children",
+    "send your professional cv to",
+    "strong classroom management skills",
+    "telegram 251931119999",
+    "we are hiring",
+    "young energetic creative and enthusiastic"
+   ],
+   "ct": [
+    "931119999"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T11:30:31.581382+00:00",
+   "tn": "developer",
+   "bn": "developer deadline dec 30 2026 salary monthly job type full time job vacancy software web developer we are hiring a skilled developer to develop and maintain websites software applications and business management systems requirements degree in computer science it or related fields experience in software and website development knowledge of front end back end and databases strong problem s freelance ethio developer josad tech jobs",
+   "ln": [
+    "freelance ethio developer josad tech jobs",
+    "job type full time",
+    "knowledge of front end back end and databases",
+    "strong problem s"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T11:20:23.320171+00:00",
-  "ethiojobsofficial": "2026-12-23T11:20:23.320171+00:00",
-  "ethreporterjobs": "2026-12-23T11:20:23.320171+00:00",
-  "freelance_ethio": "2026-12-23T11:20:23.320171+00:00",
-  "geezjobs_ethiopia": "2026-12-23T11:20:23.320171+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T11:20:23.320171+00:00",
-  "Ethiojobs2000": "2026-12-23T11:20:23.320171+00:00",
-  "Ethiojobshubs": "2026-12-23T11:20:23.320171+00:00",
-  "ethio_job_vacancy1": "2026-12-23T11:20:23.320171+00:00",
-  "sera7": "2026-12-23T11:20:23.320171+00:00",
-  "vacancyforallethio": "2026-12-23T11:20:23.320171+00:00",
-  "josad_software": "2026-12-23T11:20:23.320171+00:00",
-  "michujobs": "2026-12-23T11:20:23.320171+00:00",
-  "ngojobethiopia": "2026-12-23T11:20:23.320171+00:00",
-  "ngovacancy": "2026-12-23T11:20:23.320171+00:00",
-  "vacancy3": "2026-12-23T11:20:23.320171+00:00",
-  "melat_nigussie_16": "2026-12-23T11:20:23.320171+00:00"
+  "etcareersjobs": "2026-12-23T11:30:31.581382+00:00",
+  "ethiojobsofficial": "2026-12-23T11:30:31.581382+00:00",
+  "ethreporterjobs": "2026-12-23T11:30:31.581382+00:00",
+  "freelance_ethio": "2026-12-23T11:30:31.581382+00:00",
+  "geezjobs_ethiopia": "2026-12-23T11:30:31.581382+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T11:30:31.581382+00:00",
+  "Ethiojobs2000": "2026-12-23T11:30:31.581382+00:00",
+  "Ethiojobshubs": "2026-12-23T11:30:31.581382+00:00",
+  "ethio_job_vacancy1": "2026-12-23T11:30:31.581382+00:00",
+  "sera7": "2026-12-23T11:30:31.581382+00:00",
+  "vacancyforallethio": "2026-12-23T11:30:31.581382+00:00",
+  "josad_software": "2026-12-23T11:30:31.581382+00:00",
+  "michujobs": "2026-12-23T11:30:31.581382+00:00",
+  "ngojobethiopia": "2026-12-23T11:30:31.581382+00:00",
+  "ngovacancy": "2026-12-23T11:30:31.581382+00:00",
+  "vacancy3": "2026-12-23T11:30:31.581382+00:00",
+  "melat_nigussie_16": "2026-12-23T11:30:31.581382+00:00"
  },
  "alerted": {},
  "live": [
@@ -17782,6 +17798,58 @@
    "sc": "etcareersjobs",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 213,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Developer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 519,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Developer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 215,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Developer",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 521,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Developer",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
