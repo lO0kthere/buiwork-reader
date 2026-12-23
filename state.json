@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3736,
-  "ethiojobsofficial": 18988,
+  "ethiojobsofficial": 18992,
   "ethreporterjobs": 4091,
   "freelance_ethio": 109850,
   "geezjobs_ethiopia": 26766,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:10:22.927250+00:00",
-   "tn": "economic researcher",
-   "bn": "new jobs by boldkore consult plc jobs opportunity dec 21 2026 position economic researcher how to apply https elelanjobs com job boldkore consult plc jobs opportunity dec 21 2026 deadline december 25 2026",
-   "ln": [
-    "economic researcher"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T06:20:23.651646+00:00",
    "tn": "new jobs by abay insurance jobs opportunity dec 21 2026",
@@ -5847,26 +5836,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T14:30:28.563511+00:00",
+   "tn": "international sales marketing",
+   "bn": "international sales marketing at tamrin international trading plc categories logistics transport supplychain management naturalsciences socialsciences communityservice location addis ababa deadline dec 29 2026 career level mid level 3 5 years number of people required 1 requirements qualification and related work experienceeducation mba ba from recognized university with related fields work experience 2 5 years of relevant work experiencerequired manpower 01",
+   "ln": [
+    "at tamrin international trading plc",
+    "career level mid level 3 5 years",
+    "categories logistics transport supplychain management naturalsciences socialsciences communityservice",
+    "international sales marketing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T14:20:22.222247+00:00",
-  "ethiojobsofficial": "2026-12-23T14:20:22.222247+00:00",
-  "ethreporterjobs": "2026-12-23T14:20:22.222247+00:00",
-  "freelance_ethio": "2026-12-23T14:20:22.222247+00:00",
-  "geezjobs_ethiopia": "2026-12-23T14:20:22.222247+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T14:20:22.222247+00:00",
-  "Ethiojobs2000": "2026-12-23T14:20:22.222247+00:00",
-  "Ethiojobshubs": "2026-12-23T14:20:22.222247+00:00",
-  "ethio_job_vacancy1": "2026-12-23T14:20:22.222247+00:00",
-  "sera7": "2026-12-23T14:20:22.222247+00:00",
-  "vacancyforallethio": "2026-12-23T14:20:22.222247+00:00",
-  "josad_software": "2026-12-23T14:20:22.222247+00:00",
-  "michujobs": "2026-12-23T14:20:22.222247+00:00",
-  "ngojobethiopia": "2026-12-23T14:20:22.222247+00:00",
-  "ngovacancy": "2026-12-23T14:20:22.222247+00:00",
-  "vacancy3": "2026-12-23T14:20:22.222247+00:00",
-  "melat_nigussie_16": "2026-12-23T14:20:22.222247+00:00"
+  "etcareersjobs": "2026-12-23T14:30:28.563511+00:00",
+  "ethiojobsofficial": "2026-12-23T14:30:28.563511+00:00",
+  "ethreporterjobs": "2026-12-23T14:30:28.563511+00:00",
+  "freelance_ethio": "2026-12-23T14:30:28.563511+00:00",
+  "geezjobs_ethiopia": "2026-12-23T14:30:28.563511+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T14:30:28.563511+00:00",
+  "Ethiojobs2000": "2026-12-23T14:30:28.563511+00:00",
+  "Ethiojobshubs": "2026-12-23T14:30:28.563511+00:00",
+  "ethio_job_vacancy1": "2026-12-23T14:30:28.563511+00:00",
+  "sera7": "2026-12-23T14:30:28.563511+00:00",
+  "vacancyforallethio": "2026-12-23T14:30:28.563511+00:00",
+  "josad_software": "2026-12-23T14:30:28.563511+00:00",
+  "michujobs": "2026-12-23T14:30:28.563511+00:00",
+  "ngojobethiopia": "2026-12-23T14:30:28.563511+00:00",
+  "ngovacancy": "2026-12-23T14:30:28.563511+00:00",
+  "vacancy3": "2026-12-23T14:30:28.563511+00:00",
+  "melat_nigussie_16": "2026-12-23T14:30:28.563511+00:00"
  },
  "alerted": {},
  "live": [
@@ -18895,6 +18899,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 579,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "International Sales & Marketing",
+   "em": "Tamrin International Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 565,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "International Sales & Marketing",
+   "em": "Tamrin International Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
