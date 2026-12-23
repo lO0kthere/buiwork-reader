@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18935,
+  "ethiojobsofficial": 18936,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109789,
+  "freelance_ethio": 109790,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67098,
-  "Ethiojobshubs": 33941,
+  "Ethiojobshubs": 33943,
   "ethio_job_vacancy1": 23030,
   "sera7": 28825,
   "vacancyforallethio": 14641,
@@ -19,40 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "fdre audit service corporation job vacancy announcement",
-   "bn": "fdre audit service corporation job vacancy announcement 1 special assistant and advisor to the director general salary 153 950 etb 2 director professional quality practices and education directorate salary 183 958etb 3 assistant director special services directorate salary 145 404etb 4 senior manager audit quality assurance salary 133 206etb 5 senior audit manager special services salary 133 206 etb 6 audit manager special services salary 124 878etb 7 senior technical advisor for audit services ",
-   "ln": [
-    "assistant director special services directorate",
-    "audit manager special services",
-    "benefits with other attractive additional packages",
-    "manager human resource development and general services",
-    "manager strategic planning monitoring evaluation and change management",
-    "manager technology audit",
-    "senior audit manager special services",
-    "senior expert quality assurance and advisory services",
-    "senior manager audit quality assurance",
-    "senior manager information technology audit",
-    "senior technical advisor for audit services",
-    "special assistant and advisor to the director general"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "vertical solution engineer",
-   "bn": "vertical solution engineer company huawei technologies ethiopia plc deadline jan 18 2027 1 industry insight market development analyze industry policies development trends market dynamics and customer strategies in the education and healthcare sectors understand customer business needs and digital transformation priorities identify potential opportunities and high value scenarios and drive customer architecture evolution to e ethiojobs vertical solution engineer josad tech jobs",
-   "ln": [
-    "ethiojobs vertical solution engineer josad tech jobs",
-    "vertical solution engineer"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "machine learning engineer ethiopia",
@@ -5893,17 +5859,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T06:30:44.276347+00:00",
+   "tn": "customer support officer paid internship",
+   "bn": "job title customer support officer paid internship job type on site intern paid work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 25th 2026 description we are looking for a sharp confident and highly organized recent graduate female applicants only to manage customer inquiries support our internal team and coordinate with our external network see the original post for full details afri flame holding verified company",
+   "ln": [
+    "afri flame holding",
+    "applicants needed female",
+    "job title customer support officer paid internship",
+    "job type on site intern paid",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T06:30:44.276347+00:00",
+   "tn": "new jobs by sof umar natural mineral water industry plc jobs opportunity dec 23 2026",
+   "bn": "new jobs by sof umar natural mineral water industry plc jobs opportunity dec 23 2026 ba in supplies management stores administration accounting or business management how to apply https elelanjobs com job sof umar natural mineral water industry plc jobs opportunity dec 23 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T06:20:24.283882+00:00",
-  "ethiojobsofficial": "2026-12-23T06:20:24.283882+00:00",
-  "ethreporterjobs": "2026-12-23T06:20:24.283882+00:00",
-  "freelance_ethio": "2026-12-23T06:20:24.283882+00:00",
-  "geezjobs_ethiopia": "2026-12-23T06:20:24.283882+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T06:20:24.283882+00:00",
-  "Ethiojobs2000": "2026-12-23T06:20:24.283882+00:00",
-  "Ethiojobshubs": "2026-12-23T06:20:24.283882+00:00",
+  "etcareersjobs": "2026-12-23T06:30:44.276347+00:00",
+  "ethiojobsofficial": "2026-12-23T06:30:44.276347+00:00",
+  "ethreporterjobs": "2026-12-23T06:30:44.276347+00:00",
+  "freelance_ethio": "2026-12-23T06:30:44.276347+00:00",
+  "geezjobs_ethiopia": "2026-12-23T06:30:44.276347+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T06:30:44.276347+00:00",
+  "Ethiojobs2000": "2026-12-23T06:30:44.276347+00:00",
+  "Ethiojobshubs": "2026-12-23T06:30:44.276347+00:00",
   "ethio_job_vacancy1": "2026-12-23T06:20:24.283882+00:00",
   "sera7": "2026-12-23T06:20:24.283882+00:00",
   "vacancyforallethio": "2026-12-23T06:20:24.283882+00:00",
@@ -16471,6 +16461,32 @@
    "sc": "ethiojobsofficial",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 522,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Customer Support Officer Paid Internship",
+   "em": "Afri Flame holding",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 460,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Customer Support Officer Paid Internship",
+   "em": "Afri Flame holding",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
