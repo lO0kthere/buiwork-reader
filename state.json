@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3735,
-  "ethiojobsofficial": 18961,
+  "ethiojobsofficial": 18963,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109828,
-  "geezjobs_ethiopia": 26762,
+  "freelance_ethio": 109829,
+  "geezjobs_ethiopia": 26763,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33950,
-  "ethio_job_vacancy1": 23036,
+  "ethio_job_vacancy1": 23037,
   "sera7": 28831,
   "vacancyforallethio": 14642,
   "josad_software": 5933,
@@ -19,44 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-20T08:47:55.431415+00:00",
-   "tn": "office manager female applicants only",
-   "bn": "yada business group plc job vacancy deadline december 27 2026 yada business group plc is looking for a motivated detail oriented and responsible professional position office manager female applicants only education bachelor s degree or diploma in accounting and finance business administration management or a related field experience 0 1 year of work experience experience handling petty cash invoices receipts and expense records is an advantage how to apply online https ethiojobshub com yada busi",
-   "ln": [
-    "office manager female applicants only"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T08:47:55.431415+00:00",
-   "tn": "junior teacher",
-   "bn": "100 position at silt e zone education department job vacancy announcement 100 zero year the department is currently recruiting for the following position position junior teacher employment type permanent education level bachelor s degree required number of candidates 109 starting salary structure 13 732 birr for bed graduates or general graduates holding a teaching methodology pgdt certificate 12 566 birr for general graduates without a pgdt certificate requested subjects and quotas english 36 m",
-   "ln": [
-    "08 04 2019 14 04 2019 ec",
-    "amharic 13",
-    "computer science 4",
-    "electricity 3",
-    "employment type permanent",
-    "english 36",
-    "geography 2",
-    "history 4",
-    "ict networking related 2",
-    "journalism 3",
-    "junior teacher",
-    "mathematics 28",
-    "physics 9",
-    "registration period",
-    "requested subjects and quotas",
-    "required number of candidates 109",
-    "the department is currently recruiting for the following position"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-20T14:55:47.073144+00:00",
    "tn": "junior accountant",
@@ -5861,26 +5823,55 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T12:20:36.030146+00:00",
+   "tn": "chief vehicle maintenance technician",
+   "bn": "chief vehicle maintenance technician at moha soft drinks industry plc categories automotive location addis ababa head office deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements education bsc degree in auto mechanic or related fields experience at least 6 years relevant experience and from this experience 2 years in beverage industry",
+   "ln": [
+    "at moha soft drinks industry plc",
+    "career level senior 5 8 years",
+    "categories automotive",
+    "chief vehicle maintenance technician",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T12:20:36.030146+00:00",
+   "tn": "sales invoicing officer maternity cover hawassa",
+   "bn": "sales invoicing officer maternity cover hawassa at bgi ethiopia categories accounting finance logistics transport supplychain fmcg manufacturing sales marketing warehouse distribution location hawassa deadline jan 03 2027 career level junior level 1 3 years experience level 0 1 years number of people required 1 requirements the position requires a minimum of bachelor s degree in accounting and finance management marketing management business administration or related fields 0 to 1 years respecti",
+   "ln": [
+    "at bgi ethiopia",
+    "career level junior level 1 3 years",
+    "number of people required 1",
+    "sales invoicing officer maternity cover hawassa"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T12:10:22.871030+00:00",
-  "ethiojobsofficial": "2026-12-23T12:10:22.871030+00:00",
-  "ethreporterjobs": "2026-12-23T12:10:22.871030+00:00",
-  "freelance_ethio": "2026-12-23T12:10:22.871030+00:00",
-  "geezjobs_ethiopia": "2026-12-23T12:10:22.871030+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T12:10:22.871030+00:00",
-  "Ethiojobs2000": "2026-12-23T12:10:22.871030+00:00",
-  "Ethiojobshubs": "2026-12-23T12:10:22.871030+00:00",
-  "ethio_job_vacancy1": "2026-12-23T12:10:22.871030+00:00",
-  "sera7": "2026-12-23T12:10:22.871030+00:00",
-  "vacancyforallethio": "2026-12-23T12:10:22.871030+00:00",
-  "josad_software": "2026-12-23T12:10:22.871030+00:00",
-  "michujobs": "2026-12-23T12:10:22.871030+00:00",
-  "ngojobethiopia": "2026-12-23T12:10:22.871030+00:00",
-  "ngovacancy": "2026-12-23T12:10:22.871030+00:00",
-  "vacancy3": "2026-12-23T12:10:22.871030+00:00",
-  "melat_nigussie_16": "2026-12-23T12:10:22.871030+00:00"
+  "etcareersjobs": "2026-12-23T12:20:36.030146+00:00",
+  "ethiojobsofficial": "2026-12-23T12:20:36.030146+00:00",
+  "ethreporterjobs": "2026-12-23T12:20:36.030146+00:00",
+  "freelance_ethio": "2026-12-23T12:20:36.030146+00:00",
+  "geezjobs_ethiopia": "2026-12-23T12:20:36.030146+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T12:20:36.030146+00:00",
+  "Ethiojobs2000": "2026-12-23T12:20:36.030146+00:00",
+  "Ethiojobshubs": "2026-12-23T12:20:36.030146+00:00",
+  "ethio_job_vacancy1": "2026-12-23T12:20:36.030146+00:00",
+  "sera7": "2026-12-23T12:20:36.030146+00:00",
+  "vacancyforallethio": "2026-12-23T12:20:36.030146+00:00",
+  "josad_software": "2026-12-23T12:20:36.030146+00:00",
+  "michujobs": "2026-12-23T12:20:36.030146+00:00",
+  "ngojobethiopia": "2026-12-23T12:20:36.030146+00:00",
+  "ngovacancy": "2026-12-23T12:20:36.030146+00:00",
+  "vacancy3": "2026-12-23T12:20:36.030146+00:00",
+  "melat_nigussie_16": "2026-12-23T12:20:36.030146+00:00"
  },
  "alerted": {},
  "live": [
@@ -17971,6 +17962,58 @@
    "pl": "",
    "tg": "#Marketing",
    "sc": "Ethiojobshubs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 77,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Chief Vehicle Maintenance Technician",
+   "em": "Moha Soft Drinks Industry Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 527,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Chief Vehicle Maintenance Technician",
+   "em": "Moha Soft Drinks Industry Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 561,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Sales Invoicing Officer (Maternity Cover) - Hawassa",
+   "em": "BGI Ethiopia",
+   "pl": "Hawassa",
+   "tg": "#Sales #Hawassa",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 528,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Sales Invoicing Officer (Maternity Cover) - Hawassa",
+   "em": "BGI Ethiopia",
+   "pl": "Hawassa",
+   "tg": "#Sales #Hawassa",
+   "sc": "ethiojobsofficial",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
   }
