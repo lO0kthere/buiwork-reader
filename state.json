@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18948,
+  "ethiojobsofficial": 18949,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109800,
+  "freelance_ethio": 109803,
   "geezjobs_ethiopia": 26755,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23032,
   "sera7": 28830,
   "vacancyforallethio": 14641,
-  "josad_software": 5931,
+  "josad_software": 5932,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
@@ -19,68 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "call center agent",
-   "bn": "job title call center agent job type on site permanent full time work location addis ababa ethiopia salary compensation 7500 etb monthly deadline december 21st 2026 description 1 incoming calls 2 outgoing calls 3 4 see the original post for full details safe transport services sc verified company",
-   "ln": [
-    "incoming calls",
-    "job title call center agent",
-    "job type on site permanent full time",
-    "outgoing calls",
-    "safe transport services sc",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "sales supervisor",
-   "bn": "job title sales supervisor job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 19th 2026 description key responsibilities lead supervise and motivate a team of sales representatives to achieve assigned sales targets provide regular coaching guidance and training to improve team perf see the original post for full details dema hope real estate verified company",
-   "ln": [
-    "dema hope real estate",
-    "job title sales supervisor",
-    "job type on site contractual",
-    "key responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "real estate sales",
-   "bn": "job title real estate sales job type on site permanent full time work location addis ababa ethiopia salary compensation 24 300 etb monthly deadline january 10th 2027 description job vacancy real estate sales professional position real estate sales professional number of positions 3 company p3 real estate location addis ababa ethiopia employment type full time monthly see the original post for full details",
-   "ln": [
-    "employment type full time",
-    "job title real estate sales",
-    "job type on site permanent full time",
-    "monthly see the original post for full details",
-    "number of positions 3",
-    "real estate sales professional"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "sales officer",
-   "bn": "job title sales officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description position sales officer employment type full time duty station addis ababa job summary the sales officer is responsible for promoting dil sacco s financial products and services attracting new memb see the original post for full details verified company",
-   "ln": [
-    "duty station addis ababa",
-    "employment type full time",
-    "job summary",
-    "job title sales officer",
-    "job type on site permanent full time",
-    "sales officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "social media manager and creative director",
@@ -5877,26 +5815,85 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T08:20:25.516327+00:00",
+   "tn": "software engineer intern 2026 graduates",
+   "bn": "software engineer intern 2026 graduates at huawei technologies ethiopia plc categories it computerscience softwareengineering location ethiopia deadline jan 23 2027 career level entry level fresh graduate number of people required 18 requirements job requirementsmust be a 2026 graduate with a bachelor s degree in software engineering or a related field basic understanding of software engineering principles and programming concepts knowledge of at least one programming language such as java pytho",
+   "ln": [
+    "at huawei technologies ethiopia plc",
+    "career level entry level fresh graduate",
+    "categories it computerscience softwareengineering",
+    "number of people required 18",
+    "software engineer intern 2026 graduates"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T08:20:25.516327+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description 1 identify and approach potential customers to promote sanitary products 2 3 develop new customers including construction companies contractors plumbers architects interior designers see the original post for full details yonab family trading plc verified company",
+   "ln": [
+    "applicants needed male",
+    "identify and approach potential customers to promote sanitary products",
+    "job title sales",
+    "job type on site permanent full time",
+    "yonab family trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T08:20:25.516327+00:00",
+   "tn": "english teacher",
+   "bn": "job title english teacher job type hybrid permanent full time work location addis ababa ethiopia salary compensation 17 000 etb monthly deadline december 25th 2026 description use this telegram account to send us your cv https t me learnetastudent learneta academy is urgently looking for a passionate and dedicated full time english teacher to join our growing team the id see the original post for full details learneta academy verified company",
+   "ln": [
+    "job title english teacher",
+    "job type hybrid permanent full time",
+    "learneta academy"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T08:20:25.516327+00:00",
+   "tn": "software engineer intern 2026 graduates",
+   "bn": "software engineer intern 2026 graduates company huawei technologies ethiopia plc deadline jan 23 2027 job responsibilities assist the engineering team in software engineering projects and technical activities support software design coding testing debugging and maintenance participate in developing and improving software solutions assist in analyzing technical requirements and solving software related problems work with team members t ethiojobs software engineer intern graduates josad tech jobs",
+   "ln": [
+    "ethiojobs software engineer intern graduates josad tech jobs",
+    "job responsibilities",
+    "participate in developing and improving software solutions",
+    "software engineer intern 2026 graduates",
+    "support software design coding testing debugging and maintenance",
+    "work with team members t"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T08:10:26.929452+00:00",
-  "ethiojobsofficial": "2026-12-23T08:10:26.929452+00:00",
-  "ethreporterjobs": "2026-12-23T08:10:26.929452+00:00",
-  "freelance_ethio": "2026-12-23T08:10:26.929452+00:00",
-  "geezjobs_ethiopia": "2026-12-23T08:10:26.929452+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T08:10:26.929452+00:00",
-  "Ethiojobs2000": "2026-12-23T08:10:26.929452+00:00",
-  "Ethiojobshubs": "2026-12-23T08:10:26.929452+00:00",
-  "ethio_job_vacancy1": "2026-12-23T08:10:26.929452+00:00",
-  "sera7": "2026-12-23T08:10:26.929452+00:00",
-  "vacancyforallethio": "2026-12-23T08:10:26.929452+00:00",
-  "josad_software": "2026-12-23T08:10:26.929452+00:00",
-  "michujobs": "2026-12-23T08:10:26.929452+00:00",
-  "ngojobethiopia": "2026-12-23T08:10:26.929452+00:00",
-  "ngovacancy": "2026-12-23T08:10:26.929452+00:00",
-  "vacancy3": "2026-12-23T08:10:26.929452+00:00",
-  "melat_nigussie_16": "2026-12-23T08:10:26.929452+00:00"
+  "etcareersjobs": "2026-12-23T08:20:25.516327+00:00",
+  "ethiojobsofficial": "2026-12-23T08:20:25.516327+00:00",
+  "ethreporterjobs": "2026-12-23T08:20:25.516327+00:00",
+  "freelance_ethio": "2026-12-23T08:20:25.516327+00:00",
+  "geezjobs_ethiopia": "2026-12-23T08:20:25.516327+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T08:20:25.516327+00:00",
+  "Ethiojobs2000": "2026-12-23T08:20:25.516327+00:00",
+  "Ethiojobshubs": "2026-12-23T08:20:25.516327+00:00",
+  "ethio_job_vacancy1": "2026-12-23T08:20:25.516327+00:00",
+  "sera7": "2026-12-23T08:20:25.516327+00:00",
+  "vacancyforallethio": "2026-12-23T08:20:25.516327+00:00",
+  "josad_software": "2026-12-23T08:20:25.516327+00:00",
+  "michujobs": "2026-12-23T08:20:25.516327+00:00",
+  "ngojobethiopia": "2026-12-23T08:20:25.516327+00:00",
+  "ngovacancy": "2026-12-23T08:20:25.516327+00:00",
+  "vacancy3": "2026-12-23T08:20:25.516327+00:00",
+  "melat_nigussie_16": "2026-12-23T08:20:25.516327+00:00"
  },
  "alerted": {},
  "live": [
@@ -17105,6 +17102,110 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 206,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 489,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 541,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Sales",
+   "em": "YONAB FAMILY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 490,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Sales",
+   "em": "YONAB FAMILY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 207,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "English Teacher",
+   "em": "Learneta Academy",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 491,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "English Teacher",
+   "em": "Learneta Academy",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 208,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 492,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
