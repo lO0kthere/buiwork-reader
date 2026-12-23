@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18957,
+  "ethiojobsofficial": 18958,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109820,
+  "freelance_ethio": 109821,
   "geezjobs_ethiopia": 26759,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,31 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "sof umar natural mineral water industry plc super water job vacancy announcement",
-   "bn": "sof umar natural mineral water industry plc super water job vacancy announcement position 1 stores head ba in supplies management stores administration accounting or business management 6 years in the food and beverage sector place of work adaba factory west arsi zone of the oromia region position 2 assistance store head ba degree in procurement and supplies management or business fields 4 years in the food and beverage sector place of work adaba factory shashemene position 3 sales supervisor ba",
-   "ln": [
-    "1 stores head",
-    "2 3 years",
-    "2 assistance store head",
-    "3 sales supervisor",
-    "3 years in the beverage sector",
-    "4 sales coordinator",
-    "4 years in the food and beverage sector",
-    "6 years in the food and beverage sector",
-    "ba in marketing sales business management or accounting",
-    "ba in marketing sales or business management",
-    "call 0913035130",
-    "place of work adaba factory shashemene"
-   ],
-   "ct": [
-    "913035130",
-    "superwater.et@gmail.com"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T17:44:01.526864+00:00",
    "tn": "unhcr ethiopia multiple job opportunities 2026",
@@ -5871,26 +5846,39 @@
    ],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:40:21.906036+00:00",
+   "tn": "social media management digital marketing intern",
+   "bn": "job title social media management digital marketing intern job type on site intern paid work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description we are looking for a motivated and creative social media management digital marketing intern who is eager to learn grow and gain hands on experience in the digital marketing industry this is a gr see the original post for full details mereqtech it solution p l c verified company",
+   "ln": [
+    "job title social media management digital marketing intern",
+    "job type on site intern paid",
+    "mereqtech it solution p l c"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T09:30:29.306128+00:00",
-  "ethiojobsofficial": "2026-12-23T09:30:29.306128+00:00",
-  "ethreporterjobs": "2026-12-23T09:30:29.306128+00:00",
-  "freelance_ethio": "2026-12-23T09:30:29.306128+00:00",
-  "geezjobs_ethiopia": "2026-12-23T09:30:29.306128+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T09:30:29.306128+00:00",
-  "Ethiojobs2000": "2026-12-23T09:30:29.306128+00:00",
-  "Ethiojobshubs": "2026-12-23T09:30:29.306128+00:00",
-  "ethio_job_vacancy1": "2026-12-23T09:30:29.306128+00:00",
-  "sera7": "2026-12-23T09:30:29.306128+00:00",
-  "vacancyforallethio": "2026-12-23T09:30:29.306128+00:00",
-  "josad_software": "2026-12-23T09:30:29.306128+00:00",
-  "michujobs": "2026-12-23T09:30:29.306128+00:00",
-  "ngojobethiopia": "2026-12-23T09:30:29.306128+00:00",
-  "ngovacancy": "2026-12-23T09:30:29.306128+00:00",
-  "vacancy3": "2026-12-23T09:30:29.306128+00:00",
-  "melat_nigussie_16": "2026-12-23T09:30:29.306128+00:00"
+  "etcareersjobs": "2026-12-23T09:40:21.906036+00:00",
+  "ethiojobsofficial": "2026-12-23T09:40:21.906036+00:00",
+  "ethreporterjobs": "2026-12-23T09:40:21.906036+00:00",
+  "freelance_ethio": "2026-12-23T09:40:21.906036+00:00",
+  "geezjobs_ethiopia": "2026-12-23T09:40:21.906036+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T09:40:21.906036+00:00",
+  "Ethiojobs2000": "2026-12-23T09:40:21.906036+00:00",
+  "Ethiojobshubs": "2026-12-23T09:40:21.906036+00:00",
+  "ethio_job_vacancy1": "2026-12-23T09:40:21.906036+00:00",
+  "sera7": "2026-12-23T09:40:21.906036+00:00",
+  "vacancyforallethio": "2026-12-23T09:40:21.906036+00:00",
+  "josad_software": "2026-12-23T09:40:21.906036+00:00",
+  "michujobs": "2026-12-23T09:40:21.906036+00:00",
+  "ngojobethiopia": "2026-12-23T09:40:21.906036+00:00",
+  "ngovacancy": "2026-12-23T09:40:21.906036+00:00",
+  "vacancy3": "2026-12-23T09:40:21.906036+00:00",
+  "melat_nigussie_16": "2026-12-23T09:40:21.906036+00:00"
  },
  "alerted": {},
  "live": [
@@ -17614,6 +17602,32 @@
    "dl": "2027-01-06",
    "ti": "SOCIAL MEDIA MANAGER",
    "em": "TAEEB TRADING P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 553,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Social Media Management / Digital Marketing Intern",
+   "em": "MEREQTECH IT SOLUTION P L C",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 509,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Social Media Management / Digital Marketing Intern",
+   "em": "MEREQTECH IT SOLUTION P L C",
    "pl": "Addis Ababa",
    "tg": "#Marketing #AddisAbaba",
    "sc": "freelance_ethio",
