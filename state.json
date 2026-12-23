@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18949,
+  "ethiojobsofficial": 18951,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109815,
+  "freelance_ethio": 109819,
   "geezjobs_ethiopia": 26758,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,72 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "line process engineer",
-   "bn": "closing date 2026 december 27 coca cola excited to invite qualified candidates who are prepared to work with passion position line process engineer qualification first degree in mechanical industrial electrical engineering or related field of studies location addis ababa how to apply online https ethiojobshub com coca cola new vacancy",
-   "ln": [
-    "closing date 2026 december 27",
-    "line process engineer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "ngo plan international ethiopia vacancy",
-   "bn": "ngo plan international ethiopia vacancy deadline dec 24 2026 plan international ethiopia vacancy for the following job positions position 1 finance assistant position 2 logistics assistant position 3 senior tsfp technical facilitator position 4 driver education diploma bachelor s degree in accounting finance business administration supply chain business nursing public health health officer diploma certificate level auto mechanic or related fields how to apply online https ethiojobshub com plan i",
-   "ln": [
-    "finance assistant",
-    "logistics assistant",
-    "senior tsfp technical facilitator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "ethiopian airlines group job vacancy announcement",
-   "bn": "ethiopian airlines group job vacancy announcement part 1 position 1 outlet manager external job opening announcement location ethiopian skylight hotel human resources office registration date before december 22 2026 closing date december 22 2026 education experience a minimum of ba degree in hotel management food and beverage service hotel operation restaurant management hotels and tourism management cooperative business management property management management management marketing management o",
-   "ln": [
-    "1 outlet manager",
-    "2 outlet supervisor",
-    "closing date december 22 2026",
-    "contact application information",
-    "external job opening announcement",
-    "part 1",
-    "registration date before december 22 2026"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "ethiopian airlines group job vacancy announcement",
-   "bn": "ethiopian airlines group job vacancy announcement part 2 position 3 assistant gse operator location ethiopian airlines head quarter ethiopian airports building recruitment and placement office 1st floor registration date december 17 2026 up to december 23 2026 closing date december 23 2026 qualification requirements a minimum of 12th 10th grade complete per the old new curriculum with a minimum of taxi ii dry i public i auto driving license with minimum of three years driving experience in the k",
-   "ln": [
-    "3 assistant gse operator",
-    "35 years old inclusive",
-    "4 administrative assistant",
-    "age limit",
-    "closing date december 23 2026",
-    "closing date december 25 2026",
-    "from december 21 2026 to december 25 2026",
-    "knowledge of et working language english is mandatory",
-    "n b age limit 18 35 years old",
-    "part 2",
-    "registration date",
-    "registration date december 21 2026 to december 25 2026",
-    "registration date place",
-    "registration place"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "anbesa bank job vacancy announcement",
@@ -5896,26 +5830,83 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:20:22.405229+00:00",
+   "tn": "invitation to bid itb procurement and supply of coffee seeds farm and nursery tools",
+   "bn": "invitation to bid itb procurement and supply of coffee seeds farm and nursery tools and solar powered water pump system at hanns r neumann stiftung hrns categories consultancy training location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 1 requirements schedule of requirementsno descriptionunitqty1coffee seedkg72wheelbarrowpcs33fork hoepcs104hoepcs105spadepcs106measuring tapepcs27stringpcs28solar water pump system nominal 3 inch set18 1suction hosem78",
+   "ln": [
+    "at hanns r neumann stiftung hrns",
+    "career level senior 5 8 years",
+    "categories consultancy training",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-23T09:20:22.405229+00:00",
+   "tn": "secretary maternity cover",
+   "bn": "secretary maternity cover at valam global trading plc categories admin secretarial clerical location addis ababa deadline jan 01 2027 career level junior level 1 3 years number of people required 1 requirements quantity required 1 minimum years of experience deadline january 01 2027",
+   "ln": [
+    "at valam global trading plc",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical",
+    "number of people required 1",
+    "quantity required 1",
+    "secretary maternity cover"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:20:22.405229+00:00",
+   "tn": "weighbridge machine cashier",
+   "bn": "job title weighbridge machine cashier job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description operate the weighbridge scale system accurately to record gross tare and net weights of incoming and outgoing trucks issue official weighbridge tickets and verify vehicle plates and dr see the original post for full details kmy trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title weighbridge machine cashier",
+    "job type on site permanent full time",
+    "kmy trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:20:22.405229+00:00",
+   "tn": "farm and production manager",
+   "bn": "job title farm and production manager job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 6th 2027 description hamlin trading plc invites qualified and experienced applicants who are interested in working at its farm located in wellisso woreda south west shewa zone oromia regional state to apply for the fol see the original post for full details hamlin trading plc verified company",
+   "ln": [
+    "hamlin trading plc",
+    "job title farm and production manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T09:00:29.171500+00:00",
-  "ethiojobsofficial": "2026-12-23T09:00:29.171500+00:00",
-  "ethreporterjobs": "2026-12-23T09:00:29.171500+00:00",
-  "freelance_ethio": "2026-12-23T09:00:29.171500+00:00",
-  "geezjobs_ethiopia": "2026-12-23T09:00:29.171500+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T09:00:29.171500+00:00",
-  "Ethiojobs2000": "2026-12-23T09:00:29.171500+00:00",
-  "Ethiojobshubs": "2026-12-23T09:00:29.171500+00:00",
-  "ethio_job_vacancy1": "2026-12-23T09:00:29.171500+00:00",
-  "sera7": "2026-12-23T09:00:29.171500+00:00",
-  "vacancyforallethio": "2026-12-23T09:00:29.171500+00:00",
-  "josad_software": "2026-12-23T09:00:29.171500+00:00",
-  "michujobs": "2026-12-23T09:00:29.171500+00:00",
-  "ngojobethiopia": "2026-12-23T09:00:29.171500+00:00",
-  "ngovacancy": "2026-12-23T09:00:29.171500+00:00",
-  "vacancy3": "2026-12-23T09:00:29.171500+00:00",
-  "melat_nigussie_16": "2026-12-23T09:00:29.171500+00:00"
+  "etcareersjobs": "2026-12-23T09:20:22.405229+00:00",
+  "ethiojobsofficial": "2026-12-23T09:20:22.405229+00:00",
+  "ethreporterjobs": "2026-12-23T09:20:22.405229+00:00",
+  "freelance_ethio": "2026-12-23T09:20:22.405229+00:00",
+  "geezjobs_ethiopia": "2026-12-23T09:20:22.405229+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T09:20:22.405229+00:00",
+  "Ethiojobs2000": "2026-12-23T09:20:22.405229+00:00",
+  "Ethiojobshubs": "2026-12-23T09:20:22.405229+00:00",
+  "ethio_job_vacancy1": "2026-12-23T09:20:22.405229+00:00",
+  "sera7": "2026-12-23T09:20:22.405229+00:00",
+  "vacancyforallethio": "2026-12-23T09:20:22.405229+00:00",
+  "josad_software": "2026-12-23T09:20:22.405229+00:00",
+  "michujobs": "2026-12-23T09:20:22.405229+00:00",
+  "ngojobethiopia": "2026-12-23T09:20:22.405229+00:00",
+  "ngovacancy": "2026-12-23T09:20:22.405229+00:00",
+  "vacancy3": "2026-12-23T09:20:22.405229+00:00",
+  "melat_nigussie_16": "2026-12-23T09:20:22.405229+00:00"
  },
  "alerted": {},
  "live": [
@@ -17488,6 +17479,110 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 110,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "INVITATION TO BID (ITB) Procurement and Supply of Coffee Seeds, Farm and Nursery Tools...",
+   "em": "Hanns R. Neumann Stiftung (HRNS)",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 503,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "INVITATION TO BID (ITB) Procurement and Supply of Coffee Seeds, Farm and Nursery Tools...",
+   "em": "Hanns R. Neumann Stiftung (HRNS)",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 549,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Secretary (Maternity Cover)",
+   "em": "Valam Global Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 504,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Secretary (Maternity Cover)",
+   "em": "Valam Global Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 550,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Weighbridge Machine Cashier",
+   "em": "KMY Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 505,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Weighbridge Machine Cashier",
+   "em": "KMY Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 74,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Farm and Production Manager",
+   "em": "Hamlin Trading PLC",
+   "pl": "Others, Ethiopia",
+   "tg": "#Production #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 506,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Farm and Production Manager",
+   "em": "Hamlin Trading PLC",
+   "pl": "Others, Ethiopia",
+   "tg": "#Production #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
