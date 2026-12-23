@@ -3,8 +3,8 @@
   "etcareersjobs": 3732,
   "ethiojobsofficial": 18949,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109811,
-  "geezjobs_ethiopia": 26757,
+  "freelance_ethio": 109815,
+  "geezjobs_ethiopia": 26758,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33949,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "0",
-   "bn": "0 deadline december 23 2026 global bank invites qualified applicants for the following positions position 1 trainee banker education ba in accounting business management management or a related field experience not required position 2 customer service officer position 3 senior customer service officer i position 4 accountant i position 5 branch manager i location north region how to apply online https ethiojobshub com global bank job vacancy 2026 6",
-   "ln": [
-    "accountant i",
-    "branch manager i",
-    "customer service officer",
-    "global bank invites qualified applicants for the following positions",
-    "senior customer service officer i",
-    "trainee banker"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "line process engineer",
@@ -5900,26 +5884,38 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:00:29.171500+00:00",
+   "tn": "field sales representative",
+   "bn": "job title field sales representative job type hybrid contractual work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description we are looking for a confident driven and energetic field sales representative to join the giraffe review team in addis ababa candidates must have prior experience in the fmcg or telecom industry a see the original post for full details",
+   "ln": [
+    "job title field sales representative",
+    "job type hybrid contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T08:50:21.048069+00:00",
-  "ethiojobsofficial": "2026-12-23T08:50:21.048069+00:00",
-  "ethreporterjobs": "2026-12-23T08:50:21.048069+00:00",
-  "freelance_ethio": "2026-12-23T08:50:21.048069+00:00",
-  "geezjobs_ethiopia": "2026-12-23T08:50:21.048069+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T08:50:21.048069+00:00",
-  "Ethiojobs2000": "2026-12-23T08:50:21.048069+00:00",
-  "Ethiojobshubs": "2026-12-23T08:50:21.048069+00:00",
-  "ethio_job_vacancy1": "2026-12-23T08:50:21.048069+00:00",
-  "sera7": "2026-12-23T08:50:21.048069+00:00",
-  "vacancyforallethio": "2026-12-23T08:50:21.048069+00:00",
-  "josad_software": "2026-12-23T08:50:21.048069+00:00",
-  "michujobs": "2026-12-23T08:50:21.048069+00:00",
-  "ngojobethiopia": "2026-12-23T08:50:21.048069+00:00",
-  "ngovacancy": "2026-12-23T08:50:21.048069+00:00",
-  "vacancy3": "2026-12-23T08:50:21.048069+00:00",
-  "melat_nigussie_16": "2026-12-23T08:50:21.048069+00:00"
+  "etcareersjobs": "2026-12-23T09:00:29.171500+00:00",
+  "ethiojobsofficial": "2026-12-23T09:00:29.171500+00:00",
+  "ethreporterjobs": "2026-12-23T09:00:29.171500+00:00",
+  "freelance_ethio": "2026-12-23T09:00:29.171500+00:00",
+  "geezjobs_ethiopia": "2026-12-23T09:00:29.171500+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T09:00:29.171500+00:00",
+  "Ethiojobs2000": "2026-12-23T09:00:29.171500+00:00",
+  "Ethiojobshubs": "2026-12-23T09:00:29.171500+00:00",
+  "ethio_job_vacancy1": "2026-12-23T09:00:29.171500+00:00",
+  "sera7": "2026-12-23T09:00:29.171500+00:00",
+  "vacancyforallethio": "2026-12-23T09:00:29.171500+00:00",
+  "josad_software": "2026-12-23T09:00:29.171500+00:00",
+  "michujobs": "2026-12-23T09:00:29.171500+00:00",
+  "ngojobethiopia": "2026-12-23T09:00:29.171500+00:00",
+  "ngovacancy": "2026-12-23T09:00:29.171500+00:00",
+  "vacancy3": "2026-12-23T09:00:29.171500+00:00",
+  "melat_nigussie_16": "2026-12-23T09:00:29.171500+00:00"
  },
  "alerted": {},
  "live": [
@@ -17464,6 +17460,32 @@
    "pl": "",
    "tg": "#Accounting",
    "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 548,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Field Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 502,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Field Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
   }
