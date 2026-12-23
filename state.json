@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18944,
+  "ethiojobsofficial": 18946,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109794,
+  "freelance_ethio": 109797,
   "geezjobs_ethiopia": 26755,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23032,
   "sera7": 28830,
   "vacancyforallethio": 14641,
-  "josad_software": 5930,
+  "josad_software": 5931,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
@@ -19,80 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "area sales manager",
-   "bn": "area sales manager at awash wine share company categories fmcg manufacturing sales marketing location addis ababa deadline jan 19 2027 career level senior 5 8 years number of people required 2 requirements education ma degree or ba degree in marketing or business management or accounting or related fields experience 6 years of work experience for ma degree or 8 years of work experience ba degree on sales and distribution or in related activities out of which 2 years of work experience in manager",
-   "ln": [
-    "area sales manager",
-    "career level senior 5 8 years",
-    "categories fmcg manufacturing sales marketing",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "marketing manager",
-   "bn": "marketing manager at yonathan bt plc categories fmcg manufacturing location addis ababa winget deadline dec 29 2026 career level senior 5 8 years experience level 5 8 years number of people required 2 requirements education experiencebachelor s or master s degree in marketing management business administration or a related field minimum 5 years of relevant work experience at least 3 years of managerial or supervisory experience experience in furniture manufacturing or related industries is an ad",
-   "ln": [
-    "at yonathan bt plc",
-    "career level senior 5 8 years",
-    "categories fmcg manufacturing",
-    "marketing manager",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "restaurant manager",
-   "bn": "restaurant manager at kai modern japanese dining by sushi vibe categories business administration hotel hospitality location addis ababa deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in hotel management hospitality management business administration or a related field at least 5 years in hospitality including 3 years in a management role strong leadership communication and problem solving skills with a p",
-   "ln": [
-    "at kai modern japanese dining by sushi vibe",
-    "career level senior 5 8 years",
-    "number of people required 1",
-    "restaurant manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "senior learning and development officer",
-   "bn": "senior learning and development officer at ethiopian engineering corporation categories humanresource recruitment location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements ba ma in management economics business administration or other related fields6 4 years relevant work experience",
-   "ln": [
-    "at ethiopian engineering corporation",
-    "career level senior 5 8 years",
-    "categories humanresource recruitment",
-    "number of people required 1",
-    "senior learning and development officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "school secretary",
-   "bn": "job title school secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline january 2nd 2027 description main duties welcome and assist parents visitors and other stakeholders professionally answer telephone calls and respond to inquiries communicate school announcements and important information to see the original post for full details montessorian school verified company",
-   "ln": [
-    "applicants needed female",
-    "job title school secretary",
-    "job type on site permanent full time",
-    "main duties",
-    "montessorian school",
-    "welcome and assist parents visitors and other stakeholders professionally"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "laundry worker",
@@ -5875,26 +5801,102 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T08:00:31.153974+00:00",
+   "tn": "geda transport and logistics s c procurement human resources finance accounting",
+   "bn": "geda transport and logistics s c procurement human resources finance accounting at worksimple software categories accounting finance humanresource recruitment purchasing procurement location addis ababa deadline dec 28 2026 career level mid level 3 5 years number of people required 4 requirements 1 procurementsenior procurement officer first degree with 6 years or master s degree with 4 years of related work experience in purchasing management economics accounting logistics supply chain manageme",
+   "ln": [
+    "at worksimple software",
+    "career level mid level 3 5 years",
+    "categories accounting finance humanresource recruitment purchasing procurement",
+    "number of people required 4"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T08:00:31.153974+00:00",
+   "tn": "key account sales representative",
+   "bn": "key account sales representative at al impex business plc categories accounting finance economics management location addis ababa deadline jan 22 2027 career level mid level 3 5 years experience level 1 3 years number of people required 1 requirements qualifications requirementsba bsc degree in marketing business management sales economics or a related field minimum 3 5 years of proven sales experience in fmcg distribution or b2b key account management strong negotiation relationship building an",
+   "ln": [
+    "at al impex business plc",
+    "career level mid level 3 5 years",
+    "categories accounting finance economics management",
+    "key account sales representative",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T08:00:31.153974+00:00",
+   "tn": "office operations",
+   "bn": "job title office operations job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description support daily office operations and administrative activities organize maintain and manage office documents records and filing systems assist with preparing letters reports see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title office operations",
+    "job type on site permanent full time",
+    "support daily office operations and administrative activities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T08:00:31.153974+00:00",
+   "tn": "hr and operations officer urgent",
+   "bn": "job title hr and operations officer urgent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job description human resource duties recruitment and employee administration coordinate recruitment and onboarding including youth trainee intake with the government labor office prepa see the original post for full details intelmotionplc verified company",
+   "ln": [
+    "human resource duties",
+    "job description",
+    "job title hr and operations officer urgent",
+    "job type on site permanent full time",
+    "prepa see the original post for full details",
+    "recruitment and employee administration"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T08:00:31.153974+00:00",
+   "tn": "cashier accountant",
+   "bn": "job title cashier accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description receive cash and make payments to customers handle customer payments professionally maintain proper financial documents and records deposit money into the bank when requi see the original post for full details tbab trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "handle customer payments professionally",
+    "job title cashier accountant",
+    "job type on site permanent full time",
+    "maintain proper financial documents and records",
+    "receive cash and make payments to customers",
+    "tbab trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T07:50:23.309708+00:00",
-  "ethiojobsofficial": "2026-12-23T07:50:23.309708+00:00",
-  "ethreporterjobs": "2026-12-23T07:50:23.309708+00:00",
-  "freelance_ethio": "2026-12-23T07:50:23.309708+00:00",
-  "geezjobs_ethiopia": "2026-12-23T07:50:23.309708+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T07:50:23.309708+00:00",
-  "Ethiojobs2000": "2026-12-23T07:50:23.309708+00:00",
-  "Ethiojobshubs": "2026-12-23T07:50:23.309708+00:00",
-  "ethio_job_vacancy1": "2026-12-23T07:50:23.309708+00:00",
-  "sera7": "2026-12-23T07:50:23.309708+00:00",
-  "vacancyforallethio": "2026-12-23T07:50:23.309708+00:00",
-  "josad_software": "2026-12-23T07:50:23.309708+00:00",
-  "michujobs": "2026-12-23T07:50:23.309708+00:00",
-  "ngojobethiopia": "2026-12-23T07:50:23.309708+00:00",
-  "ngovacancy": "2026-12-23T07:50:23.309708+00:00",
-  "vacancy3": "2026-12-23T07:50:23.309708+00:00",
-  "melat_nigussie_16": "2026-12-23T07:50:23.309708+00:00"
+  "etcareersjobs": "2026-12-23T08:00:31.153974+00:00",
+  "ethiojobsofficial": "2026-12-23T08:00:31.153974+00:00",
+  "ethreporterjobs": "2026-12-23T08:00:31.153974+00:00",
+  "freelance_ethio": "2026-12-23T08:00:31.153974+00:00",
+  "geezjobs_ethiopia": "2026-12-23T08:00:31.153974+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T08:00:31.153974+00:00",
+  "Ethiojobs2000": "2026-12-23T08:00:31.153974+00:00",
+  "Ethiojobshubs": "2026-12-23T08:00:31.153974+00:00",
+  "ethio_job_vacancy1": "2026-12-23T08:00:31.153974+00:00",
+  "sera7": "2026-12-23T08:00:31.153974+00:00",
+  "vacancyforallethio": "2026-12-23T08:00:31.153974+00:00",
+  "josad_software": "2026-12-23T08:00:31.153974+00:00",
+  "michujobs": "2026-12-23T08:00:31.153974+00:00",
+  "ngojobethiopia": "2026-12-23T08:00:31.153974+00:00",
+  "ngovacancy": "2026-12-23T08:00:31.153974+00:00",
+  "vacancy3": "2026-12-23T08:00:31.153974+00:00",
+  "melat_nigussie_16": "2026-12-23T08:00:31.153974+00:00"
  },
  "alerted": {},
  "live": [
@@ -16869,6 +16871,136 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 533,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Geda Transport and Logistics S.C | Procurement | Human Resources | Finance & Accounting",
+   "em": "Worksimple Software",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 480,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Geda Transport and Logistics S.C | Procurement | Human Resources | Finance & Accounting",
+   "em": "Worksimple Software",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 534,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Key Account Sales Representative",
+   "em": "Al-impex Business PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 481,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Key Account Sales Representative",
+   "em": "Al-impex Business PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 535,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Office operations",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 482,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Office operations",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 536,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "HR and Operations Officer (URGENT)",
+   "em": "IntelmotionPlc",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 483,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "HR and Operations Officer (URGENT)",
+   "em": "IntelmotionPlc",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 537,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "cashier accountant",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 484,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "cashier accountant",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
