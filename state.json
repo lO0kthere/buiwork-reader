@@ -1,13 +1,13 @@
 {
  "last_id": {
-  "etcareersjobs": 3734,
-  "ethiojobsofficial": 18960,
+  "etcareersjobs": 3735,
+  "ethiojobsofficial": 18961,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109827,
-  "geezjobs_ethiopia": 26761,
+  "freelance_ethio": 109828,
+  "geezjobs_ethiopia": 26762,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
-  "Ethiojobshubs": 33949,
+  "Ethiojobshubs": 33950,
   "ethio_job_vacancy1": 23036,
   "sera7": 28831,
   "vacancyforallethio": 14642,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-20T08:47:55.431415+00:00",
-   "tn": "academic director",
-   "bn": "job title academic director job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 3rd 2027 description our company is looking for a well qualified visionary and detail oriented academic director to join our leadership team at sage training institute reporting directly to the deputy general manager see the original post for full details sage training institute verified company",
-   "ln": [
-    "applicants needed male",
-    "job title academic director",
-    "job type on site permanent full time",
-    "sage training institute"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T08:47:55.431415+00:00",
-   "tn": "customer service volunteer",
-   "bn": "volunteer deadline december 24 2026 mesob center customer service volunteer recruitment announcement position customer service volunteer eligibility and requirements open to students employed individuals and unemployed applicants applicants must be able to commit consistently for the full 3 month period applicants must currently reside in addis ababa how to apply online https ethiojobshub com fdre mesob service vacancy",
-   "ln": [
-    "applicants must currently reside in addis ababa",
-    "customer service volunteer",
-    "mesob center customer service volunteer recruitment announcement",
-    "open to students employed individuals and unemployed applicants"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T08:47:55.431415+00:00",
-   "tn": "impression general trading plc",
-   "bn": "impression general trading plc closing date december 27 2026 impression general trading plc invites qualified applicants to apply for the following vacant positions position 1 store keeper position 2 finance account department director position 3 senior general accountant position 4 general accountant how to apply online https ethiojobshub com impression general trading plc vacancy",
-   "ln": [
-    "closing date december 27 2026",
-    "finance account department director",
-    "general accountant",
-    "impression general trading plc",
-    "senior general accountant",
-    "store keeper"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-20T08:47:55.431415+00:00",
    "tn": "office manager female applicants only",
@@ -5865,26 +5821,66 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T12:10:22.871030+00:00",
+   "tn": "techno paints paint sales representative ethiopia",
+   "bn": "techno paints paint sales representative ethiopia location addis ababa employment contract on site requirements experience in paint or building materials sales strong sales and negotiation skills knowledge of the ethiopian market fluency in amharic and english deadline january 22 2027 apply see details https etcareers com jobs paint sales representative ethiopia 65b2f531 email hiring technopaints com",
+   "ln": [
+    "employment contract on site",
+    "fluency in amharic and english",
+    "knowledge of the ethiopian market",
+    "strong sales and negotiation skills",
+    "techno paints paint sales representative ethiopia"
+   ],
+   "ct": [
+    "hiring@technopaints.com"
+   ],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T12:10:22.871030+00:00",
+   "tn": "pre order sales representative",
+   "bn": "job title pre order sales representative job type remote permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description we are hiring pre order sales representative are you passionate about sales building relationships and turning customer visits into business opportunities join jemla jemla an fmcg distribu see the original post for full details mad technologies plc verified company",
+   "ln": [
+    "job title pre order sales representative",
+    "job type remote permanent full time",
+    "mad technologies plc",
+    "we are hiring pre order sales representative"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T12:10:22.871030+00:00",
+   "tn": "new jobs by kifiya financial technologies jobs opportunity dec 23 2026",
+   "bn": "new jobs by kifiya financial technologies jobs opportunity dec 23 2026 bachelor s degree in communications journalism development studies social sciences or a related field how to apply https elelanjobs com job kifiya financial technologies jobs opportunity dec 23 2026 deadline january 1st 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T12:00:28.917503+00:00",
-  "ethiojobsofficial": "2026-12-23T12:00:28.917503+00:00",
-  "ethreporterjobs": "2026-12-23T12:00:28.917503+00:00",
-  "freelance_ethio": "2026-12-23T12:00:28.917503+00:00",
-  "geezjobs_ethiopia": "2026-12-23T12:00:28.917503+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T12:00:28.917503+00:00",
-  "Ethiojobs2000": "2026-12-23T12:00:28.917503+00:00",
-  "Ethiojobshubs": "2026-12-23T12:00:28.917503+00:00",
-  "ethio_job_vacancy1": "2026-12-23T12:00:28.917503+00:00",
-  "sera7": "2026-12-23T12:00:28.917503+00:00",
-  "vacancyforallethio": "2026-12-23T12:00:28.917503+00:00",
-  "josad_software": "2026-12-23T12:00:28.917503+00:00",
-  "michujobs": "2026-12-23T12:00:28.917503+00:00",
-  "ngojobethiopia": "2026-12-23T12:00:28.917503+00:00",
-  "ngovacancy": "2026-12-23T12:00:28.917503+00:00",
-  "vacancy3": "2026-12-23T12:00:28.917503+00:00",
-  "melat_nigussie_16": "2026-12-23T12:00:28.917503+00:00"
+  "etcareersjobs": "2026-12-23T12:10:22.871030+00:00",
+  "ethiojobsofficial": "2026-12-23T12:10:22.871030+00:00",
+  "ethreporterjobs": "2026-12-23T12:10:22.871030+00:00",
+  "freelance_ethio": "2026-12-23T12:10:22.871030+00:00",
+  "geezjobs_ethiopia": "2026-12-23T12:10:22.871030+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T12:10:22.871030+00:00",
+  "Ethiojobs2000": "2026-12-23T12:10:22.871030+00:00",
+  "Ethiojobshubs": "2026-12-23T12:10:22.871030+00:00",
+  "ethio_job_vacancy1": "2026-12-23T12:10:22.871030+00:00",
+  "sera7": "2026-12-23T12:10:22.871030+00:00",
+  "vacancyforallethio": "2026-12-23T12:10:22.871030+00:00",
+  "josad_software": "2026-12-23T12:10:22.871030+00:00",
+  "michujobs": "2026-12-23T12:10:22.871030+00:00",
+  "ngojobethiopia": "2026-12-23T12:10:22.871030+00:00",
+  "ngovacancy": "2026-12-23T12:10:22.871030+00:00",
+  "vacancy3": "2026-12-23T12:10:22.871030+00:00",
+  "melat_nigussie_16": "2026-12-23T12:10:22.871030+00:00"
  },
  "alerted": {},
  "live": [
@@ -17899,6 +17895,84 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 558,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Techno Paints – Paint Sales Representative | Ethiopia",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 524,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Techno Paints – Paint Sales Representative | Ethiopia",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 559,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Pre-Order Sales Representative",
+   "em": "MAD TECHNOLOGIES PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 525,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Pre-Order Sales Representative",
+   "em": "MAD TECHNOLOGIES PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 560,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Kifiya Financial Technologies | Jobs Opportunity Dec 23 | 2026",
+   "em": "Kifiya Financial Technologies",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 526,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Kifiya Financial Technologies | Jobs Opportunity Dec 23 | 2026",
+   "em": "Kifiya Financial Technologies",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
