@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18951,
+  "ethiojobsofficial": 18957,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109819,
-  "geezjobs_ethiopia": 26758,
+  "freelance_ethio": 109820,
+  "geezjobs_ethiopia": 26759,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33949,
@@ -19,54 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "anbesa bank job vacancy announcement",
-   "bn": "anbesa bank job vacancy announcement position 1 manager customer experience management division masters or first degree in marketing management management or other relevant fields 8 9 years of relevant banking experience 3 4 in a managerial or supervisory position position 2 manager digital marketing division masters or first degree in marketing management management communication or other relevant fields 8 9 years of relevant banking experience and demonstrated digital marketing expertise 3 4 i",
-   "ln": [
-    "10 junior procurement supplies management officer",
-    "11 electro mechanical engineer",
-    "12 senior database administratorsenior database administrator",
-    "13 it risk management officer",
-    "14 it security officer",
-    "15 attorney",
-    "16 legal aid",
-    "2 manager digital marketing division",
-    "3 head sales enablement section",
-    "4 2",
-    "4 senior product management officer",
-    "5 senior projects officer",
-    "6 product management officer",
-    "7 projects officer",
-    "8 senior investment treasury analyst",
-    "9 senior procurement supplies management officer",
-    "place of work head office"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "junior civil engineer",
-   "bn": "junior civil engineer atta trading plc engineering addis ababa bachelor s degree in civil engineering from a recognized university with relevant work experience duties and responsibilities assist in preparing quantity take offs work measurements and bills of quantities boqs review architectural structural and engineering drawings and technical specifications assist in preparing interim payment certificates ipcs and work accomplishment reports prepare daily weekly and monthly project progress rep",
-   "ln": [
-    "addis ababa",
-    "atta trading plc",
-    "duties and responsibilities",
-    "junior civil engineer",
-    "monitor project implementation against approved schedules and work plans",
-    "prepare daily weekly and monthly project progress reports",
-    "quanitity required 3",
-    "review architectural structural and engineering drawings and technical specifications",
-    "track work accomplishments productivity manpower deployment and construction progress"
-   ],
-   "ct": [
-    "attatradingplc@gmail.com"
-   ],
-   "src": "sera7",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "sof umar natural mineral water industry plc super water job vacancy announcement",
@@ -5887,26 +5839,58 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T09:30:29.306128+00:00",
+   "tn": "chinese translator",
+   "bn": "chinese translator at baijia ceramic manufacturing co ltd categories admin secretarial clerical location amhara region in north shewa tulefa deadline jan 13 2027 career level junior level 1 3 years experience level 1 3 years number of people required 5 requirements skill excellent chinese",
+   "ln": [
+    "at baijia ceramic manufacturing co ltd",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical",
+    "chinese translator",
+    "number of people required 5",
+    "skill excellent chinese"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T09:30:29.306128+00:00",
+   "tn": "social media manager",
+   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 6th 2027 description send your work to 251940841472 taeeb trading p l c is looking for a creative energetic and results driven social media manager to join our growing team we are seeking someone who understands digi see the original post for full details taeeb trading p l c verified company",
+   "ln": [
+    "job title social media manager",
+    "job type on site permanent full time",
+    "send your work to 251940841472",
+    "taeeb trading p l c"
+   ],
+   "ct": [
+    "940841472"
+   ],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T09:20:22.405229+00:00",
-  "ethiojobsofficial": "2026-12-23T09:20:22.405229+00:00",
-  "ethreporterjobs": "2026-12-23T09:20:22.405229+00:00",
-  "freelance_ethio": "2026-12-23T09:20:22.405229+00:00",
-  "geezjobs_ethiopia": "2026-12-23T09:20:22.405229+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T09:20:22.405229+00:00",
-  "Ethiojobs2000": "2026-12-23T09:20:22.405229+00:00",
-  "Ethiojobshubs": "2026-12-23T09:20:22.405229+00:00",
-  "ethio_job_vacancy1": "2026-12-23T09:20:22.405229+00:00",
-  "sera7": "2026-12-23T09:20:22.405229+00:00",
-  "vacancyforallethio": "2026-12-23T09:20:22.405229+00:00",
-  "josad_software": "2026-12-23T09:20:22.405229+00:00",
-  "michujobs": "2026-12-23T09:20:22.405229+00:00",
-  "ngojobethiopia": "2026-12-23T09:20:22.405229+00:00",
-  "ngovacancy": "2026-12-23T09:20:22.405229+00:00",
-  "vacancy3": "2026-12-23T09:20:22.405229+00:00",
-  "melat_nigussie_16": "2026-12-23T09:20:22.405229+00:00"
+  "etcareersjobs": "2026-12-23T09:30:29.306128+00:00",
+  "ethiojobsofficial": "2026-12-23T09:30:29.306128+00:00",
+  "ethreporterjobs": "2026-12-23T09:30:29.306128+00:00",
+  "freelance_ethio": "2026-12-23T09:30:29.306128+00:00",
+  "geezjobs_ethiopia": "2026-12-23T09:30:29.306128+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T09:30:29.306128+00:00",
+  "Ethiojobs2000": "2026-12-23T09:30:29.306128+00:00",
+  "Ethiojobshubs": "2026-12-23T09:30:29.306128+00:00",
+  "ethio_job_vacancy1": "2026-12-23T09:30:29.306128+00:00",
+  "sera7": "2026-12-23T09:30:29.306128+00:00",
+  "vacancyforallethio": "2026-12-23T09:30:29.306128+00:00",
+  "josad_software": "2026-12-23T09:30:29.306128+00:00",
+  "michujobs": "2026-12-23T09:30:29.306128+00:00",
+  "ngojobethiopia": "2026-12-23T09:30:29.306128+00:00",
+  "ngovacancy": "2026-12-23T09:30:29.306128+00:00",
+  "vacancy3": "2026-12-23T09:30:29.306128+00:00",
+  "melat_nigussie_16": "2026-12-23T09:30:29.306128+00:00"
  },
  "alerted": {},
  "live": [
@@ -17583,6 +17567,58 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 551,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Chinese Translator",
+   "em": "Baijia Ceramic Manufacturing Co,Ltd",
+   "pl": "Amhara Region in north Shewa tulefa",
+   "tg": "#Secretary #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 507,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Chinese Translator",
+   "em": "Baijia Ceramic Manufacturing Co,Ltd",
+   "pl": "Amhara Region in north Shewa tulefa",
+   "tg": "#Secretary #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 552,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "SOCIAL MEDIA MANAGER",
+   "em": "TAEEB TRADING P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 508,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "SOCIAL MEDIA MANAGER",
+   "em": "TAEEB TRADING P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
