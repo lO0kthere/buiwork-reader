@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33951,
-  "ethio_job_vacancy1": 23043,
+  "ethio_job_vacancy1": 23044,
   "sera7": 28831,
   "vacancyforallethio": 14647,
   "josad_software": 5937,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "live promoter on tiktok",
-   "bn": "job title live promoter on tiktok job type remote permanent full time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline december 24th 2026 description we re hiring a tiktok live sales host we re looking for one energetic confident person to promote our products on tiktok live for 6 hours a day the role is open to all applicants if you enjoy being see the original post for full details",
-   "ln": [
-    "job title live promoter on tiktok",
-    "job type remote permanent full time",
-    "we re hiring a tiktok live sales host"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T06:40:22.340554+00:00",
    "tn": "afriwork freelance ethiopia pinned job title real estate sales job type on site",
@@ -5826,26 +5813,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T16:40:24.041005+00:00",
+   "tn": "0",
+   "bn": "0 deadline january 15 2027 school of tomorrow is looking for fresh and qualified applicants for the following job positions position 1 cashier education degree or diploma in accounting computer science information technology marketing secretarial science office management or related fields from a recognized institution experience 0 years of experience required position 2 elementary and kg teachers education ba or bsc degree in social and natural science fields from a recognized institution exper",
+   "ln": [
+    "elementary and kg teachers"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T16:30:42.237173+00:00",
-  "ethiojobsofficial": "2026-12-23T16:30:42.237173+00:00",
-  "ethreporterjobs": "2026-12-23T16:30:42.237173+00:00",
-  "freelance_ethio": "2026-12-23T16:30:42.237173+00:00",
-  "geezjobs_ethiopia": "2026-12-23T16:30:42.237173+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T16:30:42.237173+00:00",
-  "Ethiojobs2000": "2026-12-23T16:30:42.237173+00:00",
-  "Ethiojobshubs": "2026-12-23T16:30:42.237173+00:00",
-  "ethio_job_vacancy1": "2026-12-23T16:30:42.237173+00:00",
-  "sera7": "2026-12-23T16:30:42.237173+00:00",
-  "vacancyforallethio": "2026-12-23T16:30:42.237173+00:00",
-  "josad_software": "2026-12-23T16:30:42.237173+00:00",
-  "michujobs": "2026-12-23T16:30:42.237173+00:00",
-  "ngojobethiopia": "2026-12-23T16:30:42.237173+00:00",
-  "ngovacancy": "2026-12-23T16:30:42.237173+00:00",
-  "vacancy3": "2026-12-23T16:30:42.237173+00:00",
-  "melat_nigussie_16": "2026-12-23T16:30:42.237173+00:00"
+  "etcareersjobs": "2026-12-23T16:40:24.041005+00:00",
+  "ethiojobsofficial": "2026-12-23T16:40:24.041005+00:00",
+  "ethreporterjobs": "2026-12-23T16:40:24.041005+00:00",
+  "freelance_ethio": "2026-12-23T16:40:24.041005+00:00",
+  "geezjobs_ethiopia": "2026-12-23T16:40:24.041005+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T16:40:24.041005+00:00",
+  "Ethiojobs2000": "2026-12-23T16:40:24.041005+00:00",
+  "Ethiojobshubs": "2026-12-23T16:40:24.041005+00:00",
+  "ethio_job_vacancy1": "2026-12-23T16:40:24.041005+00:00",
+  "sera7": "2026-12-23T16:40:24.041005+00:00",
+  "vacancyforallethio": "2026-12-23T16:40:24.041005+00:00",
+  "josad_software": "2026-12-23T16:40:24.041005+00:00",
+  "michujobs": "2026-12-23T16:40:24.041005+00:00",
+  "ngojobethiopia": "2026-12-23T16:40:24.041005+00:00",
+  "ngovacancy": "2026-12-23T16:40:24.041005+00:00",
+  "vacancy3": "2026-12-23T16:40:24.041005+00:00",
+  "melat_nigussie_16": "2026-12-23T16:40:24.041005+00:00"
  },
  "alerted": {},
  "live": [
@@ -19108,6 +19106,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 236,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "በ0 አመት-ስኩል ኦፍ ቱሞሮ የስራ ማስታወቂያ",
+   "em": "School of tomorrow",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 575,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "በ0 አመት-ስኩል ኦፍ ቱሞሮ የስራ ማስታወቂያ",
+   "em": "School of tomorrow",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
