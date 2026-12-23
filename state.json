@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3736,
-  "ethiojobsofficial": 18975,
+  "ethiojobsofficial": 18977,
   "ethreporterjobs": 4091,
   "freelance_ethio": 109842,
   "geezjobs_ethiopia": 26766,
@@ -10,8 +10,8 @@
   "Ethiojobshubs": 33950,
   "ethio_job_vacancy1": 23040,
   "sera7": 28831,
-  "vacancyforallethio": 14642,
-  "josad_software": 5934,
+  "vacancyforallethio": 14643,
+  "josad_software": 5935,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-20T18:57:07.682391+00:00",
-   "tn": "cool ai 10 ai ml engineer vacancies remote",
-   "bn": "cool ai 10 ai ml engineer vacancies remote cool ai is hiring 10 ai ml engineers to join its data science team in ethiopia key skills python sql machine learning agentic ai llms background computer science software engineering it or data science location remote ethiopia employment type contract working hours primarily us eastern time et requirements practical ai ml experience including at least two substantial hands on projects apply see details https etcareers com jobs ai ml engineer c411e01e",
-   "ln": [
-    "background computer science software engineering it or data science",
-    "employment type contract",
-    "key skills python sql machine learning agentic ai llms",
-    "working hours primarily us eastern time et"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-20T18:57:07.682391+00:00",
    "tn": "sales and content creator",
@@ -5846,26 +5832,41 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:30:26.337260+00:00",
+   "tn": "hr operations coordinator",
+   "bn": "hr operations coordinator at lyte investment plc categories humanresource recruitment location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements qualifications experiencebachelor s degree in human resource management business administration management or a related field minimum 2 3 years of practical hr experience good understanding of ethiopian labour laws and employment practices experience in policy writing sop development and hr doc",
+   "ln": [
+    "at lyte investment plc",
+    "career level junior level 1 3 years",
+    "categories humanresource recruitment",
+    "hr operations coordinator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T13:10:24.333283+00:00",
-  "ethiojobsofficial": "2026-12-23T13:10:24.333283+00:00",
-  "ethreporterjobs": "2026-12-23T13:10:24.333283+00:00",
-  "freelance_ethio": "2026-12-23T13:10:24.333283+00:00",
-  "geezjobs_ethiopia": "2026-12-23T13:10:24.333283+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T13:10:24.333283+00:00",
-  "Ethiojobs2000": "2026-12-23T13:10:24.333283+00:00",
-  "Ethiojobshubs": "2026-12-23T13:10:24.333283+00:00",
-  "ethio_job_vacancy1": "2026-12-23T13:10:24.333283+00:00",
-  "sera7": "2026-12-23T13:10:24.333283+00:00",
-  "vacancyforallethio": "2026-12-23T13:10:24.333283+00:00",
-  "josad_software": "2026-12-23T13:10:24.333283+00:00",
-  "michujobs": "2026-12-23T13:10:24.333283+00:00",
-  "ngojobethiopia": "2026-12-23T13:10:24.333283+00:00",
-  "ngovacancy": "2026-12-23T13:10:24.333283+00:00",
-  "vacancy3": "2026-12-23T13:10:24.333283+00:00",
-  "melat_nigussie_16": "2026-12-23T13:10:24.333283+00:00"
+  "etcareersjobs": "2026-12-23T13:30:26.337260+00:00",
+  "ethiojobsofficial": "2026-12-23T13:30:26.337260+00:00",
+  "ethreporterjobs": "2026-12-23T13:30:26.337260+00:00",
+  "freelance_ethio": "2026-12-23T13:30:26.337260+00:00",
+  "geezjobs_ethiopia": "2026-12-23T13:30:26.337260+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T13:30:26.337260+00:00",
+  "Ethiojobs2000": "2026-12-23T13:30:26.337260+00:00",
+  "Ethiojobshubs": "2026-12-23T13:30:26.337260+00:00",
+  "ethio_job_vacancy1": "2026-12-23T13:30:26.337260+00:00",
+  "sera7": "2026-12-23T13:30:26.337260+00:00",
+  "vacancyforallethio": "2026-12-23T13:30:26.337260+00:00",
+  "josad_software": "2026-12-23T13:30:26.337260+00:00",
+  "michujobs": "2026-12-23T13:30:26.337260+00:00",
+  "ngojobethiopia": "2026-12-23T13:30:26.337260+00:00",
+  "ngovacancy": "2026-12-23T13:30:26.337260+00:00",
+  "vacancy3": "2026-12-23T13:30:26.337260+00:00",
+  "melat_nigussie_16": "2026-12-23T13:30:26.337260+00:00"
  },
  "alerted": {},
  "live": [
@@ -18478,6 +18479,32 @@
    "sc": "josad_software",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 575,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "HR & OPERATIONS COORDINATOR",
+   "em": "Lyte Investment PLC",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 549,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "HR & OPERATIONS COORDINATOR",
+   "em": "Lyte Investment PLC",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
