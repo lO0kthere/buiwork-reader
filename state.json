@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33951,
-  "ethio_job_vacancy1": 23045,
+  "ethio_job_vacancy1": 23046,
   "sera7": 28831,
   "vacancyforallethio": 14647,
   "josad_software": 5937,
@@ -19,15 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "new jobs by enat bank jobs opportunity dec 21 2026",
-   "bn": "new jobs by enat bank jobs opportunity dec 21 2026 ma mba in banking finance accounting business administration economics management and any other related how to apply https elelanjobs com job enat bank jobs opportunity dec 21 2026 deadline december 28 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T06:50:19.442689+00:00",
    "tn": "sales and marketing",
@@ -5818,26 +5809,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T17:50:22.120759+00:00",
+   "tn": "software engineer intern 2026 graduates",
+   "bn": "0 deadline january 23 2027 huawei technologies vacancy for fresh graduates exciting internship opportunity position software engineer intern 2026 graduates job requirements must be a 2026 graduate with a bachelor s degree in software engineering or a related field note fresh graduates 2026 graduates with no prior work experience are encouraged to apply how to apply online https ethiojobshub com huawei technologies ethiopia plc",
+   "ln": [
+    "software engineer intern 2026 graduates"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T17:44:53.576559+00:00",
-  "ethiojobsofficial": "2026-12-23T17:44:53.576559+00:00",
-  "ethreporterjobs": "2026-12-23T17:44:53.576559+00:00",
-  "freelance_ethio": "2026-12-23T17:44:53.576559+00:00",
-  "geezjobs_ethiopia": "2026-12-23T17:44:53.576559+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T17:44:53.576559+00:00",
-  "Ethiojobs2000": "2026-12-23T17:44:53.576559+00:00",
-  "Ethiojobshubs": "2026-12-23T17:44:53.576559+00:00",
-  "ethio_job_vacancy1": "2026-12-23T17:44:53.576559+00:00",
-  "sera7": "2026-12-23T17:44:53.576559+00:00",
-  "vacancyforallethio": "2026-12-23T17:44:53.576559+00:00",
-  "josad_software": "2026-12-23T17:44:53.576559+00:00",
-  "michujobs": "2026-12-23T17:44:53.576559+00:00",
-  "ngojobethiopia": "2026-12-23T17:44:53.576559+00:00",
-  "ngovacancy": "2026-12-23T17:44:53.576559+00:00",
-  "vacancy3": "2026-12-23T17:44:53.576559+00:00",
-  "melat_nigussie_16": "2026-12-23T17:44:53.576559+00:00"
+  "etcareersjobs": "2026-12-23T17:50:22.120759+00:00",
+  "ethiojobsofficial": "2026-12-23T17:50:22.120759+00:00",
+  "ethreporterjobs": "2026-12-23T17:50:22.120759+00:00",
+  "freelance_ethio": "2026-12-23T17:50:22.120759+00:00",
+  "geezjobs_ethiopia": "2026-12-23T17:50:22.120759+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T17:50:22.120759+00:00",
+  "Ethiojobs2000": "2026-12-23T17:50:22.120759+00:00",
+  "Ethiojobshubs": "2026-12-23T17:50:22.120759+00:00",
+  "ethio_job_vacancy1": "2026-12-23T17:50:22.120759+00:00",
+  "sera7": "2026-12-23T17:50:22.120759+00:00",
+  "vacancyforallethio": "2026-12-23T17:50:22.120759+00:00",
+  "josad_software": "2026-12-23T17:50:22.120759+00:00",
+  "michujobs": "2026-12-23T17:50:22.120759+00:00",
+  "ngojobethiopia": "2026-12-23T17:50:22.120759+00:00",
+  "ngovacancy": "2026-12-23T17:50:22.120759+00:00",
+  "vacancy3": "2026-12-23T17:50:22.120759+00:00",
+  "melat_nigussie_16": "2026-12-23T17:50:22.120759+00:00"
  },
  "alerted": {},
  "live": [
@@ -19202,6 +19204,32 @@
    "pl": "Addis Ababa",
    "tg": "#Design #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 238,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 579,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern (2026 Graduates)",
+   "em": "",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "ethio_job_vacancy1",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
   }
