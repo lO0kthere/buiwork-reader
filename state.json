@@ -3,7 +3,7 @@
   "etcareersjobs": 3733,
   "ethiojobsofficial": 18958,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109822,
+  "freelance_ethio": 109825,
   "geezjobs_ethiopia": 26761,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,49 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "nutrion trading plc 3 job vacancies addis ababa",
-   "bn": "nutrion trading plc 3 job vacancies addis ababa nutrion trading plc is hiring qualified candidates for the following positions 1 junior nurse 2 junior finance 3 junior administrative coordinator location addis ababa posted december 17 2026 employment type full time onsite apply see details https etcareers com companies nutrion trading plc",
-   "ln": [
-    "employment type full time onsite",
-    "junior administrative coordinator",
-    "junior finance",
-    "junior nurse"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "economic researcher",
-   "bn": "economic researcher at boldkore consult plc categories economics location addis ababa deadline dec 25 2026 career level entry level fresh graduate number of people required 2 requirements qualifications and skillsma or ba in economics is required only candidates with a degree in economics are eligible to apply fresh graduates are highly encouraged to apply prior professional experience is not mandatory relevant academic research or consulting experience is an advantage good understanding of econ",
-   "ln": [
-    "at boldkore consult plc",
-    "career level entry level fresh graduate",
-    "categories economics",
-    "economic researcher",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "call for consultants expert roster gender equality and social inclusion peacebuilding",
-   "bn": "call for consultants expert roster gender equality and social inclusion peacebuilding and conflict studies at boldkore consult plc categories consultancy training location addis ababa deadline dec 25 2026 career level senior executive c level number of people required 1 requirements core competencies for both roster categoriesstrong analytical critical thinking and technical report writing skills excellent written and verbal communication stakeholder engagement and coordination skills ability to",
-   "ln": [
-    "at boldkore consult plc",
-    "career level senior executive c level",
-    "categories consultancy training",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T17:44:01.526864+00:00",
    "tn": "sales representative",
@@ -5853,26 +5810,68 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-23T11:00:01.097644+00:00",
+   "tn": "auto electric mechanic",
+   "bn": "job title auto electric mechanic job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description inspect test and repair scooter wiring systems and electrical circuits diagnose and troubleshoot starting and charging systems test and maintain batteries alternators and starter motors inspect see the original post for full details m m c a trading p l c verified company",
+   "ln": [
+    "diagnose and troubleshoot starting and charging systems",
+    "inspect see the original post for full details",
+    "job title auto electric mechanic",
+    "job type on site permanent full time",
+    "m m c a trading p l c",
+    "test and maintain batteries alternators and starter motors"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T11:00:01.097644+00:00",
+   "tn": "sales person",
+   "bn": "job title sales person job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 21st 2027 description sales and business development customer relationship management market intelligence responsibilities achieve weekly monthly quarterly and annual sales targets within the assigned territory see the original post for full details emdf international plc verified company",
+   "ln": [
+    "customer relationship management",
+    "emdf international plc",
+    "job title sales person",
+    "job type hybrid permanent full time",
+    "market intelligence",
+    "sales and business development",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T11:00:01.097644+00:00",
+   "tn": "afriwork freelance ethiopia pinned job title english teacher job type onsite",
+   "bn": "afriwork freelance ethiopia pinned job title english teacher job type onsite permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 25th 2026 description use this telegram account to send us your cv https t me learnetastudent",
+   "ln": [],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T10:50:46.095356+00:00",
-  "ethiojobsofficial": "2026-12-23T10:50:46.095356+00:00",
-  "ethreporterjobs": "2026-12-23T10:50:46.095356+00:00",
-  "freelance_ethio": "2026-12-23T10:50:46.095356+00:00",
-  "geezjobs_ethiopia": "2026-12-23T10:50:46.095356+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T10:50:46.095356+00:00",
-  "Ethiojobs2000": "2026-12-23T10:50:46.095356+00:00",
-  "Ethiojobshubs": "2026-12-23T10:50:46.095356+00:00",
-  "ethio_job_vacancy1": "2026-12-23T10:50:46.095356+00:00",
-  "sera7": "2026-12-23T10:50:46.095356+00:00",
-  "vacancyforallethio": "2026-12-23T10:50:46.095356+00:00",
-  "josad_software": "2026-12-23T10:50:46.095356+00:00",
-  "michujobs": "2026-12-23T10:50:46.095356+00:00",
-  "ngojobethiopia": "2026-12-23T10:50:46.095356+00:00",
-  "ngovacancy": "2026-12-23T10:50:46.095356+00:00",
-  "vacancy3": "2026-12-23T10:50:46.095356+00:00",
-  "melat_nigussie_16": "2026-12-23T10:50:46.095356+00:00"
+  "etcareersjobs": "2026-12-23T11:00:01.097644+00:00",
+  "ethiojobsofficial": "2026-12-23T11:00:01.097644+00:00",
+  "ethreporterjobs": "2026-12-23T11:00:01.097644+00:00",
+  "freelance_ethio": "2026-12-23T11:00:01.097644+00:00",
+  "geezjobs_ethiopia": "2026-12-23T11:00:01.097644+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T11:00:01.097644+00:00",
+  "Ethiojobs2000": "2026-12-23T11:00:01.097644+00:00",
+  "Ethiojobshubs": "2026-12-23T11:00:01.097644+00:00",
+  "ethio_job_vacancy1": "2026-12-23T11:00:01.097644+00:00",
+  "sera7": "2026-12-23T11:00:01.097644+00:00",
+  "vacancyforallethio": "2026-12-23T11:00:01.097644+00:00",
+  "josad_software": "2026-12-23T11:00:01.097644+00:00",
+  "michujobs": "2026-12-23T11:00:01.097644+00:00",
+  "ngojobethiopia": "2026-12-23T11:00:01.097644+00:00",
+  "ngovacancy": "2026-12-23T11:00:01.097644+00:00",
+  "vacancy3": "2026-12-23T11:00:01.097644+00:00",
+  "melat_nigussie_16": "2026-12-23T11:00:01.097644+00:00"
  },
  "alerted": {},
  "live": [
@@ -17679,6 +17678,84 @@
    "sc": "ethio_job_vacancy1",
    "pd": "23 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 75,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "AUTO-ELECTRIC MECHANIC",
+   "em": "M M C A TRADING P L C",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 512,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "AUTO-ELECTRIC MECHANIC",
+   "em": "M M C A TRADING P L C",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 555,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Sales person",
+   "em": "EMDF INTERNATIONAL PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 513,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Sales person",
+   "em": "EMDF INTERNATIONAL PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 211,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: English Teacher Job Type: onsite...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 514,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: English Teacher Job Type: onsite...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
