@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18941,
+  "ethiojobsofficial": 18942,
   "ethreporterjobs": 4090,
-  "freelance_ethio": 109792,
+  "freelance_ethio": 109793,
   "geezjobs_ethiopia": 26754,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67100,
-  "Ethiojobshubs": 33947,
+  "Ethiojobshubs": 33949,
   "ethio_job_vacancy1": 23032,
   "sera7": 28830,
   "vacancyforallethio": 14641,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "new leaf medical complex 20 job vacancies 2026",
-   "bn": "new leaf medical complex 20 job vacancies 2026 new leaf medical complex plc is hiring 20 medical outreach referral development officers in addis ababa fresh graduates are encouraged to apply qualification bachelor s degree or higher in medicine public health health officer health services management or related healthcare fields experience 0 1 year relevant experience is an advantage location lebu addis ababa monthly fixed compensation etb 15 000 net additional benefits etb 500 for each eligible ",
-   "ln": [
-    "additional benefits",
-    "additional commissions based on patient referrals and performance",
-    "etb 500 for each eligible mou signed and approved",
-    "monthly fixed compensation etb 15 000 net"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "awash wine share company 11 sales representative vacancies 2026",
-   "bn": "awash wine share company 11 sales representative vacancies 2026 awash wine share company is recruiting 11 sales representatives in addis ababa a great opportunity for fresh graduates qualification ba degree in marketing business management or related fields eligible graduates 2025 2026 graduates experience no prior work experience required location addis ababa deadline december 31 2026 apply see details https etcareers com jobs sales representative 11 positions for fresh graduates in ethiopia 08",
-   "ln": [
-    "eligible graduates 2025 2026 graduates"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-19T13:25:16.892862+00:00",
-   "tn": "mesob center customer service volunteer opportunity 2026",
-   "bn": "mesob center customer service volunteer opportunity 2026 fdre mesob service invites committed applicants to join its customer service volunteer program in addis ababa eligibility open to students employed and unemployed applicants must currently reside in addis ababa must commit to the full 3 month volunteer period location addis ababa duration 3 months application deadline december 24 2026 apply see details https etcareers com jobs customer service volunteer mesob center debda2f0 i no applicati",
-   "ln": [
-    "duration 3 months",
-    "i no application fee is required",
-    "mesob center customer service volunteer opportunity 2026",
-    "must commit to the full 3 month volunteer period",
-    "must currently reside in addis ababa",
-    "open to students employed and unemployed applicants"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T13:25:16.892862+00:00",
    "tn": "sales representative",
@@ -5882,26 +5841,60 @@
    ],
    "src": "sera7",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T07:30:24.672642+00:00",
+   "tn": "data incoder office admin",
+   "bn": "job title data incoder office admin job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description position data incoder office admin diploma or degree in related field 0 office admin see the original post for full details ethio dov trading p l c verified company",
+   "ln": [
+    "applicants needed female",
+    "data incoder office admin",
+    "ethio dov trading p l c",
+    "job title data incoder office admin",
+    "job type on site permanent full time",
+    "office admin see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T07:30:24.672642+00:00",
+   "tn": "new jobs by plan international jobs opportunity dec 23 2026",
+   "bn": "new jobs by plan international jobs opportunity dec 23 2026 ba degree or diploma in supply chain management purchasing supplies business administration accounting or a related field mph bsc in public health nursing nutrition or a related field with tsfp project management experience diploma or degree in nursing midwifery nutrition public health or a related health discipline how to apply https elelanjobs com job plan international jobs opportunity dec 23 2026 deadline december 276th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-23T07:30:24.672642+00:00",
+   "tn": "new jobs by ahadu bank jobs opportunity dec 23 2026",
+   "bn": "new jobs by ahadu bank jobs opportunity dec 23 2026 ba in secretarial science and office management hotel and tourism marketing management or related fields of study how to apply https elelanjobs com job ahadu bank jobs opportunity dec 23 2026 deadline december 28th 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T07:20:20.918955+00:00",
-  "ethiojobsofficial": "2026-12-23T07:20:20.918955+00:00",
-  "ethreporterjobs": "2026-12-23T07:20:20.918955+00:00",
-  "freelance_ethio": "2026-12-23T07:20:20.918955+00:00",
-  "geezjobs_ethiopia": "2026-12-23T07:20:20.918955+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T07:20:20.918955+00:00",
-  "Ethiojobs2000": "2026-12-23T07:20:20.918955+00:00",
-  "Ethiojobshubs": "2026-12-23T07:20:20.918955+00:00",
-  "ethio_job_vacancy1": "2026-12-23T07:20:20.918955+00:00",
-  "sera7": "2026-12-23T07:20:20.918955+00:00",
-  "vacancyforallethio": "2026-12-23T07:20:20.918955+00:00",
-  "josad_software": "2026-12-23T07:20:20.918955+00:00",
-  "michujobs": "2026-12-23T07:20:20.918955+00:00",
-  "ngojobethiopia": "2026-12-23T07:20:20.918955+00:00",
-  "ngovacancy": "2026-12-23T07:20:20.918955+00:00",
-  "vacancy3": "2026-12-23T07:20:20.918955+00:00",
-  "melat_nigussie_16": "2026-12-23T07:20:20.918955+00:00"
+  "etcareersjobs": "2026-12-23T07:30:24.672642+00:00",
+  "ethiojobsofficial": "2026-12-23T07:30:24.672642+00:00",
+  "ethreporterjobs": "2026-12-23T07:30:24.672642+00:00",
+  "freelance_ethio": "2026-12-23T07:30:24.672642+00:00",
+  "geezjobs_ethiopia": "2026-12-23T07:30:24.672642+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T07:30:24.672642+00:00",
+  "Ethiojobs2000": "2026-12-23T07:30:24.672642+00:00",
+  "Ethiojobshubs": "2026-12-23T07:30:24.672642+00:00",
+  "ethio_job_vacancy1": "2026-12-23T07:30:24.672642+00:00",
+  "sera7": "2026-12-23T07:30:24.672642+00:00",
+  "vacancyforallethio": "2026-12-23T07:30:24.672642+00:00",
+  "josad_software": "2026-12-23T07:30:24.672642+00:00",
+  "michujobs": "2026-12-23T07:30:24.672642+00:00",
+  "ngojobethiopia": "2026-12-23T07:30:24.672642+00:00",
+  "ngovacancy": "2026-12-23T07:30:24.672642+00:00",
+  "vacancy3": "2026-12-23T07:30:24.672642+00:00",
+  "melat_nigussie_16": "2026-12-23T07:30:24.672642+00:00"
  },
  "alerted": {},
  "live": [
@@ -16798,6 +16791,58 @@
    "sc": "sera7",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 531,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Data incoder/office admin",
+   "em": "ETHIO DOV TRADING P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 476,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Data incoder/office admin",
+   "em": "ETHIO DOV TRADING P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 532,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[ New ] Jobs by Ahadu Bank | Jobs Opportunity Dec 23 | 2026",
+   "em": "Ahadu Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 478,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "[ New ] Jobs by Ahadu Bank | Jobs Opportunity Dec 23 | 2026",
+   "em": "Ahadu Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
