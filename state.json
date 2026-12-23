@@ -3,7 +3,7 @@
   "etcareersjobs": 3736,
   "ethiojobsofficial": 18992,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109853,
+  "freelance_ethio": 109856,
   "geezjobs_ethiopia": 26766,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "plumbing electrician technician",
-   "bn": "job title plumbing electrician technician job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description moresafe ethiopia is a leading company working in water treatment specializing in the import assembly installation maintenance and servicing of water treatment and purification systems we are lo see the original post for full details moresafe ethiopia electrical equpment import verified company",
-   "ln": [
-    "job title plumbing electrician technician",
-    "job type on site permanent full time",
-    "moresafe ethiopia electrical equpment import"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "videographer editor",
-   "bn": "job title videographer editor job type hybrid part time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description about us phoenix language school is school which empowers individuals through transformative language education fostering global communication and culture understanding where we focus on real world see the original post for full details phoenix language school verified company",
-   "ln": [
-    "about us",
-    "job title videographer editor",
-    "job type hybrid part time",
-    "phoenix language school"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T06:40:22.340554+00:00",
    "tn": "teachers",
@@ -5828,26 +5801,53 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T16:20:24.963581+00:00",
+   "tn": "senior sanitary designer",
+   "bn": "job title senior sanitary designer job type remote permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 30th 2026 description key responsibilities design water supply drainage and sewerage systems prepare plumbing layouts schematics and detailed construction drawings design septic tanks manholes and wastewater treatm see the original post for full details",
+   "ln": [
+    "design water supply drainage and sewerage systems",
+    "job title senior sanitary designer",
+    "job type remote permanent full time",
+    "key responsibilities",
+    "prepare plumbing layouts schematics and detailed construction drawings"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T16:20:24.963581+00:00",
+   "tn": "senior structural designer",
+   "bn": "job title senior structural designer job type remote contractual work location addis ababa ethiopia salary compensation fixed one time deadline december 29th 2026 description open to structural engineers above 5 years experience please do not apply if you don t have relevant qualifications our studio seeks a qualified contract structural designer to provide structural en see the original post for full details",
+   "ln": [
+    "job title senior structural designer",
+    "job type remote contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T16:00:37.846005+00:00",
-  "ethiojobsofficial": "2026-12-23T16:00:37.846005+00:00",
-  "ethreporterjobs": "2026-12-23T16:00:37.846005+00:00",
-  "freelance_ethio": "2026-12-23T16:00:37.846005+00:00",
-  "geezjobs_ethiopia": "2026-12-23T16:00:37.846005+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T16:00:37.846005+00:00",
-  "Ethiojobs2000": "2026-12-23T16:00:37.846005+00:00",
-  "Ethiojobshubs": "2026-12-23T16:00:37.846005+00:00",
-  "ethio_job_vacancy1": "2026-12-23T16:00:37.846005+00:00",
-  "sera7": "2026-12-23T16:00:37.846005+00:00",
-  "vacancyforallethio": "2026-12-23T16:00:37.846005+00:00",
-  "josad_software": "2026-12-23T16:00:37.846005+00:00",
-  "michujobs": "2026-12-23T16:00:37.846005+00:00",
-  "ngojobethiopia": "2026-12-23T16:00:37.846005+00:00",
-  "ngovacancy": "2026-12-23T16:00:37.846005+00:00",
-  "vacancy3": "2026-12-23T16:00:37.846005+00:00",
-  "melat_nigussie_16": "2026-12-23T16:00:37.846005+00:00"
+  "etcareersjobs": "2026-12-23T16:20:24.963581+00:00",
+  "ethiojobsofficial": "2026-12-23T16:20:24.963581+00:00",
+  "ethreporterjobs": "2026-12-23T16:20:24.963581+00:00",
+  "freelance_ethio": "2026-12-23T16:20:24.963581+00:00",
+  "geezjobs_ethiopia": "2026-12-23T16:20:24.963581+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T16:20:24.963581+00:00",
+  "Ethiojobs2000": "2026-12-23T16:20:24.963581+00:00",
+  "Ethiojobshubs": "2026-12-23T16:20:24.963581+00:00",
+  "ethio_job_vacancy1": "2026-12-23T16:20:24.963581+00:00",
+  "sera7": "2026-12-23T16:20:24.963581+00:00",
+  "vacancyforallethio": "2026-12-23T16:20:24.963581+00:00",
+  "josad_software": "2026-12-23T16:20:24.963581+00:00",
+  "michujobs": "2026-12-23T16:20:24.963581+00:00",
+  "ngojobethiopia": "2026-12-23T16:20:24.963581+00:00",
+  "ngovacancy": "2026-12-23T16:20:24.963581+00:00",
+  "vacancy3": "2026-12-23T16:20:24.963581+00:00",
+  "melat_nigussie_16": "2026-12-23T16:20:24.963581+00:00"
  },
  "alerted": {},
  "live": [
@@ -19032,6 +19032,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 234,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Senior Sanitary Designer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 572,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Senior Sanitary Designer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 235,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Senior Structural Designer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 573,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Senior Structural Designer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
