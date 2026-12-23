@@ -1,256 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3736,
-  "ethiojobsofficial": 18972,
+  "ethiojobsofficial": 18975,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109833,
-  "geezjobs_ethiopia": 26764,
+  "freelance_ethio": 109842,
+  "geezjobs_ethiopia": 26766,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33950,
-  "ethio_job_vacancy1": 23037,
+  "ethio_job_vacancy1": 23040,
   "sera7": 28831,
   "vacancyforallethio": 14642,
-  "josad_software": 5933,
+  "josad_software": 5934,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
   "ngovacancy": 28,
-  "vacancy3": 23176,
+  "vacancy3": 23179,
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "senior structural shop drawing engineer",
-   "bn": "job title senior structural shop drawing engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 15th 2027 description we are looking for an experienced senior structural shop drawing engineer to join our team in addis ababa you will work closely with engineers from our foreign clients preparing structural shop draw see the original post for full details",
-   "ln": [
-    "job title senior structural shop drawing engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "junior accountant",
-   "bn": "job title junior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 27th 2026 description kms eth health trading s c african health innovators union 6 1 see the original post for full details",
-   "ln": [
-    "6 1",
-    "african health innovators union",
-    "applicants needed female",
-    "job title junior accountant",
-    "job type on site permanent full time",
-    "kms eth health trading s c",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description urgent job vacancies job title accountant job description we are looking for a reliable detail oriented and professional accountant to join our team the ideal candidate should be organized trustwo see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job description",
-    "job title accountant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "b2b sales representative hospitality food supply",
-   "bn": "job title b2b sales representative hospitality food supply job type hybrid contractual work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline december 25th 2026 description about the role abee s burritos bowls is onboarding a driven field oriented b2b sales representative to lead client acquisition and commercial business development for a fast growing restaurant and see the original post for full details",
-   "ln": [
-    "job title b2b sales representative hospitality food supply",
-    "job type hybrid contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "featured jobs this week",
-   "bn": "featured jobs this week human resources manager industrial laundry operations supervisor copywriter construction foreman site engineer camera man door to door sales representative urgent hiring import export specialist assistant gse operator chief of staff hr manager don t miss out on these fantastic opportunities check more vacancies at geezjobs com stay ahead with real time updates",
-   "ln": [
-    "assistant gse operator",
-    "camera man",
-    "chief of staff",
-    "construction foreman",
-    "don t miss out on these fantastic opportunities",
-    "door to door sales representative",
-    "featured jobs this week",
-    "hr manager",
-    "human resources manager",
-    "industrial laundry operations supervisor",
-    "site engineer",
-    "stay ahead with real time updates",
-    "urgent hiring import export specialist"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "audit service corporation would like to invites competent qualified and interested",
-   "bn": "vacancy announcement audit service corporation audit service corporation would like to invites competent qualified and interested candidates for the following positions position 1 senior manager information technology audit salary etb 133 206 benefits housing allowance etb 6 000 responsibility allowance etb 7 000 professional allowance etb 10 000 transport allowance etb 3 500 airtime allowance etb 400 position 2 human resource development and general services manager salary etb 104 220 benefits ",
-   "ln": [
-    "airtime allowance etb 300",
-    "airtime allowance etb 400",
-    "airtime allowance etb 600",
-    "deputy director special services directorate",
-    "fuel allowance as approved for the position",
-    "housing allowance etb 10 000",
-    "housing allowance etb 5 000",
-    "housing allowance etb 6 000",
-    "human resource development and general services manager",
-    "professional allowance etb 10 000",
-    "professional allowance etb 12 000",
-    "professional allowance etb 8 000",
-    "responsibility allowance etb 10 000",
-    "responsibility allowance etb 5 000",
-    "responsibility allowance etb 7 000",
-    "senior assurance and advisory services expert",
-    "senior audit manager special services",
-    "senior manager audit quality assurance",
-    "senior manager information technology audit",
-    "senior technical advisor for audit services",
-    "special assistant and advisor to the director general",
-    "special services audit manager",
-    "strategic planning monitoring evaluation and change management manager",
-    "transport allowance etb 3 000",
-    "transport allowance etb 3 500"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "new jobs by agazh sacco ltd jobs opportunity dec 20 2026",
-   "bn": "new jobs by agazh sacco ltd jobs opportunity dec 20 2026 branch manager accountant cashier senior branch sales loan officer customer service officer cso junior branch sales how to apply https elelanjobs com job agazh sacco ltd vacancy announcement",
-   "ln": [
-    "branch manager",
-    "cashier senior branch sales",
-    "customer service officer cso",
-    "junior branch sales",
-    "loan officer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "new jobs by hareg business group jobs opportunity dec 20 2026",
-   "bn": "new jobs by hareg business group jobs opportunity dec 20 2026 position 1 junior sales engineer education bsc degree in electromechanical electrical or mechanical engineering or a related field position 2 project execution department head education bsc in electrical mechanical or electro mechanical engineering position 3 senior accountant education ma ba in accounting or finance position 4 senior cost and budget analyst education ma ba in finance accounting or economics position 5 senior sales en",
-   "ln": [
-    "customer officer",
-    "executive secretary i",
-    "junior sales engineer",
-    "multipurpose maintenance worker",
-    "project execution department head",
-    "senior accountant",
-    "senior cost and budget analyst",
-    "senior sales engineer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "new jobs by new leaf medical complex plc jobs opportunity dec 20 2026",
-   "bn": "new jobs by new leaf medical complex plc jobs opportunity dec 20 2026 education bachelor s degree or higher in medicine public health health officer health services management or another relevant healthcare related field required no 20 how to apply https elelanjobs com job new leaf medical complex plc jobs opportunity dec 20 2026 deadline january 17 2027",
-   "ln": [
-    "required no 20"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "stipendium hungaricum scholarships 2027 in hungary fully funded",
-   "bn": "stipendium hungaricum scholarships 2027 in hungary fully funded provided by government of hungary degree level bachelor masters phd scholarship coverage fully funded eligible nationality all nationalities award country hungary last date 15 january 2027 financial coverage free tuition for the entire duration of studies monthly grant for students of bachelor 140 000 month huf master 140 000 month huf or ph d program huf 180 000 month huf contribution to accommodation free medical insurance how to ",
-   "ln": [
-    "award country hungary",
-    "contribution to accommodation",
-    "eligible nationality all nationalities",
-    "financial coverage",
-    "free medical insurance",
-    "free tuition for the entire duration of studies",
-    "last date 15 january 2027",
-    "provided by government of hungary",
-    "scholarship coverage fully funded",
-    "stipendium hungaricum scholarships 2027 in hungary fully funded"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "it professional",
-   "bn": "job vacancy it professional company tla agency consultancy and tour travel agency position it professional employment type full time location piassa addis ababa ethiopia about us tla agency is a consultancy and tour and travel agency we help clients plan trips book travel services and get professional guidance we are looking for a skilled it professional to join our team and keep our systems website and digital services running smoothly key responsibilities manage and maintain the company s comp",
-   "ln": [
-    "about us",
-    "employment type full time",
-    "excellent english language skills spoken and written are mandatory",
-    "good problem solving communication and teamwork skills",
-    "it professional",
-    "key responsibilities",
-    "only shortlisted candidates will be contacted",
-    "recommend and implement technology improvements for the business",
-    "send your cv and a short cover letter to",
-    "strong knowledge of networking hardware software and troubleshooting"
-   ],
-   "ct": [
-    "tomasmulugeta112@gmail.com"
-   ],
-   "src": "melat_nigussie_16",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "we re hiring receptionist",
-   "bn": "we re hiring receptionist techplus group is looking for a confident communicative and well organized receptionist to join our growing team requirements bachelor s degree in any field native level amharic speaking skills basic to intermediate english proficiency excellent communication and interpersonal skills female applicants are encouraged to apply work location bole wello sefer addis ababa ethiopia working schedule monday saturday 3 00 am 1 30 pm ethiopian local time how to apply interested c",
-   "ln": [
-    "00 am 1 30 pm ethiopian local time",
-    "basic to intermediate english proficiency",
-    "bole wello sefer addis ababa ethiopia",
-    "contact 251 991 717 176",
-    "excellent communication and interpersonal skills",
-    "interested candidates are invited to submit their applications through",
-    "join techplus and become part of a growing team",
-    "monday saturday",
-    "native level amharic speaking skills",
-    "techplus hiring jobopportunity receptionist ethiopiajobs addisababa bole",
-    "we re hiring receptionist",
-    "working schedule"
-   ],
-   "ct": [
-    "991717176"
-   ],
-   "src": "melat_nigussie_16",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T18:57:07.682391+00:00",
-   "tn": "haron computer plc 20 job vacancies 2026",
-   "bn": "haron computer plc 20 job vacancies 2026 haron computer plc is hiring for the following positions in addis ababa 1 pre sales support 10 vacancies 2 marketing and sales 10 vacancies qualification relevant bachelor s degree experience 0 2 years location haron tower addis ababa deadline december 26 2026 apply see details https etcareers com jobs 20 job vacancies for fresh graduates ae656d55",
-   "ln": [],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-20T18:57:07.682391+00:00",
    "tn": "cool ai 10 ai ml engineer vacancies remote",
@@ -5853,26 +5621,251 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "accountant",
+   "bn": "accountant at mame steel mill plc categories accounting finance location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 2 requirements educational back ground ba degree in accounting and financerequired experiences and skills02 years and above work experiences in manufacturing or import export trading sectors computerized accounting software proficiency in peachtree and ms excel is mandatory",
+   "ln": [
+    "at mame steel mill plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "operations manager",
+   "bn": "job title operations manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description role lead daily client onboarding and rollout operations supervise implementation trainer and customer support teams manage sla performance and coordinate smoothly across engineering sales see the original post for full details zainx technology plc verified company",
+   "ln": [
+    "job title operations manager",
+    "job type on site permanent full time",
+    "zainx technology plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "telemarketing",
+   "bn": "job title telemarketing job type hybrid contractual work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 31st 2026 description key responsibilities conduct high volume outbound cold calls daily using provided databases and lead lists to introduce real estate projects and investment opportunities follow and adap see the original post for full details safela trading one member plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title telemarketing",
+    "job type hybrid contractual",
+    "key responsibilities",
+    "safela trading one member plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "operational manager",
+   "bn": "job title operational manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description kasina sweets trading plc is looking for a responsible organized and results driven operational manager to oversee daily operations and ensure the smooth running of the academy and pastry shop req see the original post for full details kasina sweets trading verified company",
+   "ln": [
+    "job title operational manager",
+    "job type on site permanent full time",
+    "kasina sweets trading",
+    "req see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "field sales representative",
+   "bn": "job title field sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 6th 2027 description location ayat roundabout addis ababa ethiopia reports to sales manager job summary we are looking for an experienced and results driven field sales representative to drive product sales expand ou see the original post for full details lyte investments plc verified company",
+   "ln": [
+    "job summary",
+    "job title field sales representative",
+    "job type on site permanent full time",
+    "lyte investments plc",
+    "reports to sales manager"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "english teachers",
+   "bn": "job title english teachers job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description the english language teacher is responsible for planning preparing and delivering effective english language lessons to students of different proficiency levels the teacher should create an engagin see the original post for full details language training center verified startup",
+   "ln": [
+    "applicants needed female",
+    "job title english teachers",
+    "job type on site permanent full time",
+    "language training center",
+    "verified startup"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "marketing manager",
+   "bn": "job title marketing manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job vacancy marketing manager company golden sales and marketing location addis ababa position type full time onsite about the company golden sales and marketing is a growing organization provi see the original post for full details golden sales and marketing plc verified company",
+   "ln": [
+    "golden sales and marketing plc",
+    "job title marketing manager",
+    "job type on site permanent full time",
+    "type full time onsite"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "afriwork freelance ethiopia pinned job title english teachers job type on site",
+   "bn": "afriwork freelance ethiopia pinned job title english teachers job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description the english language teacher is responsible for",
+   "ln": [],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "ugc content creators",
+   "bn": "job title ugc content creators job type remote freelance work location addis ababa ethiopia salary compensation 500 etb fixed one time deadline january 6th 2027 description asella organic is looking for confident creative and camera friendly individuals to join our ugc creator program we are looking for new faces who can create authentic and engaging product videos us see the original post for full details asella organic verified company",
+   "ln": [
+    "asella organic",
+    "job title ugc content creators",
+    "job type remote freelance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "sales representative",
+   "bn": "sales representative company netela trading plc location addis ababa ethiopia 4 kilo number of vacancy 15 job summary netela trading plc is looking for a motivated confident and results oriented sales representative to promote the company s engineering products and services identify new business opportunities and develop strong relationships with clients in the construction real estate and engineering sectors key responsibilities identify and approach potential customers and business partners pr",
+   "ln": [
+    "ability to work independently and conduct field visits",
+    "contact 0951792440",
+    "engineering background is preferred but not mandatory",
+    "excellent communication and negotiation skills",
+    "experince 3 years and above on sales sector",
+    "generate sales leads and convert prospects into customers",
+    "identify and approach potential customers and business partners",
+    "identify new market opportunities and support business growth",
+    "job summary",
+    "key responsibilities",
+    "maintain relationships with existing and potential customers",
+    "negotiate with prospective clients and secure sales agreements",
+    "prepare and follow up on quotations and sales proposals",
+    "sales representative",
+    "self motivated proactive and target oriented",
+    "strong networking and customer relationship skills",
+    "subject application sales representative",
+    "work towards achieving agreed sales targets"
+   ],
+   "ct": [
+    "951792440",
+    "netelatrading@gmail.com"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "social media brand marketing specialist",
+   "bn": "social media brand marketing specialist location ethiopia remote employment type part time long term compensation about us we are an emerging premium womenswear brand preparing for our 2027 launch we are looking for a creative and proactive individual with skills in branding social media management and content creation to help establish our brand and grow an engaged audience in the us and canada key responsibilities branding creative direction support the development and refinement of our brand ",
+   "ln": [
+    "about us",
+    "branding creative direction",
+    "content creation",
+    "create and manage monthly content calendars",
+    "create visually compelling videos graphics carousels and stories",
+    "creative freedom within an established brand vision",
+    "develop creative concepts mood boards and campaign ideas",
+    "employment type part time long term",
+    "examples of branding projects you have contributed to",
+    "excellent written english and copywriting abilities",
+    "explore creative and ai powered content production techniques",
+    "familiarity with ai powered creative tools",
+    "familiarity with american and international consumer markets",
+    "flexible remote working arrangements",
+    "full time 20000 birr",
+    "key responsibilities",
+    "knowledge of influencer marketing and brand collaborations",
+    "links to social media accounts you have managed",
+    "manage audience engagement and community building",
+    "please submit the following",
+    "research fashion brands competitors market trends and consumer behavior",
+    "research relevant trends and engagement opportunities",
+    "schedule and publish content",
+    "social media brand marketing specialist",
+    "social media management growth",
+    "strong graphic design and video editing skills",
+    "strong research communication and organizational skills",
+    "strong understanding of brand identity positioning and storytelling",
+    "track performance and recommend improvements",
+    "understanding of organic social media growth strategies",
+    "understanding of typography color theory and visual composition",
+    "what we offer",
+    "write compelling captions and calls to action",
+    "your branding and content creation portfolio",
+    "your cv or professional profile",
+    "your weekly availability"
+   ],
+   "ct": [
+    "laelwardrobe@gmail.com"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "junior lab technician quality control",
+   "bn": "0 organic liquid fertilizer producing plc vacancy deadline dec 31 2026 the company produces 100 organic liquid fertilizer which is rich in microbes improves soil fertility position junior lab technician quality control education bsc in applied chemistry applied biology food science chemical engineering or related fields is preferred location addis ababa how to apply online https ethiojobshub com organic liquid fertilizer vacancy 2",
+   "ln": [
+    "junior lab technician quality control"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-23T13:10:24.333283+00:00",
+   "tn": "full stack developers",
+   "bn": "full stack developers company zainx technology plc deadline dec 26 2026 salary monthly job type full time role build scale and maintain erp pos modules mor e invoicing compliant system core enterprise integrations and bank mobile money payment apis required stack strong hands on experience in php laravel modular apps rest apis oauth passport and node js express js microservices mysql mongodb javascript modern web ui flutter or rea freelance ethio fullstack developers josad tech jobs",
+   "ln": [
+    "freelance ethio fullstack developers josad tech jobs",
+    "full stack developers",
+    "job type full time"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T13:00:31.010481+00:00",
-  "ethiojobsofficial": "2026-12-23T13:00:31.010481+00:00",
-  "ethreporterjobs": "2026-12-23T13:00:31.010481+00:00",
-  "freelance_ethio": "2026-12-23T13:00:31.010481+00:00",
-  "geezjobs_ethiopia": "2026-12-23T12:40:23.017304+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T12:40:23.017304+00:00",
-  "Ethiojobs2000": "2026-12-23T12:40:23.017304+00:00",
-  "Ethiojobshubs": "2026-12-23T12:40:23.017304+00:00",
-  "ethio_job_vacancy1": "2026-12-23T12:40:23.017304+00:00",
-  "sera7": "2026-12-23T12:40:23.017304+00:00",
-  "vacancyforallethio": "2026-12-23T12:40:23.017304+00:00",
-  "josad_software": "2026-12-23T12:40:23.017304+00:00",
-  "michujobs": "2026-12-23T12:40:23.017304+00:00",
-  "ngojobethiopia": "2026-12-23T12:40:23.017304+00:00",
-  "ngovacancy": "2026-12-23T12:40:23.017304+00:00",
-  "vacancy3": "2026-12-23T12:40:23.017304+00:00",
-  "melat_nigussie_16": "2026-12-23T12:40:23.017304+00:00"
+  "etcareersjobs": "2026-12-23T13:10:24.333283+00:00",
+  "ethiojobsofficial": "2026-12-23T13:10:24.333283+00:00",
+  "ethreporterjobs": "2026-12-23T13:10:24.333283+00:00",
+  "freelance_ethio": "2026-12-23T13:10:24.333283+00:00",
+  "geezjobs_ethiopia": "2026-12-23T13:10:24.333283+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T13:10:24.333283+00:00",
+  "Ethiojobs2000": "2026-12-23T13:10:24.333283+00:00",
+  "Ethiojobshubs": "2026-12-23T13:10:24.333283+00:00",
+  "ethio_job_vacancy1": "2026-12-23T13:10:24.333283+00:00",
+  "sera7": "2026-12-23T13:10:24.333283+00:00",
+  "vacancyforallethio": "2026-12-23T13:10:24.333283+00:00",
+  "josad_software": "2026-12-23T13:10:24.333283+00:00",
+  "michujobs": "2026-12-23T13:10:24.333283+00:00",
+  "ngojobethiopia": "2026-12-23T13:10:24.333283+00:00",
+  "ngovacancy": "2026-12-23T13:10:24.333283+00:00",
+  "vacancy3": "2026-12-23T13:10:24.333283+00:00",
+  "melat_nigussie_16": "2026-12-23T13:10:24.333283+00:00"
  },
  "alerted": {},
  "live": [
@@ -18197,6 +18190,292 @@
    "pl": "Addis Ababa",
    "tg": "#Software #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 567,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Accountant",
+   "em": "Mame Steel Mill PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 536,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Accountant",
+   "em": "Mame Steel Mill PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 568,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Operations Manager",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 537,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Operations Manager",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 569,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Telemarketing",
+   "em": "SAFELA TRADING ONE MEMBER PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 538,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Telemarketing",
+   "em": "SAFELA TRADING ONE MEMBER PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 570,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Operational Manager",
+   "em": "Kasina sweets trading",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 539,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Operational Manager",
+   "em": "Kasina sweets trading",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 571,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Field Sales Representative",
+   "em": "Lyte Investments PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 540,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Field Sales Representative",
+   "em": "Lyte Investments PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 220,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "English teachers",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 541,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "English teachers",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 572,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Marketing Manager",
+   "em": "Golden Sales and Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 542,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Marketing Manager",
+   "em": "Golden Sales and Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 221,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: English teachers Job Type: On-site...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 543,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: English teachers Job Type: On-site...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 222,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "UGC Content Creators",
+   "em": "Asella Organic",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 544,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "UGC Content Creators",
+   "em": "Asella Organic",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 113,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Lab Technician & Quality Control",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 547,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Lab Technician & Quality Control",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 224,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Full-Stack Developers",
+   "em": "Zainx technology plc",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 548,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Full-Stack Developers",
+   "em": "Zainx technology plc",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
   }
