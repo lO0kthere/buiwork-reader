@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3736,
-  "ethiojobsofficial": 18992,
+  "ethiojobsofficial": 18993,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109856,
+  "freelance_ethio": 109857,
   "geezjobs_ethiopia": 26766,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:40:22.340554+00:00",
-   "tn": "teachers",
-   "bn": "job title teachers job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 18th 2027 description our school is looking to hire teachers for the following fields afan oromo teacher studied language and literature english studied language and literature career and technical education cte see the original post for full details strivers academy verified company",
-   "ln": [
-    "afan oromo teacher studied language and literature",
-    "english studied language and literature",
-    "job title teachers",
-    "job type on site permanent full time",
-    "strivers academy"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T06:40:22.340554+00:00",
    "tn": "live promoter on tiktok",
@@ -5828,26 +5813,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T16:30:42.237173+00:00",
+   "tn": "senior technology sales consultant enterprise corporate",
+   "bn": "job title senior technology sales consultant enterprise corporate job type on site part time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description you know how to open doors we have opportunities worth opening we re looking for a commercially driven technology sales professional who understands the corporate world and knows how to turn relatio see the original post for full details dragonfly trading plc verified company",
+   "ln": [
+    "dragonfly trading plc",
+    "job title senior technology sales consultant enterprise corporate",
+    "job type on site part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T16:20:24.963581+00:00",
-  "ethiojobsofficial": "2026-12-23T16:20:24.963581+00:00",
-  "ethreporterjobs": "2026-12-23T16:20:24.963581+00:00",
-  "freelance_ethio": "2026-12-23T16:20:24.963581+00:00",
-  "geezjobs_ethiopia": "2026-12-23T16:20:24.963581+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T16:20:24.963581+00:00",
-  "Ethiojobs2000": "2026-12-23T16:20:24.963581+00:00",
-  "Ethiojobshubs": "2026-12-23T16:20:24.963581+00:00",
-  "ethio_job_vacancy1": "2026-12-23T16:20:24.963581+00:00",
-  "sera7": "2026-12-23T16:20:24.963581+00:00",
-  "vacancyforallethio": "2026-12-23T16:20:24.963581+00:00",
-  "josad_software": "2026-12-23T16:20:24.963581+00:00",
-  "michujobs": "2026-12-23T16:20:24.963581+00:00",
-  "ngojobethiopia": "2026-12-23T16:20:24.963581+00:00",
-  "ngovacancy": "2026-12-23T16:20:24.963581+00:00",
-  "vacancy3": "2026-12-23T16:20:24.963581+00:00",
-  "melat_nigussie_16": "2026-12-23T16:20:24.963581+00:00"
+  "etcareersjobs": "2026-12-23T16:30:42.237173+00:00",
+  "ethiojobsofficial": "2026-12-23T16:30:42.237173+00:00",
+  "ethreporterjobs": "2026-12-23T16:30:42.237173+00:00",
+  "freelance_ethio": "2026-12-23T16:30:42.237173+00:00",
+  "geezjobs_ethiopia": "2026-12-23T16:30:42.237173+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T16:30:42.237173+00:00",
+  "Ethiojobs2000": "2026-12-23T16:30:42.237173+00:00",
+  "Ethiojobshubs": "2026-12-23T16:30:42.237173+00:00",
+  "ethio_job_vacancy1": "2026-12-23T16:30:42.237173+00:00",
+  "sera7": "2026-12-23T16:30:42.237173+00:00",
+  "vacancyforallethio": "2026-12-23T16:30:42.237173+00:00",
+  "josad_software": "2026-12-23T16:30:42.237173+00:00",
+  "michujobs": "2026-12-23T16:30:42.237173+00:00",
+  "ngojobethiopia": "2026-12-23T16:30:42.237173+00:00",
+  "ngovacancy": "2026-12-23T16:30:42.237173+00:00",
+  "vacancy3": "2026-12-23T16:30:42.237173+00:00",
+  "melat_nigussie_16": "2026-12-23T16:30:42.237173+00:00"
  },
  "alerted": {},
  "live": [
@@ -19084,6 +19082,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 584,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Senior Technology Sales Consultant (Enterprise & Corporate)",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 574,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Senior Technology Sales Consultant (Enterprise & Corporate)",
+   "em": "DRAGONFLY TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
