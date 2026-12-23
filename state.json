@@ -3,12 +3,12 @@
   "etcareersjobs": 3736,
   "ethiojobsofficial": 18983,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109847,
+  "freelance_ethio": 109849,
   "geezjobs_ethiopia": 26766,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33950,
-  "ethio_job_vacancy1": 23040,
+  "ethio_job_vacancy1": 23041,
   "sera7": 28831,
   "vacancyforallethio": 14643,
   "josad_software": 5937,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-21T06:00:15.172300+00:00",
-   "tn": "camera man",
-   "bn": "camera man company geez stars film production employment fulltime permanent place of work addis ababa bole brass salary etb 15 000 25 000 net deadline date december 29 2026 8 days left job summary geez stars film production is seeking a skilled and creative cameraman to capture high quality video footage for film and production projects the ideal candidate should have practical camera operation experience a good eye for visual composition and the ability to produce engaging visual content video ",
-   "ln": [
-    "camera man",
-    "employment fulltime permanent",
-    "job summary",
-    "place of work addis ababa bole brass",
-    "practical knowledge of camera equipment and video shooting techniques",
-    "video editing skills are highly preferred"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T06:00:15.172300+00:00",
-   "tn": "economic researcher",
-   "bn": "0 economic researcher boldkore consult plc deadline december 25 2026 boldkore consult plc is seeking a motivated analytical and detail oriented research economist to join its growing team position economic researcher education ma or ba in economics only candidates with a degree in economics are eligible to apply experience fresh graduates are highly encouraged to apply prior professional experience is not mandatory relevant academic research or consulting experience is an advantage how to apply ",
-   "ln": [
-    "0 economic researcher boldkore consult plc",
-    "economic researcher"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T06:00:15.172300+00:00",
-   "tn": "akufada micro finance institution job vacancy announcement",
-   "bn": "akufada micro finance institution job vacancy announcement education all four roles require a bachelor s degree in management accounting economics marketing or a related field position 1 branch manager i at least 7 years of microfinance banking or related experience including 2 years in a supervisory role position 2 accountant i at least 2 years of relevant experience position 3 cashier i at least 1 year of relevant experience position 4 customer service officer at least 1 year of relevant exper",
-   "ln": [
-    "place of work assosa banking center",
-    "shortlisted candidates are contacted directly"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T06:00:15.172300+00:00",
    "tn": "senior procurement specialist",
@@ -5849,26 +5809,66 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T14:10:22.893377+00:00",
+   "tn": "tiktok live presenter brand promoter",
+   "bn": "job title tiktok live presenter brand promoter job type on site part time work location addis ababa ethiopia applicants needed female salary compensation 15 500 etb monthly deadline january 6th 2027 description we are looking for energetic confident and engaging female hosts to lead our live broadcasts as the face of our live sessions you will interact with viewers in real time showcase products or bran see the original post for full details dongtang business consultancy plc verified company",
+   "ln": [
+    "applicants needed female",
+    "dongtang business consultancy plc",
+    "job title tiktok live presenter brand promoter",
+    "job type on site part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T14:10:22.893377+00:00",
+   "tn": "content creator",
+   "bn": "job title content creator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description job position content creator futurex education consultancy is looking for a creative confident and driven content creator to join our marketing team we need someone who is comfortable on camera see the original post for full details",
+   "ln": [
+    "job position content creator",
+    "job title content creator",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T14:10:22.893377+00:00",
+   "tn": "summer real estate job vacancy",
+   "bn": "summer real estate job vacancy deadline december 31 2026 summer real estate plc is looking for a highly motivated results driven and experienced real estate sales agents position 1 junior real estate sales agent salary etb 22 327 59 gross monthly salary 4 commission position 2 senior real estate sales agent salary etb 30 948 28 gross monthly salary 4 commission position 3 special real estate sales agent salary etb 43 017 24 gross monthly salary 4 5 commission how to apply online https ethiojobsh",
+   "ln": [
+    "junior real estate sales agent",
+    "senior real estate sales agent",
+    "special real estate sales agent"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T14:00:34.623483+00:00",
-  "ethiojobsofficial": "2026-12-23T14:00:34.623483+00:00",
-  "ethreporterjobs": "2026-12-23T14:00:34.623483+00:00",
-  "freelance_ethio": "2026-12-23T14:00:34.623483+00:00",
-  "geezjobs_ethiopia": "2026-12-23T14:00:34.623483+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T14:00:34.623483+00:00",
-  "Ethiojobs2000": "2026-12-23T14:00:34.623483+00:00",
-  "Ethiojobshubs": "2026-12-23T14:00:34.623483+00:00",
-  "ethio_job_vacancy1": "2026-12-23T14:00:34.623483+00:00",
-  "sera7": "2026-12-23T14:00:34.623483+00:00",
-  "vacancyforallethio": "2026-12-23T14:00:34.623483+00:00",
-  "josad_software": "2026-12-23T14:00:34.623483+00:00",
-  "michujobs": "2026-12-23T14:00:34.623483+00:00",
-  "ngojobethiopia": "2026-12-23T14:00:34.623483+00:00",
-  "ngovacancy": "2026-12-23T14:00:34.623483+00:00",
-  "vacancy3": "2026-12-23T14:00:34.623483+00:00",
-  "melat_nigussie_16": "2026-12-23T14:00:34.623483+00:00"
+  "etcareersjobs": "2026-12-23T14:10:22.893377+00:00",
+  "ethiojobsofficial": "2026-12-23T14:10:22.893377+00:00",
+  "ethreporterjobs": "2026-12-23T14:10:22.893377+00:00",
+  "freelance_ethio": "2026-12-23T14:10:22.893377+00:00",
+  "geezjobs_ethiopia": "2026-12-23T14:10:22.893377+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T14:10:22.893377+00:00",
+  "Ethiojobs2000": "2026-12-23T14:10:22.893377+00:00",
+  "Ethiojobshubs": "2026-12-23T14:10:22.893377+00:00",
+  "ethio_job_vacancy1": "2026-12-23T14:10:22.893377+00:00",
+  "sera7": "2026-12-23T14:10:22.893377+00:00",
+  "vacancyforallethio": "2026-12-23T14:10:22.893377+00:00",
+  "josad_software": "2026-12-23T14:10:22.893377+00:00",
+  "michujobs": "2026-12-23T14:10:22.893377+00:00",
+  "ngojobethiopia": "2026-12-23T14:10:22.893377+00:00",
+  "ngovacancy": "2026-12-23T14:10:22.893377+00:00",
+  "vacancy3": "2026-12-23T14:10:22.893377+00:00",
+  "melat_nigussie_16": "2026-12-23T14:10:22.893377+00:00"
  },
  "alerted": {},
  "live": [
@@ -18741,6 +18741,84 @@
    "sc": "josad_software",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 229,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "TikTok Live Presenter & Brand Promoter",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 559,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "TikTok Live Presenter & Brand Promoter",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 230,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Content Creator",
+   "em": "FutureX Education Consultancy",
+   "pl": "Addis Ababa",
+   "tg": "#Media #Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 560,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Content Creator",
+   "em": "FutureX Education Consultancy",
+   "pl": "Addis Ababa",
+   "tg": "#Media #Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 577,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Summer Real Estate Job Vacancy",
+   "em": "Summer Real Estate",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 561,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Summer Real Estate Job Vacancy",
+   "em": "Summer Real Estate",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
