@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3735,
-  "ethiojobsofficial": 18964,
+  "etcareersjobs": 3736,
+  "ethiojobsofficial": 18972,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109831,
+  "freelance_ethio": 109833,
   "geezjobs_ethiopia": 26764,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
@@ -19,88 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "flying supply chain manager country office",
-   "bn": "flying supply chain manager country office at medecins sans frontieres belgium msf belgium categories logistics transport supplychain location addis ababa deadline jan 20 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements educationessential bachelor s degree in supply chain management business administration commerce or related field experienceessential at least 2 years experience in a supply chain role with emphasis on coaching training ",
-   "ln": [
-    "at medecins sans frontieres belgium msf belgium",
-    "career level junior level 1 3 years",
-    "categories logistics transport supplychain",
-    "flying supply chain manager country office",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "sushi chef",
-   "bn": "job title sushi chef job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are hiring sushi chef we are looking for a skilled and experienced sushi chef to lead our sushi kitchen and establish standards of japanese cuisine the ideal candidate will have extensive ex see the original post for full details line plus trading plc verified company",
-   "ln": [
-    "job title sushi chef",
-    "job type on site permanent full time",
-    "line plus trading plc",
-    "we are hiring sushi chef"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "purchaser",
-   "bn": "job title purchaser job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description henca wood works furniture manufacturing division is seeking a proactive organized and detail oriented purchaser to source and procure raw materials furniture accessories tools equipment and ope see the original post for full details",
-   "ln": [
-    "job title purchaser",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "marketing sales officer",
-   "bn": "job title marketing sales officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description henca wood works furniture manufacturing division is seeking a creative organized and result oriented marketing sales officer to promote the division s furniture products and services strengthen see the original post for full details",
-   "ln": [
-    "job title marketing sales officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "civil engineer",
-   "bn": "job title civil engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description about the position irack it solutions is seeking a competent and motivated civil engineer to join its team the successful candidate will be responsible for planning designing and developing civi see the original post for full details irack it solution verified company",
-   "ln": [
-    "about the position",
-    "irack it solution",
-    "job title civil engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-20T14:55:47.073144+00:00",
-   "tn": "procurement supervisor",
-   "bn": "job title procurement supervisor job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 5th 2027 description main responsibilities source local grains and agricultural raw materials from farms and cooperatives coordinate procurement of premixes and feed additives support import and see the original post for full details seedcom animal feeds processing plc verified company",
-   "ln": [
-    "coordinate procurement of premixes and feed additives",
-    "job title procurement supervisor",
-    "job type on site permanent full time",
-    "main responsibilities",
-    "seedcom animal feeds processing plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-20T14:55:47.073144+00:00",
    "tn": "senior structural shop drawing engineer",
@@ -5850,13 +5768,98 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "software engineer intern huawei ethiopia 18 positions",
+   "bn": "software engineer intern huawei ethiopia 18 positions 2026 graduates location ethiopia experience not required deadline january 23 2027 fresh graduates with a bachelor s degree in software engineering or a related field are encouraged to apply apply see details https etcareers com jobs software engineer intern 18 positions 6f995479",
+   "ln": [
+    "2026 graduates",
+    "software engineer intern huawei ethiopia 18 positions"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "banking business officer i",
+   "bn": "banking business officer i at zamzam bank categories accounting finance business administration economics location agaro nekemte deadline dec 29 2026 career level junior level 1 3 years number of people required 1 requirements 3 minimum qualification experienceeducational qualificationbachelor s degree in business administration finance or a related field work experienceminimum 2 years of branch banking experience of which 1 year as junior officer required competencies banking operations digital",
+   "ln": [
+    "at zamzam bank",
+    "banking business officer i",
+    "banking operations",
+    "career level junior level 1 3 years",
+    "categories accounting finance business administration economics",
+    "digital banking",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "branch manager",
+   "bn": "branch manager at zamzam bank categories accounting finance business administration economics management location addis ababa deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements minimum qualification and work experience ba degree in economics management accounting or other business related fields with 5 years of banking operation experience of which 2 years as senior officer customer service manager or equivalent role in branch banking area required compet",
+   "ln": [
+    "at zamzam bank",
+    "branch manager",
+    "career level senior 5 8 years",
+    "categories accounting finance business administration economics management",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "internship program",
+   "bn": "internship program at zamzam bank categories naturalsciences socialsciences communityservice location addis ababa deadline dec 28 2026 career level entry level fresh graduate number of people required 50 requirements minimum academic qualification bachelor s degree in any social and natural science field from a recognized higher education institution with a minimum cgpa of 2 5 or equivalent graduation recentness graduated within the last three 3 calendar years national exit examination successfu",
+   "ln": [
+    "at zamzam bank",
+    "career level entry level fresh graduate",
+    "categories naturalsciences socialsciences communityservice",
+    "internship program",
+    "number of people required 50"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "full stack developers",
+   "bn": "job title full stack developers job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description role build scale and maintain erp pos modules mor e invoicing compliant system core enterprise integrations and bank mobile money payment apis required stack strong hands on experience see the original post for full details zainx technology plc verified company",
+   "ln": [
+    "job title full stack developers",
+    "job type on site permanent full time",
+    "zainx technology plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T13:00:31.010481+00:00",
+   "tn": "software system trainers",
+   "bn": "job title software system trainers job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description role deliver practical on site and training center sessions for clients finance teams cashiers branch users and admins on erp pos and mor e invoicing compliant system prepare user guides see the original post for full details zainx technology plc verified company",
+   "ln": [
+    "job title software system trainers",
+    "job type on site permanent full time",
+    "zainx technology plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T12:40:23.017304+00:00",
-  "ethiojobsofficial": "2026-12-23T12:40:23.017304+00:00",
-  "ethreporterjobs": "2026-12-23T12:40:23.017304+00:00",
-  "freelance_ethio": "2026-12-23T12:40:23.017304+00:00",
+  "etcareersjobs": "2026-12-23T13:00:31.010481+00:00",
+  "ethiojobsofficial": "2026-12-23T13:00:31.010481+00:00",
+  "ethreporterjobs": "2026-12-23T13:00:31.010481+00:00",
+  "freelance_ethio": "2026-12-23T13:00:31.010481+00:00",
   "geezjobs_ethiopia": "2026-12-23T12:40:23.017304+00:00",
   "Ethiojob1Vacancy": "2026-12-23T12:40:23.017304+00:00",
   "Ethiojobs2000": "2026-12-23T12:40:23.017304+00:00",
@@ -18040,6 +18043,162 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 217,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern – Huawei Ethiopia | 18 Positions",
+   "em": "",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 530,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Software Engineer Intern – Huawei Ethiopia | 18 Positions",
+   "em": "",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 563,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Banking Business Officer I",
+   "em": "ZamZam Bank",
+   "pl": "Nekemte",
+   "tg": "#Banking #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 531,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Banking Business Officer I",
+   "em": "ZamZam Bank",
+   "pl": "Nekemte",
+   "tg": "#Banking #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 564,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Branch Manager",
+   "em": "ZamZam Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 532,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Branch Manager",
+   "em": "ZamZam Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 565,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Internship Program",
+   "em": "ZamZam Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 533,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Internship Program",
+   "em": "ZamZam Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 218,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Full-Stack Developers",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 534,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Full-Stack Developers",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 219,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Software / System Trainers",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 535,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Software / System Trainers",
+   "em": "Zainx technology plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
