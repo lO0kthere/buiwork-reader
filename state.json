@@ -3,14 +3,14 @@
   "etcareersjobs": 3732,
   "ethiojobsofficial": 18930,
   "ethreporterjobs": 4089,
-  "freelance_ethio": 109787,
+  "freelance_ethio": 109788,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
-  "Ethiojobs2000": 67095,
+  "Ethiojobs2000": 67096,
   "Ethiojobshubs": 33940,
-  "ethio_job_vacancy1": 23029,
-  "sera7": 28809,
-  "vacancyforallethio": 14634,
+  "ethio_job_vacancy1": 23030,
+  "sera7": 28825,
+  "vacancyforallethio": 14635,
   "josad_software": 5928,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "ghion gas plc job vacancy",
-   "bn": "ghion gas plc job vacancy deadline jan 17 2027 our company ghion gas plc requires qualified applicants position 1 furniture head position 2 accountant position 3 hr officer position 4 car painter position 5 painter finisher position 6 outdoor sales how to apply https ethiojobshub com ghion gas plc job vacancy 2",
-   "ln": [
-    "car painter",
-    "furniture head",
-    "hr officer",
-    "outdoor sales",
-    "painter finisher"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "0 teklehaimanot hospital job vacancy",
-   "bn": "0 teklehaimanot hospital job vacancy deadline december 30 2026 teklehaimanot hospital want to hire the following professionals position 1 jr environmental health officer position 2 marketing and brand officer gp position 3 junior nurse position 4 it officer position 5 central triage gp position 6 laundry head how to apply online https ethiojobshub com teklehaimanot general hospital job vacancy",
-   "ln": [
-    "central triage gp",
-    "it officer",
-    "jr environmental health officer",
-    "junior nurse",
-    "laundry head",
-    "marketing and brand officer gp",
-    "teklehaimanot hospital want to hire the following professionals"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "ethiopian skylight hotel vacancy",
-   "bn": "ethiopian skylight hotel vacancy deadline december 22 2026 ethiopian skylight hotel invites qualified applicants for the following positions position 1 outlet supervisor position 2 outlet manager how to apply https ethiojobshub com ethiopian skylight job vacancy 8",
-   "ln": [
-    "outlet manager",
-    "outlet supervisor"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "awash bank vacancy",
@@ -5888,26 +5844,80 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T05:20:23.442947+00:00",
+   "tn": "sales marketing representative",
+   "bn": "0 transsion manufacturing plc vacancy deadline jan 22 2027 transsion manufacturing plc invites fresh graduates for the following job position position sales marketing representative education bachelor s degree in sales and marketing marketing business management business administration commerce or a related field experience 0 year and above location asella metu assosa gambella harar addis ababa how to apply online https ethiojobshub com transsion manufacturing vacancy 5",
+   "ln": [
+    "addis ababa",
+    "sales marketing representative"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T05:20:23.442947+00:00",
+   "tn": "national election board of ethiopia nebe job vacancy announcement",
+   "bn": "national election board of ethiopia nebe job vacancy announcement position 1 junior finance expert ii job requirements masters or ba degree in accounting and finance management or related fields 2 years for masters or 4 years relevant experience for ba place of work addis ababa position 2 executive assistant job requirements ba or ma degree in management secretarial and office management public administration law political science or related fields 4 or 2 years relevant experience position 3 pol",
+   "ln": [
+    "1 junior finance expert ii",
+    "2 executive assistant",
+    "3 political parties liaison expert",
+    "4 political parties support expert",
+    "5 head hrm department",
+    "5 years for masters or 7 years for ba",
+    "6 logistics expert",
+    "7 head regional office",
+    "7 years and bachelor 5 years and masters",
+    "8 political party affairs and election operation expert",
+    "9 human resources and administration expert",
+    "duration permanent",
+    "duty station mekelle",
+    "job summary",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T05:20:23.442947+00:00",
+   "tn": "global bank ethiopia external job vacancy announcement",
+   "bn": "global bank ethiopia external job vacancy announcement 1 consultant securities exchange investment banking business project education ma mba msc or ba bsc in business management accounting business administration economics or a related field experience 8 10 years of relevant banking experience including 3 in a managerial position employment contract place of work head office 2 branch manager i 20 positions education ba in accounting business management management or a related field experience 5 ",
+   "ln": [
+    "branch manager i 20 positions",
+    "consultant securities exchange investment banking business project",
+    "employment contract",
+    "place of work city branches addis ababa",
+    "place of work head office",
+    "principal attorney 1 position",
+    "senior attorney 1 position"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T05:00:30.373100+00:00",
-  "ethiojobsofficial": "2026-12-23T05:00:30.373100+00:00",
-  "ethreporterjobs": "2026-12-23T05:00:30.373100+00:00",
-  "freelance_ethio": "2026-12-23T05:00:30.373100+00:00",
-  "geezjobs_ethiopia": "2026-12-23T05:00:30.373100+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T05:00:30.373100+00:00",
-  "Ethiojobs2000": "2026-12-23T05:00:30.373100+00:00",
-  "Ethiojobshubs": "2026-12-23T05:00:30.373100+00:00",
-  "ethio_job_vacancy1": "2026-12-23T05:00:30.373100+00:00",
-  "sera7": "2026-12-23T05:00:30.373100+00:00",
-  "vacancyforallethio": "2026-12-23T05:00:30.373100+00:00",
-  "josad_software": "2026-12-23T05:00:30.373100+00:00",
-  "michujobs": "2026-12-23T05:00:30.373100+00:00",
-  "ngojobethiopia": "2026-12-23T05:00:30.373100+00:00",
-  "ngovacancy": "2026-12-23T05:00:30.373100+00:00",
-  "vacancy3": "2026-12-23T05:00:30.373100+00:00",
-  "melat_nigussie_16": "2026-12-23T05:00:30.373100+00:00"
+  "etcareersjobs": "2026-12-23T05:20:23.442947+00:00",
+  "ethiojobsofficial": "2026-12-23T05:20:23.442947+00:00",
+  "ethreporterjobs": "2026-12-23T05:20:23.442947+00:00",
+  "freelance_ethio": "2026-12-23T05:20:23.442947+00:00",
+  "geezjobs_ethiopia": "2026-12-23T05:20:23.442947+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T05:20:23.442947+00:00",
+  "Ethiojobs2000": "2026-12-23T05:20:23.442947+00:00",
+  "Ethiojobshubs": "2026-12-23T05:20:23.442947+00:00",
+  "ethio_job_vacancy1": "2026-12-23T05:20:23.442947+00:00",
+  "sera7": "2026-12-23T05:20:23.442947+00:00",
+  "vacancyforallethio": "2026-12-23T05:20:23.442947+00:00",
+  "josad_software": "2026-12-23T05:20:23.442947+00:00",
+  "michujobs": "2026-12-23T05:20:23.442947+00:00",
+  "ngojobethiopia": "2026-12-23T05:20:23.442947+00:00",
+  "ngovacancy": "2026-12-23T05:20:23.442947+00:00",
+  "vacancy3": "2026-12-23T05:20:23.442947+00:00",
+  "melat_nigussie_16": "2026-12-23T05:20:23.442947+00:00"
  },
  "alerted": {},
  "live": [
@@ -16335,6 +16345,84 @@
    "tg": "#Accounting",
    "sc": "ethio_job_vacancy1",
    "pd": "22 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 518,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Sales & Marketing Representative",
+   "em": "Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 455,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Sales & Marketing Representative",
+   "em": "Transsion Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 519,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "National Election Board of Ethiopia(NEBE) Job Vacancy Announcement.",
+   "em": "National Election Board of Ethiopia(NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "sera7",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 456,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "National Election Board of Ethiopia(NEBE) Job Vacancy Announcement.",
+   "em": "National Election Board of Ethiopia(NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "sera7",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 520,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Global Bank Ethiopia External Job Vacancy Announcement .",
+   "em": "Global Bank Ethiopia External",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 457,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Global Bank Ethiopia External Job Vacancy Announcement .",
+   "em": "Global Bank Ethiopia External",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "23 Dec 2026",
    "f": "@buiwork_business"
   }
  ]
