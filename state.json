@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33951,
   "ethio_job_vacancy1": 23046,
   "sera7": 28831,
-  "vacancyforallethio": 14648,
+  "vacancyforallethio": 14650,
   "josad_software": 5937,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T07:00:35.885333+00:00",
-   "tn": "full time full stack developer",
-   "bn": "job title full time full stack developer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description blue ocean creatives is looking for a skilled full stack developer to manage maintain and improve existing production systems for our clients as well as develop new erp systems business softwares see the original post for full details blue pixel trading plc verified company",
-   "ln": [
-    "blue pixel trading plc",
-    "job title full time full stack developer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T07:00:35.885333+00:00",
    "tn": "14 cpu business and",
@@ -5803,26 +5790,37 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T19:50:22.841063+00:00",
+   "tn": "huawei technologies ethiopia plc job vacancies",
+   "bn": "huawei technologies ethiopia plc job vacancies location ethiopia deadline january 23 2027 1 software engineer intern 2026 graduates more info apply https hagerejobs com ethiopia job type ethiopia q huawei",
+   "ln": [
+    "software engineer intern 2026 graduates"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T19:40:23.121614+00:00",
-  "ethiojobsofficial": "2026-12-23T19:40:23.121614+00:00",
-  "ethreporterjobs": "2026-12-23T19:40:23.121614+00:00",
-  "freelance_ethio": "2026-12-23T19:40:23.121614+00:00",
-  "geezjobs_ethiopia": "2026-12-23T19:40:23.121614+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T19:40:23.121614+00:00",
-  "Ethiojobs2000": "2026-12-23T19:40:23.121614+00:00",
-  "Ethiojobshubs": "2026-12-23T19:40:23.121614+00:00",
-  "ethio_job_vacancy1": "2026-12-23T19:40:23.121614+00:00",
-  "sera7": "2026-12-23T19:40:23.121614+00:00",
-  "vacancyforallethio": "2026-12-23T19:40:23.121614+00:00",
-  "josad_software": "2026-12-23T19:40:23.121614+00:00",
-  "michujobs": "2026-12-23T19:40:23.121614+00:00",
-  "ngojobethiopia": "2026-12-23T19:40:23.121614+00:00",
-  "ngovacancy": "2026-12-23T19:40:23.121614+00:00",
-  "vacancy3": "2026-12-23T19:40:23.121614+00:00",
-  "melat_nigussie_16": "2026-12-23T19:40:23.121614+00:00"
+  "etcareersjobs": "2026-12-23T19:50:22.841063+00:00",
+  "ethiojobsofficial": "2026-12-23T19:50:22.841063+00:00",
+  "ethreporterjobs": "2026-12-23T19:50:22.841063+00:00",
+  "freelance_ethio": "2026-12-23T19:50:22.841063+00:00",
+  "geezjobs_ethiopia": "2026-12-23T19:50:22.841063+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T19:50:22.841063+00:00",
+  "Ethiojobs2000": "2026-12-23T19:50:22.841063+00:00",
+  "Ethiojobshubs": "2026-12-23T19:50:22.841063+00:00",
+  "ethio_job_vacancy1": "2026-12-23T19:50:22.841063+00:00",
+  "sera7": "2026-12-23T19:50:22.841063+00:00",
+  "vacancyforallethio": "2026-12-23T19:50:22.841063+00:00",
+  "josad_software": "2026-12-23T19:50:22.841063+00:00",
+  "michujobs": "2026-12-23T19:50:22.841063+00:00",
+  "ngojobethiopia": "2026-12-23T19:50:22.841063+00:00",
+  "ngovacancy": "2026-12-23T19:50:22.841063+00:00",
+  "vacancy3": "2026-12-23T19:50:22.841063+00:00",
+  "melat_nigussie_16": "2026-12-23T19:50:22.841063+00:00"
  },
  "alerted": {},
  "live": [
@@ -19316,6 +19314,32 @@
    "em": "Ethiopian Engineering Corporation (EEC)",
    "pl": "Adama",
    "tg": "#Engineering #Adama",
+   "sc": "vacancyforallethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 240,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Huawei Technologies Ethiopia PLC Job Vacancies",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
+   "sc": "vacancyforallethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 584,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Huawei Technologies Ethiopia PLC Job Vacancies",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "Ethiopia",
+   "tg": "#Software #Ethiopia",
    "sc": "vacancyforallethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
