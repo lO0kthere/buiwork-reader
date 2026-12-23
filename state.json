@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33951,
   "ethio_job_vacancy1": 23046,
   "sera7": 28831,
-  "vacancyforallethio": 14647,
+  "vacancyforallethio": 14648,
   "josad_software": 5937,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,26 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T07:00:35.885333+00:00",
-   "tn": "now hiring abay insurance s c",
-   "bn": "now hiring abay insurance s c abay insurance has exciting career opportunities open for fresh graduates and experienced professionals apply through reporter jobs categories legal accounting management location addisababa ethiopia available positions junior attorney senior auto electrician junior underwriting officer and more your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert insurance freshgraduates",
-   "ln": [
-    "and more",
-    "available positions",
-    "categories legal accounting management",
-    "find your perfect fit",
-    "junior attorney",
-    "junior underwriting officer",
-    "now hiring abay insurance s c",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert insurance freshgraduates",
-    "senior auto electrician"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T07:00:35.885333+00:00",
    "tn": "full time full stack developer",
@@ -5812,26 +5792,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-23T19:30:29.271363+00:00",
+   "tn": "ethiopian engineering corporation eec job vacancies",
+   "bn": "ethiopian engineering corporation eec job vacancies location adama deadline december 25 2026 1 junior laboratory engineer more info apply https hagerejobs com ethiopia job type ethiopia q ethiopian",
+   "ln": [
+    "junior laboratory engineer"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T19:20:26.359052+00:00",
-  "ethiojobsofficial": "2026-12-23T19:20:26.359052+00:00",
-  "ethreporterjobs": "2026-12-23T19:20:26.359052+00:00",
-  "freelance_ethio": "2026-12-23T19:20:26.359052+00:00",
-  "geezjobs_ethiopia": "2026-12-23T19:20:26.359052+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T19:20:26.359052+00:00",
-  "Ethiojobs2000": "2026-12-23T19:20:26.359052+00:00",
-  "Ethiojobshubs": "2026-12-23T19:20:26.359052+00:00",
-  "ethio_job_vacancy1": "2026-12-23T19:20:26.359052+00:00",
-  "sera7": "2026-12-23T19:20:26.359052+00:00",
-  "vacancyforallethio": "2026-12-23T19:20:26.359052+00:00",
-  "josad_software": "2026-12-23T19:20:26.359052+00:00",
-  "michujobs": "2026-12-23T19:20:26.359052+00:00",
-  "ngojobethiopia": "2026-12-23T19:20:26.359052+00:00",
-  "ngovacancy": "2026-12-23T19:20:26.359052+00:00",
-  "vacancy3": "2026-12-23T19:20:26.359052+00:00",
-  "melat_nigussie_16": "2026-12-23T19:20:26.359052+00:00"
+  "etcareersjobs": "2026-12-23T19:30:29.271363+00:00",
+  "ethiojobsofficial": "2026-12-23T19:30:29.271363+00:00",
+  "ethreporterjobs": "2026-12-23T19:30:29.271363+00:00",
+  "freelance_ethio": "2026-12-23T19:30:29.271363+00:00",
+  "geezjobs_ethiopia": "2026-12-23T19:30:29.271363+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T19:30:29.271363+00:00",
+  "Ethiojobs2000": "2026-12-23T19:30:29.271363+00:00",
+  "Ethiojobshubs": "2026-12-23T19:30:29.271363+00:00",
+  "ethio_job_vacancy1": "2026-12-23T19:30:29.271363+00:00",
+  "sera7": "2026-12-23T19:30:29.271363+00:00",
+  "vacancyforallethio": "2026-12-23T19:30:29.271363+00:00",
+  "josad_software": "2026-12-23T19:30:29.271363+00:00",
+  "michujobs": "2026-12-23T19:30:29.271363+00:00",
+  "ngojobethiopia": "2026-12-23T19:30:29.271363+00:00",
+  "ngovacancy": "2026-12-23T19:30:29.271363+00:00",
+  "vacancy3": "2026-12-23T19:30:29.271363+00:00",
+  "melat_nigussie_16": "2026-12-23T19:30:29.271363+00:00"
  },
  "alerted": {},
  "live": [
@@ -19302,6 +19293,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 239,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Ethiopian Engineering Corporation (EEC) Job Vacancies",
+   "em": "Ethiopian Engineering Corporation (EEC)",
+   "pl": "Adama",
+   "tg": "#Engineering #Adama",
+   "sc": "vacancyforallethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 583,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Ethiopian Engineering Corporation (EEC) Job Vacancies",
+   "em": "Ethiopian Engineering Corporation (EEC)",
+   "pl": "Adama",
+   "tg": "#Engineering #Adama",
+   "sc": "vacancyforallethio",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
