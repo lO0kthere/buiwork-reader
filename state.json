@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3732,
+  "etcareersjobs": 3733,
   "ethiojobsofficial": 18958,
   "ethreporterjobs": 4090,
   "freelance_ethio": 109821,
@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67101,
   "Ethiojobshubs": 33949,
-  "ethio_job_vacancy1": 23033,
+  "ethio_job_vacancy1": 23034,
   "sera7": 28830,
   "vacancyforallethio": 14641,
   "josad_software": 5932,
@@ -19,39 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "unhcr ethiopia multiple job opportunities 2026",
-   "bn": "unhcr ethiopia multiple job opportunities 2026 the united nations high commissioner for refugees unhcr is recruiting qualified professionals for various positions in ethiopia featured vacancies 1 community based protection associate 2 vacancies 2 senior durable solutions assistant 3 senior administrative associate 4 associate communications officer 5 associate external relations officer 2 vacancies 6 senior protection associate 7 innovative financing officer 8 communications associate 9 assistan",
-   "ln": [
-    "assistant protection officer",
-    "associate communications officer",
-    "communications associate",
-    "employment type full time onsite",
-    "explore career opportunities with the united nations refugee agency",
-    "innovative financing officer",
-    "senior administrative associate",
-    "senior durable solutions assistant",
-    "senior protection associate",
-    "unhcr ethiopia multiple job opportunities 2026"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "economic researcher boldkore consult plc 2026",
-   "bn": "economic researcher boldkore consult plc 2026 location addis ababa qualification ba ma in economics employment full time positions 2 fresh graduates encouraged to apply deadline december 25 2026 apply see details https etcareers com jobs economic researcher boldkore consult 2026 fe8699ba",
-   "ln": [
-    "economic researcher boldkore consult plc 2026",
-    "employment full time",
-    "s 2"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-19T17:44:01.526864+00:00",
    "tn": "nutrion trading plc 3 job vacancies addis ababa",
@@ -5859,26 +5826,53 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T10:20:27.003990+00:00",
+   "tn": "lion insurance company 3 job vacancies 2026",
+   "bn": "lion insurance company 3 job vacancies 2026 location addis ababa fresh graduates experienced candidates positions 1 junior claims underwriting officer 2 junior cashier secretary 3 cashier secretary i deadline december 28 2026 apply see details https etcareers com jobs lion insurance job vacancies 2026 3 positions 1a06947b",
+   "ln": [
+    "cashier secretary i",
+    "junior cashier secretary",
+    "junior claims underwriting officer"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-23T10:20:27.003990+00:00",
+   "tn": "ngo plan international ethiopia vacancy",
+   "bn": "ngo plan international ethiopia vacancy deadline dec 26 2026 plan international ethiopia vacancy for the following job positions position 1 logistics assistant position 2 project coordinator position 3 nutrition assistant position 4 senior tsfp facilitator education ba degree or diploma in supply chain management purchasing supplies business administration accounting public health nursing nutrition midwifery or related fields how to apply online https ethiojobshub com plan international vacancy ",
+   "ln": [
+    "logistics assistant",
+    "nutrition assistant",
+    "project coordinator",
+    "senior tsfp facilitator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T09:50:21.779522+00:00",
-  "ethiojobsofficial": "2026-12-23T09:50:21.779522+00:00",
-  "ethreporterjobs": "2026-12-23T09:50:21.779522+00:00",
-  "freelance_ethio": "2026-12-23T09:50:21.779522+00:00",
-  "geezjobs_ethiopia": "2026-12-23T09:50:21.779522+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T09:50:21.779522+00:00",
-  "Ethiojobs2000": "2026-12-23T09:50:21.779522+00:00",
-  "Ethiojobshubs": "2026-12-23T09:50:21.779522+00:00",
-  "ethio_job_vacancy1": "2026-12-23T09:50:21.779522+00:00",
-  "sera7": "2026-12-23T09:50:21.779522+00:00",
-  "vacancyforallethio": "2026-12-23T09:50:21.779522+00:00",
-  "josad_software": "2026-12-23T09:50:21.779522+00:00",
-  "michujobs": "2026-12-23T09:50:21.779522+00:00",
-  "ngojobethiopia": "2026-12-23T09:50:21.779522+00:00",
-  "ngovacancy": "2026-12-23T09:50:21.779522+00:00",
-  "vacancy3": "2026-12-23T09:50:21.779522+00:00",
-  "melat_nigussie_16": "2026-12-23T09:50:21.779522+00:00"
+  "etcareersjobs": "2026-12-23T10:20:27.003990+00:00",
+  "ethiojobsofficial": "2026-12-23T10:20:27.003990+00:00",
+  "ethreporterjobs": "2026-12-23T10:20:27.003990+00:00",
+  "freelance_ethio": "2026-12-23T10:20:27.003990+00:00",
+  "geezjobs_ethiopia": "2026-12-23T10:20:27.003990+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T10:20:27.003990+00:00",
+  "Ethiojobs2000": "2026-12-23T10:20:27.003990+00:00",
+  "Ethiojobshubs": "2026-12-23T10:20:27.003990+00:00",
+  "ethio_job_vacancy1": "2026-12-23T10:20:27.003990+00:00",
+  "sera7": "2026-12-23T10:20:27.003990+00:00",
+  "vacancyforallethio": "2026-12-23T10:20:27.003990+00:00",
+  "josad_software": "2026-12-23T10:20:27.003990+00:00",
+  "michujobs": "2026-12-23T10:20:27.003990+00:00",
+  "ngojobethiopia": "2026-12-23T10:20:27.003990+00:00",
+  "ngovacancy": "2026-12-23T10:20:27.003990+00:00",
+  "vacancy3": "2026-12-23T10:20:27.003990+00:00",
+  "melat_nigussie_16": "2026-12-23T10:20:27.003990+00:00"
  },
  "alerted": {},
  "live": [
@@ -17633,6 +17627,58 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 554,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Lion Insurance Company – 3 Job Vacancies | 2026",
+   "em": "Lion Insurance Company",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 510,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Lion Insurance Company – 3 Job Vacancies | 2026",
+   "em": "Lion Insurance Company",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 111,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[NGO] Plan International Ethiopia vacancy አዲስ የስራ ማስታወቂያ",
+   "em": "[NGO] Plan International Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 511,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "[NGO] Plan International Ethiopia vacancy አዲስ የስራ ማስታወቂያ",
+   "em": "[NGO] Plan International Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
