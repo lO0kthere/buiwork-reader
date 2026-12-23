@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3732,
-  "ethiojobsofficial": 18932,
+  "ethiojobsofficial": 18935,
   "ethreporterjobs": 4089,
   "freelance_ethio": 109789,
   "geezjobs_ethiopia": 26752,
   "Ethiojob1Vacancy": 45696,
   "Ethiojobs2000": 67098,
-  "Ethiojobshubs": 33940,
+  "Ethiojobshubs": 33941,
   "ethio_job_vacancy1": 23030,
   "sera7": 28825,
-  "vacancyforallethio": 14639,
+  "vacancyforallethio": 14641,
   "josad_software": 5928,
   "michujobs": 8325,
   "ngojobethiopia": 1317,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-18T22:55:33.905771+00:00",
-   "tn": "dachi manufacturing plc job vacancy announcement",
-   "bn": "dachi manufacturing plc job vacancy announcement position 1 junior environmental hygiene health and safety ehhs officer education qualification bachelor of science bsc degree in environmental sciences environmental engineering occupational health and safety or related engineering science field experience 0 year or fresh graduate position 2 microbiologist education qualification bsc degree in microbiology food microbiology applied biology biotechnology or related fields experience 0 years of expe",
-   "ln": [
-    "1 junior environmental hygiene health and safety ehhs officer",
-    "2 microbiologist",
-    "3 quality inspector",
-    "4 quality assurance lead",
-    "place of work sheger city furi industry area"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-18T22:55:33.905771+00:00",
    "tn": "fdre audit service corporation job vacancy announcement",
@@ -5893,26 +5878,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-23T06:20:24.283882+00:00",
+   "tn": "senior project change analyst",
+   "bn": "senior project change analyst at otech engineering technology solution categories it computerscience softwareengineering location addis ababa deadline dec 30 2026 career level mid level 3 5 years number of people required 1 requirements work experience and professional qualificationsqualification bsc msc degree in computer science software engineering information technology project management or a related field a minimum of 3 2 years of relevant professional experience in project change manageme",
+   "ln": [
+    "at otech engineering technology solution",
+    "career level mid level 3 5 years",
+    "categories it computerscience softwareengineering",
+    "number of people required 1",
+    "senior project change analyst"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T06:10:23.126677+00:00",
-  "ethiojobsofficial": "2026-12-23T06:10:23.126677+00:00",
-  "ethreporterjobs": "2026-12-23T06:10:23.126677+00:00",
-  "freelance_ethio": "2026-12-23T06:10:23.126677+00:00",
-  "geezjobs_ethiopia": "2026-12-23T06:10:23.126677+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T06:10:23.126677+00:00",
-  "Ethiojobs2000": "2026-12-23T06:10:23.126677+00:00",
-  "Ethiojobshubs": "2026-12-23T06:10:23.126677+00:00",
-  "ethio_job_vacancy1": "2026-12-23T06:10:23.126677+00:00",
-  "sera7": "2026-12-23T06:10:23.126677+00:00",
-  "vacancyforallethio": "2026-12-23T06:10:23.126677+00:00",
-  "josad_software": "2026-12-23T06:10:23.126677+00:00",
-  "michujobs": "2026-12-23T06:10:23.126677+00:00",
-  "ngojobethiopia": "2026-12-23T06:10:23.126677+00:00",
-  "ngovacancy": "2026-12-23T06:10:23.126677+00:00",
-  "vacancy3": "2026-12-23T06:10:23.126677+00:00",
-  "melat_nigussie_16": "2026-12-23T06:10:23.126677+00:00"
+  "etcareersjobs": "2026-12-23T06:20:24.283882+00:00",
+  "ethiojobsofficial": "2026-12-23T06:20:24.283882+00:00",
+  "ethreporterjobs": "2026-12-23T06:20:24.283882+00:00",
+  "freelance_ethio": "2026-12-23T06:20:24.283882+00:00",
+  "geezjobs_ethiopia": "2026-12-23T06:20:24.283882+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T06:20:24.283882+00:00",
+  "Ethiojobs2000": "2026-12-23T06:20:24.283882+00:00",
+  "Ethiojobshubs": "2026-12-23T06:20:24.283882+00:00",
+  "ethio_job_vacancy1": "2026-12-23T06:20:24.283882+00:00",
+  "sera7": "2026-12-23T06:20:24.283882+00:00",
+  "vacancyforallethio": "2026-12-23T06:20:24.283882+00:00",
+  "josad_software": "2026-12-23T06:20:24.283882+00:00",
+  "michujobs": "2026-12-23T06:20:24.283882+00:00",
+  "ngojobethiopia": "2026-12-23T06:20:24.283882+00:00",
+  "ngovacancy": "2026-12-23T06:20:24.283882+00:00",
+  "vacancy3": "2026-12-23T06:20:24.283882+00:00",
+  "melat_nigussie_16": "2026-12-23T06:20:24.283882+00:00"
  },
  "alerted": {},
  "live": [
@@ -16445,6 +16445,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 201,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Senior Project Change Analyst",
+   "em": "OTECH ENGINEERING & TECHNOLOGY SOLUTION",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 459,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Senior Project Change Analyst",
+   "em": "OTECH ENGINEERING & TECHNOLOGY SOLUTION",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
