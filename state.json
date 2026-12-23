@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3733,
+  "etcareersjobs": 3734,
   "ethiojobsofficial": 18958,
   "ethreporterjobs": 4091,
   "freelance_ethio": 109825,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2890
  },
  "posted": [
-  {
-   "t": "2026-12-19T17:44:01.526864+00:00",
-   "tn": "sales representative",
-   "bn": "0 awash wine share company vacancy deadline december 31 2026 awash wine s c invites fresh and energetic candidates for the following positions position sales representative education ba in marketing business management or related fields experience 0 years of experience location addis ababa how to apply online https ethiojobshub com awash wine share company job vacancy 4",
-   "ln": [
-    "sales representative"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-19T17:44:01.526864+00:00",
    "tn": "medical outreach referral development officer",
@@ -5852,26 +5841,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-23T11:10:27.561582+00:00",
+   "tn": "summer real estate plc 30 sales vacancies 2026",
+   "bn": "summer real estate plc 30 sales vacancies 2026 location addis ababa urael contract employment positions 1 junior real estate sales agent 10 vacancies 2 senior real estate sales agent 10 vacancies 3 special real estate sales agent 10 vacancies salary etb 22 327 43 017 commission 4 4 5 deadline december 31 2026 apply see details https etcareers com jobs real estate sales jobs in addis ababa 30 vacancies b12246a2 applications via telegram msummer tt",
+   "ln": [
+    "contract employment"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-23T11:00:01.097644+00:00",
-  "ethiojobsofficial": "2026-12-23T11:00:01.097644+00:00",
-  "ethreporterjobs": "2026-12-23T11:00:01.097644+00:00",
-  "freelance_ethio": "2026-12-23T11:00:01.097644+00:00",
-  "geezjobs_ethiopia": "2026-12-23T11:00:01.097644+00:00",
-  "Ethiojob1Vacancy": "2026-12-23T11:00:01.097644+00:00",
-  "Ethiojobs2000": "2026-12-23T11:00:01.097644+00:00",
-  "Ethiojobshubs": "2026-12-23T11:00:01.097644+00:00",
-  "ethio_job_vacancy1": "2026-12-23T11:00:01.097644+00:00",
-  "sera7": "2026-12-23T11:00:01.097644+00:00",
-  "vacancyforallethio": "2026-12-23T11:00:01.097644+00:00",
-  "josad_software": "2026-12-23T11:00:01.097644+00:00",
-  "michujobs": "2026-12-23T11:00:01.097644+00:00",
-  "ngojobethiopia": "2026-12-23T11:00:01.097644+00:00",
-  "ngovacancy": "2026-12-23T11:00:01.097644+00:00",
-  "vacancy3": "2026-12-23T11:00:01.097644+00:00",
-  "melat_nigussie_16": "2026-12-23T11:00:01.097644+00:00"
+  "etcareersjobs": "2026-12-23T11:10:27.561582+00:00",
+  "ethiojobsofficial": "2026-12-23T11:10:27.561582+00:00",
+  "ethreporterjobs": "2026-12-23T11:10:27.561582+00:00",
+  "freelance_ethio": "2026-12-23T11:10:27.561582+00:00",
+  "geezjobs_ethiopia": "2026-12-23T11:10:27.561582+00:00",
+  "Ethiojob1Vacancy": "2026-12-23T11:10:27.561582+00:00",
+  "Ethiojobs2000": "2026-12-23T11:10:27.561582+00:00",
+  "Ethiojobshubs": "2026-12-23T11:10:27.561582+00:00",
+  "ethio_job_vacancy1": "2026-12-23T11:10:27.561582+00:00",
+  "sera7": "2026-12-23T11:10:27.561582+00:00",
+  "vacancyforallethio": "2026-12-23T11:10:27.561582+00:00",
+  "josad_software": "2026-12-23T11:10:27.561582+00:00",
+  "michujobs": "2026-12-23T11:10:27.561582+00:00",
+  "ngojobethiopia": "2026-12-23T11:10:27.561582+00:00",
+  "ngovacancy": "2026-12-23T11:10:27.561582+00:00",
+  "vacancy3": "2026-12-23T11:10:27.561582+00:00",
+  "melat_nigussie_16": "2026-12-23T11:10:27.561582+00:00"
  },
  "alerted": {},
  "live": [
@@ -17756,6 +17756,32 @@
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 557,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Summer Real Estate PLC – 30 Sales Vacancies | 2026",
+   "em": "Summer Real Estate PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 518,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Summer Real Estate PLC – 30 Sales Vacancies | 2026",
+   "em": "Summer Real Estate PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "23 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
