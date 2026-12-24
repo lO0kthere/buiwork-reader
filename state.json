@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3737,
-  "ethiojobsofficial": 19003,
+  "ethiojobsofficial": 19004,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109891,
+  "freelance_ethio": 109892,
   "geezjobs_ethiopia": 26777,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67106,
   "Ethiojobshubs": 33960,
-  "ethio_job_vacancy1": 23049,
-  "sera7": 28833,
+  "ethio_job_vacancy1": 23050,
+  "sera7": 28841,
   "vacancyforallethio": 14658,
   "josad_software": 5937,
   "michujobs": 8325,
@@ -19,78 +19,6 @@
   "melat_nigussie_16": 2897
  },
  "posted": [
-  {
-   "t": "2026-12-21T10:40:47.709510+00:00",
-   "tn": "video editor tigrigna short term in house",
-   "bn": "job title video editor tigrigna short term in house job type on site contractual work location addis ababa ethiopia salary compensation 30 000 etb fixed one time deadline december 23rd 2026 description the work edit the project s videos in adobe premiere pro from start to completion light motion graphics in after effects simple animated slideshows if after effects isn t your s see the original post for full details",
-   "ln": [
-    "job title video editor tigrigna short term in house",
-    "job type on site contractual",
-    "light motion graphics in after effects simple animated slideshows",
-    "the work"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T10:50:22.190922+00:00",
-   "tn": "cashier accountant sarbet shola tikur anbessa bole",
-   "bn": "cashier accountant sarbet shola tikur anbessa bole at droga group categories accounting finance location addis ababa deadline jan 21 2027 career level junior level 1 3 years experience level 1 3 years number of people required 5 requirements b sc degree or diploma in accounting and finance from a recognized university or college0 1 year experience",
-   "ln": [
-    "at droga group",
-    "career level junior level 1 3 years",
-    "cashier accountant sarbet shola tikur anbessa bole",
-    "categories accounting finance",
-    "number of people required 5"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T11:00:30.091878+00:00",
-   "tn": "machine learning engineer last mile health addis ababa",
-   "bn": "machine learning engineer last mile health addis ababa last mile health is hiring an experienced machine learning engineer to develop and deploy ai llm nlp and speech technologies for digital healthcare applications location addis ababa qualification relevant bachelor s or master s degree employment full time 24 month contract positions 1 ethiopian nationals only salary 27 206 42 046 per year deadline january 4 2027 apply see details https etcareers com jobs machine learning engineer ethiopia 1b",
-   "ln": [
-    "employment full time 24 month contract",
-    "ethiopian nationals only",
-    "machine learning engineer last mile health addis ababa",
-    "s 1"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T11:00:30.091878+00:00",
-   "tn": "sales executive 2 positions",
-   "bn": "sales executive 2 positions at worksimple software categories businessdevelopment sales marketing location addis ababa gurd shola deadline jan 07 2027 career level junior level 1 3 years number of people required 2 requirements you have closed b2b deals in ethiopia you have sold a product or service to businesses not consumers saas or technology sales experience is a strong plus but not required you are comfortable with outbound cold calls walk ins linkedin messages whatsapp follow ups whatever ",
-   "ln": [
-    "at worksimple software",
-    "career level junior level 1 3 years",
-    "categories businessdevelopment sales marketing",
-    "number of people required 2",
-    "sales executive 2 positions"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T11:10:29.045362+00:00",
-   "tn": "sales department manager",
-   "bn": "job title sales department manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description sales manager develop and execute strategic sales plans to achieve monthly quarterly and annual sales targets recruit train coach and supervise the sales team set individual kpis see the original post for full details blue elephant fiberboard manufacturing plc verified company",
-   "ln": [
-    "blue elephant fiberboard manufacturing plc",
-    "job title sales department manager",
-    "job type on site permanent full time",
-    "sales manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T11:10:29.045362+00:00",
    "tn": "public relation",
@@ -5803,26 +5731,104 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-24T08:40:23.215609+00:00",
+   "tn": "lead structural engineer",
+   "bn": "lead structural engineer at zias architecture engineering categories architecture construction engineering location addis ababa deadline jan 23 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements education and certification bachelor s degree in civil or structural engineering master s degree preferred professional engineer pst or chartered engineer ceng certification is required advanced knowledge of building codes such as ibc aci aisc eurocodes",
+   "ln": [
+    "at zias architecture engineering",
+    "career level senior 5 8 years",
+    "categories architecture construction engineering",
+    "lead structural engineer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T08:40:23.215609+00:00",
+   "tn": "junior accountant",
+   "bn": "0 zenova foreign employment agency deadline jan 27 2027 position junior accountant qualification bachelor s degree in accounting accounting and finance or related fields experience 0 year and above location addis ababa how to apply https ethiojobshub com zenova foreign employment agent vacancy",
+   "ln": [
+    "0 zenova foreign employment agency",
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T08:40:23.215609+00:00",
+   "tn": "for fresh graduates enat bank sc",
+   "bn": "for fresh graduates enat bank sc position 1 junior customer service specialist job requirements ba in accounting banking insurance banking finance management business administration sales marketing economics or related fields deadline december 29 26",
+   "ln": [
+    "for fresh graduates enat bank sc",
+    "junior customer service specialist"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T08:40:23.215609+00:00",
+   "tn": "ethiopian engineering corporation job vacancy announcement",
+   "bn": "ethiopian engineering corporation job vacancy announcement position 1 senior mechanical engineer job summary oversee and manage all mechanical systems in building construction projects this role ensures proper planning coordination and execution of hvac plumbing fire protection and other mechanical installations aligning with architectural and structural requirements job requirements bachelor s degree in mechanical engineering or related fields minimum 5 years of experience in mechanical coordin",
+   "ln": [
+    "1 senior mechanical engineer",
+    "2 junior laboratory engineer",
+    "3 senior attorney",
+    "and construction related laws",
+    "job purpose",
+    "job summary",
+    "only shortlisted candidates will be contacted",
+    "place of work adama",
+    "place of work addis ababa",
+    "required number 3"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T08:40:23.215609+00:00",
+   "tn": "ahadu bank job vacancy announcement",
+   "bn": "ahadu bank job vacancy announcement position 1 receptionist job summary a receptionist is the first point of contact for an organization managing the front desk greeting visitors routing calls and handling everyday administrative support to keep operations running smoothly education ba in secretarial science and office management hotel and tourism marketing management or related fields of study experience requirement 2 years of experience preferably as an administrative assistant or in an equiva",
+   "ln": [
+    "1 receptionist",
+    "11 5 260 795",
+    "2 sr treasury and fund management officer",
+    "if you need more information please call us at",
+    "job summary",
+    "only shortlisted candidates will be contacted",
+    "place of work addis ababa"
+   ],
+   "ct": [
+    "115260795"
+   ],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T08:30:26.518512+00:00",
-  "ethiojobsofficial": "2026-12-24T08:30:26.518512+00:00",
-  "ethreporterjobs": "2026-12-24T08:30:26.518512+00:00",
-  "freelance_ethio": "2026-12-24T08:30:26.518512+00:00",
-  "geezjobs_ethiopia": "2026-12-24T08:30:26.518512+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T08:30:26.518512+00:00",
-  "Ethiojobs2000": "2026-12-24T08:30:26.518512+00:00",
-  "Ethiojobshubs": "2026-12-24T08:30:26.518512+00:00",
-  "ethio_job_vacancy1": "2026-12-24T08:30:26.518512+00:00",
-  "sera7": "2026-12-24T08:30:26.518512+00:00",
-  "vacancyforallethio": "2026-12-24T08:30:26.518512+00:00",
-  "josad_software": "2026-12-24T08:30:26.518512+00:00",
-  "michujobs": "2026-12-24T08:30:26.518512+00:00",
-  "ngojobethiopia": "2026-12-24T08:30:26.518512+00:00",
-  "ngovacancy": "2026-12-24T08:30:26.518512+00:00",
-  "vacancy3": "2026-12-24T08:30:26.518512+00:00",
-  "melat_nigussie_16": "2026-12-24T08:30:26.518512+00:00"
+  "etcareersjobs": "2026-12-24T08:40:23.215609+00:00",
+  "ethiojobsofficial": "2026-12-24T08:40:23.215609+00:00",
+  "ethreporterjobs": "2026-12-24T08:40:23.215609+00:00",
+  "freelance_ethio": "2026-12-24T08:40:23.215609+00:00",
+  "geezjobs_ethiopia": "2026-12-24T08:40:23.215609+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T08:40:23.215609+00:00",
+  "Ethiojobs2000": "2026-12-24T08:40:23.215609+00:00",
+  "Ethiojobshubs": "2026-12-24T08:40:23.215609+00:00",
+  "ethio_job_vacancy1": "2026-12-24T08:40:23.215609+00:00",
+  "sera7": "2026-12-24T08:40:23.215609+00:00",
+  "vacancyforallethio": "2026-12-24T08:40:23.215609+00:00",
+  "josad_software": "2026-12-24T08:40:23.215609+00:00",
+  "michujobs": "2026-12-24T08:40:23.215609+00:00",
+  "ngojobethiopia": "2026-12-24T08:40:23.215609+00:00",
+  "ngovacancy": "2026-12-24T08:40:23.215609+00:00",
+  "vacancy3": "2026-12-24T08:40:23.215609+00:00",
+  "melat_nigussie_16": "2026-12-24T08:40:23.215609+00:00"
  },
  "alerted": {},
  "live": [
@@ -20019,6 +20025,110 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 255,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Lead Structural Engineer",
+   "em": "ZIAS ARCHITECTURE & ENGINEERING",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 634,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Lead Structural Engineer",
+   "em": "ZIAS ARCHITECTURE & ENGINEERING",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 612,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Junior Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 635,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Junior Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 256,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ethiopian Engineering Corporation Job Vacancy Announcement.",
+   "em": "Ethiopian Engineering Corporation",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #Legal #AddisAbaba",
+   "sc": "sera7",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 637,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ethiopian Engineering Corporation Job Vacancy Announcement.",
+   "em": "Ethiopian Engineering Corporation",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #Legal #AddisAbaba",
+   "sc": "sera7",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 614,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancy Announcement.",
+   "em": "Ahadu Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 638,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancy Announcement.",
+   "em": "Ahadu Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
   }
