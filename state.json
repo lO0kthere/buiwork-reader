@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3742,
-  "ethiojobsofficial": 19020,
+  "ethiojobsofficial": 19021,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109924,
-  "geezjobs_ethiopia": 26781,
+  "freelance_ethio": 109926,
+  "geezjobs_ethiopia": 26782,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
   "Ethiojobshubs": 33962,
@@ -19,67 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T13:40:27.961284+00:00",
-   "tn": "counsellor",
-   "bn": "counsellor at dr agarwals super specialized eye hospital categories education location bole deadline dec 21 2026 career level mid level 3 5 years number of people required 1 requirements job title position counsellor department operation",
-   "ln": [
-    "at dr agarwals super specialized eye hospital",
-    "career level mid level 3 5 years",
-    "department operation",
-    "job title",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-21T13:40:27.961284+00:00",
-   "tn": "senior officer for fundraising donation mobilization services",
-   "bn": "senior officer for fundraising donation mobilization services at ethiopian red cross society ercs categories business administration businessdevelopment development projectmanagement economics management sales marketing location addis ababa deadline dec 29 2026 career level mid level 3 5 years number of people required 1 requirements qualification requirements second first degree in business administration development studies economics management marketing management business development partner",
-   "ln": [
-    "at ethiopian red cross society ercs",
-    "career level mid level 3 5 years",
-    "number of people required 1",
-    "senior officer for fundraising donation mobilization services"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-21T13:40:27.961284+00:00",
-   "tn": "administration procurement assistance for ccdhs",
-   "bn": "administration procurement assistance for ccdhs at ethiopian red cross society ercs categories humanresource recruitment logistics transport supplychain management location addis ababa deadline dec 28 2026 career level senior 5 8 years number of people required 1 requirements qualification requirements second degree first degree in human resource management management procurement supply chain management 4 6 years relevant work experience",
-   "ln": [
-    "administration procurement assistance for ccdhs",
-    "at ethiopian red cross society ercs",
-    "career level senior 5 8 years",
-    "categories humanresource recruitment logistics transport supplychain management",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T13:40:27.961284+00:00",
-   "tn": "real estate sales representatives",
-   "bn": "job title real estate sales representatives job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description we re hiring position real estate sales representative location addis abeba ethiopia employment type full time deadline december 20 2026 about the role we are seeking energetic ambitious see the original post for full details kabod property marketing verified company",
-   "ln": [
-    "about the role",
-    "employment type full time",
-    "job title real estate sales representatives",
-    "job type on site permanent full time",
-    "kabod property marketing",
-    "real estate sales representative",
-    "we re hiring"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T13:40:27.961284+00:00",
    "tn": "internship program",
@@ -5840,26 +5779,87 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T12:20:21.560524+00:00",
+   "tn": "quality control and food safety officer",
+   "bn": "quality control and food safety officer at k mikedem impex plc minso supermarket categories it computerscience softwareengineering naturalsciences socialsciences communityservice location addis ababa deadline jan 02 2027 career level junior level 1 3 years number of people required 1 requirements requirementseducation ba bsc in food science chemistry biology industrial chemical engineering quality management or related field experience minimum 2 years in qa qc or quality control manufacturing fo",
+   "ln": [
+    "at k mikedem impex plc minso supermarket",
+    "career level junior level 1 3 years",
+    "categories it computerscience softwareengineering naturalsciences socialsciences communityservice",
+    "number of people required 1",
+    "quality control and food safety officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T12:20:21.560524+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are looking for a qualified detail oriented and responsible accountant to join our team key responsibilities maintain accurate financial records and accounting documents prepare see the original post for full details line plus trading plc verified company",
+   "ln": [
+    "job title accountant",
+    "job type hybrid permanent full time",
+    "key responsibilities",
+    "line plus trading plc",
+    "maintain accurate financial records and accounting documents",
+    "prepare see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T12:20:21.560524+00:00",
+   "tn": "import export instructor",
+   "bn": "job title import export instructor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description we are looking for an import export instructor to deliver practical international trade training main responsibilities teach import and export procedures including customs clearance tr see the original post for full details bernabas woldegebrel kidane verified company",
+   "ln": [
+    "bernabas woldegebrel kidane",
+    "job title import export instructor",
+    "job type on site permanent full time",
+    "main responsibilities",
+    "teach import and export procedures including customs clearance",
+    "tr see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T12:20:21.560524+00:00",
+   "tn": "human resource coordinator",
+   "bn": "human resource coordinator company geezjobs recruitment department employment fulltime permanent place of work addis ababa around bole mikael salary etb 25 000 net deadline date january 07 2027 14 days left job summary geezjobs is recruiting a qualified and experienced hr coordinator on behalf of its client a growing cleaning services company providing professional cleaning solutions to corporate offices large industries commercial establishments and residential customers through home to home cl",
+   "ln": [
+    "employment fulltime permanent",
+    "human resource coordinator",
+    "job summary",
+    "place of work addis ababa around bole mikael"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T12:10:24.040068+00:00",
-  "ethiojobsofficial": "2026-12-24T12:10:24.040068+00:00",
-  "ethreporterjobs": "2026-12-24T12:10:24.040068+00:00",
-  "freelance_ethio": "2026-12-24T12:10:24.040068+00:00",
-  "geezjobs_ethiopia": "2026-12-24T12:10:24.040068+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T12:10:24.040068+00:00",
-  "Ethiojobs2000": "2026-12-24T12:10:24.040068+00:00",
-  "Ethiojobshubs": "2026-12-24T12:10:24.040068+00:00",
-  "ethio_job_vacancy1": "2026-12-24T12:10:24.040068+00:00",
-  "sera7": "2026-12-24T12:10:24.040068+00:00",
-  "vacancyforallethio": "2026-12-24T12:10:24.040068+00:00",
-  "josad_software": "2026-12-24T12:10:24.040068+00:00",
-  "michujobs": "2026-12-24T12:10:24.040068+00:00",
-  "ngojobethiopia": "2026-12-24T12:10:24.040068+00:00",
-  "ngovacancy": "2026-12-24T12:10:24.040068+00:00",
-  "vacancy3": "2026-12-24T12:10:24.040068+00:00",
-  "melat_nigussie_16": "2026-12-24T12:10:24.040068+00:00"
+  "etcareersjobs": "2026-12-24T12:20:21.560524+00:00",
+  "ethiojobsofficial": "2026-12-24T12:20:21.560524+00:00",
+  "ethreporterjobs": "2026-12-24T12:20:21.560524+00:00",
+  "freelance_ethio": "2026-12-24T12:20:21.560524+00:00",
+  "geezjobs_ethiopia": "2026-12-24T12:20:21.560524+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T12:20:21.560524+00:00",
+  "Ethiojobs2000": "2026-12-24T12:20:21.560524+00:00",
+  "Ethiojobshubs": "2026-12-24T12:20:21.560524+00:00",
+  "ethio_job_vacancy1": "2026-12-24T12:20:21.560524+00:00",
+  "sera7": "2026-12-24T12:20:21.560524+00:00",
+  "vacancyforallethio": "2026-12-24T12:20:21.560524+00:00",
+  "josad_software": "2026-12-24T12:20:21.560524+00:00",
+  "michujobs": "2026-12-24T12:20:21.560524+00:00",
+  "ngojobethiopia": "2026-12-24T12:20:21.560524+00:00",
+  "ngovacancy": "2026-12-24T12:20:21.560524+00:00",
+  "vacancy3": "2026-12-24T12:20:21.560524+00:00",
+  "melat_nigussie_16": "2026-12-24T12:20:21.560524+00:00"
  },
  "alerted": {},
  "live": [
@@ -21200,6 +21200,110 @@
    "pl": "",
    "tg": "#Accounting",
    "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 270,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Quality Control and Food Safety Officer",
+   "em": "K.Mikedem Impex PLC (Minso SuperMarket)",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 685,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Quality Control and Food Safety Officer",
+   "em": "K.Mikedem Impex PLC (Minso SuperMarket)",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 643,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant",
+   "em": "Line plus trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 686,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant",
+   "em": "Line plus trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 644,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Import export instructor",
+   "em": "BERNABAS WOLDEGEBREL KIDANE",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 687,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Import export instructor",
+   "em": "BERNABAS WOLDEGEBREL KIDANE",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 645,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Human Resource Coordinator",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 688,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Human Resource Coordinator",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
   }
