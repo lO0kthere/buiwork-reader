@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3743,
-  "ethiojobsofficial": 19033,
+  "ethiojobsofficial": 19034,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109934,
+  "freelance_ethio": 109936,
   "geezjobs_ethiopia": 26782,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T14:50:23.508727+00:00",
-   "tn": "people operations liaison",
-   "bn": "job title people operations liaison job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description responsibilities assist the people operations team with daily hr administrative activities serve as the first point of contact for employees regarding general hr inquiries and support see the original post for full details modeth outsource p l c verified company",
-   "ln": [
-    "job title people operations liaison",
-    "job type on site permanent full time",
-    "modeth outsource p l c",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T14:50:23.508727+00:00",
-   "tn": "devops and site reliability expert",
-   "bn": "devops and site reliability expert company safaricom ethiopia employment fulltime permanent place of work addis ababa deadline date december 28 2026 7 days left must have technical professional qualifications graduate degree in computer science information technology or engineering 2 years experience in windows linux server environment administration exposure to cloud infrastructure monitoring solutions i e splunk elk prometheus and grafana others good understanding of system administration tech",
-   "ln": [
-    "devops and site reliability expert",
-    "employment fulltime permanent",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T15:10:22.554922+00:00",
-   "tn": "zamzam bank internship program 2026 50 positions",
-   "bn": "zamzam bank internship program 2026 50 positions qualification bachelor s degree any field minimum cgpa 2 5 graduates last 3 calendar years experience not required location addis ababa area branches deadline december 28 2026 apply see details https etcareers com jobs internship program 50 positions fresh graduates 41ca5d73",
-   "ln": [
-    "graduates last 3 calendar years",
-    "minimum cgpa 2 5",
-    "zamzam bank internship program 2026 50 positions"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T15:10:22.554922+00:00",
    "tn": "injera production operations manager",
@@ -5827,26 +5787,70 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-24T13:40:25.002685+00:00",
+   "tn": "marketing research manager",
+   "bn": "marketing research manager at korea business center categories economics sales marketing location addis ababa deadline dec 30 2026 career level mid level 3 5 years number of people required 1 requirements job requirementsvisa status ethiopian citizen or holder of working residence permit in ethiopiaeducation a master s degree in marketing market research business administration economics or a related field from a recognized university is required fluency in english written and spoken required pr",
+   "ln": [
+    "at korea business center",
+    "career level mid level 3 5 years",
+    "categories economics sales marketing",
+    "marketing research manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T13:40:25.002685+00:00",
+   "tn": "sales manager",
+   "bn": "job title sales manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description company proaddis marketing plc salary negotiable location addis ababa key responsibilities develop and implement effective sales strategies to achieve company targets lead manage an see the original post for full details proaddis marketing plc verified company",
+   "ln": [
+    "job title sales manager",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "proaddis marketing plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T13:40:25.002685+00:00",
+   "tn": "digital marketing officer",
+   "bn": "job title digital marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description access ethio trading plc position digital marketing officer international trade export promotion about access ethio trading plc about access ethio trading plc access ethio trading plc is a growin see the original post for full details access ethio trading plc verified company",
+   "ln": [
+    "about access ethio trading plc",
+    "access ethio trading plc",
+    "digital marketing officer international trade export promotion",
+    "job title digital marketing officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T13:20:25.435851+00:00",
-  "ethiojobsofficial": "2026-12-24T13:20:25.435851+00:00",
-  "ethreporterjobs": "2026-12-24T13:20:25.435851+00:00",
-  "freelance_ethio": "2026-12-24T13:20:25.435851+00:00",
-  "geezjobs_ethiopia": "2026-12-24T13:20:25.435851+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T13:20:25.435851+00:00",
-  "Ethiojobs2000": "2026-12-24T13:20:25.435851+00:00",
-  "Ethiojobshubs": "2026-12-24T13:20:25.435851+00:00",
-  "ethio_job_vacancy1": "2026-12-24T13:20:25.435851+00:00",
-  "sera7": "2026-12-24T13:20:25.435851+00:00",
-  "vacancyforallethio": "2026-12-24T13:20:25.435851+00:00",
-  "josad_software": "2026-12-24T13:20:25.435851+00:00",
-  "michujobs": "2026-12-24T13:20:25.435851+00:00",
-  "ngojobethiopia": "2026-12-24T13:20:25.435851+00:00",
-  "ngovacancy": "2026-12-24T13:20:25.435851+00:00",
-  "vacancy3": "2026-12-24T13:20:25.435851+00:00",
-  "melat_nigussie_16": "2026-12-24T13:20:25.435851+00:00"
+  "etcareersjobs": "2026-12-24T13:40:25.002685+00:00",
+  "ethiojobsofficial": "2026-12-24T13:40:25.002685+00:00",
+  "ethreporterjobs": "2026-12-24T13:40:25.002685+00:00",
+  "freelance_ethio": "2026-12-24T13:40:25.002685+00:00",
+  "geezjobs_ethiopia": "2026-12-24T13:40:25.002685+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T13:40:25.002685+00:00",
+  "Ethiojobs2000": "2026-12-24T13:40:25.002685+00:00",
+  "Ethiojobshubs": "2026-12-24T13:40:25.002685+00:00",
+  "ethio_job_vacancy1": "2026-12-24T13:40:25.002685+00:00",
+  "sera7": "2026-12-24T13:40:25.002685+00:00",
+  "vacancyforallethio": "2026-12-24T13:40:25.002685+00:00",
+  "josad_software": "2026-12-24T13:40:25.002685+00:00",
+  "michujobs": "2026-12-24T13:40:25.002685+00:00",
+  "ngojobethiopia": "2026-12-24T13:40:25.002685+00:00",
+  "ngovacancy": "2026-12-24T13:40:25.002685+00:00",
+  "vacancy3": "2026-12-24T13:40:25.002685+00:00",
+  "melat_nigussie_16": "2026-12-24T13:40:25.002685+00:00"
  },
  "alerted": {},
  "live": [
@@ -21657,6 +21661,84 @@
    "sc": "ethiojobsofficial",
    "pd": "24 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 657,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Marketing & Research Manager",
+   "em": "Korea Business Center",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 703,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Marketing & Research Manager",
+   "em": "Korea Business Center",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 658,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Sales Manager",
+   "em": "ProAddis Marketing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 704,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Sales Manager",
+   "em": "ProAddis Marketing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 659,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Digital Marketing Officer",
+   "em": "ACCESS ETHIO-TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 705,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Digital Marketing Officer",
+   "em": "ACCESS ETHIO-TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
