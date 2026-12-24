@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3742,
-  "ethiojobsofficial": 19029,
+  "ethiojobsofficial": 19030,
   "ethreporterjobs": 4093,
   "freelance_ethio": 109931,
   "geezjobs_ethiopia": 26782,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T14:40:20.806846+00:00",
-   "tn": "finance manager contract",
-   "bn": "finance manager contract at pharo foundation categories accounting finance location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experienceeducation bachelor s degree in accounting finance or a related field a relevant postgraduate or acca cpa qualification is an advantage relevant experience at least 8 years of progressive finance or accounting experience including at least 3 years supervising finance staff or managin",
-   "ln": [
-    "at pharo foundation",
-    "career level senior 5 8 years",
-    "categories accounting finance",
-    "finance manager contract",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T14:40:20.806846+00:00",
    "tn": "video editor videographer",
@@ -5839,26 +5824,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T13:00:33.167819+00:00",
+   "tn": "regional cso cbo capacity strengthening trainers coaches",
+   "bn": "regional cso cbo capacity strengthening trainers coaches at nexus 4 empowerment and development categories automotive location addis ababa harar deadline jan 17 2027 career level senior 5 8 years number of people required 2 requirements required qualifications and experience4 1 development sector practical coaching experienceminimum 7 years of relevant professional experience in the development sector preferably working in rural and peri urban areas of ethiopia substantial practical experience i",
+   "ln": [
+    "at nexus 4 empowerment and development",
+    "career level senior 5 8 years",
+    "categories automotive",
+    "number of people required 2",
+    "regional cso cbo capacity strengthening trainers coaches"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T12:50:22.768574+00:00",
-  "ethiojobsofficial": "2026-12-24T12:50:22.768574+00:00",
-  "ethreporterjobs": "2026-12-24T12:50:22.768574+00:00",
-  "freelance_ethio": "2026-12-24T12:50:22.768574+00:00",
-  "geezjobs_ethiopia": "2026-12-24T12:50:22.768574+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T12:50:22.768574+00:00",
-  "Ethiojobs2000": "2026-12-24T12:50:22.768574+00:00",
-  "Ethiojobshubs": "2026-12-24T12:50:22.768574+00:00",
-  "ethio_job_vacancy1": "2026-12-24T12:50:22.768574+00:00",
-  "sera7": "2026-12-24T12:50:22.768574+00:00",
-  "vacancyforallethio": "2026-12-24T12:50:22.768574+00:00",
-  "josad_software": "2026-12-24T12:50:22.768574+00:00",
-  "michujobs": "2026-12-24T12:50:22.768574+00:00",
-  "ngojobethiopia": "2026-12-24T12:50:22.768574+00:00",
-  "ngovacancy": "2026-12-24T12:50:22.768574+00:00",
-  "vacancy3": "2026-12-24T12:50:22.768574+00:00",
-  "melat_nigussie_16": "2026-12-24T12:50:22.768574+00:00"
+  "etcareersjobs": "2026-12-24T13:00:33.167819+00:00",
+  "ethiojobsofficial": "2026-12-24T13:00:33.167819+00:00",
+  "ethreporterjobs": "2026-12-24T13:00:33.167819+00:00",
+  "freelance_ethio": "2026-12-24T13:00:33.167819+00:00",
+  "geezjobs_ethiopia": "2026-12-24T13:00:33.167819+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T13:00:33.167819+00:00",
+  "Ethiojobs2000": "2026-12-24T13:00:33.167819+00:00",
+  "Ethiojobshubs": "2026-12-24T13:00:33.167819+00:00",
+  "ethio_job_vacancy1": "2026-12-24T13:00:33.167819+00:00",
+  "sera7": "2026-12-24T13:00:33.167819+00:00",
+  "vacancyforallethio": "2026-12-24T13:00:33.167819+00:00",
+  "josad_software": "2026-12-24T13:00:33.167819+00:00",
+  "michujobs": "2026-12-24T13:00:33.167819+00:00",
+  "ngojobethiopia": "2026-12-24T13:00:33.167819+00:00",
+  "ngovacancy": "2026-12-24T13:00:33.167819+00:00",
+  "vacancy3": "2026-12-24T13:00:33.167819+00:00",
+  "melat_nigussie_16": "2026-12-24T13:00:33.167819+00:00"
  },
  "alerted": {},
  "live": [
@@ -21513,6 +21513,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 271,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
+   "em": "Nexus 4 Empowerment and Development",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 697,
+   "k": "text",
+   "dl": "2027-01-17",
+   "ti": "Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
+   "em": "Nexus 4 Empowerment and Development",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
