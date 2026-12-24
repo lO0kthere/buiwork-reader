@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3737,
-  "ethiojobsofficial": 19002,
+  "ethiojobsofficial": 19003,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109888,
-  "geezjobs_ethiopia": 26776,
+  "freelance_ethio": 109891,
+  "geezjobs_ethiopia": 26777,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67106,
   "Ethiojobshubs": 33960,
@@ -13,70 +13,12 @@
   "vacancyforallethio": 14658,
   "josad_software": 5937,
   "michujobs": 8325,
-  "ngojobethiopia": 1318,
+  "ngojobethiopia": 1319,
   "ngovacancy": 28,
   "vacancy3": 23181,
   "melat_nigussie_16": 2897
  },
  "posted": [
-  {
-   "t": "2026-12-21T09:40:24.763142+00:00",
-   "tn": "deputy general manager of strategy and operations",
-   "bn": "deputy general manager of strategy and operations at essay saving and credit association categories business administration development projectmanagement economics management location addis ababa deadline dec 28 2026 career level executive vp director number of people required 1 requirements minimum requirements msc or bsc in management economics marketing business administration cooperative management or a related field 8 10 years of relevant work experience with 3 years in managerial experienc",
-   "ln": [
-    "at essay saving and credit association",
-    "career level executive vp director",
-    "categories business administration development projectmanagement economics management",
-    "deputy general manager of strategy and operations",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T10:00:28.908117+00:00",
-   "tn": "junior communication specialist giz au",
-   "bn": "junior communication specialist giz au location addis ababa office type full time deadline december 23 2026 contract until dec 31 2027 key details role support the sustainable economic growth sector with visual communications publications infographics and social media content education bachelor s degree in communications media journalism graphic design or related field experience 0 1 year in communications design experience with print digital and social media linkedin instagram skills adobe crea",
-   "ln": [
-    "junior communication specialist giz au",
-    "key details",
-    "submit your cv motivation letter via the application link"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-21T10:20:37.855958+00:00",
-   "tn": "account manager intern",
-   "bn": "account manager intern at huawei technologies ethiopia plc categories it computerscience softwareengineering sales marketing telecommunications location ethiopia deadline jan 21 2027 career level entry level fresh graduate experience level 0 1 years number of people required 9 requirements minimum bachelor degree in marketing telecommunication or other relevant disciplines good understanding of the telecommunication industry the operators overall business a mixed background technical marketing i",
-   "ln": [
-    "account manager intern",
-    "at huawei technologies ethiopia plc",
-    "career level entry level fresh graduate",
-    "categories it computerscience softwareengineering sales marketing telecommunications",
-    "number of people required 9"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T10:20:37.855958+00:00",
-   "tn": "0 ekt trade investment",
-   "bn": "0 ekt trade investment deadline december 25 2026 position 1 junior accountant position 2 trainee machine operator position 3 trainee mechanic electrical position 4 it officer education bsc in industrial manufacturing mechanical electro mechanical electrical engineering general metal fabrication information technology computer science computer engineering information systems or related fields experience 0 year and above location addis ababa how to apply https ethiojobshub com ekt trade and invest",
-   "ln": [
-    "0 ekt trade investment",
-    "it officer",
-    "junior accountant",
-    "trainee machine operator",
-    "trainee mechanic electrical"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T10:40:47.709510+00:00",
    "tn": "video editor tigrigna short term in house",
@@ -5805,26 +5747,82 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T08:30:26.518512+00:00",
+   "tn": "store keeper",
+   "bn": "job title store keeper job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are looking for a responsible organized and detail oriented store keeper to manage the day to day store operations at our construction project site the successful candidate will be responsible f see the original post for full details elmi olindo contractors plc verified company",
+   "ln": [
+    "elmi olindo contractors plc",
+    "job title store keeper",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-24T08:30:26.518512+00:00",
+   "tn": "main accountant",
+   "bn": "job title main accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description leads daily accounting operations financial reporting tax compliance and cash bank reconciliations to ensure accurate financial records and strong internal controls across the property key respons see the original post for full details noora resort verified company",
+   "ln": [
+    "job title main accountant",
+    "job type on site permanent full time",
+    "key respons see the original post for full details",
+    "noora resort"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T08:30:26.518512+00:00",
+   "tn": "sales person",
+   "bn": "job title sales person job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 14th 2027 description we are a clothing and shoe store looking for an energetic sales person responsibilities greet customers and help them choose the right size fit and style suggest extra items to increase sales hand see the original post for full details",
+   "ln": [
+    "hand see the original post for full details",
+    "job title sales person",
+    "job type on site permanent full time",
+    "suggest extra items to increase sales"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T08:30:26.518512+00:00",
+   "tn": "technoserve ngo jobs in ethiopia",
+   "bn": "technoserve ngo jobs in ethiopia 1 senior agronomy advisor education experience bachelor s degree with 5 7 years or master s degree with 3 5 years of experience master s preferred in agronomy plant science business administration sociology rural development engineering or related fields 3 5 years of professional people management experience private sector experience is a plus key skills knowledge in agronomy business development or project management strong planning skills high attention to deta",
+   "ln": [
+    "1 senior agronomy advisor",
+    "2 agronomy advisor",
+    "key skills",
+    "knowledge in agronomy business development or project management",
+    "technoserve ngo jobs in ethiopia"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T08:20:20.471667+00:00",
-  "ethiojobsofficial": "2026-12-24T08:20:20.471667+00:00",
-  "ethreporterjobs": "2026-12-24T08:20:20.471667+00:00",
-  "freelance_ethio": "2026-12-24T08:20:20.471667+00:00",
-  "geezjobs_ethiopia": "2026-12-24T08:20:20.471667+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T08:20:20.471667+00:00",
-  "Ethiojobs2000": "2026-12-24T08:20:20.471667+00:00",
-  "Ethiojobshubs": "2026-12-24T08:20:20.471667+00:00",
-  "ethio_job_vacancy1": "2026-12-24T08:20:20.471667+00:00",
-  "sera7": "2026-12-24T08:20:20.471667+00:00",
-  "vacancyforallethio": "2026-12-24T08:20:20.471667+00:00",
-  "josad_software": "2026-12-24T08:20:20.471667+00:00",
-  "michujobs": "2026-12-24T08:20:20.471667+00:00",
-  "ngojobethiopia": "2026-12-24T08:20:20.471667+00:00",
-  "ngovacancy": "2026-12-24T08:20:20.471667+00:00",
-  "vacancy3": "2026-12-24T08:20:20.471667+00:00",
-  "melat_nigussie_16": "2026-12-24T08:20:20.471667+00:00"
+  "etcareersjobs": "2026-12-24T08:30:26.518512+00:00",
+  "ethiojobsofficial": "2026-12-24T08:30:26.518512+00:00",
+  "ethreporterjobs": "2026-12-24T08:30:26.518512+00:00",
+  "freelance_ethio": "2026-12-24T08:30:26.518512+00:00",
+  "geezjobs_ethiopia": "2026-12-24T08:30:26.518512+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T08:30:26.518512+00:00",
+  "Ethiojobs2000": "2026-12-24T08:30:26.518512+00:00",
+  "Ethiojobshubs": "2026-12-24T08:30:26.518512+00:00",
+  "ethio_job_vacancy1": "2026-12-24T08:30:26.518512+00:00",
+  "sera7": "2026-12-24T08:30:26.518512+00:00",
+  "vacancyforallethio": "2026-12-24T08:30:26.518512+00:00",
+  "josad_software": "2026-12-24T08:30:26.518512+00:00",
+  "michujobs": "2026-12-24T08:30:26.518512+00:00",
+  "ngojobethiopia": "2026-12-24T08:30:26.518512+00:00",
+  "ngovacancy": "2026-12-24T08:30:26.518512+00:00",
+  "vacancy3": "2026-12-24T08:30:26.518512+00:00",
+  "melat_nigussie_16": "2026-12-24T08:30:26.518512+00:00"
  },
  "alerted": {},
  "live": [
@@ -19945,6 +19943,84 @@
    "sc": "geezjobs_ethiopia",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 85,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Store Keeper",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Warehouse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 630,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Store Keeper",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Warehouse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 610,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Main Accountant",
+   "em": "Noora Resort",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 631,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Main Accountant",
+   "em": "Noora Resort",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 611,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales person",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 632,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales person",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
