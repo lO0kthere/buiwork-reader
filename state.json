@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3740,
+  "etcareersjobs": 3741,
   "ethiojobsofficial": 19007,
   "ethreporterjobs": 4092,
   "freelance_ethio": 109909,
@@ -10,48 +10,15 @@
   "Ethiojobshubs": 33960,
   "ethio_job_vacancy1": 23051,
   "sera7": 28842,
-  "vacancyforallethio": 14658,
+  "vacancyforallethio": 14659,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1319,
   "ngovacancy": 28,
   "vacancy3": 23181,
-  "melat_nigussie_16": 2900
+  "melat_nigussie_16": 2901
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:50:24.512122+00:00",
-   "tn": "brand promoter event facilitator",
-   "bn": "brand promoter event facilitator company komari beverage plc employment parttime contract place of work hawassa salary 1 000 birr deadline date january 11 2027 21 days left job summary the brand ambassador will represent the brand at events retail locations and promotional activities to strengthen consumer connections and enhance brand awareness the role involves demonstrating products or services responding to consumer inquiries distributing promotional materials and building positive relations",
-   "ln": [
-    "brand promoter event facilitator",
-    "employment parttime contract",
-    "high school diploma or equivalent",
-    "job summary",
-    "place of work hawassa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T12:00:56.514675+00:00",
-   "tn": "material specialist procurement",
-   "bn": "job title material specialist procurement job type hybrid freelance work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description duty station assosa prepare material specifications and quantity schedules identify and evaluate local and international suppliers request and compare quotations and recommend suppliers see the original post for full details ganador real estate developer verified company",
-   "ln": [
-    "duty station assosa",
-    "ganador real estate developer",
-    "identify and evaluate local and international suppliers",
-    "job title material specialist procurement",
-    "job type hybrid freelance",
-    "prepare material specifications and quantity schedules",
-    "request and compare quotations and recommend suppliers",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T12:00:56.514675+00:00",
    "tn": "video editor",
@@ -5819,26 +5786,57 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T10:20:22.386444+00:00",
+   "tn": "ethiopian airlines job vacancy 2026",
+   "bn": "ethiopian airlines job vacancy 2026 ethiopian airlines group is inviting eligible applicants for jr flight dispatcher in its flight dispatch and navigation department eligibility applicants previously admitted to the ethiopian aviation university et sponsored pilot training program but did not complete it age limit 18 35 years external applicants location addis ababa registration december 24 28 2026 application method in person registration at ethiopian airlines headquarters airport building 1st",
+   "ln": [
+    "age limit 18 35 years external applicants",
+    "registration december 24 28 2026"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T10:20:22.386444+00:00",
+   "tn": "junior customer service specialist",
+   "bn": "0 deadline december 29 2026 enat bank s c invites fresh graduates for the following vacant positions position junior customer service specialist ba degree in accounting banking and insurance banking and finance management business administration sales marketing economics or related fields minimum cumulative gpa 3 00 for male applicants and 2 75 for female applicants exit exam certificate is mandatory work location woliso branch sululta branch gefersa nano branch burayu branch how to apply intere",
+   "ln": [
+    "enat bank burayu branch",
+    "enat bank gefersa nano branch",
+    "enat bank s c human capital management department",
+    "enat bank sululta branch",
+    "enat bank woliso branch",
+    "exit exam certificate is mandatory",
+    "junior customer service specialist"
+   ],
+   "ct": [
+    "115522835"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T10:10:30.177427+00:00",
-  "ethiojobsofficial": "2026-12-24T10:10:30.177427+00:00",
-  "ethreporterjobs": "2026-12-24T10:10:30.177427+00:00",
-  "freelance_ethio": "2026-12-24T10:10:30.177427+00:00",
-  "geezjobs_ethiopia": "2026-12-24T10:10:30.177427+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T10:10:30.177427+00:00",
-  "Ethiojobs2000": "2026-12-24T10:10:30.177427+00:00",
-  "Ethiojobshubs": "2026-12-24T10:10:30.177427+00:00",
-  "ethio_job_vacancy1": "2026-12-24T10:10:30.177427+00:00",
-  "sera7": "2026-12-24T10:10:30.177427+00:00",
-  "vacancyforallethio": "2026-12-24T10:10:30.177427+00:00",
-  "josad_software": "2026-12-24T10:10:30.177427+00:00",
-  "michujobs": "2026-12-24T10:10:30.177427+00:00",
-  "ngojobethiopia": "2026-12-24T10:10:30.177427+00:00",
-  "ngovacancy": "2026-12-24T10:10:30.177427+00:00",
-  "vacancy3": "2026-12-24T10:10:30.177427+00:00",
-  "melat_nigussie_16": "2026-12-24T10:10:30.177427+00:00"
+  "etcareersjobs": "2026-12-24T10:20:22.386444+00:00",
+  "ethiojobsofficial": "2026-12-24T10:20:22.386444+00:00",
+  "ethreporterjobs": "2026-12-24T10:20:22.386444+00:00",
+  "freelance_ethio": "2026-12-24T10:20:22.386444+00:00",
+  "geezjobs_ethiopia": "2026-12-24T10:20:22.386444+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T10:20:22.386444+00:00",
+  "Ethiojobs2000": "2026-12-24T10:20:22.386444+00:00",
+  "Ethiojobshubs": "2026-12-24T10:20:22.386444+00:00",
+  "ethio_job_vacancy1": "2026-12-24T10:20:22.386444+00:00",
+  "sera7": "2026-12-24T10:20:22.386444+00:00",
+  "vacancyforallethio": "2026-12-24T10:20:22.386444+00:00",
+  "josad_software": "2026-12-24T10:20:22.386444+00:00",
+  "michujobs": "2026-12-24T10:20:22.386444+00:00",
+  "ngojobethiopia": "2026-12-24T10:20:22.386444+00:00",
+  "ngovacancy": "2026-12-24T10:20:22.386444+00:00",
+  "vacancy3": "2026-12-24T10:20:22.386444+00:00",
+  "melat_nigussie_16": "2026-12-24T10:20:22.386444+00:00"
  },
  "alerted": {},
  "live": [
@@ -20557,6 +20555,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 624,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Junior Customer Service Specialist",
+   "em": "Enat Bank S.C",
+   "pl": "Burayu",
+   "tg": "#CustomerService #Other",
+   "sc": "vacancyforallethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 657,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Junior Customer Service Specialist",
+   "em": "Enat Bank S.C",
+   "pl": "Burayu",
+   "tg": "#CustomerService #Other",
+   "sc": "vacancyforallethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
