@@ -3,7 +3,7 @@
   "etcareersjobs": 3737,
   "ethiojobsofficial": 19006,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109900,
+  "freelance_ethio": 109902,
   "geezjobs_ethiopia": 26777,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67109,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2900
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:30:27.222701+00:00",
-   "tn": "brand promoter event facilitator part time contractual",
-   "bn": "brand promoter event facilitator part time contractual at komari beverage categories sales marketing location hawassa deadline jan 11 2027 career level junior level 1 3 years experience level 0 1 years number of people required 75 requirements qualifications requirements education high school diploma or equivalent experience previous experience in sales promotions brand ambassadorship or customer service roles is a strong advantage outstanding communication and interpersonal skills with the abil",
-   "ln": [
-    "at komari beverage",
-    "brand promoter event facilitator part time contractual",
-    "career level junior level 1 3 years",
-    "categories sales marketing",
-    "number of people required 75"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T11:40:22.466217+00:00",
-   "tn": "junior chemist",
-   "bn": "junior chemist at pana dm trading plc categories engineering location addis ababa deadline jan 21 2027 career level junior level 1 3 years number of people required 1 requirements qualifications and experiencebsc degree in chemistry industrial chemistry chemical engineering or a related field0 2 years of relevant experience fresh graduates are encouraged to applyexperience in a manufacturing laboratory especially plastics is an advantageskills and attributesknowledge of laboratory testing method",
-   "ln": [
-    "at pana dm trading plc",
-    "career level junior level 1 3 years",
-    "categories engineering",
-    "junior chemist",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T11:40:22.466217+00:00",
    "tn": "finance manager head of finance",
@@ -5830,26 +5800,59 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-24T09:20:28.562376+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location adama ethiopia salary compensation monthly deadline january 21st 2027 description pheonix telecom 8 document national id mandatory 10 5 500 phoenix telecom plc verified company",
+   "ln": [
+    "5 500",
+    "8 document national id mandatory",
+    "job title sales",
+    "job type on site permanent full time",
+    "pheonix telecom",
+    "phoenix telecom plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T09:20:28.562376+00:00",
+   "tn": "junior architect",
+   "bn": "job title junior architect job type on site permanent full time work location addis ababa ethiopia salary compensation 12 500 etb monthly deadline january 7th 2027 description elor requiers a fresh graduate 2026 only architect to join our team we requier the applicant to posses the following skills autodesk revit autocad sketch up adobe photoshop adobe illustrator see the original post for full details",
+   "ln": [
+    "adobe illustrator",
+    "adobe photoshop",
+    "autodesk revit",
+    "job title junior architect",
+    "job type on site permanent full time",
+    "see the original post for full details",
+    "sketch up"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T09:10:21.939055+00:00",
-  "ethiojobsofficial": "2026-12-24T09:10:21.939055+00:00",
-  "ethreporterjobs": "2026-12-24T09:10:21.939055+00:00",
-  "freelance_ethio": "2026-12-24T09:10:21.939055+00:00",
-  "geezjobs_ethiopia": "2026-12-24T09:10:21.939055+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T09:10:21.939055+00:00",
-  "Ethiojobs2000": "2026-12-24T09:10:21.939055+00:00",
-  "Ethiojobshubs": "2026-12-24T09:10:21.939055+00:00",
-  "ethio_job_vacancy1": "2026-12-24T09:10:21.939055+00:00",
-  "sera7": "2026-12-24T09:10:21.939055+00:00",
-  "vacancyforallethio": "2026-12-24T09:10:21.939055+00:00",
-  "josad_software": "2026-12-24T09:10:21.939055+00:00",
-  "michujobs": "2026-12-24T09:10:21.939055+00:00",
-  "ngojobethiopia": "2026-12-24T09:10:21.939055+00:00",
-  "ngovacancy": "2026-12-24T09:10:21.939055+00:00",
-  "vacancy3": "2026-12-24T09:10:21.939055+00:00",
-  "melat_nigussie_16": "2026-12-24T09:10:21.939055+00:00"
+  "etcareersjobs": "2026-12-24T09:20:28.562376+00:00",
+  "ethiojobsofficial": "2026-12-24T09:20:28.562376+00:00",
+  "ethreporterjobs": "2026-12-24T09:20:28.562376+00:00",
+  "freelance_ethio": "2026-12-24T09:20:28.562376+00:00",
+  "geezjobs_ethiopia": "2026-12-24T09:20:28.562376+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T09:20:28.562376+00:00",
+  "Ethiojobs2000": "2026-12-24T09:20:28.562376+00:00",
+  "Ethiojobshubs": "2026-12-24T09:20:28.562376+00:00",
+  "ethio_job_vacancy1": "2026-12-24T09:20:28.562376+00:00",
+  "sera7": "2026-12-24T09:20:28.562376+00:00",
+  "vacancyforallethio": "2026-12-24T09:20:28.562376+00:00",
+  "josad_software": "2026-12-24T09:20:28.562376+00:00",
+  "michujobs": "2026-12-24T09:20:28.562376+00:00",
+  "ngojobethiopia": "2026-12-24T09:20:28.562376+00:00",
+  "ngovacancy": "2026-12-24T09:20:28.562376+00:00",
+  "vacancy3": "2026-12-24T09:20:28.562376+00:00",
+  "melat_nigussie_16": "2026-12-24T09:20:28.562376+00:00"
  },
  "alerted": {},
  "live": [
@@ -20334,6 +20337,58 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 618,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Sales",
+   "em": "ደሞዝ፡ በወርሃዊ 5,500+ ኮሚሽን Phoenix Telecom Plc",
+   "pl": "Adama",
+   "tg": "#Sales #Adama",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 647,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Sales",
+   "em": "ደሞዝ፡ በወርሃዊ 5,500+ ኮሚሽን Phoenix Telecom Plc",
+   "pl": "Adama",
+   "tg": "#Sales #Adama",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 261,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Architect",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 648,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Architect",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
