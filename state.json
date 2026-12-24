@@ -3,7 +3,7 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109950,
+  "freelance_ethio": 109951,
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
@@ -19,18 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T17:40:24.108251+00:00",
-   "tn": "0 50 positions zamzam bank vacancy internship program",
-   "bn": "0 50 positions zamzam bank vacancy internship program deadline december 28 2026 we are seeking talented individuals to join our journey of sustainable growth and enhanced financial inclusion position internship program education bachelor s degree in any social science or natural science field from a recognized higher education institution with a minimum cgpa of 2 5 or equivalent experience no prior work experience is required no of people required 50 how to apply online https ethiojobshub com za",
-   "ln": [
-    "internship program",
-    "no of people required 50"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T17:50:20.591253+00:00",
    "tn": "chef assistant",
@@ -5835,26 +5823,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T16:40:29.428409+00:00",
+   "tn": "senior graphics designer and creative director",
+   "bn": "job title senior graphics designer and creative director job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 21st 2027 description senior graphic designer creative director about the role we are seeking a creative and experienced senior graphic designer creative director to lead our creative function the role combines hands see the original post for full details orvion trading plc verified company",
+   "ln": [
+    "about the role",
+    "job title senior graphics designer and creative director",
+    "job type on site contractual",
+    "orvion trading plc",
+    "senior graphic designer creative director"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T16:30:47.154492+00:00",
-  "ethiojobsofficial": "2026-12-24T16:30:47.154492+00:00",
-  "ethreporterjobs": "2026-12-24T16:30:47.154492+00:00",
-  "freelance_ethio": "2026-12-24T16:30:47.154492+00:00",
-  "geezjobs_ethiopia": "2026-12-24T16:30:47.154492+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T16:30:47.154492+00:00",
-  "Ethiojobs2000": "2026-12-24T16:30:47.154492+00:00",
-  "Ethiojobshubs": "2026-12-24T16:30:47.154492+00:00",
-  "ethio_job_vacancy1": "2026-12-24T16:30:47.154492+00:00",
-  "sera7": "2026-12-24T16:30:47.154492+00:00",
-  "vacancyforallethio": "2026-12-24T16:30:47.154492+00:00",
-  "josad_software": "2026-12-24T16:30:47.154492+00:00",
-  "michujobs": "2026-12-24T16:30:47.154492+00:00",
-  "ngojobethiopia": "2026-12-24T16:30:47.154492+00:00",
-  "ngovacancy": "2026-12-24T16:30:47.154492+00:00",
-  "vacancy3": "2026-12-24T16:30:47.154492+00:00",
-  "melat_nigussie_16": "2026-12-24T16:30:47.154492+00:00"
+  "etcareersjobs": "2026-12-24T16:40:29.428409+00:00",
+  "ethiojobsofficial": "2026-12-24T16:40:29.428409+00:00",
+  "ethreporterjobs": "2026-12-24T16:40:29.428409+00:00",
+  "freelance_ethio": "2026-12-24T16:40:29.428409+00:00",
+  "geezjobs_ethiopia": "2026-12-24T16:40:29.428409+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T16:40:29.428409+00:00",
+  "Ethiojobs2000": "2026-12-24T16:40:29.428409+00:00",
+  "Ethiojobshubs": "2026-12-24T16:40:29.428409+00:00",
+  "ethio_job_vacancy1": "2026-12-24T16:40:29.428409+00:00",
+  "sera7": "2026-12-24T16:40:29.428409+00:00",
+  "vacancyforallethio": "2026-12-24T16:40:29.428409+00:00",
+  "josad_software": "2026-12-24T16:40:29.428409+00:00",
+  "michujobs": "2026-12-24T16:40:29.428409+00:00",
+  "ngojobethiopia": "2026-12-24T16:40:29.428409+00:00",
+  "ngovacancy": "2026-12-24T16:40:29.428409+00:00",
+  "vacancy3": "2026-12-24T16:40:29.428409+00:00",
+  "melat_nigussie_16": "2026-12-24T16:40:29.428409+00:00"
  },
  "alerted": {},
  "live": [
@@ -22055,6 +22058,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 277,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Senior Graphics Designer and Creative Director",
+   "em": "Orvion Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 721,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Senior Graphics Designer and Creative Director",
+   "em": "Orvion Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
