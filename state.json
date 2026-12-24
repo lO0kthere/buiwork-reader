@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3737,
-  "ethiojobsofficial": 19006,
+  "ethiojobsofficial": 19007,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109904,
+  "freelance_ethio": 109907,
   "geezjobs_ethiopia": 26778,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67109,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23051,
   "sera7": 28841,
   "vacancyforallethio": 14658,
-  "josad_software": 5937,
+  "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1319,
   "ngovacancy": 28,
@@ -19,24 +19,6 @@
   "melat_nigussie_16": 2900
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:40:22.466217+00:00",
-   "tn": "hr and admin assistance officer re advertized",
-   "bn": "job title hr and admin assistance officer re advertized job type on site permanent full time work location others ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description major duties and responsibilities 1 assist in recruitment selection onboarding and employee orientation 2 maintain and update employee personnel files and hr records 3 monitor employe see the original post for full details blue elephant fiberboard manufacturing plc verified company",
-   "ln": [
-    "applicants needed female",
-    "assist in recruitment selection onboarding and employee orientation",
-    "blue elephant fiberboard manufacturing plc",
-    "job title hr and admin assistance officer re advertized",
-    "job type on site permanent full time",
-    "maintain and update employee personnel files and hr records",
-    "major duties and responsibilities",
-    "monitor employe see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T11:40:22.466217+00:00",
    "tn": "senior mechanical engineer re adverised",
@@ -5829,26 +5811,39 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T09:40:25.208357+00:00",
+   "tn": "software solution architect",
+   "bn": "software solution architect company huawei technologies ethiopia plc deadline jan 24 2027 job responsibilities 1 leading the customer engagement of the solution part in the early stages of a project in order to give confidence and open opportunities for up sell 2 together with the project manager identify scope and assist in services cost estimation additionally proactively manage this scope and associated actuals against the plann ethiojobs software solution architect josad tech jobs",
+   "ln": [
+    "ethiojobs software solution architect josad tech jobs",
+    "job responsibilities",
+    "software solution architect"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T09:34:05.500422+00:00",
-  "ethiojobsofficial": "2026-12-24T09:34:05.500422+00:00",
-  "ethreporterjobs": "2026-12-24T09:34:05.500422+00:00",
-  "freelance_ethio": "2026-12-24T09:34:05.500422+00:00",
-  "geezjobs_ethiopia": "2026-12-24T09:34:05.500422+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T09:34:05.500422+00:00",
-  "Ethiojobs2000": "2026-12-24T09:34:05.500422+00:00",
-  "Ethiojobshubs": "2026-12-24T09:34:05.500422+00:00",
-  "ethio_job_vacancy1": "2026-12-24T09:34:05.500422+00:00",
-  "sera7": "2026-12-24T09:34:05.500422+00:00",
-  "vacancyforallethio": "2026-12-24T09:34:05.500422+00:00",
-  "josad_software": "2026-12-24T09:34:05.500422+00:00",
-  "michujobs": "2026-12-24T09:34:05.500422+00:00",
-  "ngojobethiopia": "2026-12-24T09:34:05.500422+00:00",
-  "ngovacancy": "2026-12-24T09:34:05.500422+00:00",
-  "vacancy3": "2026-12-24T09:34:05.500422+00:00",
-  "melat_nigussie_16": "2026-12-24T09:34:05.500422+00:00"
+  "etcareersjobs": "2026-12-24T09:40:25.208357+00:00",
+  "ethiojobsofficial": "2026-12-24T09:40:25.208357+00:00",
+  "ethreporterjobs": "2026-12-24T09:40:25.208357+00:00",
+  "freelance_ethio": "2026-12-24T09:40:25.208357+00:00",
+  "geezjobs_ethiopia": "2026-12-24T09:40:25.208357+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T09:40:25.208357+00:00",
+  "Ethiojobs2000": "2026-12-24T09:40:25.208357+00:00",
+  "Ethiojobshubs": "2026-12-24T09:40:25.208357+00:00",
+  "ethio_job_vacancy1": "2026-12-24T09:40:25.208357+00:00",
+  "sera7": "2026-12-24T09:40:25.208357+00:00",
+  "vacancyforallethio": "2026-12-24T09:40:25.208357+00:00",
+  "josad_software": "2026-12-24T09:40:25.208357+00:00",
+  "michujobs": "2026-12-24T09:40:25.208357+00:00",
+  "ngojobethiopia": "2026-12-24T09:40:25.208357+00:00",
+  "ngovacancy": "2026-12-24T09:40:25.208357+00:00",
+  "vacancy3": "2026-12-24T09:40:25.208357+00:00",
+  "melat_nigussie_16": "2026-12-24T09:40:25.208357+00:00"
  },
  "alerted": {},
  "live": [
@@ -20411,6 +20406,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 262,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Software Solution Architect",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 650,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Software Solution Architect",
+   "em": "Huawei Technologies Ethiopia PLC",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
