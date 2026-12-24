@@ -1,10 +1,10 @@
 {
  "last_id": {
-  "etcareersjobs": 3737,
+  "etcareersjobs": 3738,
   "ethiojobsofficial": 19007,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109907,
-  "geezjobs_ethiopia": 26778,
+  "freelance_ethio": 109908,
+  "geezjobs_ethiopia": 26779,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67109,
   "Ethiojobshubs": 33960,
@@ -19,37 +19,6 @@
   "melat_nigussie_16": 2900
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:40:22.466217+00:00",
-   "tn": "senior mechanical engineer re adverised",
-   "bn": "job title senior mechanical engineer re adverised job type on site permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline december 26th 2026 description key duties and responsibilities 1 supervise mechanical maintenance and repair activities 2 diagnose and troubleshoot machinery breakdowns 3 develop and implement preventive maintenance pl see the original post for full details blue elephant fiberboard manufacturing plc verified company",
-   "ln": [
-    "applicants needed male",
-    "blue elephant fiberboard manufacturing plc",
-    "diagnose and troubleshoot machinery breakdowns",
-    "job title senior mechanical engineer re adverised",
-    "job type on site permanent full time",
-    "key duties and responsibilities",
-    "supervise mechanical maintenance and repair activities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T11:40:22.466217+00:00",
-   "tn": "hatchery supervisor",
-   "bn": "job title hatchery supervisor job type on site permanent full time work location bishoftu ethiopia salary compensation monthly deadline december 24th 2026 description 1 required qualifications doctor of veterinary medicine dvm degree from a recognized university a minimum of 2 years and above of relevant work experience in hatchery management and operations pr see the original post for full details bora integrated commercial farm plc verified company",
-   "ln": [
-    "bora integrated commercial farm plc",
-    "job title hatchery supervisor",
-    "job type on site permanent full time",
-    "pr see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-21T11:40:22.466217+00:00",
    "tn": "",
@@ -5824,26 +5793,52 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T09:50:19.808222+00:00",
+   "tn": "ahadu bank job vacancies 2026 5 positions",
+   "bn": "ahadu bank job vacancies 2026 5 positions ahadu bank s c is hiring for multiple positions in addis ababa and modjo positions include customer service officer ii receptionist senior treasury and fund management officer principal credit analysis and appraisal officer manager partnership and msme support division qualifications ba ma and relevant work experience depending on the position locations addis ababa modjo deadline december 30 2026 apply see details https etcareers com jobs ahadu bank mult",
+   "ln": [
+    "customer service officer ii",
+    "manager partnership and msme support division",
+    "principal credit analysis and appraisal officer",
+    "s include",
+    "senior treasury and fund management officer"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T09:50:19.808222+00:00",
+   "tn": "outbound phone sales representative remote us business hours base uncapped commission",
+   "bn": "job title outbound phone sales representative remote us business hours base uncapped commission job type remote part time work location from anywhere remote salary compensation 200 usd monthly deadline december 30th 2026 description we re building a remote outbound sales team for a u s focused online reputation management company and are looking for confident clear english speaking phone sales representatives this is a closin see the original post for full details",
+   "ln": [
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T09:40:25.208357+00:00",
-  "ethiojobsofficial": "2026-12-24T09:40:25.208357+00:00",
-  "ethreporterjobs": "2026-12-24T09:40:25.208357+00:00",
-  "freelance_ethio": "2026-12-24T09:40:25.208357+00:00",
-  "geezjobs_ethiopia": "2026-12-24T09:40:25.208357+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T09:40:25.208357+00:00",
-  "Ethiojobs2000": "2026-12-24T09:40:25.208357+00:00",
-  "Ethiojobshubs": "2026-12-24T09:40:25.208357+00:00",
-  "ethio_job_vacancy1": "2026-12-24T09:40:25.208357+00:00",
-  "sera7": "2026-12-24T09:40:25.208357+00:00",
-  "vacancyforallethio": "2026-12-24T09:40:25.208357+00:00",
-  "josad_software": "2026-12-24T09:40:25.208357+00:00",
-  "michujobs": "2026-12-24T09:40:25.208357+00:00",
-  "ngojobethiopia": "2026-12-24T09:40:25.208357+00:00",
-  "ngovacancy": "2026-12-24T09:40:25.208357+00:00",
-  "vacancy3": "2026-12-24T09:40:25.208357+00:00",
-  "melat_nigussie_16": "2026-12-24T09:40:25.208357+00:00"
+  "etcareersjobs": "2026-12-24T09:50:19.808222+00:00",
+  "ethiojobsofficial": "2026-12-24T09:50:19.808222+00:00",
+  "ethreporterjobs": "2026-12-24T09:50:19.808222+00:00",
+  "freelance_ethio": "2026-12-24T09:50:19.808222+00:00",
+  "geezjobs_ethiopia": "2026-12-24T09:50:19.808222+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T09:50:19.808222+00:00",
+  "Ethiojobs2000": "2026-12-24T09:50:19.808222+00:00",
+  "Ethiojobshubs": "2026-12-24T09:50:19.808222+00:00",
+  "ethio_job_vacancy1": "2026-12-24T09:50:19.808222+00:00",
+  "sera7": "2026-12-24T09:50:19.808222+00:00",
+  "vacancyforallethio": "2026-12-24T09:50:19.808222+00:00",
+  "josad_software": "2026-12-24T09:50:19.808222+00:00",
+  "michujobs": "2026-12-24T09:50:19.808222+00:00",
+  "ngojobethiopia": "2026-12-24T09:50:19.808222+00:00",
+  "ngovacancy": "2026-12-24T09:50:19.808222+00:00",
+  "vacancy3": "2026-12-24T09:50:19.808222+00:00",
+  "melat_nigussie_16": "2026-12-24T09:50:19.808222+00:00"
  },
  "alerted": {},
  "live": [
@@ -20432,6 +20427,58 @@
    "sc": "josad_software",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 620,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancies 2026 – 5 Positions",
+   "em": "Ahadu Bank Job Vacancies 2026",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 651,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancies 2026 – 5 Positions",
+   "em": "Ahadu Bank Job Vacancies 2026",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 621,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Outbound Phone Sales Representative - Remote (US Business Hours) - Base + Uncapped Commission",
+   "em": "",
+   "pl": "from Anywhere/remote",
+   "tg": "#Sales #Other",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 652,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Outbound Phone Sales Representative - Remote (US Business Hours) - Base + Uncapped Commission",
+   "em": "",
+   "pl": "from Anywhere/remote",
+   "tg": "#Sales #Other",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
