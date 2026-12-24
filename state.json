@@ -3,8 +3,8 @@
   "etcareersjobs": 3737,
   "ethiojobsofficial": 19002,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109886,
-  "geezjobs_ethiopia": 26774,
+  "freelance_ethio": 109888,
+  "geezjobs_ethiopia": 26776,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67106,
   "Ethiojobshubs": 33960,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2897
  },
  "posted": [
-  {
-   "t": "2026-12-21T09:30:24.739721+00:00",
-   "tn": "territory sales manager tsm",
-   "bn": "territory sales manager tsm at komari beverage categories sales marketing location mekelle deadline jan 21 2027 career level mid level 3 5 years experience level 5 8 years number of people required 1 requirements qualifications and experience requirededucation ba degree in sales marketing or any other related field from a recognized university experience a minimum of four years of sales experience in the fmcg industry skills strong analytical skills results oriented quick learner strong leader w",
-   "ln": [
-    "at komari beverage",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "number of people required 1",
-    "territory sales manager tsm"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T09:40:24.763142+00:00",
-   "tn": "program officer",
-   "bn": "program officer at sasakawa africa association categories communications media journalism location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 1 requirements 1 education and professional experienceat least a bachelors degree in communications journalism public relations international development or a related discipline at least five years of progressive professional experience in strategic communications advocacy external relations grant writing partn",
-   "ln": [
-    "at sasakawa africa association",
-    "career level senior 5 8 years",
-    "categories communications media journalism",
-    "number of people required 1",
-    "program officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-21T09:40:24.763142+00:00",
    "tn": "deputy general manager of strategy and operations",
@@ -5807,26 +5777,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T08:20:20.471667+00:00",
+   "tn": "nurse",
+   "bn": "job title nurse job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are looking for a qualified and committed nurse to join our team and provide medical support to employees while contributing to the company s safety health environment she activities at the pr see the original post for full details elmi olindo contractors plc verified company",
+   "ln": [
+    "elmi olindo contractors plc",
+    "job title nurse",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-24T08:20:20.471667+00:00",
+   "tn": "senior manager construction engineering technical delivery africa",
+   "bn": "senior manager construction engineering technical delivery africa company children s investment fund foundation employment fulltime contract place of work addis ababa nairobi deadline date january 25 2027 32 days left job summary the senior manager will lead the technical planning and delivery of construction engineering infrastructure and special projects across africa the role involves assessing project feasibility preparing budgets and schedules overseeing procurement and contractors supervis",
+   "ln": [
+    "employment fulltime contract",
+    "job summary",
+    "place of work addis ababa nairobi",
+    "senior manager construction engineering technical delivery africa",
+    "significant client side or contractor side project delivery responsibility"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T08:10:26.165140+00:00",
-  "ethiojobsofficial": "2026-12-24T08:10:26.165140+00:00",
-  "ethreporterjobs": "2026-12-24T08:10:26.165140+00:00",
-  "freelance_ethio": "2026-12-24T08:10:26.165140+00:00",
-  "geezjobs_ethiopia": "2026-12-24T08:10:26.165140+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T08:10:26.165140+00:00",
-  "Ethiojobs2000": "2026-12-24T08:10:26.165140+00:00",
-  "Ethiojobshubs": "2026-12-24T08:10:26.165140+00:00",
-  "ethio_job_vacancy1": "2026-12-24T08:10:26.165140+00:00",
-  "sera7": "2026-12-24T08:10:26.165140+00:00",
-  "vacancyforallethio": "2026-12-24T08:10:26.165140+00:00",
-  "josad_software": "2026-12-24T08:10:26.165140+00:00",
-  "michujobs": "2026-12-24T08:10:26.165140+00:00",
-  "ngojobethiopia": "2026-12-24T08:10:26.165140+00:00",
-  "ngovacancy": "2026-12-24T08:10:26.165140+00:00",
-  "vacancy3": "2026-12-24T08:10:26.165140+00:00",
-  "melat_nigussie_16": "2026-12-24T08:10:26.165140+00:00"
+  "etcareersjobs": "2026-12-24T08:20:20.471667+00:00",
+  "ethiojobsofficial": "2026-12-24T08:20:20.471667+00:00",
+  "ethreporterjobs": "2026-12-24T08:20:20.471667+00:00",
+  "freelance_ethio": "2026-12-24T08:20:20.471667+00:00",
+  "geezjobs_ethiopia": "2026-12-24T08:20:20.471667+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T08:20:20.471667+00:00",
+  "Ethiojobs2000": "2026-12-24T08:20:20.471667+00:00",
+  "Ethiojobshubs": "2026-12-24T08:20:20.471667+00:00",
+  "ethio_job_vacancy1": "2026-12-24T08:20:20.471667+00:00",
+  "sera7": "2026-12-24T08:20:20.471667+00:00",
+  "vacancyforallethio": "2026-12-24T08:20:20.471667+00:00",
+  "josad_software": "2026-12-24T08:20:20.471667+00:00",
+  "michujobs": "2026-12-24T08:20:20.471667+00:00",
+  "ngojobethiopia": "2026-12-24T08:20:20.471667+00:00",
+  "ngovacancy": "2026-12-24T08:20:20.471667+00:00",
+  "vacancy3": "2026-12-24T08:20:20.471667+00:00",
+  "melat_nigussie_16": "2026-12-24T08:20:20.471667+00:00"
  },
  "alerted": {},
  "live": [
@@ -19893,6 +19891,58 @@
    "pl": "Addis Ababa",
    "tg": "#Design #Management #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 121,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Nurse",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 628,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Nurse",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 254,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Senior Manager, Construction, Engineering & Technical Delivery, Africa",
+   "em": "Children's Investment Fund Foundation",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 629,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Senior Manager, Construction, Engineering & Technical Delivery, Africa",
+   "em": "Children's Investment Fund Foundation",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
   }
