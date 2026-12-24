@@ -3,11 +3,11 @@
   "etcareersjobs": 3737,
   "ethiojobsofficial": 18996,
   "ethreporterjobs": 4091,
-  "freelance_ethio": 109871,
+  "freelance_ethio": 109873,
   "geezjobs_ethiopia": 26770,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67104,
-  "Ethiojobshubs": 33953,
+  "Ethiojobshubs": 33955,
   "ethio_job_vacancy1": 23047,
   "sera7": 28831,
   "vacancyforallethio": 14654,
@@ -19,62 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T07:40:19.387971+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description leapfrog software technology africa plc is seeking a qualified experienced and detail oriented accountant to join our team and support the company s safaricom related business operations the succes see the original post for full details leapfrog software technology africa plc verified company",
-   "ln": [
-    "job title accountant",
-    "job type on site permanent full time",
-    "leapfrog software technology africa plc",
-    "the succes see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T07:40:19.387971+00:00",
-   "tn": "finance and administration officer",
-   "bn": "job title finance and administration officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description vacancy announcement company synergy industry plc position finance and administration officer location addis ababa around ayat factory site employment type full time permanent salary negotia see the original post for full details synergy industry plc verified company",
-   "ln": [
-    "employment type full time permanent",
-    "finance and administration officer",
-    "job title finance and administration officer",
-    "job type on site permanent full time",
-    "synergy industry plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T07:40:19.387971+00:00",
-   "tn": "human resource officer",
-   "bn": "job title human resource officer job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description leapfrog software technology africa plc is looking for a qualified responsible and detail oriented human resource officer to support hr operations under an airline related contractual assignment th see the original post for full details leapfrog software technology africa plc verified company",
-   "ln": [
-    "job title human resource officer",
-    "job type on site contractual",
-    "leapfrog software technology africa plc",
-    "th see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T07:50:25.440476+00:00",
-   "tn": "sales and marketing",
-   "bn": "job title sales and marketing job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job vacancy announcement position sales and marketing officer mjey trading plc is inviting motivated energetic and hardworking applicants to join our team gender male and female education see the original post for full details",
-   "ln": [
-    "job title sales and marketing",
-    "job type on site permanent full time",
-    "sales and marketing officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T07:50:25.440476+00:00",
    "tn": "accountant procurement officer",
@@ -5797,26 +5741,83 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T06:20:19.057796+00:00",
+   "tn": "senior accountant",
+   "bn": "job title senior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 25th 2026 description supervise and manage daily accounting operations and financial transactions prepare review and maintain accurate financial statements and management reports monitor accounts pa see the original post for full details superpower trading plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title senior accountant",
+    "job type on site permanent full time",
+    "superpower trading plc",
+    "supervise and manage daily accounting operations and financial transactions"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T06:20:19.057796+00:00",
+   "tn": "sales onboarding agents",
+   "bn": "job title sales onboarding agents job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description ad general trading is looking for 10 active and motivated people to join its team requirements diploma or degree in marketing sales or related fields good communication skills sales experi see the original post for full details ad general trading verified company",
+   "ln": [
+    "ad general trading",
+    "good communication skills",
+    "job title sales onboarding agents",
+    "job type on site contractual",
+    "sales experi see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T06:20:19.057796+00:00",
+   "tn": "sales invoicing officer",
+   "bn": "new jobs by bgi ethiopia jobs opportunity dec 24 2026 position sales invoicing officer bachelor s degree in accounting and finance management marketing management business administration or related fields how to apply https elelanjobs com job bgi ethiopia jobs opportunity dec 24 2026 deadline january 3rd 2027",
+   "ln": [
+    "sales invoicing officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T06:20:19.057796+00:00",
+   "tn": "new jobs by world vision ethiopia jobs opportunity dec 24 2026",
+   "bn": "new jobs by world vision ethiopia jobs opportunity dec 24 2026 position 1 distribution supervisor position 2 storekeeper position 3 tsfp officer position 4 cashier storekeeper position 5 tsfp facilitator position 6 zonal tsfp nutrition coordinator position 7 program strategy quality and impact director how to apply https elelanjobs com job world vision ethiopia jobs opportunity dec 24 2026 deadline december 27th 2026",
+   "ln": [
+    "cashier storekeeper",
+    "distribution supervisor",
+    "program strategy quality and impact director",
+    "tsfp facilitator",
+    "tsfp officer",
+    "zonal tsfp nutrition coordinator"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T06:10:44.100039+00:00",
-  "ethiojobsofficial": "2026-12-24T06:10:44.100039+00:00",
-  "ethreporterjobs": "2026-12-24T06:10:44.100039+00:00",
-  "freelance_ethio": "2026-12-24T06:10:44.100039+00:00",
-  "geezjobs_ethiopia": "2026-12-24T06:10:44.100039+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T06:10:44.100039+00:00",
-  "Ethiojobs2000": "2026-12-24T06:10:44.100039+00:00",
-  "Ethiojobshubs": "2026-12-24T06:10:44.100039+00:00",
-  "ethio_job_vacancy1": "2026-12-24T06:10:44.100039+00:00",
-  "sera7": "2026-12-24T06:10:44.100039+00:00",
-  "vacancyforallethio": "2026-12-24T06:10:44.100039+00:00",
-  "josad_software": "2026-12-24T06:10:44.100039+00:00",
-  "michujobs": "2026-12-24T06:10:44.100039+00:00",
-  "ngojobethiopia": "2026-12-24T06:10:44.100039+00:00",
-  "ngovacancy": "2026-12-24T06:10:44.100039+00:00",
-  "vacancy3": "2026-12-24T06:10:44.100039+00:00",
-  "melat_nigussie_16": "2026-12-24T06:10:44.100039+00:00"
+  "etcareersjobs": "2026-12-24T06:20:19.057796+00:00",
+  "ethiojobsofficial": "2026-12-24T06:20:19.057796+00:00",
+  "ethreporterjobs": "2026-12-24T06:20:19.057796+00:00",
+  "freelance_ethio": "2026-12-24T06:20:19.057796+00:00",
+  "geezjobs_ethiopia": "2026-12-24T06:20:19.057796+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T06:20:19.057796+00:00",
+  "Ethiojobs2000": "2026-12-24T06:20:19.057796+00:00",
+  "Ethiojobshubs": "2026-12-24T06:20:19.057796+00:00",
+  "ethio_job_vacancy1": "2026-12-24T06:20:19.057796+00:00",
+  "sera7": "2026-12-24T06:20:19.057796+00:00",
+  "vacancyforallethio": "2026-12-24T06:20:19.057796+00:00",
+  "josad_software": "2026-12-24T06:20:19.057796+00:00",
+  "michujobs": "2026-12-24T06:20:19.057796+00:00",
+  "ngojobethiopia": "2026-12-24T06:20:19.057796+00:00",
+  "ngovacancy": "2026-12-24T06:20:19.057796+00:00",
+  "vacancy3": "2026-12-24T06:20:19.057796+00:00",
+  "melat_nigussie_16": "2026-12-24T06:20:19.057796+00:00"
  },
  "alerted": {},
  "live": [
@@ -19261,6 +19262,110 @@
    "sc": "Ethiojobshubs",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 595,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Senior Accountant",
+   "em": "SUPERPOWER TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 600,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Senior Accountant",
+   "em": "SUPERPOWER TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 596,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales & Onboarding Agents",
+   "em": "AD General Trading",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 601,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales & Onboarding Agents",
+   "em": "AD General Trading",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 597,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Sales Invoicing Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 602,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Sales Invoicing Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 118,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by World Vision Ethiopia | Jobs Opportunity Dec 24 | 2026",
+   "em": "World Vision Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 603,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "[ New ] Jobs by World Vision Ethiopia | Jobs Opportunity Dec 24 | 2026",
+   "em": "World Vision Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
