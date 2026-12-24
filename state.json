@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3739,
+  "etcareersjobs": 3740,
   "ethiojobsofficial": 19007,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109908,
+  "freelance_ethio": 109909,
   "geezjobs_ethiopia": 26779,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67109,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2900
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:50:24.512122+00:00",
-   "tn": "french speaker",
-   "bn": "french speaker at huawei technologies ethiopia plc categories it computerscience softwareengineering sales marketing telecommunications location ethiopia deadline jan 21 2027 career level mid level 3 5 years number of people required 5 requirements educational requirements bachelor s degree in management business administration marketing international relations languages or a related field language requirements",
-   "ln": [
-    "at huawei technologies ethiopia plc",
-    "career level mid level 3 5 years",
-    "categories it computerscience softwareengineering sales marketing telecommunications",
-    "french speaker",
-    "number of people required 5"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T11:50:24.512122+00:00",
-   "tn": "online english teacher",
-   "bn": "job title online english teacher job type remote permanent full time work location from anywhere remote in ethiopia salary compensation 60 000 etb monthly deadline january 4th 2027 description we are seeking highly proficient english speaker with notive level fluency to join our online teaching team applicants must have a reliable computer and a stable internet connection what we re looki see the original post for full details",
-   "ln": [
-    "job title online english teacher",
-    "job type remote permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T11:50:24.512122+00:00",
    "tn": "brand promoter event facilitator",
@@ -5817,26 +5790,55 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T10:10:30.177427+00:00",
+   "tn": "giz ethiopia job vacancies 2026 3 positions",
+   "bn": "giz ethiopia job vacancies 2026 3 positions giz is hiring for the following positions in addis ababa 1 junior communication specialist 2 junior travel management specialist 3 junior procurement and contracting specialist qualification bachelor s degree in relevant fields location addis ababa employment full time contract deadlines december 24 2026 positions 1 2 january 2 2027 position 3 apply see details https etcareers com jobs giz ethiopia fresh graduate job vacancies 2026 3 positions bb243867",
+   "ln": [
+    "december 24 2026 positions 1 2",
+    "employment full time contract",
+    "january 2 2027 position 3",
+    "junior communication specialist",
+    "junior procurement and contracting specialist",
+    "junior travel management specialist"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-24T10:10:30.177427+00:00",
+   "tn": "senior bid on solar energy project specialist",
+   "bn": "job title senior bid on solar energy project specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description qualifications bsc msc in electrical engineering renewable energy engineering solar energy engineering or related fields minimum 5 years of relevant professional experience proven experience in s see the original post for full details sungo solar importplc verified company",
+   "ln": [
+    "job title senior bid on solar energy project specialist",
+    "job type on site permanent full time",
+    "sungo solar importplc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T10:00:31.628917+00:00",
-  "ethiojobsofficial": "2026-12-24T10:00:31.628917+00:00",
-  "ethreporterjobs": "2026-12-24T10:00:31.628917+00:00",
-  "freelance_ethio": "2026-12-24T10:00:31.628917+00:00",
-  "geezjobs_ethiopia": "2026-12-24T10:00:31.628917+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T10:00:31.628917+00:00",
-  "Ethiojobs2000": "2026-12-24T10:00:31.628917+00:00",
-  "Ethiojobshubs": "2026-12-24T10:00:31.628917+00:00",
-  "ethio_job_vacancy1": "2026-12-24T10:00:31.628917+00:00",
-  "sera7": "2026-12-24T10:00:31.628917+00:00",
-  "vacancyforallethio": "2026-12-24T10:00:31.628917+00:00",
-  "josad_software": "2026-12-24T10:00:31.628917+00:00",
-  "michujobs": "2026-12-24T10:00:31.628917+00:00",
-  "ngojobethiopia": "2026-12-24T10:00:31.628917+00:00",
-  "ngovacancy": "2026-12-24T10:00:31.628917+00:00",
-  "vacancy3": "2026-12-24T10:00:31.628917+00:00",
-  "melat_nigussie_16": "2026-12-24T10:00:31.628917+00:00"
+  "etcareersjobs": "2026-12-24T10:10:30.177427+00:00",
+  "ethiojobsofficial": "2026-12-24T10:10:30.177427+00:00",
+  "ethreporterjobs": "2026-12-24T10:10:30.177427+00:00",
+  "freelance_ethio": "2026-12-24T10:10:30.177427+00:00",
+  "geezjobs_ethiopia": "2026-12-24T10:10:30.177427+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T10:10:30.177427+00:00",
+  "Ethiojobs2000": "2026-12-24T10:10:30.177427+00:00",
+  "Ethiojobshubs": "2026-12-24T10:10:30.177427+00:00",
+  "ethio_job_vacancy1": "2026-12-24T10:10:30.177427+00:00",
+  "sera7": "2026-12-24T10:10:30.177427+00:00",
+  "vacancyforallethio": "2026-12-24T10:10:30.177427+00:00",
+  "josad_software": "2026-12-24T10:10:30.177427+00:00",
+  "michujobs": "2026-12-24T10:10:30.177427+00:00",
+  "ngojobethiopia": "2026-12-24T10:10:30.177427+00:00",
+  "ngovacancy": "2026-12-24T10:10:30.177427+00:00",
+  "vacancy3": "2026-12-24T10:10:30.177427+00:00",
+  "melat_nigussie_16": "2026-12-24T10:10:30.177427+00:00"
  },
  "alerted": {},
  "live": [
@@ -20503,6 +20505,58 @@
    "sc": "etcareersjobs",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 124,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "GIZ Ethiopia Job Vacancies 2026 – 3 Positions",
+   "em": "GIZ Ethiopia Job Vacancies 2026",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 654,
+   "k": "text",
+   "dl": "2026-12-24",
+   "ti": "GIZ Ethiopia Job Vacancies 2026 – 3 Positions",
+   "em": "GIZ Ethiopia Job Vacancies 2026",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 263,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Senior BID on Solar Energy & Project Specialist",
+   "em": "SUNGO SOLAR IMPORTPLC",
+   "pl": "Addis Ababa",
+   "tg": "#Electrical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 655,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Senior BID on Solar Energy & Project Specialist",
+   "em": "SUNGO SOLAR IMPORTPLC",
+   "pl": "Addis Ababa",
+   "tg": "#Electrical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
