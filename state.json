@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3737,
-  "ethiojobsofficial": 18993,
+  "ethiojobsofficial": 18995,
   "ethreporterjobs": 4091,
   "freelance_ethio": 109864,
-  "geezjobs_ethiopia": 26768,
+  "geezjobs_ethiopia": 26770,
   "Ethiojob1Vacancy": 45697,
-  "Ethiojobs2000": 67101,
+  "Ethiojobs2000": 67103,
   "Ethiojobshubs": 33951,
   "ethio_job_vacancy1": 23047,
   "sera7": 28831,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2891
  },
  "posted": [
-  {
-   "t": "2026-12-21T07:20:19.291039+00:00",
-   "tn": "tender specialist",
-   "bn": "job title tender specialist job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline december 30th 2026 description position tender and bid officer location addis ababa ethiopia employment type full time job summary international stationery and computer accessories is seeking a motivated detail oriented and e see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "employment type full time",
-    "job summary",
-    "job title tender specialist",
-    "job type on site permanent full time",
-    "tender and bid officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T07:20:19.291039+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 22nd 2026 description aboshewa trading plc is looking for a motivated and responsible individual to join our team as a junior sales officer position junior sales officer required qualifications degree in marketing busi see the original post for full details aboshewa trading plc verified company",
-   "ln": [
-    "aboshewa trading plc",
-    "job title sales",
-    "job type on site permanent full time",
-    "junior sales officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T07:20:19.291039+00:00",
    "tn": "visa new vacancy 2026",
@@ -5795,26 +5765,56 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T05:30:26.286654+00:00",
+   "tn": "terms of reference tor for consultancy to develop a comprehensive training manual",
+   "bn": "terms of reference tor for consultancy to develop a comprehensive training manual at ethiopian women lawyers association ewla categories healthcare legal location addis ababa deadline dec 29 2026 career level senior 5 8 years number of people required 1 requirements required team and qualificationsrolequalification and experienceteam leader social norms expertmaster s degree in gender social work public health or a related field at least 8 years on harmful practices including vcat and saacurricu",
+   "ln": [
+    "at ethiopian women lawyers association ewla",
+    "career level senior 5 8 years",
+    "categories healthcare legal",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-24T05:30:26.286654+00:00",
+   "tn": "camera man",
+   "bn": "camera man company geez stars film production employment fulltime permanent place of work addis ababa bole brass salary etb 15 000 25 000 net deadline date december 29 2026 5 days left job summary geez stars film production is seeking a skilled and creative cameraman to capture high quality video footage for film and production projects the ideal candidate should have practical camera operation experience a good eye for visual composition and the ability to produce engaging visual content video ",
+   "ln": [
+    "camera man",
+    "employment fulltime permanent",
+    "job summary",
+    "place of work addis ababa bole brass",
+    "practical knowledge of camera equipment and video shooting techniques",
+    "video editing skills are highly preferred"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T05:10:25.738496+00:00",
-  "ethiojobsofficial": "2026-12-24T05:10:25.738496+00:00",
-  "ethreporterjobs": "2026-12-24T05:10:25.738496+00:00",
-  "freelance_ethio": "2026-12-24T05:10:25.738496+00:00",
-  "geezjobs_ethiopia": "2026-12-24T05:10:25.738496+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T05:10:25.738496+00:00",
-  "Ethiojobs2000": "2026-12-24T05:10:25.738496+00:00",
-  "Ethiojobshubs": "2026-12-24T05:10:25.738496+00:00",
-  "ethio_job_vacancy1": "2026-12-24T05:10:25.738496+00:00",
-  "sera7": "2026-12-24T05:10:25.738496+00:00",
-  "vacancyforallethio": "2026-12-24T05:10:25.738496+00:00",
-  "josad_software": "2026-12-24T05:10:25.738496+00:00",
-  "michujobs": "2026-12-24T05:10:25.738496+00:00",
-  "ngojobethiopia": "2026-12-24T05:10:25.738496+00:00",
-  "ngovacancy": "2026-12-24T05:10:25.738496+00:00",
-  "vacancy3": "2026-12-24T05:10:25.738496+00:00",
-  "melat_nigussie_16": "2026-12-24T05:10:25.738496+00:00"
+  "etcareersjobs": "2026-12-24T05:30:26.286654+00:00",
+  "ethiojobsofficial": "2026-12-24T05:30:26.286654+00:00",
+  "ethreporterjobs": "2026-12-24T05:30:26.286654+00:00",
+  "freelance_ethio": "2026-12-24T05:30:26.286654+00:00",
+  "geezjobs_ethiopia": "2026-12-24T05:30:26.286654+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T05:30:26.286654+00:00",
+  "Ethiojobs2000": "2026-12-24T05:30:26.286654+00:00",
+  "Ethiojobshubs": "2026-12-24T05:30:26.286654+00:00",
+  "ethio_job_vacancy1": "2026-12-24T05:30:26.286654+00:00",
+  "sera7": "2026-12-24T05:30:26.286654+00:00",
+  "vacancyforallethio": "2026-12-24T05:30:26.286654+00:00",
+  "josad_software": "2026-12-24T05:30:26.286654+00:00",
+  "michujobs": "2026-12-24T05:30:26.286654+00:00",
+  "ngojobethiopia": "2026-12-24T05:30:26.286654+00:00",
+  "ngovacancy": "2026-12-24T05:30:26.286654+00:00",
+  "vacancy3": "2026-12-24T05:30:26.286654+00:00",
+  "melat_nigussie_16": "2026-12-24T05:30:26.286654+00:00"
  },
  "alerted": {},
  "live": [
@@ -19023,6 +19023,58 @@
    "pl": "Adama",
    "tg": "#Engineering #Adama",
    "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 116,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Terms of Reference (TOR) for Consultancy to Develop a comprehensive Training Manual",
+   "em": "Ethiopian Women Lawyers Association(EWLA)",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 590,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Terms of Reference (TOR) for Consultancy to Develop a comprehensive Training Manual",
+   "em": "Ethiopian Women Lawyers Association(EWLA)",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 242,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Camera Man",
+   "em": "Geez Stars Film Production",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 591,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Camera Man",
+   "em": "Geez Stars Film Production",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
   }
