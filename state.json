@@ -3,14 +3,14 @@
   "etcareersjobs": 3743,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109942,
+  "freelance_ethio": 109946,
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
   "Ethiojobshubs": 33962,
-  "ethio_job_vacancy1": 23054,
+  "ethio_job_vacancy1": 23055,
   "sera7": 28842,
-  "vacancyforallethio": 14661,
+  "vacancyforallethio": 14662,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,58 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T16:30:27.296904+00:00",
-   "tn": "software programmer",
-   "bn": "software programmer deadline dec 24 2026 salary monthly job type contractual we are looking for a talented motivated and passionate software developer to join our team and contribute to the development of an innovative digital platform eligibility requirements must be a current student or graduate of addis ababa university aau or adama science and technology university astu studying or graduated in computer scie freelance ethio software programmer josad tech jobs",
-   "ln": [
-    "freelance ethio software programmer josad tech jobs",
-    "job type contractual",
-    "software programmer",
-    "studying or graduated in computer scie"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T16:50:21.261907+00:00",
-   "tn": "mern stack ai integration technical coach",
-   "bn": "job title mern stack ai integration technical coach job type remote part time work location from anywhere remote in ethiopia salary compensation monthly deadline january 19th 2027 description i am seeking an experienced mern stack developer and ai integration specialist for one on one coaching this is a hands on mentorship role not a lecture you will teach me by building real projects see the original post for full details",
-   "ln": [
-    "job title mern stack ai integration technical coach",
-    "job type remote part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-21T16:50:21.261907+00:00",
-   "tn": "junior communication specialist",
-   "bn": "giz ngo new job vacancy announcement deadline december 23 2026 deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants position junior communication specialist qualification university degree minimum bachelor s degree in communications media journalism graphic design visual communication or a related field combined with relevant professional experience professional experience 0 1 year of professional experience in communications graphic design visual communication or",
-   "ln": [
-    "deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants",
-    "junior communication specialist"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-21T16:50:21.261907+00:00",
-   "tn": "mern stack ai integration technical coach",
-   "bn": "mern stack ai integration technical coach deadline jan 19 2027 salary monthly job type part time i am seeking an experienced mern stack developer and ai integration specialist for one on one coaching this is a hands on mentorship role not a lecture you will teach me by building real projects with me reviewing my code and ensuring i can ship production quality work independently engagement structure two live sessions per week 1 5 2 ho freelance ethio mern stack ai integration technical coach josa",
-   "ln": [
-    "engagement structure",
-    "job type part time",
-    "mern stack ai integration technical coach",
-    "two live sessions per week 1 5 2 ho"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T17:00:30.070563+00:00",
    "tn": "accountant",
@@ -5831,26 +5779,85 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T15:10:23.078171+00:00",
+   "tn": "school principal",
+   "bn": "job title school principal job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description new hope academy elementary school new hope academy is seeking a qualified school principal to lead its elementary school in torhayloch addis ababa qualifications a degree in education education see the original post for full details new hope academy verified company",
+   "ln": [
+    "job title school principal",
+    "job type on site permanent full time",
+    "new hope academy",
+    "new hope academy elementary school"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T15:10:23.078171+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 21st 2027 description vacancy announcement accountant job title accountant employment type full time duty station addis ababa ethiopia job summary we are seeking a qualified and detail oriented accountant to manage see the original post for full details tewos trading plc verified company",
+   "ln": [
+    "duty station addis ababa ethiopia",
+    "employment type full time",
+    "job summary",
+    "job title accountant",
+    "job type on site permanent full time",
+    "tewos trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T15:10:23.078171+00:00",
+   "tn": "jr flight dispatcher",
+   "bn": "deadline december 28 2026 ethiopian airlines group would like to announce a new vacant position in the capacity of jr flight dispatcher in our flight dispatch navigation department position jr flight dispatcher qualification admitted to ethiopian aviation university et sponsored pilot training program and didn t complete the training program due to different reasons how to apply https ethiojobshub com ethiopian airlines job vacancy 8",
+   "ln": [
+    "jr flight dispatcher"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T15:10:23.078171+00:00",
+   "tn": "gebeta saccos",
+   "bn": "gebeta saccos marketing and sales professional addis ababa number of people required 15 marketing and sales manager addis ababa number of positions one 1 how to apply interested and qualified applicants are invited to submit their educational credentials through email to email info gebetasaccos com application deadline applications will be accepted only from dec 22 to dec 29 2026",
+   "ln": [
+    "addis ababa",
+    "gebeta saccos",
+    "marketing and sales manager",
+    "marketing and sales professional",
+    "number of people required 15",
+    "number of positions one 1"
+   ],
+   "ct": [
+    "info@gebetasaccos.com"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T14:50:42.357608+00:00",
-  "ethiojobsofficial": "2026-12-24T14:50:42.357608+00:00",
-  "ethreporterjobs": "2026-12-24T14:50:42.357608+00:00",
-  "freelance_ethio": "2026-12-24T14:50:42.357608+00:00",
-  "geezjobs_ethiopia": "2026-12-24T14:50:42.357608+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T14:50:42.357608+00:00",
-  "Ethiojobs2000": "2026-12-24T14:50:42.357608+00:00",
-  "Ethiojobshubs": "2026-12-24T14:50:42.357608+00:00",
-  "ethio_job_vacancy1": "2026-12-24T14:50:42.357608+00:00",
-  "sera7": "2026-12-24T14:50:42.357608+00:00",
-  "vacancyforallethio": "2026-12-24T14:50:42.357608+00:00",
-  "josad_software": "2026-12-24T14:50:42.357608+00:00",
-  "michujobs": "2026-12-24T14:50:42.357608+00:00",
-  "ngojobethiopia": "2026-12-24T14:50:42.357608+00:00",
-  "ngovacancy": "2026-12-24T14:50:42.357608+00:00",
-  "vacancy3": "2026-12-24T14:50:42.357608+00:00",
-  "melat_nigussie_16": "2026-12-24T14:50:42.357608+00:00"
+  "etcareersjobs": "2026-12-24T15:10:23.078171+00:00",
+  "ethiojobsofficial": "2026-12-24T15:10:23.078171+00:00",
+  "ethreporterjobs": "2026-12-24T15:10:23.078171+00:00",
+  "freelance_ethio": "2026-12-24T15:10:23.078171+00:00",
+  "geezjobs_ethiopia": "2026-12-24T15:10:23.078171+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T15:10:23.078171+00:00",
+  "Ethiojobs2000": "2026-12-24T15:10:23.078171+00:00",
+  "Ethiojobshubs": "2026-12-24T15:10:23.078171+00:00",
+  "ethio_job_vacancy1": "2026-12-24T15:10:23.078171+00:00",
+  "sera7": "2026-12-24T15:10:23.078171+00:00",
+  "vacancyforallethio": "2026-12-24T15:10:23.078171+00:00",
+  "josad_software": "2026-12-24T15:10:23.078171+00:00",
+  "michujobs": "2026-12-24T15:10:23.078171+00:00",
+  "ngojobethiopia": "2026-12-24T15:10:23.078171+00:00",
+  "ngovacancy": "2026-12-24T15:10:23.078171+00:00",
+  "vacancy3": "2026-12-24T15:10:23.078171+00:00",
+  "melat_nigussie_16": "2026-12-24T15:10:23.078171+00:00"
  },
  "alerted": {},
  "live": [
@@ -21893,6 +21900,84 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 275,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "School Principal",
+   "em": "New Hope Academy",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 713,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "School Principal",
+   "em": "New Hope Academy",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 664,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Accountant",
+   "em": "Tewos Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 714,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "Accountant",
+   "em": "Tewos Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 665,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Jr. Flight Dispatcher",
+   "em": "",
+   "pl": "",
+   "tg": "#Logistics",
+   "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 715,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Jr. Flight Dispatcher",
+   "em": "",
+   "pl": "",
+   "tg": "#Logistics",
+   "sc": "ethio_job_vacancy1",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
   }
