@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
-  "Ethiojobshubs": 33962,
+  "Ethiojobshubs": 33963,
   "ethio_job_vacancy1": 23057,
   "sera7": 28842,
   "vacancyforallethio": 14663,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T19:00:32.134144+00:00",
-   "tn": "zamzam bank s c job vacancies",
-   "bn": "zamzam bank s c job vacancies location addis ababa and area branches deadline december 28 2026 1 internship program education bachelor s degree in any social science or natural science field minimum cgpa of 2 5 national exit examination required for domestic graduates more info apply https hagerejobs com ethiopia job type ethiopia q zamzam",
-   "ln": [
-    "internship program"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T04:30:28.382209+00:00",
    "tn": "junior accounting and finance instructor",
@@ -5839,26 +5828,38 @@
    ],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T17:30:27.768842+00:00",
+   "tn": "professional nurse i",
+   "bn": "100 fresh graduates jobs by addis ababa city administration health bureau jobs opportunity dec 24 2026 position professional nurse i qualification bachelor s degree in nursing work experience no prior work experience is required 0 years work location addis ababa required no 100 how to apply https elelanjobs com job professional nurse i application deadline dec 26 2026",
+   "ln": [
+    "professional nurse i",
+    "required no 100"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T17:20:31.642727+00:00",
-  "ethiojobsofficial": "2026-12-24T17:20:31.642727+00:00",
-  "ethreporterjobs": "2026-12-24T17:20:31.642727+00:00",
-  "freelance_ethio": "2026-12-24T17:20:31.642727+00:00",
-  "geezjobs_ethiopia": "2026-12-24T17:20:31.642727+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T17:20:31.642727+00:00",
-  "Ethiojobs2000": "2026-12-24T17:20:31.642727+00:00",
-  "Ethiojobshubs": "2026-12-24T17:20:31.642727+00:00",
-  "ethio_job_vacancy1": "2026-12-24T17:20:31.642727+00:00",
-  "sera7": "2026-12-24T17:20:31.642727+00:00",
-  "vacancyforallethio": "2026-12-24T17:20:31.642727+00:00",
-  "josad_software": "2026-12-24T17:20:31.642727+00:00",
-  "michujobs": "2026-12-24T17:20:31.642727+00:00",
-  "ngojobethiopia": "2026-12-24T17:20:31.642727+00:00",
-  "ngovacancy": "2026-12-24T17:20:31.642727+00:00",
-  "vacancy3": "2026-12-24T17:20:31.642727+00:00",
-  "melat_nigussie_16": "2026-12-24T17:20:31.642727+00:00"
+  "etcareersjobs": "2026-12-24T17:30:27.768842+00:00",
+  "ethiojobsofficial": "2026-12-24T17:30:27.768842+00:00",
+  "ethreporterjobs": "2026-12-24T17:30:27.768842+00:00",
+  "freelance_ethio": "2026-12-24T17:30:27.768842+00:00",
+  "geezjobs_ethiopia": "2026-12-24T17:30:27.768842+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T17:30:27.768842+00:00",
+  "Ethiojobs2000": "2026-12-24T17:30:27.768842+00:00",
+  "Ethiojobshubs": "2026-12-24T17:30:27.768842+00:00",
+  "ethio_job_vacancy1": "2026-12-24T17:30:27.768842+00:00",
+  "sera7": "2026-12-24T17:30:27.768842+00:00",
+  "vacancyforallethio": "2026-12-24T17:30:27.768842+00:00",
+  "josad_software": "2026-12-24T17:30:27.768842+00:00",
+  "michujobs": "2026-12-24T17:30:27.768842+00:00",
+  "ngojobethiopia": "2026-12-24T17:30:27.768842+00:00",
+  "ngovacancy": "2026-12-24T17:30:27.768842+00:00",
+  "vacancy3": "2026-12-24T17:30:27.768842+00:00",
+  "melat_nigussie_16": "2026-12-24T17:30:27.768842+00:00"
  },
  "alerted": {},
  "live": [
@@ -22111,6 +22112,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 129,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Professional Nurse I",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 724,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Professional Nurse I",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Nurse #AddisAbaba",
+   "sc": "Ethiojobshubs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
