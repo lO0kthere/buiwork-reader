@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3741,
-  "ethiojobsofficial": 19007,
+  "etcareersjobs": 3742,
+  "ethiojobsofficial": 19010,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109914,
+  "freelance_ethio": 109915,
   "geezjobs_ethiopia": 26779,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67109,
@@ -16,69 +16,9 @@
   "ngojobethiopia": 1319,
   "ngovacancy": 28,
   "vacancy3": 23181,
-  "melat_nigussie_16": 2901
+  "melat_nigussie_16": 2905
  },
  "posted": [
-  {
-   "t": "2026-12-21T12:30:27.241022+00:00",
-   "tn": "sales intern",
-   "bn": "sales intern at ethiojobs net categories naturalsciences socialsciences communityservice location addis ababa deadline jan 21 2027 career level entry level fresh graduate number of people required 1 requirements qualifications and experiencebachelor s degree in any field 0 2 years of experience fresh graduates are welcome excellent communication and interpersonal skills excellent computer skills particularly microsoft excel strong research and data management skills personal attributesself motiv",
-   "ln": [
-    "at ethiojobs net",
-    "career level entry level fresh graduate",
-    "categories naturalsciences socialsciences communityservice",
-    "number of people required 1",
-    "sales intern"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T12:30:27.241022+00:00",
-   "tn": "reception and supplement sales officer",
-   "bn": "job title reception and supplement sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline january 18th 2027 description about toda toda nutrition supplements is a science based nutrition and supplement company focused on ethical guidance client education and long term health outcomes we work closely with medical see the original post for full details",
-   "ln": [
-    "about toda",
-    "applicants needed female",
-    "job title reception and supplement sales officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T12:30:27.241022+00:00",
-   "tn": "finance",
-   "bn": "job title finance job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description manage employee recruitment and staff records handle attendance leave and payroll manage financial transactions and records prepare budgets and financial reports monitor expenses and ensure fina see the original post for full details success plus charitable organization verified company",
-   "ln": [
-    "handle attendance leave and payroll",
-    "job title finance",
-    "job type on site permanent full time",
-    "manage employee recruitment and staff records",
-    "manage financial transactions and records",
-    "prepare budgets and financial reports",
-    "success plus charitable organization"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T12:30:27.241022+00:00",
-   "tn": "coffee purchaser",
-   "bn": "job title coffee purchaser job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 18th 2027 description job responsibilities identify potential suppliers source and purchase green coffee beans directly from local coffee exporters in ethiopia build and maintain strong business relations see the original post for full details jy agri coffee export plc verified company",
-   "ln": [
-    "job responsibilities",
-    "job title coffee purchaser",
-    "job type on site permanent full time",
-    "jy agri coffee export plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T12:30:27.241022+00:00",
    "tn": "junior accountant",
@@ -5819,26 +5759,77 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-24T11:20:43.481393+00:00",
+   "tn": "cccc ethiopia 30 job vacancies 2026",
+   "bn": "cccc ethiopia 30 job vacancies 2026 china communications construction company is hiring 15 carpenters and 15 masons for the bishoftu international airport project location bishoftu qualification tvet certificate or practical training is an advantage experience relevant construction experience deadline december 25 2026 apply see details https etcareers com jobs cccc ethiopia job vacanciies multiple positions 17c32a51",
+   "ln": [],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-24T11:20:43.481393+00:00",
+   "tn": "hr admin assistant",
+   "bn": "hr admin assistant at ccecc ethiopian branch categories management location addis ababa deadline jan 24 2027 career level mid level 3 5 years number of people required 1 requirements experience minimum 3 years in hr or administrationqualification bachelor s degree in hr management or related field",
+   "ln": [
+    "at ccecc ethiopian branch",
+    "career level mid level 3 5 years",
+    "categories management",
+    "hr admin assistant",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T11:20:43.481393+00:00",
+   "tn": "senior accountant",
+   "bn": "job title senior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 28th 2026 description our company is seeking a reliable detail oriented and experienced senior accountant to oversee daily financial operations food and beverage cost control inventory management and tax compliance see the original post for full details",
+   "ln": [
+    "job title senior accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T11:20:43.481393+00:00",
+   "tn": "stationery shop sales",
+   "bn": "job vacancy stationery shop sales job requirements gender female only work location kazanchis addis ababa experience previous experience in stationery shop sales is required computer skills basic computer knowledge communication good customer service and communication skills employment details working hours 3 00 pm 11 00 pm ethiopian local time salary negotiable application contact interested applicants can contact us via telegram awegunner",
+   "ln": [
+    "application contact",
+    "communication good customer service and communication skills",
+    "computer skills basic computer knowledge",
+    "employment details",
+    "stationery shop sales"
+   ],
+   "ct": [],
+   "src": "melat_nigussie_16",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T11:00:52.591106+00:00",
-  "ethiojobsofficial": "2026-12-24T11:00:52.591106+00:00",
-  "ethreporterjobs": "2026-12-24T11:00:52.591106+00:00",
-  "freelance_ethio": "2026-12-24T11:00:52.591106+00:00",
-  "geezjobs_ethiopia": "2026-12-24T11:00:52.591106+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T11:00:52.591106+00:00",
-  "Ethiojobs2000": "2026-12-24T11:00:52.591106+00:00",
-  "Ethiojobshubs": "2026-12-24T11:00:52.591106+00:00",
-  "ethio_job_vacancy1": "2026-12-24T11:00:52.591106+00:00",
-  "sera7": "2026-12-24T11:00:52.591106+00:00",
-  "vacancyforallethio": "2026-12-24T11:00:52.591106+00:00",
-  "josad_software": "2026-12-24T11:00:52.591106+00:00",
-  "michujobs": "2026-12-24T11:00:52.591106+00:00",
-  "ngojobethiopia": "2026-12-24T11:00:52.591106+00:00",
-  "ngovacancy": "2026-12-24T11:00:52.591106+00:00",
-  "vacancy3": "2026-12-24T11:00:52.591106+00:00",
-  "melat_nigussie_16": "2026-12-24T11:00:52.591106+00:00"
+  "etcareersjobs": "2026-12-24T11:20:43.481393+00:00",
+  "ethiojobsofficial": "2026-12-24T11:20:43.481393+00:00",
+  "ethreporterjobs": "2026-12-24T11:20:43.481393+00:00",
+  "freelance_ethio": "2026-12-24T11:20:43.481393+00:00",
+  "geezjobs_ethiopia": "2026-12-24T11:20:43.481393+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T11:20:43.481393+00:00",
+  "Ethiojobs2000": "2026-12-24T11:20:43.481393+00:00",
+  "Ethiojobshubs": "2026-12-24T11:20:43.481393+00:00",
+  "ethio_job_vacancy1": "2026-12-24T11:20:43.481393+00:00",
+  "sera7": "2026-12-24T11:20:43.481393+00:00",
+  "vacancyforallethio": "2026-12-24T11:20:43.481393+00:00",
+  "josad_software": "2026-12-24T11:20:43.481393+00:00",
+  "michujobs": "2026-12-24T11:20:43.481393+00:00",
+  "ngojobethiopia": "2026-12-24T11:20:43.481393+00:00",
+  "ngovacancy": "2026-12-24T11:20:43.481393+00:00",
+  "vacancy3": "2026-12-24T11:20:43.481393+00:00",
+  "melat_nigussie_16": "2026-12-24T11:20:43.481393+00:00"
  },
  "alerted": {},
  "live": [
@@ -20687,6 +20678,84 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 87,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "CCCC Ethiopia – 30 Job Vacancies | 2026",
+   "em": "CCCC Ethiopia",
+   "pl": "Bishoftu",
+   "tg": "#Construction #Other",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 663,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "CCCC Ethiopia – 30 Job Vacancies | 2026",
+   "em": "CCCC Ethiopia",
+   "pl": "Bishoftu",
+   "tg": "#Construction #Other",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 628,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "HR Admin Assistant",
+   "em": "CCECC Ethiopian Branch",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 664,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "HR Admin Assistant",
+   "em": "CCECC Ethiopian Branch",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 629,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "senior Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 665,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "senior Accountant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
