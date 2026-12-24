@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3737,
-  "ethiojobsofficial": 19001,
+  "ethiojobsofficial": 19002,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109884,
+  "freelance_ethio": 109886,
   "geezjobs_ethiopia": 26774,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67106,
@@ -16,34 +16,9 @@
   "ngojobethiopia": 1318,
   "ngovacancy": 28,
   "vacancy3": 23181,
-  "melat_nigussie_16": 2896
+  "melat_nigussie_16": 2897
  },
  "posted": [
-  {
-   "t": "2026-12-21T09:20:30.612154+00:00",
-   "tn": "office secretary position",
-   "bn": "job title office secretary position job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline december 26th 2026 description job responsibilities handle daily office activities and administrative tasks organize and maintain all company files and documents neatly prepare letters reports and offici see the original post for full details hayati shopping center verified company",
-   "ln": [
-    "applicants needed female",
-    "handle daily office activities and administrative tasks",
-    "hayati shopping center",
-    "job responsibilities",
-    "job title office secretary position",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T09:30:24.739721+00:00",
-   "tn": "audit service corporation asc 11 job vacancies 2026",
-   "bn": "audit service corporation asc 11 job vacancies 2026 audit service corporation invites qualified professionals to apply for 11 positions in auditing it accounting human resources strategic planning and management salary etb 104 220 153 958 allowances location addis ababa deadline december 24 2026 apply see details https etcareers com jobs audit service corporation asc job vacancies 11 positions a40b304a",
-   "ln": [],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T09:30:24.739721+00:00",
    "tn": "territory sales manager tsm",
@@ -5801,26 +5776,57 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-24T08:10:26.165140+00:00",
+   "tn": "telecom engineer on behalf of our client",
+   "bn": "telecom engineer on behalf of our client at talent search ethiojobs categories engineering location addis ababa ethiopia deadline jan 24 2027 career level mid level 3 5 years experience level 5 8 years number of people required 1 requirements educational qualificationbachelor s degree in electrical engineering telecommunications engineering or a closely related field from a recognized institution work experienceapproximately 5 years of relevant technical experience in telecommunications engineer",
+   "ln": [
+    "at talent search ethiojobs",
+    "career level mid level 3 5 years",
+    "categories engineering",
+    "number of people required 1",
+    "telecom engineer on behalf of our client"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T08:10:26.165140+00:00",
+   "tn": "graphics design",
+   "bn": "job title graphics design job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 31st 2026 description gofere sportswear manufacturing plc department production graphics design position sportswear graphic designer reports to graphics design supervisor production manager work location factor see the original post for full details",
+   "ln": [
+    "department production graphics design",
+    "gofere sportswear manufacturing plc",
+    "job title graphics design",
+    "job type on site permanent full time",
+    "reports to graphics design supervisor production manager",
+    "sportswear graphic designer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T08:00:29.914151+00:00",
-  "ethiojobsofficial": "2026-12-24T08:00:29.914151+00:00",
-  "ethreporterjobs": "2026-12-24T08:00:29.914151+00:00",
-  "freelance_ethio": "2026-12-24T08:00:29.914151+00:00",
-  "geezjobs_ethiopia": "2026-12-24T08:00:29.914151+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T08:00:29.914151+00:00",
-  "Ethiojobs2000": "2026-12-24T08:00:29.914151+00:00",
-  "Ethiojobshubs": "2026-12-24T08:00:29.914151+00:00",
-  "ethio_job_vacancy1": "2026-12-24T08:00:29.914151+00:00",
-  "sera7": "2026-12-24T08:00:29.914151+00:00",
-  "vacancyforallethio": "2026-12-24T08:00:29.914151+00:00",
-  "josad_software": "2026-12-24T08:00:29.914151+00:00",
-  "michujobs": "2026-12-24T08:00:29.914151+00:00",
-  "ngojobethiopia": "2026-12-24T08:00:29.914151+00:00",
-  "ngovacancy": "2026-12-24T08:00:29.914151+00:00",
-  "vacancy3": "2026-12-24T08:00:29.914151+00:00",
-  "melat_nigussie_16": "2026-12-24T08:00:29.914151+00:00"
+  "etcareersjobs": "2026-12-24T08:10:26.165140+00:00",
+  "ethiojobsofficial": "2026-12-24T08:10:26.165140+00:00",
+  "ethreporterjobs": "2026-12-24T08:10:26.165140+00:00",
+  "freelance_ethio": "2026-12-24T08:10:26.165140+00:00",
+  "geezjobs_ethiopia": "2026-12-24T08:10:26.165140+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T08:10:26.165140+00:00",
+  "Ethiojobs2000": "2026-12-24T08:10:26.165140+00:00",
+  "Ethiojobshubs": "2026-12-24T08:10:26.165140+00:00",
+  "ethio_job_vacancy1": "2026-12-24T08:10:26.165140+00:00",
+  "sera7": "2026-12-24T08:10:26.165140+00:00",
+  "vacancyforallethio": "2026-12-24T08:10:26.165140+00:00",
+  "josad_software": "2026-12-24T08:10:26.165140+00:00",
+  "michujobs": "2026-12-24T08:10:26.165140+00:00",
+  "ngojobethiopia": "2026-12-24T08:10:26.165140+00:00",
+  "ngovacancy": "2026-12-24T08:10:26.165140+00:00",
+  "vacancy3": "2026-12-24T08:10:26.165140+00:00",
+  "melat_nigussie_16": "2026-12-24T08:10:26.165140+00:00"
  },
  "alerted": {},
  "live": [
@@ -19835,6 +19841,58 @@
    "pl": "Addis Ababa",
    "tg": "#Design #AddisAbaba",
    "sc": "geezjobs_ethiopia",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 252,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Telecom Engineer- On Behalf of Our client",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 626,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Telecom Engineer- On Behalf of Our client",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 253,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Graphics design",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 627,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Graphics design",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #Management #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
   }
