@@ -3,10 +3,10 @@
   "etcareersjobs": 3737,
   "ethiojobsofficial": 19006,
   "ethreporterjobs": 4092,
-  "freelance_ethio": 109898,
+  "freelance_ethio": 109900,
   "geezjobs_ethiopia": 26777,
   "Ethiojob1Vacancy": 45697,
-  "Ethiojobs2000": 67108,
+  "Ethiojobs2000": 67109,
   "Ethiojobshubs": 33960,
   "ethio_job_vacancy1": 23050,
   "sera7": 28841,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2900
  },
  "posted": [
-  {
-   "t": "2026-12-21T11:30:27.222701+00:00",
-   "tn": "junior sales person",
-   "bn": "junior sales person at amg holdings categories management sales marketing location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements requirements education level ba degree in marketing management business management or in any related field of studymain role of the job holder sells products or services directly to consumers relevant experience minimum of 1 year relevant experience",
-   "ln": [
-    "at amg holdings",
-    "career level junior level 1 3 years",
-    "categories management sales marketing",
-    "junior sales person",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T11:30:27.222701+00:00",
-   "tn": "experienced sale manager",
-   "bn": "experienced sale manager at hong kong zhiyuan bajaj manufacturing one member plc categories sales marketing location addis ababa deadline jan 21 2027 career level mid level 3 5 years number of people required 5 requirements worked on bajaj sale",
-   "ln": [
-    "at hong kong zhiyuan bajaj manufacturing one member plc",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "number of people required 5",
-    "worked on bajaj sale"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T11:30:27.222701+00:00",
    "tn": "brand promoter event facilitator part time contractual",
@@ -5830,26 +5800,56 @@
    "ct": [],
    "src": "Ethiojobs2000",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T09:10:21.939055+00:00",
+   "tn": "quantity surveyor qs",
+   "bn": "job title quantity surveyor qs job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description we are seeking a detail oriented consultant quantity surveyor pqs to represent our clients financial and commercial interests across the full project lifecycle from early feasibility studies throug see the original post for full details amibara properties real estate verified company",
+   "ln": [
+    "amibara properties real estate",
+    "job title quantity surveyor qs",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T09:10:21.939055+00:00",
+   "tn": "midwife",
+   "bn": "job title midwife job type on site permanent full time work location shashamane ethiopia salary compensation 15 000 etb monthly deadline january 15th 2027 description attending labor and delivery postnatal care monitoring post operative patients providing varieties of family planning options antenatal follow up immunization",
+   "ln": [
+    "antenatal follow up",
+    "attending labor and delivery",
+    "job title midwife",
+    "job type on site permanent full time",
+    "monitoring post operative patients",
+    "postnatal care",
+    "providing varieties of family planning options"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T09:00:29.615090+00:00",
-  "ethiojobsofficial": "2026-12-24T09:00:29.615090+00:00",
-  "ethreporterjobs": "2026-12-24T09:00:29.615090+00:00",
-  "freelance_ethio": "2026-12-24T09:00:29.615090+00:00",
-  "geezjobs_ethiopia": "2026-12-24T09:00:29.615090+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T09:00:29.615090+00:00",
-  "Ethiojobs2000": "2026-12-24T09:00:29.615090+00:00",
-  "Ethiojobshubs": "2026-12-24T09:00:29.615090+00:00",
-  "ethio_job_vacancy1": "2026-12-24T09:00:29.615090+00:00",
-  "sera7": "2026-12-24T09:00:29.615090+00:00",
-  "vacancyforallethio": "2026-12-24T09:00:29.615090+00:00",
-  "josad_software": "2026-12-24T09:00:29.615090+00:00",
-  "michujobs": "2026-12-24T09:00:29.615090+00:00",
-  "ngojobethiopia": "2026-12-24T09:00:29.615090+00:00",
-  "ngovacancy": "2026-12-24T09:00:29.615090+00:00",
-  "vacancy3": "2026-12-24T09:00:29.615090+00:00",
-  "melat_nigussie_16": "2026-12-24T09:00:29.615090+00:00"
+  "etcareersjobs": "2026-12-24T09:10:21.939055+00:00",
+  "ethiojobsofficial": "2026-12-24T09:10:21.939055+00:00",
+  "ethreporterjobs": "2026-12-24T09:10:21.939055+00:00",
+  "freelance_ethio": "2026-12-24T09:10:21.939055+00:00",
+  "geezjobs_ethiopia": "2026-12-24T09:10:21.939055+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T09:10:21.939055+00:00",
+  "Ethiojobs2000": "2026-12-24T09:10:21.939055+00:00",
+  "Ethiojobshubs": "2026-12-24T09:10:21.939055+00:00",
+  "ethio_job_vacancy1": "2026-12-24T09:10:21.939055+00:00",
+  "sera7": "2026-12-24T09:10:21.939055+00:00",
+  "vacancyforallethio": "2026-12-24T09:10:21.939055+00:00",
+  "josad_software": "2026-12-24T09:10:21.939055+00:00",
+  "michujobs": "2026-12-24T09:10:21.939055+00:00",
+  "ngojobethiopia": "2026-12-24T09:10:21.939055+00:00",
+  "ngovacancy": "2026-12-24T09:10:21.939055+00:00",
+  "vacancy3": "2026-12-24T09:10:21.939055+00:00",
+  "melat_nigussie_16": "2026-12-24T09:10:21.939055+00:00"
  },
  "alerted": {},
  "live": [
@@ -20282,6 +20282,58 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 260,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Quantity Surveyor (QS)",
+   "em": "Amibara properties Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 645,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Quantity Surveyor (QS)",
+   "em": "Amibara properties Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 123,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Midwife",
+   "em": "",
+   "pl": "Shashamane, Ethiopia",
+   "tg": "#Midwife #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 646,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Midwife",
+   "em": "",
+   "pl": "Shashamane, Ethiopia",
+   "tg": "#Midwife #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
