@@ -3,12 +3,12 @@
   "etcareersjobs": 3743,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109948,
+  "freelance_ethio": 109949,
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
   "Ethiojobshubs": 33962,
-  "ethio_job_vacancy1": 23055,
+  "ethio_job_vacancy1": 23056,
   "sera7": 28842,
   "vacancyforallethio": 14662,
   "josad_software": 5938,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T17:10:27.076573+00:00",
-   "tn": "dashen bank multiple job vacancies 2026",
-   "bn": "dashen bank multiple job vacancies 2026 available positions 1 control room operator 2 cash service attendant qualifications diploma level iv 10 3 relevant fields experience minimum 2 years locations addis ababa wolaita district branches deadline december 31 2026 apply see details https etcareers com jobs dashen bank job vacancy 2026 multiple positions 6aa32e70",
-   "ln": [
-    "available positions",
-    "cash service attendant",
-    "control room operator"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T17:10:27.076573+00:00",
    "tn": "ethiopian red cross society ercs job vacancy announcement",
@@ -5839,26 +5826,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T16:10:48.006852+00:00",
+   "tn": "",
+   "bn": "deadline december 30 2026 ahadu bank would like to invite qualified candidates for the following position position 1 customer service officer ii position 2 receptionist position 3 sr treasury and fund management officer position 4 principal credit analysis appraisal officer position 5 manager partnership msme support division how to apply online https ethiojobshub com ahadu bank new vacancy 11",
+   "ln": [
+    "customer service officer ii",
+    "manager partnership msme support division",
+    "principal credit analysis appraisal officer",
+    "sr treasury and fund management officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T16:00:56.898249+00:00",
-  "ethiojobsofficial": "2026-12-24T16:00:56.898249+00:00",
-  "ethreporterjobs": "2026-12-24T16:00:56.898249+00:00",
-  "freelance_ethio": "2026-12-24T16:00:56.898249+00:00",
-  "geezjobs_ethiopia": "2026-12-24T16:00:56.898249+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T16:00:56.898249+00:00",
-  "Ethiojobs2000": "2026-12-24T16:00:56.898249+00:00",
-  "Ethiojobshubs": "2026-12-24T16:00:56.898249+00:00",
-  "ethio_job_vacancy1": "2026-12-24T16:00:56.898249+00:00",
-  "sera7": "2026-12-24T16:00:56.898249+00:00",
-  "vacancyforallethio": "2026-12-24T16:00:56.898249+00:00",
-  "josad_software": "2026-12-24T16:00:56.898249+00:00",
-  "michujobs": "2026-12-24T16:00:56.898249+00:00",
-  "ngojobethiopia": "2026-12-24T16:00:56.898249+00:00",
-  "ngovacancy": "2026-12-24T16:00:56.898249+00:00",
-  "vacancy3": "2026-12-24T16:00:56.898249+00:00",
-  "melat_nigussie_16": "2026-12-24T16:00:56.898249+00:00"
+  "etcareersjobs": "2026-12-24T16:10:48.006852+00:00",
+  "ethiojobsofficial": "2026-12-24T16:10:48.006852+00:00",
+  "ethreporterjobs": "2026-12-24T16:10:48.006852+00:00",
+  "freelance_ethio": "2026-12-24T16:10:48.006852+00:00",
+  "geezjobs_ethiopia": "2026-12-24T16:10:48.006852+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T16:10:48.006852+00:00",
+  "Ethiojobs2000": "2026-12-24T16:10:48.006852+00:00",
+  "Ethiojobshubs": "2026-12-24T16:10:48.006852+00:00",
+  "ethio_job_vacancy1": "2026-12-24T16:10:48.006852+00:00",
+  "sera7": "2026-12-24T16:10:48.006852+00:00",
+  "vacancyforallethio": "2026-12-24T16:10:48.006852+00:00",
+  "josad_software": "2026-12-24T16:10:48.006852+00:00",
+  "michujobs": "2026-12-24T16:10:48.006852+00:00",
+  "ngojobethiopia": "2026-12-24T16:10:48.006852+00:00",
+  "ngovacancy": "2026-12-24T16:10:48.006852+00:00",
+  "vacancy3": "2026-12-24T16:10:48.006852+00:00",
+  "melat_nigussie_16": "2026-12-24T16:10:48.006852+00:00"
  },
  "alerted": {},
  "live": [
@@ -22007,6 +22008,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 667,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "አሀዱ ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Ahadu Bank",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 718,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "አሀዱ ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Ahadu Bank",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
