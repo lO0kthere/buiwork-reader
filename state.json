@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3743,
-  "ethiojobsofficial": 19035,
+  "ethiojobsofficial": 19036,
   "ethreporterjobs": 4093,
   "freelance_ethio": 109938,
-  "geezjobs_ethiopia": 26782,
+  "geezjobs_ethiopia": 26783,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
   "Ethiojobshubs": 33962,
-  "ethio_job_vacancy1": 23053,
+  "ethio_job_vacancy1": 23054,
   "sera7": 28842,
   "vacancyforallethio": 14660,
   "josad_software": 5938,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T16:00:50.810508+00:00",
-   "tn": "arabic speaking customer care",
-   "bn": "job title arabic speaking customer care job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description we are looking for a professional and customer oriented arabic speaking customer care officer to assist clients with saudi visa processing and related services requirements must be fluent in ara see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title arabic speaking customer care",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T16:10:22.022792+00:00",
    "tn": "kb academy multiple job vacancies 2026",
@@ -5830,26 +5817,41 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-24T14:10:22.200327+00:00",
+   "tn": "environmental and agro processing technology specialist",
+   "bn": "environmental and agro processing technology specialist at organization for women in self employment categories environment naturalresource naturalsciences location addis ababa deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements qualifications master s degree in environmental engineering environmental science agro processing engineering food science and technology agricultural engineering industrial engineering or a related field at least five years of rel",
+   "ln": [
+    "at organization for women in self employment",
+    "career level senior 5 8 years",
+    "categories environment naturalresource naturalsciences",
+    "environmental and agro processing technology specialist",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T14:00:33.083473+00:00",
-  "ethiojobsofficial": "2026-12-24T14:00:33.083473+00:00",
-  "ethreporterjobs": "2026-12-24T14:00:33.083473+00:00",
-  "freelance_ethio": "2026-12-24T14:00:33.083473+00:00",
-  "geezjobs_ethiopia": "2026-12-24T14:00:33.083473+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T14:00:33.083473+00:00",
-  "Ethiojobs2000": "2026-12-24T14:00:33.083473+00:00",
-  "Ethiojobshubs": "2026-12-24T14:00:33.083473+00:00",
-  "ethio_job_vacancy1": "2026-12-24T14:00:33.083473+00:00",
-  "sera7": "2026-12-24T14:00:33.083473+00:00",
-  "vacancyforallethio": "2026-12-24T14:00:33.083473+00:00",
-  "josad_software": "2026-12-24T14:00:33.083473+00:00",
-  "michujobs": "2026-12-24T14:00:33.083473+00:00",
-  "ngojobethiopia": "2026-12-24T14:00:33.083473+00:00",
-  "ngovacancy": "2026-12-24T14:00:33.083473+00:00",
-  "vacancy3": "2026-12-24T14:00:33.083473+00:00",
-  "melat_nigussie_16": "2026-12-24T14:00:33.083473+00:00"
+  "etcareersjobs": "2026-12-24T14:10:22.200327+00:00",
+  "ethiojobsofficial": "2026-12-24T14:10:22.200327+00:00",
+  "ethreporterjobs": "2026-12-24T14:10:22.200327+00:00",
+  "freelance_ethio": "2026-12-24T14:10:22.200327+00:00",
+  "geezjobs_ethiopia": "2026-12-24T14:10:22.200327+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T14:10:22.200327+00:00",
+  "Ethiojobs2000": "2026-12-24T14:10:22.200327+00:00",
+  "Ethiojobshubs": "2026-12-24T14:10:22.200327+00:00",
+  "ethio_job_vacancy1": "2026-12-24T14:10:22.200327+00:00",
+  "sera7": "2026-12-24T14:10:22.200327+00:00",
+  "vacancyforallethio": "2026-12-24T14:10:22.200327+00:00",
+  "josad_software": "2026-12-24T14:10:22.200327+00:00",
+  "michujobs": "2026-12-24T14:10:22.200327+00:00",
+  "ngojobethiopia": "2026-12-24T14:10:22.200327+00:00",
+  "ngovacancy": "2026-12-24T14:10:22.200327+00:00",
+  "vacancy3": "2026-12-24T14:10:22.200327+00:00",
+  "melat_nigussie_16": "2026-12-24T14:10:22.200327+00:00"
  },
  "alerted": {},
  "live": [
@@ -21790,6 +21792,32 @@
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 273,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Environmental and Agro-Processing Technology Specialist",
+   "em": "Organization For Women in Self Employment",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 709,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Environmental and Agro-Processing Technology Specialist",
+   "em": "Organization For Women in Self Employment",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
