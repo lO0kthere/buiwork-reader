@@ -3,7 +3,7 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109949,
+  "freelance_ethio": 109950,
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T17:30:26.658536+00:00",
-   "tn": "senior software engineer",
-   "bn": "senior software engineer company extreme technologies plc deadline dec 24 2026 hiring senior software engineer python django on site addis ababa a new software venture in addis ababa is building an enterprise platform for cyber security services we are looking for a senior engineer to join our team to build this platform from its core with security designed from the ground up what you will do design and buil linkedin senior software engineer josad tech jobs",
-   "ln": [
-    "design and buil",
-    "linkedin senior software engineer josad tech jobs",
-    "senior software engineer",
-    "what you will do"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-21T17:40:24.108251+00:00",
    "tn": "0 50 positions zamzam bank vacancy internship program",
@@ -5837,26 +5823,38 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-24T16:30:47.154492+00:00",
+   "tn": "afaan oromo speaking sales",
+   "bn": "job title afaan oromo speaking sales job type remote part time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are hiring part time sales representative afaan oromo speaker futurex education consultancy is looking for a friendly energetic and motivated sales representative to help us connect with scho see the original post for full details",
+   "ln": [
+    "job title afaan oromo speaking sales",
+    "job type remote part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T16:20:46.567455+00:00",
-  "ethiojobsofficial": "2026-12-24T16:20:46.567455+00:00",
-  "ethreporterjobs": "2026-12-24T16:20:46.567455+00:00",
-  "freelance_ethio": "2026-12-24T16:20:46.567455+00:00",
-  "geezjobs_ethiopia": "2026-12-24T16:20:46.567455+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T16:20:46.567455+00:00",
-  "Ethiojobs2000": "2026-12-24T16:20:46.567455+00:00",
-  "Ethiojobshubs": "2026-12-24T16:20:46.567455+00:00",
-  "ethio_job_vacancy1": "2026-12-24T16:20:46.567455+00:00",
-  "sera7": "2026-12-24T16:20:46.567455+00:00",
-  "vacancyforallethio": "2026-12-24T16:20:46.567455+00:00",
-  "josad_software": "2026-12-24T16:20:46.567455+00:00",
-  "michujobs": "2026-12-24T16:20:46.567455+00:00",
-  "ngojobethiopia": "2026-12-24T16:20:46.567455+00:00",
-  "ngovacancy": "2026-12-24T16:20:46.567455+00:00",
-  "vacancy3": "2026-12-24T16:20:46.567455+00:00",
-  "melat_nigussie_16": "2026-12-24T16:20:46.567455+00:00"
+  "etcareersjobs": "2026-12-24T16:30:47.154492+00:00",
+  "ethiojobsofficial": "2026-12-24T16:30:47.154492+00:00",
+  "ethreporterjobs": "2026-12-24T16:30:47.154492+00:00",
+  "freelance_ethio": "2026-12-24T16:30:47.154492+00:00",
+  "geezjobs_ethiopia": "2026-12-24T16:30:47.154492+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T16:30:47.154492+00:00",
+  "Ethiojobs2000": "2026-12-24T16:30:47.154492+00:00",
+  "Ethiojobshubs": "2026-12-24T16:30:47.154492+00:00",
+  "ethio_job_vacancy1": "2026-12-24T16:30:47.154492+00:00",
+  "sera7": "2026-12-24T16:30:47.154492+00:00",
+  "vacancyforallethio": "2026-12-24T16:30:47.154492+00:00",
+  "josad_software": "2026-12-24T16:30:47.154492+00:00",
+  "michujobs": "2026-12-24T16:30:47.154492+00:00",
+  "ngojobethiopia": "2026-12-24T16:30:47.154492+00:00",
+  "ngovacancy": "2026-12-24T16:30:47.154492+00:00",
+  "vacancy3": "2026-12-24T16:30:47.154492+00:00",
+  "melat_nigussie_16": "2026-12-24T16:30:47.154492+00:00"
  },
  "alerted": {},
  "live": [
@@ -22029,6 +22027,32 @@
    "pl": "",
    "tg": "#CustomerService",
    "sc": "ethio_job_vacancy1",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 668,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Afaan Oromo speaking Sales",
+   "em": "FutureX Education Consultancy",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 720,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Afaan Oromo speaking Sales",
+   "em": "FutureX Education Consultancy",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
   }
