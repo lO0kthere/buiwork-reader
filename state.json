@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3743,
+  "etcareersjobs": 3744,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
   "freelance_ethio": 109949,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T17:10:27.076573+00:00",
-   "tn": "ethiopian red cross society ercs job vacancy announcement",
-   "bn": "ethiopian red cross society ercs job vacancy announcement position 1 administration procurement assistance for ccdhs qualification requirements second degree first degree in human resource management management procurement supply chain management 4 6 years relevant work experience terms of employment permanent after probation period place of work addis ababa salary as per the organization salary scale how to apply we invite candidates meeting the required qualifications to fill out online employ",
-   "ln": [
-    "1 administration procurement assistance for ccdhs",
-    "2 accountant for ccdhs",
-    "3 assistant store keeper warehouse clerk",
-    "place of work addis ababa",
-    "skills and competencies",
-    "terms of employment permanent after probation period",
-    "training in accounting software application"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-21T17:30:26.658536+00:00",
    "tn": "senior software engineer",
@@ -5840,26 +5823,40 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T16:20:46.567455+00:00",
+   "tn": "wagwago group 4 job vacancies 2026",
+   "bn": "wagwago group 4 job vacancies 2026 wagwago group and wanza express are hiring for the following positions 1 assistant technician 5 positions 2 technician 3 positions 3 junior accountant 4 driver locations gelan city and addis ababa qualifications tvet bachelor s degree or grade 10 and above depending on the position experience no experience required for assistant technician other positions require relevant experience apply see details https etcareers com jobs wagwago group multiple job vacancies",
+   "ln": [
+    "assistant technician 5 positions",
+    "junior accountant",
+    "share these opportunities with qualified candidates",
+    "technician 3 positions"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T16:10:48.006852+00:00",
-  "ethiojobsofficial": "2026-12-24T16:10:48.006852+00:00",
-  "ethreporterjobs": "2026-12-24T16:10:48.006852+00:00",
-  "freelance_ethio": "2026-12-24T16:10:48.006852+00:00",
-  "geezjobs_ethiopia": "2026-12-24T16:10:48.006852+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T16:10:48.006852+00:00",
-  "Ethiojobs2000": "2026-12-24T16:10:48.006852+00:00",
-  "Ethiojobshubs": "2026-12-24T16:10:48.006852+00:00",
-  "ethio_job_vacancy1": "2026-12-24T16:10:48.006852+00:00",
-  "sera7": "2026-12-24T16:10:48.006852+00:00",
-  "vacancyforallethio": "2026-12-24T16:10:48.006852+00:00",
-  "josad_software": "2026-12-24T16:10:48.006852+00:00",
-  "michujobs": "2026-12-24T16:10:48.006852+00:00",
-  "ngojobethiopia": "2026-12-24T16:10:48.006852+00:00",
-  "ngovacancy": "2026-12-24T16:10:48.006852+00:00",
-  "vacancy3": "2026-12-24T16:10:48.006852+00:00",
-  "melat_nigussie_16": "2026-12-24T16:10:48.006852+00:00"
+  "etcareersjobs": "2026-12-24T16:20:46.567455+00:00",
+  "ethiojobsofficial": "2026-12-24T16:20:46.567455+00:00",
+  "ethreporterjobs": "2026-12-24T16:20:46.567455+00:00",
+  "freelance_ethio": "2026-12-24T16:20:46.567455+00:00",
+  "geezjobs_ethiopia": "2026-12-24T16:20:46.567455+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T16:20:46.567455+00:00",
+  "Ethiojobs2000": "2026-12-24T16:20:46.567455+00:00",
+  "Ethiojobshubs": "2026-12-24T16:20:46.567455+00:00",
+  "ethio_job_vacancy1": "2026-12-24T16:20:46.567455+00:00",
+  "sera7": "2026-12-24T16:20:46.567455+00:00",
+  "vacancyforallethio": "2026-12-24T16:20:46.567455+00:00",
+  "josad_software": "2026-12-24T16:20:46.567455+00:00",
+  "michujobs": "2026-12-24T16:20:46.567455+00:00",
+  "ngojobethiopia": "2026-12-24T16:20:46.567455+00:00",
+  "ngovacancy": "2026-12-24T16:20:46.567455+00:00",
+  "vacancy3": "2026-12-24T16:20:46.567455+00:00",
+  "melat_nigussie_16": "2026-12-24T16:20:46.567455+00:00"
  },
  "alerted": {},
  "live": [
