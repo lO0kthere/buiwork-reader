@@ -1,7 +1,7 @@
 {
  "last_id": {
-  "etcareersjobs": 3742,
-  "ethiojobsofficial": 19030,
+  "etcareersjobs": 3743,
+  "ethiojobsofficial": 19033,
   "ethreporterjobs": 4093,
   "freelance_ethio": 109934,
   "geezjobs_ethiopia": 26782,
@@ -19,41 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T14:40:20.806846+00:00",
-   "tn": "yegna microfinance job vacancy announcement",
-   "bn": "yegna microfinance job vacancy announcement positions 1 branch manager iii educational background ma b a degree in accounting finance economics management marketing business administration business management accounting banking finance or other related fields of study experience 3 5 years of experience out of which 1 year of experience in managerial position in banking or microfiance sector duty station addis ababa positions 2 customer service manager i educational background ba degree in market",
-   "ln": [
-    "duty station addis ababa",
-    "s 1 branch manager iii",
-    "s 2 customer service manager i",
-    "s 3 senior customer service officer cash",
-    "s 4 senior customer service officer",
-    "s 5 customer service officer",
-    "s 6 trainee officer"
-   ],
-   "ct": [
-    "talent.doc@yegnamicrofinance.com"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-21T14:50:23.508727+00:00",
-   "tn": "people operations associate",
-   "bn": "job title people operations associate job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities support daily people operations activities and ensure efficient execution of hr processes assist with employee onboarding orientation and integration respo see the original post for full details modeth outsource p l c verified company",
-   "ln": [
-    "assist with employee onboarding orientation and integration",
-    "job title people operations associate",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "modeth outsource p l c",
-    "respo see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T14:50:23.508727+00:00",
    "tn": "people operations liaison",
@@ -5837,26 +5802,51 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-24T13:20:25.435851+00:00",
+   "tn": "gebeta saccos 15 job vacancies 2026",
+   "bn": "gebeta saccos 15 job vacancies 2026 gebeta savings and credit cooperative society is hiring 15 marketing and sales professionals in addis ababa location addis ababa qualification bachelor s degree in marketing accounting finance business management or related fields experience 0 years fresh graduates can apply employment permanent full time deadline december 29 2026 apply see details https etcareers com jobs gebeta saccos 15 marketing and sales professional fresh graduate job vacanciies 82576f8b",
+   "ln": [
+    "employment permanent full time"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-24T13:20:25.435851+00:00",
+   "tn": "head of tour operations",
+   "bn": "head of tour operations at boston partners plc kuriftu resorts categories hotel hospitality travel tourism location addis ababa deadline dec 25 2026 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in tourism management hospitality management business administration or a related field minimum of 7 10 years of relevant experience in tourism travel or tour operations at least 3 years of proven experience in a managerial or leader",
+   "ln": [
+    "at boston partners plc kuriftu resorts",
+    "career level senior 5 8 years",
+    "head of tour operations",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T13:10:22.315247+00:00",
-  "ethiojobsofficial": "2026-12-24T13:10:22.315247+00:00",
-  "ethreporterjobs": "2026-12-24T13:10:22.315247+00:00",
-  "freelance_ethio": "2026-12-24T13:10:22.315247+00:00",
-  "geezjobs_ethiopia": "2026-12-24T13:10:22.315247+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T13:10:22.315247+00:00",
-  "Ethiojobs2000": "2026-12-24T13:10:22.315247+00:00",
-  "Ethiojobshubs": "2026-12-24T13:10:22.315247+00:00",
-  "ethio_job_vacancy1": "2026-12-24T13:10:22.315247+00:00",
-  "sera7": "2026-12-24T13:10:22.315247+00:00",
-  "vacancyforallethio": "2026-12-24T13:10:22.315247+00:00",
-  "josad_software": "2026-12-24T13:10:22.315247+00:00",
-  "michujobs": "2026-12-24T13:10:22.315247+00:00",
-  "ngojobethiopia": "2026-12-24T13:10:22.315247+00:00",
-  "ngovacancy": "2026-12-24T13:10:22.315247+00:00",
-  "vacancy3": "2026-12-24T13:10:22.315247+00:00",
-  "melat_nigussie_16": "2026-12-24T13:10:22.315247+00:00"
+  "etcareersjobs": "2026-12-24T13:20:25.435851+00:00",
+  "ethiojobsofficial": "2026-12-24T13:20:25.435851+00:00",
+  "ethreporterjobs": "2026-12-24T13:20:25.435851+00:00",
+  "freelance_ethio": "2026-12-24T13:20:25.435851+00:00",
+  "geezjobs_ethiopia": "2026-12-24T13:20:25.435851+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T13:20:25.435851+00:00",
+  "Ethiojobs2000": "2026-12-24T13:20:25.435851+00:00",
+  "Ethiojobshubs": "2026-12-24T13:20:25.435851+00:00",
+  "ethio_job_vacancy1": "2026-12-24T13:20:25.435851+00:00",
+  "sera7": "2026-12-24T13:20:25.435851+00:00",
+  "vacancyforallethio": "2026-12-24T13:20:25.435851+00:00",
+  "josad_software": "2026-12-24T13:20:25.435851+00:00",
+  "michujobs": "2026-12-24T13:20:25.435851+00:00",
+  "ngojobethiopia": "2026-12-24T13:20:25.435851+00:00",
+  "ngovacancy": "2026-12-24T13:20:25.435851+00:00",
+  "vacancy3": "2026-12-24T13:20:25.435851+00:00",
+  "melat_nigussie_16": "2026-12-24T13:20:25.435851+00:00"
  },
  "alerted": {},
  "live": [
@@ -21615,6 +21605,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 656,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Gebeta SACCOS – 15 Job Vacancies | 2026",
+   "em": "Gebeta SACCOS",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 701,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Gebeta SACCOS – 15 Job Vacancies | 2026",
+   "em": "Gebeta SACCOS",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 89,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Head of Tour Operations",
+   "em": "Boston Partners PLC / Kuriftu Resorts",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 702,
+   "k": "text",
+   "dl": "2026-12-25",
+   "ti": "Head of Tour Operations",
+   "em": "Boston Partners PLC / Kuriftu Resorts",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
