@@ -3,14 +3,14 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19040,
   "ethreporterjobs": 4093,
-  "freelance_ethio": 109951,
+  "freelance_ethio": 109952,
   "geezjobs_ethiopia": 26784,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67115,
   "Ethiojobshubs": 33962,
-  "ethio_job_vacancy1": 23056,
+  "ethio_job_vacancy1": 23057,
   "sera7": 28842,
-  "vacancyforallethio": 14662,
+  "vacancyforallethio": 14663,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-21T17:50:20.591253+00:00",
-   "tn": "chef assistant",
-   "bn": "job title chef assistant job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation 15 000 etb monthly deadline december 26th 2026 description main role is to cook noodles and chaofan be eager to learn experienced in noodles making or friend rice will be a big plus from 2am 2pm local time location must n see the original post for full details",
-   "ln": [
-    "applicants needed male",
-    "be eager to learn",
-    "from 2am 2pm local time",
-    "job title chef assistant",
-    "job type on site permanent full time",
-    "main role is to cook noodles and chaofan"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-21T18:40:26.319553+00:00",
-   "tn": "",
-   "bn": "deadline december 31 2026 dashen bank invites qualified applicants for following job positions position 1 control room operator qualifications college diploma or level iv tvet qualification in information technology computer science electronics or a related field minimum of two 2 years relevant experience position 2 cash service attendant qualifications 10 3 level iv diploma in accounting banking and finance related fields minimum of two 2 years relevant experience how to apply online https ethi",
-   "ln": [
-    "cash service attendant",
-    "control room operator",
-    "dashen bank invites qualified applicants for following job positions"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-21T19:00:32.134144+00:00",
    "tn": "zamzam bank s c job vacancies",
@@ -5838,26 +5809,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T17:20:31.642727+00:00",
+   "tn": "videographer editor",
+   "bn": "job title videographer editor job type hybrid part time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description about us phoenix language school is school which empowers individuals through transformative language education fostering global communication and culture understanding where we focus on real world see the original post for full details phoenix language school verified company",
+   "ln": [
+    "about us",
+    "job title videographer editor",
+    "job type hybrid part time",
+    "phoenix language school"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-24T17:20:31.642727+00:00",
+   "tn": "organization awaqi saving and credit cooperative society association ltd",
+   "bn": "hiring junior marketing officer organization awaqi saving and credit cooperative society association ltd location hawassa vacancies 10 qualification ba degree in marketing accounting economics or related field experience 0 years fresh graduate salary negotiable registration period tahsas 15 17 2019 e c 15 04 2019 17 04 2019 how to apply in person bring your non returnable educational credentials and copies to the registration office hawassa past traffic light on the road heading to mission cemet",
+   "ln": [
+    "hiring junior marketing officer",
+    "organization awaqi saving and credit cooperative society association ltd"
+   ],
+   "ct": [
+    "462213731",
+    "946698979",
+    "awaqisaccos@gmail.com"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-24T17:00:39.275214+00:00",
-  "ethiojobsofficial": "2026-12-24T17:00:39.275214+00:00",
-  "ethreporterjobs": "2026-12-24T17:00:39.275214+00:00",
-  "freelance_ethio": "2026-12-24T17:00:39.275214+00:00",
-  "geezjobs_ethiopia": "2026-12-24T17:00:39.275214+00:00",
-  "Ethiojob1Vacancy": "2026-12-24T17:00:39.275214+00:00",
-  "Ethiojobs2000": "2026-12-24T17:00:39.275214+00:00",
-  "Ethiojobshubs": "2026-12-24T17:00:39.275214+00:00",
-  "ethio_job_vacancy1": "2026-12-24T17:00:39.275214+00:00",
-  "sera7": "2026-12-24T17:00:39.275214+00:00",
-  "vacancyforallethio": "2026-12-24T17:00:39.275214+00:00",
-  "josad_software": "2026-12-24T17:00:39.275214+00:00",
-  "michujobs": "2026-12-24T17:00:39.275214+00:00",
-  "ngojobethiopia": "2026-12-24T17:00:39.275214+00:00",
-  "ngovacancy": "2026-12-24T17:00:39.275214+00:00",
-  "vacancy3": "2026-12-24T17:00:39.275214+00:00",
-  "melat_nigussie_16": "2026-12-24T17:00:39.275214+00:00"
+  "etcareersjobs": "2026-12-24T17:20:31.642727+00:00",
+  "ethiojobsofficial": "2026-12-24T17:20:31.642727+00:00",
+  "ethreporterjobs": "2026-12-24T17:20:31.642727+00:00",
+  "freelance_ethio": "2026-12-24T17:20:31.642727+00:00",
+  "geezjobs_ethiopia": "2026-12-24T17:20:31.642727+00:00",
+  "Ethiojob1Vacancy": "2026-12-24T17:20:31.642727+00:00",
+  "Ethiojobs2000": "2026-12-24T17:20:31.642727+00:00",
+  "Ethiojobshubs": "2026-12-24T17:20:31.642727+00:00",
+  "ethio_job_vacancy1": "2026-12-24T17:20:31.642727+00:00",
+  "sera7": "2026-12-24T17:20:31.642727+00:00",
+  "vacancyforallethio": "2026-12-24T17:20:31.642727+00:00",
+  "josad_software": "2026-12-24T17:20:31.642727+00:00",
+  "michujobs": "2026-12-24T17:20:31.642727+00:00",
+  "ngojobethiopia": "2026-12-24T17:20:31.642727+00:00",
+  "ngovacancy": "2026-12-24T17:20:31.642727+00:00",
+  "vacancy3": "2026-12-24T17:20:31.642727+00:00",
+  "melat_nigussie_16": "2026-12-24T17:20:31.642727+00:00"
  },
  "alerted": {},
  "live": [
@@ -22081,6 +22082,32 @@
    "em": "Orvion Trading PLC",
    "pl": "Addis Ababa",
    "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 278,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Videographer & Editor",
+   "em": "Phoenix Language School",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "24 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 722,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Videographer & Editor",
+   "em": "Phoenix Language School",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
    "f": "@buiwork_tech"
