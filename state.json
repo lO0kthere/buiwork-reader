@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19081,
+  "ethiojobsofficial": 19083,
   "ethreporterjobs": 4094,
   "freelance_ethio": 110000,
   "geezjobs_ethiopia": 26794,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T11:20:25.354056+00:00",
-   "tn": "office manager",
-   "bn": "job title office manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 28th 2026 description about us kal psychological services is a psychology and psychotherapy practice in addis ababa we support individuals couples families and companies through therapy assessment online sessions cor see the original post for full details kal psychological services verified company",
-   "ln": [
-    "about us",
-    "applicants needed female",
-    "job title office manager",
-    "job type on site permanent full time",
-    "kal psychological services"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T11:40:21.845217+00:00",
-   "tn": "general manager",
-   "bn": "general manager at united steel and metal industry plc usmi categories engineering location mekelle deadline jan 01 2027 career level executive vp director experience level 5 8 years number of people required 1 requirements qualification and experiencesecond or first degree in metal technology mechanical electrical engineering metallurgy14 or 16 years relevant experience out of which 2 or 4 years in a managerial position s",
-   "ln": [
-    "at united steel and metal industry plc usmi",
-    "career level executive vp director",
-    "categories engineering",
-    "general manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T11:40:21.845217+00:00",
    "tn": "sr planning monitoring officer",
@@ -5836,11 +5806,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T11:50:36.043629+00:00",
+   "tn": "finance and investment manager",
+   "bn": "finance and investment manager at pagumen tour and travel s c categories accounting finance location addis ababa deadline jan 01 2027 career level executive vp director number of people required 1 requirements qualification ba degree in accounting accounting and finance or ma degree in accounting accounting and finance and related fields experience at least 10 years of relevant work experience including a minimum of 5 years in a finance manager or head of finance position practical experience in",
+   "ln": [
+    "at pagumen tour and travel s c",
+    "career level executive vp director",
+    "categories accounting finance",
+    "finance and investment manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T11:50:36.043629+00:00",
+   "tn": "senior car rental transportation officer",
+   "bn": "senior car rental transportation officer at pagumen tour and travel s c categories engineering location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements job requirements minimum bsc degree in mechanical engineering or automotive engineering or b a in business related fields minimum of 5 years work experience in car rent or transport service or related management preferably in service giving sector ability to provide leadership communicates e",
+   "ln": [
+    "at pagumen tour and travel s c",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "number of people required 1",
+    "senior car rental transportation officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T11:40:27.698394+00:00",
-  "ethiojobsofficial": "2026-12-25T11:40:27.698394+00:00",
+  "etcareersjobs": "2026-12-25T11:50:36.043629+00:00",
+  "ethiojobsofficial": "2026-12-25T11:50:36.043629+00:00",
   "ethreporterjobs": "2026-12-25T11:40:27.698394+00:00",
   "freelance_ethio": "2026-12-25T11:40:27.698394+00:00",
   "geezjobs_ethiopia": "2026-12-25T11:40:27.698394+00:00",
@@ -22964,6 +22964,58 @@
    "pl": "Addis Ababa",
    "tg": "#ICT #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 714,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Finance and Investment Manager",
+   "em": "Pagumen Tour and Travel S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 793,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Finance and Investment Manager",
+   "em": "Pagumen Tour and Travel S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 290,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Senior Car Rental & Transportation Officer",
+   "em": "Pagumen Tour and Travel S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 794,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Senior Car Rental & Transportation Officer",
+   "em": "Pagumen Tour and Travel S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
   }
