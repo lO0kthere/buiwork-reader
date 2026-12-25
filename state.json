@@ -1,8 +1,8 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19097,
-  "ethreporterjobs": 4094,
+  "ethiojobsofficial": 19099,
+  "ethreporterjobs": 4095,
   "freelance_ethio": 110001,
   "geezjobs_ethiopia": 26797,
   "Ethiojob1Vacancy": 45697,
@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23067,
   "sera7": 28850,
-  "vacancyforallethio": 14673,
+  "vacancyforallethio": 14674,
   "josad_software": 5939,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T12:10:21.680955+00:00",
-   "tn": "senior mechanical engineer",
-   "bn": "senior mechanical engineer at ethiopian engineering corporation categories architecture construction engineering location addis ababa deadline dec 30 2026 career level senior 5 8 years experience level 5 8 years number of people required 3 requirements bachelor s degree in mechanical engineering or related field minimum 5 years of experience in mechanical coordination for building projects",
-   "ln": [
-    "at ethiopian engineering corporation",
-    "career level senior 5 8 years",
-    "categories architecture construction engineering",
-    "number of people required 3",
-    "senior mechanical engineer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T12:10:21.680955+00:00",
-   "tn": "ethiopian skylight hospitality group wanchi dandi ecotourism vacancy announcement",
-   "bn": "ethiopian skylight hospitality group wanchi dandi ecotourism vacancy announcement deadline december 26 2026 ethiopian skylight hotel vacancy at eco lodges position 1 utility worker steward position 2 commis ii position 3 public area attendant position 4 guest service agent room attendant position 5 laundry associate position 6 cctv operator position 7 guest service agent front desk multi skilled position 8 recreation attendant position 9 concierge bellman cart driver position 10 restaurant guest",
-   "ln": [
-    "cctv operator",
-    "chef de partie",
-    "commis i",
-    "commis ii",
-    "concierge bellman cart driver",
-    "engineering associate multi skilled",
-    "finance associate accountant",
-    "food beverage supervisor",
-    "guest service agent front desk multi skilled",
-    "guest service agent room attendant",
-    "guest service team leader tukuls",
-    "laundry associate",
-    "pool attendant",
-    "public area attendant",
-    "recreation attendant",
-    "restaurant guest service agent multi skilled",
-    "spa therapist",
-    "store officer cost control",
-    "utility worker steward"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-22T12:20:22.019532+00:00",
    "tn": "chief technology officer",
@@ -5831,26 +5787,51 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:20:22.793544+00:00",
+   "tn": "now hiring chemical industry corporation",
+   "bn": "now hiring chemical industry corporation chemical industry corporation is hiring view open roles for experienced professionals on reporter jobs categories accounting management location ethiopia available positions i your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert manufacturing",
+   "ln": [
+    "available positions",
+    "categories accounting management",
+    "find your perfect fit",
+    "now hiring chemical industry corporation",
+    "reporter jobs",
+    "reporterjobs jobsinethiopia jobalert manufacturing"
+   ],
+   "ct": [],
+   "src": "ethreporterjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:20:22.793544+00:00",
+   "tn": "bekelcha transport share company",
+   "bn": "bekelcha transport share company logistics and supplies management accounting accounting finance marketing management management international business business development economics logistics and supply system management",
+   "ln": [],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T12:10:22.328401+00:00",
-  "ethiojobsofficial": "2026-12-25T12:10:22.328401+00:00",
-  "ethreporterjobs": "2026-12-25T12:10:22.328401+00:00",
-  "freelance_ethio": "2026-12-25T12:10:22.328401+00:00",
-  "geezjobs_ethiopia": "2026-12-25T12:10:22.328401+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T12:10:22.328401+00:00",
-  "Ethiojobs2000": "2026-12-25T12:10:22.328401+00:00",
-  "Ethiojobshubs": "2026-12-25T12:10:22.328401+00:00",
-  "ethio_job_vacancy1": "2026-12-25T12:10:22.328401+00:00",
-  "sera7": "2026-12-25T12:10:22.328401+00:00",
-  "vacancyforallethio": "2026-12-25T12:10:22.328401+00:00",
-  "josad_software": "2026-12-25T12:10:22.328401+00:00",
-  "michujobs": "2026-12-25T12:10:22.328401+00:00",
-  "ngojobethiopia": "2026-12-25T12:10:22.328401+00:00",
-  "ngovacancy": "2026-12-25T12:10:22.328401+00:00",
-  "vacancy3": "2026-12-25T12:10:22.328401+00:00",
-  "melat_nigussie_16": "2026-12-25T12:10:22.328401+00:00"
+  "etcareersjobs": "2026-12-25T12:20:22.793544+00:00",
+  "ethiojobsofficial": "2026-12-25T12:20:22.793544+00:00",
+  "ethreporterjobs": "2026-12-25T12:20:22.793544+00:00",
+  "freelance_ethio": "2026-12-25T12:20:22.793544+00:00",
+  "geezjobs_ethiopia": "2026-12-25T12:20:22.793544+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T12:20:22.793544+00:00",
+  "Ethiojobs2000": "2026-12-25T12:20:22.793544+00:00",
+  "Ethiojobshubs": "2026-12-25T12:20:22.793544+00:00",
+  "ethio_job_vacancy1": "2026-12-25T12:20:22.793544+00:00",
+  "sera7": "2026-12-25T12:20:22.793544+00:00",
+  "vacancyforallethio": "2026-12-25T12:20:22.793544+00:00",
+  "josad_software": "2026-12-25T12:20:22.793544+00:00",
+  "michujobs": "2026-12-25T12:20:22.793544+00:00",
+  "ngojobethiopia": "2026-12-25T12:20:22.793544+00:00",
+  "ngovacancy": "2026-12-25T12:20:22.793544+00:00",
+  "vacancy3": "2026-12-25T12:20:22.793544+00:00",
+  "melat_nigussie_16": "2026-12-25T12:20:22.793544+00:00"
  },
  "alerted": {},
  "live": [
