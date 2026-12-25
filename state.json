@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3745,
+  "etcareersjobs": 3746,
   "ethiojobsofficial": 19068,
   "ethreporterjobs": 4094,
   "freelance_ethio": 109987,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T09:50:25.872382+00:00",
-   "tn": "general manager mk steel manufacturing plc",
-   "bn": "general manager mk steel manufacturing plc at talent search ethiojobs categories business administration businessdevelopment logistics transport supplychain management fmcg manufacturing location addis ababa with visits to manufacturing facilities deadline jan 01 2027 career level executive vp director experience level above 12 years requirements master s degree in business administration management engineering management or a related field is preferred bachelor s degree in business administrati",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level executive vp director",
-    "general manager mk steel manufacturing plc"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T09:50:25.872382+00:00",
    "tn": "junior liaison officer driver",
@@ -5835,26 +5822,42 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-25T10:30:48.891838+00:00",
+   "tn": "ethiopian construction works corporation ecwc 20 job vacancies",
+   "bn": "ethiopian construction works corporation ecwc 20 job vacancies fresh graduates 2025 2026 2 positions 1 junior environmental health safety officer 10 2 junior environmental engineer 10 head office projects no experience required female applicants encouraged deadline december 31 2026 apply see details https etcareers com jobs ecwc 20 job vacancies for fresh graduates 57ebeae0",
+   "ln": [
+    "2 positions",
+    "female applicants encouraged",
+    "fresh graduates 2025 2026",
+    "head office projects",
+    "junior environmental engineer 10",
+    "junior environmental health safety officer 10"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T10:20:33.311211+00:00",
-  "ethiojobsofficial": "2026-12-25T10:20:33.311211+00:00",
-  "ethreporterjobs": "2026-12-25T10:20:33.311211+00:00",
-  "freelance_ethio": "2026-12-25T10:20:33.311211+00:00",
-  "geezjobs_ethiopia": "2026-12-25T10:20:33.311211+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T10:20:33.311211+00:00",
-  "Ethiojobs2000": "2026-12-25T10:20:33.311211+00:00",
-  "Ethiojobshubs": "2026-12-25T10:20:33.311211+00:00",
-  "ethio_job_vacancy1": "2026-12-25T10:20:33.311211+00:00",
-  "sera7": "2026-12-25T10:20:33.311211+00:00",
-  "vacancyforallethio": "2026-12-25T10:20:33.311211+00:00",
-  "josad_software": "2026-12-25T10:20:33.311211+00:00",
-  "michujobs": "2026-12-25T10:20:33.311211+00:00",
-  "ngojobethiopia": "2026-12-25T10:20:33.311211+00:00",
-  "ngovacancy": "2026-12-25T10:20:33.311211+00:00",
-  "vacancy3": "2026-12-25T10:20:33.311211+00:00",
-  "melat_nigussie_16": "2026-12-25T10:20:33.311211+00:00"
+  "etcareersjobs": "2026-12-25T10:30:48.891838+00:00",
+  "ethiojobsofficial": "2026-12-25T10:30:48.891838+00:00",
+  "ethreporterjobs": "2026-12-25T10:30:48.891838+00:00",
+  "freelance_ethio": "2026-12-25T10:30:48.891838+00:00",
+  "geezjobs_ethiopia": "2026-12-25T10:30:48.891838+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T10:30:48.891838+00:00",
+  "Ethiojobs2000": "2026-12-25T10:30:48.891838+00:00",
+  "Ethiojobshubs": "2026-12-25T10:30:48.891838+00:00",
+  "ethio_job_vacancy1": "2026-12-25T10:30:48.891838+00:00",
+  "sera7": "2026-12-25T10:30:48.891838+00:00",
+  "vacancyforallethio": "2026-12-25T10:30:48.891838+00:00",
+  "josad_software": "2026-12-25T10:30:48.891838+00:00",
+  "michujobs": "2026-12-25T10:30:48.891838+00:00",
+  "ngojobethiopia": "2026-12-25T10:30:48.891838+00:00",
+  "ngovacancy": "2026-12-25T10:30:48.891838+00:00",
+  "vacancy3": "2026-12-25T10:30:48.891838+00:00",
+  "melat_nigussie_16": "2026-12-25T10:30:48.891838+00:00"
  },
  "alerted": {},
  "live": [
@@ -22575,6 +22578,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "25 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 95,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Ethiopian Construction Works Corporation (ECWC) – 20 Job Vacancies",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "etcareersjobs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 778,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Ethiopian Construction Works Corporation (ECWC) – 20 Job Vacancies",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "etcareersjobs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
