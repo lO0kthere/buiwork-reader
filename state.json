@@ -3,9 +3,9 @@
   "etcareersjobs": 3746,
   "ethiojobsofficial": 19102,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110003,
-  "geezjobs_ethiopia": 26797,
-  "Ethiojob1Vacancy": 45697,
+  "freelance_ethio": 110004,
+  "geezjobs_ethiopia": 26798,
+  "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23067,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T12:30:27.931677+00:00",
-   "tn": "business development specialist",
-   "bn": "business development specialist at giz sequa ggmbh categories accounting finance economics location addis ababa deadline jan 03 2027 career level senior 5 8 years number of people required 1 requirements your qualification skillsuniversity degree in business administration finance economics health management or a related field a master s degree is an advantage strong financial modelling skills in excel including costing pricing projections and break even analysis excellent writing skills in engl",
-   "ln": [
-    "at giz sequa ggmbh",
-    "business development specialist",
-    "career level senior 5 8 years",
-    "categories accounting finance economics",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-22T12:40:29.238572+00:00",
    "tn": "project team leader",
@@ -5813,26 +5798,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T13:00:27.717031+00:00",
+   "tn": "senior contract engineer",
+   "bn": "job title senior contract engineer job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 14th 2027 description we re hiring site contract engineer site team 3 positions depth engineering contract solutions plc provides contract claims and dispute management services to the construction industry with a see the original post for full details depth engineering contract verified company",
+   "ln": [
+    "depth engineering contract",
+    "job title senior contract engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T12:30:28.528777+00:00",
-  "ethiojobsofficial": "2026-12-25T12:30:28.528777+00:00",
-  "ethreporterjobs": "2026-12-25T12:30:28.528777+00:00",
-  "freelance_ethio": "2026-12-25T12:30:28.528777+00:00",
-  "geezjobs_ethiopia": "2026-12-25T12:30:28.528777+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T12:30:28.528777+00:00",
-  "Ethiojobs2000": "2026-12-25T12:30:28.528777+00:00",
-  "Ethiojobshubs": "2026-12-25T12:30:28.528777+00:00",
-  "ethio_job_vacancy1": "2026-12-25T12:30:28.528777+00:00",
-  "sera7": "2026-12-25T12:30:28.528777+00:00",
-  "vacancyforallethio": "2026-12-25T12:30:28.528777+00:00",
-  "josad_software": "2026-12-25T12:30:28.528777+00:00",
-  "michujobs": "2026-12-25T12:30:28.528777+00:00",
-  "ngojobethiopia": "2026-12-25T12:30:28.528777+00:00",
-  "ngovacancy": "2026-12-25T12:30:28.528777+00:00",
-  "vacancy3": "2026-12-25T12:30:28.528777+00:00",
-  "melat_nigussie_16": "2026-12-25T12:30:28.528777+00:00"
+  "etcareersjobs": "2026-12-25T13:00:27.717031+00:00",
+  "ethiojobsofficial": "2026-12-25T13:00:27.717031+00:00",
+  "ethreporterjobs": "2026-12-25T13:00:27.717031+00:00",
+  "freelance_ethio": "2026-12-25T13:00:27.717031+00:00",
+  "geezjobs_ethiopia": "2026-12-25T13:00:27.717031+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T13:00:27.717031+00:00",
+  "Ethiojobs2000": "2026-12-25T13:00:27.717031+00:00",
+  "Ethiojobshubs": "2026-12-25T13:00:27.717031+00:00",
+  "ethio_job_vacancy1": "2026-12-25T13:00:27.717031+00:00",
+  "sera7": "2026-12-25T13:00:27.717031+00:00",
+  "vacancyforallethio": "2026-12-25T13:00:27.717031+00:00",
+  "josad_software": "2026-12-25T13:00:27.717031+00:00",
+  "michujobs": "2026-12-25T13:00:27.717031+00:00",
+  "ngojobethiopia": "2026-12-25T13:00:27.717031+00:00",
+  "ngovacancy": "2026-12-25T13:00:27.717031+00:00",
+  "vacancy3": "2026-12-25T13:00:27.717031+00:00",
+  "melat_nigussie_16": "2026-12-25T13:00:27.717031+00:00"
  },
  "alerted": {},
  "live": [
@@ -23330,6 +23328,32 @@
    "em": "MISESO INTERIOR DESIGN AND CONSTRUCTION PLC",
    "pl": "Addis Ababa",
    "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 293,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Senior Contract Engineer",
+   "em": "DEPTH ENGINEERING CONTRACT",
+   "pl": "Others, Ethiopia",
+   "tg": "#Engineering #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 810,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Senior Contract Engineer",
+   "em": "DEPTH ENGINEERING CONTRACT",
+   "pl": "Others, Ethiopia",
+   "tg": "#Engineering #Ethiopia",
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
