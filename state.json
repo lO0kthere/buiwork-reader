@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3744,
-  "ethiojobsofficial": 19050,
+  "ethiojobsofficial": 19051,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109964,
+  "freelance_ethio": 109967,
   "geezjobs_ethiopia": 26789,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67118,
   "Ethiojobshubs": 33974,
   "ethio_job_vacancy1": 23060,
   "sera7": 28850,
-  "vacancyforallethio": 14668,
+  "vacancyforallethio": 14669,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T07:20:24.082040+00:00",
-   "tn": "junior architectural model maker",
-   "bn": "job title junior architectural model maker job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description job description junior architectural model maker roha interior and architect plc is seeking a motivated junior architectural model maker to support the production of accurate and high quality physica see the original post for full details roha interior and architects plc verified company",
-   "ln": [
-    "job description junior architectural model maker",
-    "job title junior architectural model maker",
-    "job type on site permanent full time",
-    "roha interior and architects plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T07:30:22.081624+00:00",
    "tn": "administrative assistant",
@@ -5835,26 +5821,41 @@
    ],
    "src": "sera7",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T07:10:25.704219+00:00",
+   "tn": "sales and marketing officer",
+   "bn": "job title sales and marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description agabos garment is hiring a motivated and results driven sales and marketing officer main responsibilities find new customers and conduct field sales promote garment and printing service see the original post for full details agabos garment verified company",
+   "ln": [
+    "agabos garment",
+    "find new customers and conduct field sales",
+    "job title sales and marketing officer",
+    "job type on site permanent full time",
+    "main responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T07:00:49.664003+00:00",
-  "ethiojobsofficial": "2026-12-25T07:00:49.664003+00:00",
-  "ethreporterjobs": "2026-12-25T07:00:49.664003+00:00",
-  "freelance_ethio": "2026-12-25T07:00:49.664003+00:00",
-  "geezjobs_ethiopia": "2026-12-25T07:00:49.664003+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T07:00:49.664003+00:00",
-  "Ethiojobs2000": "2026-12-25T07:00:49.664003+00:00",
-  "Ethiojobshubs": "2026-12-25T07:00:49.664003+00:00",
-  "ethio_job_vacancy1": "2026-12-25T07:00:49.664003+00:00",
-  "sera7": "2026-12-25T07:00:49.664003+00:00",
-  "vacancyforallethio": "2026-12-25T07:00:49.664003+00:00",
-  "josad_software": "2026-12-25T07:00:49.664003+00:00",
-  "michujobs": "2026-12-25T07:00:49.664003+00:00",
-  "ngojobethiopia": "2026-12-25T07:00:49.664003+00:00",
-  "ngovacancy": "2026-12-25T07:00:49.664003+00:00",
-  "vacancy3": "2026-12-25T07:00:49.664003+00:00",
-  "melat_nigussie_16": "2026-12-25T07:00:49.664003+00:00"
+  "etcareersjobs": "2026-12-25T07:10:25.704219+00:00",
+  "ethiojobsofficial": "2026-12-25T07:10:25.704219+00:00",
+  "ethreporterjobs": "2026-12-25T07:10:25.704219+00:00",
+  "freelance_ethio": "2026-12-25T07:10:25.704219+00:00",
+  "geezjobs_ethiopia": "2026-12-25T07:10:25.704219+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T07:10:25.704219+00:00",
+  "Ethiojobs2000": "2026-12-25T07:10:25.704219+00:00",
+  "Ethiojobshubs": "2026-12-25T07:10:25.704219+00:00",
+  "ethio_job_vacancy1": "2026-12-25T07:10:25.704219+00:00",
+  "sera7": "2026-12-25T07:10:25.704219+00:00",
+  "vacancyforallethio": "2026-12-25T07:10:25.704219+00:00",
+  "josad_software": "2026-12-25T07:10:25.704219+00:00",
+  "michujobs": "2026-12-25T07:10:25.704219+00:00",
+  "ngojobethiopia": "2026-12-25T07:10:25.704219+00:00",
+  "ngovacancy": "2026-12-25T07:10:25.704219+00:00",
+  "vacancy3": "2026-12-25T07:10:25.704219+00:00",
+  "melat_nigussie_16": "2026-12-25T07:10:25.704219+00:00"
  },
  "alerted": {},
  "live": [
@@ -21767,6 +21768,32 @@
    "pl": "Addis Ababa",
    "tg": "#Banking #AddisAbaba",
    "sc": "sera7",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 688,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Sales and Marketing Officer",
+   "em": "AGABOS garment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 747,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Sales and Marketing Officer",
+   "em": "AGABOS garment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
