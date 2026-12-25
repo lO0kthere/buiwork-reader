@@ -3,12 +3,12 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19051,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109967,
+  "freelance_ethio": 109973,
   "geezjobs_ethiopia": 26789,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67118,
   "Ethiojobshubs": 33975,
-  "ethio_job_vacancy1": 23060,
+  "ethio_job_vacancy1": 23061,
   "sera7": 28850,
   "vacancyforallethio": 14669,
   "josad_software": 5938,
@@ -19,61 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T07:30:22.081624+00:00",
-   "tn": "freelance sales representative",
-   "bn": "job title freelance sales representative job type hybrid freelance work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 4th 2027 description trustview is a cybersecurity and technology consulting company specializing in security audits penetration testing and system development and implementation role responsibilities reach out to see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title freelance sales representative",
-    "job type hybrid freelance",
-    "role responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T07:40:27.040037+00:00",
-   "tn": "maintenance planner",
-   "bn": "maintenance planner at repi soap detergent plc categories engineering fmcg manufacturing location addis ababa deadline dec 28 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements qualification requirementsbsc msc degree mechanical or electrical engineering degree or equivalent degree3 6 years experience in a maintenance planner or maintenance role within manufacturing or fmcg industry",
-   "ln": [
-    "at repi soap detergent plc",
-    "career level mid level 3 5 years",
-    "categories engineering fmcg manufacturing",
-    "maintenance planner",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T07:40:27.040037+00:00",
-   "tn": "deputy chief financial officer deputy cfo",
-   "bn": "deputy chief financial officer deputy cfo at kerchanshe trading company categories accounting finance location addis ababa deadline dec 28 2026 career level senior executive c level number of people required 1 requirements qualification and skillseducationmaster s degree in accounting finance financial management business administration or a related field bachelor s degree in accounting finance or a related discipline experienceminimum of 12 15 years of progressive professional experience in fin",
-   "ln": [
-    "career level senior executive c level",
-    "categories accounting finance",
-    "deputy chief financial officer deputy cfo",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T07:40:27.040037+00:00",
-   "tn": "alem group job vacancy announcement",
-   "bn": "alem group job vacancy announcement deadline january 10 2027 alem group invites qualified competent and motivated candidates to apply for the following vacant positions position 1 senior accountant qualifications bachelor s degree in accounting finance or a related field minimum of 5 years of relevant work experience preferably in a senior accounting role position 2 it officer qualifications bachelor s degree in information technology computer science software engineering or a related field mini",
-   "ln": [
-    "it officer",
-    "senior accountant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T07:50:38.268720+00:00",
    "tn": "sales marketing representative asella metu assosa gambella harar addis ababa",
@@ -5832,26 +5777,87 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T07:40:21.219120+00:00",
+   "tn": "junior sales representative",
+   "bn": "job title junior sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline december 26th 2026 description vacancy announcement junior sales representative company maklos trader department sales marketing position junior sales representative employment type full time job summary maklos trader is loo see the original post for full details maklos trader verified company",
+   "ln": [
+    "department sales marketing",
+    "employment type full time",
+    "job summary",
+    "job title junior sales representative",
+    "job type on site permanent full time",
+    "junior sales representative",
+    "maklos trader"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T07:40:21.219120+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description sabon hotel is seeking a motivated and enthusiastic junior sales representative to join our dynamic team this entry level position is perfect for someone looking to kickstart their career in hospital see the original post for full details sabon hotel verified company",
+   "ln": [
+    "job title sales representative",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T07:40:21.219120+00:00",
+   "tn": "office engineer",
+   "bn": "job title office engineer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description technical drawing review boq preparation material management site coordination progress monitoring documentation cost control reporting",
+   "ln": [
+    "applicants needed female",
+    "boq preparation",
+    "cost control",
+    "job title office engineer",
+    "job type on site permanent full time",
+    "material management",
+    "progress monitoring",
+    "site coordination",
+    "technical drawing review"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T07:40:21.219120+00:00",
+   "tn": "national aviation college job vacancy",
+   "bn": "national aviation college job vacancy deadline december 30 2026 currently the college is seeking to fill the different position with competent and energetic individual on permanent condition position 1 cashier qualifications and experience previous experience as a cashier position 2 it system administrator qualifications and experience bsc degree in computer science position 3 cooperative training finance department head qualifications accounting and finance how to apply online https ethiojobshu",
+   "ln": [
+    "accounting and finance",
+    "cooperative training finance department head",
+    "it system administrator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T07:30:30.810541+00:00",
-  "ethiojobsofficial": "2026-12-25T07:30:30.810541+00:00",
-  "ethreporterjobs": "2026-12-25T07:30:30.810541+00:00",
-  "freelance_ethio": "2026-12-25T07:30:30.810541+00:00",
-  "geezjobs_ethiopia": "2026-12-25T07:30:30.810541+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T07:30:30.810541+00:00",
-  "Ethiojobs2000": "2026-12-25T07:30:30.810541+00:00",
-  "Ethiojobshubs": "2026-12-25T07:30:30.810541+00:00",
-  "ethio_job_vacancy1": "2026-12-25T07:30:30.810541+00:00",
-  "sera7": "2026-12-25T07:30:30.810541+00:00",
-  "vacancyforallethio": "2026-12-25T07:30:30.810541+00:00",
-  "josad_software": "2026-12-25T07:30:30.810541+00:00",
-  "michujobs": "2026-12-25T07:30:30.810541+00:00",
-  "ngojobethiopia": "2026-12-25T07:30:30.810541+00:00",
-  "ngovacancy": "2026-12-25T07:30:30.810541+00:00",
-  "vacancy3": "2026-12-25T07:30:30.810541+00:00",
-  "melat_nigussie_16": "2026-12-25T07:30:30.810541+00:00"
+  "etcareersjobs": "2026-12-25T07:40:21.219120+00:00",
+  "ethiojobsofficial": "2026-12-25T07:40:21.219120+00:00",
+  "ethreporterjobs": "2026-12-25T07:40:21.219120+00:00",
+  "freelance_ethio": "2026-12-25T07:40:21.219120+00:00",
+  "geezjobs_ethiopia": "2026-12-25T07:40:21.219120+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T07:40:21.219120+00:00",
+  "Ethiojobs2000": "2026-12-25T07:40:21.219120+00:00",
+  "Ethiojobshubs": "2026-12-25T07:40:21.219120+00:00",
+  "ethio_job_vacancy1": "2026-12-25T07:40:21.219120+00:00",
+  "sera7": "2026-12-25T07:40:21.219120+00:00",
+  "vacancyforallethio": "2026-12-25T07:40:21.219120+00:00",
+  "josad_software": "2026-12-25T07:40:21.219120+00:00",
+  "michujobs": "2026-12-25T07:40:21.219120+00:00",
+  "ngojobethiopia": "2026-12-25T07:40:21.219120+00:00",
+  "ngovacancy": "2026-12-25T07:40:21.219120+00:00",
+  "vacancy3": "2026-12-25T07:40:21.219120+00:00",
+  "melat_nigussie_16": "2026-12-25T07:40:21.219120+00:00"
  },
  "alerted": {},
  "live": [
@@ -21818,6 +21824,110 @@
    "sc": "Ethiojobshubs",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 690,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior sales representative",
+   "em": "Maklos Trader",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 749,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Junior sales representative",
+   "em": "Maklos Trader",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 691,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sales Representative",
+   "em": "Sabon Hotel",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 750,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sales Representative",
+   "em": "Sabon Hotel",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 281,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "OFFICE ENGINEER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 751,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "OFFICE ENGINEER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 282,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "National Aviation College Job Vacancy",
+   "em": "National Aviation College",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 752,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "National Aviation College Job Vacancy",
+   "em": "National Aviation College",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
