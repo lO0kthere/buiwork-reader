@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19105,
+  "ethiojobsofficial": 19108,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110006,
   "geezjobs_ethiopia": 26805,
@@ -9,7 +9,7 @@
   "Ethiojobs2000": 67124,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23068,
-  "sera7": 28852,
+  "sera7": 28855,
   "vacancyforallethio": 14674,
   "josad_software": 5939,
   "michujobs": 8325,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T13:10:29.237441+00:00",
-   "tn": "senior marketing research analyst",
-   "bn": "job title senior marketing research analyst job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 24th 2026 description senior market research analyst position summary the senior market research analyst gathers and analyzes market customer competitor and industry information to help the organization make informed bu see the original post for full details sungo solar importplc verified company",
-   "ln": [
-    "job title senior marketing research analyst",
-    "job type on site permanent full time",
-    "senior market research analyst",
-    "sungo solar importplc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T13:10:29.237441+00:00",
-   "tn": "social media content creator and host",
-   "bn": "job title social media content creator and host job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 8th 2027 description about the position we are looking for a creative confident and energetic social media content creator host to develop engaging digital content and represent our brand across social media platforms see the original post for full details vahid trading plc verified company",
-   "ln": [
-    "about the position",
-    "applicants needed female",
-    "job title social media content creator and host",
-    "job type on site permanent full time",
-    "vahid trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T13:10:29.237441+00:00",
    "tn": "accountant",
@@ -5817,26 +5788,58 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-25T14:00:28.714765+00:00",
+   "tn": "invitation for consultancy service",
+   "bn": "invitation for consultancy service at health poverty action t a health limited categories consultancy training development projectmanagement location addis ababa deadline jan 15 2027 career level senior 5 8 years number of people required 1 requirements interested consultants are encouraged to review the terms of reference tor carefully and ensure that their applications meet the specified requirements term of reference https docs google com document d 1jklaxbr5bnr1 lse pjr6xrqjh 6dnqz edit usp ",
+   "ln": [
+    "at health poverty action t a health limited",
+    "career level senior 5 8 years",
+    "categories consultancy training development projectmanagement",
+    "invitation for consultancy service",
+    "number of people required 1"
+   ],
+   "ct": [
+    "553400691"
+   ],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-25T14:00:28.714765+00:00",
+   "tn": "head of monitoring evaluation accountability and learning meal",
+   "bn": "head of monitoring evaluation accountability and learning meal at catholic caritas ethiopia harar categories naturalsciences socialsciences communityservice location dire dawa deadline dec 31 2026 career level senior executive c level number of people required 1 requirements required qualifications and experience education bachelor s or master s degree in monitoring and evaluation statistics development studies economics social sciences project management research methods or a related field addi",
+   "ln": [
+    "at catholic caritas ethiopia harar",
+    "career level senior executive c level",
+    "categories naturalsciences socialsciences communityservice",
+    "head of monitoring evaluation accountability and learning meal",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T13:50:27.666798+00:00",
-  "ethiojobsofficial": "2026-12-25T13:50:27.666798+00:00",
-  "ethreporterjobs": "2026-12-25T13:50:27.666798+00:00",
-  "freelance_ethio": "2026-12-25T13:50:27.666798+00:00",
-  "geezjobs_ethiopia": "2026-12-25T13:50:27.666798+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T13:50:27.666798+00:00",
-  "Ethiojobs2000": "2026-12-25T13:50:27.666798+00:00",
-  "Ethiojobshubs": "2026-12-25T13:50:27.666798+00:00",
-  "ethio_job_vacancy1": "2026-12-25T13:50:27.666798+00:00",
-  "sera7": "2026-12-25T13:50:27.666798+00:00",
-  "vacancyforallethio": "2026-12-25T13:50:27.666798+00:00",
-  "josad_software": "2026-12-25T13:50:27.666798+00:00",
-  "michujobs": "2026-12-25T13:50:27.666798+00:00",
-  "ngojobethiopia": "2026-12-25T13:50:27.666798+00:00",
-  "ngovacancy": "2026-12-25T13:50:27.666798+00:00",
-  "vacancy3": "2026-12-25T13:50:27.666798+00:00",
-  "melat_nigussie_16": "2026-12-25T13:50:27.666798+00:00"
+  "etcareersjobs": "2026-12-25T14:00:28.714765+00:00",
+  "ethiojobsofficial": "2026-12-25T14:00:28.714765+00:00",
+  "ethreporterjobs": "2026-12-25T14:00:28.714765+00:00",
+  "freelance_ethio": "2026-12-25T14:00:28.714765+00:00",
+  "geezjobs_ethiopia": "2026-12-25T14:00:28.714765+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T14:00:28.714765+00:00",
+  "Ethiojobs2000": "2026-12-25T14:00:28.714765+00:00",
+  "Ethiojobshubs": "2026-12-25T14:00:28.714765+00:00",
+  "ethio_job_vacancy1": "2026-12-25T14:00:28.714765+00:00",
+  "sera7": "2026-12-25T14:00:28.714765+00:00",
+  "vacancyforallethio": "2026-12-25T14:00:28.714765+00:00",
+  "josad_software": "2026-12-25T14:00:28.714765+00:00",
+  "michujobs": "2026-12-25T14:00:28.714765+00:00",
+  "ngojobethiopia": "2026-12-25T14:00:28.714765+00:00",
+  "ngovacancy": "2026-12-25T14:00:28.714765+00:00",
+  "vacancy3": "2026-12-25T14:00:28.714765+00:00",
+  "melat_nigussie_16": "2026-12-25T14:00:28.714765+00:00"
  },
  "alerted": {},
  "live": [
@@ -23465,6 +23468,58 @@
    "pl": "Addis Ababa",
    "tg": "#PublicHealth #AddisAbaba",
    "sc": "geezjobs_ethiopia",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 138,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Invitation for consultancy service",
+   "em": "Health Poverty Action (t/a Health Limited)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 815,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Invitation for consultancy service",
+   "em": "Health Poverty Action (t/a Health Limited)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 139,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Head of Monitoring, Evaluation, Accountability and Learning (MEAL",
+   "em": "CATHOLIC CARITAS ETHIOPIA-HARAR",
+   "pl": "Dire Dawa",
+   "tg": "#MEAL #Management #DireDawa",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 816,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Head of Monitoring, Evaluation, Accountability and Learning (MEAL",
+   "em": "CATHOLIC CARITAS ETHIOPIA-HARAR",
+   "pl": "Dire Dawa",
+   "tg": "#MEAL #Management #DireDawa",
+   "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
    "f": "@buiwork_health"
   }
