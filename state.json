@@ -3,14 +3,14 @@
   "etcareersjobs": 3746,
   "ethiojobsofficial": 19123,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110013,
+  "freelance_ethio": 110014,
   "geezjobs_ethiopia": 26807,
   "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67124,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23068,
   "sera7": 28855,
-  "vacancyforallethio": 14674,
+  "vacancyforallethio": 14675,
   "josad_software": 5939,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T14:00:52.267534+00:00",
-   "tn": "senior accountant",
-   "bn": "senior accountant at sojat flour manufacturing categories accounting finance location addis ababa deadline jan 05 2027 career level mid level 3 5 years number of people required 1 requirements qualifications and competenciesbachelor s degree in accounting accounting and finance or a related field typically 3 5 years of relevant accounting experience manufacturing inventory or cost accounting experience is strongly preferred working knowledge of ethiopian tax vat withholding payroll and pension c",
-   "ln": [
-    "at sojat flour manufacturing",
-    "career level mid level 3 5 years",
-    "categories accounting finance",
-    "number of people required 1",
-    "senior accountant"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T14:00:52.267534+00:00",
-   "tn": "business advisory associate",
-   "bn": "business advisory associate at harlis group categories management sales marketing location addis ababa deadline jan 10 2027 career level mid level 3 5 years number of people required 1 requirements minimum qualifications and competenciesunderstanding of b2b relationship management and the lifecycle of professional or consulting service assignments strong communication client coordination proposal follow up and organization skills ability to understand technical consulting outputs and communicate",
-   "ln": [
-    "at harlis group",
-    "business advisory associate",
-    "career level mid level 3 5 years",
-    "categories management sales marketing",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T14:10:24.198311+00:00",
    "tn": "freight specialist",
@@ -5822,26 +5792,57 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T15:00:42.897722+00:00",
+   "tn": "junior accountant construction sector",
+   "bn": "job title junior accountant construction sector job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description on behalf of our client doxa engineering we are inviting qualified and competent candidates to apply for the following position about the company doxa engineering is a company engaged in the engin see the original post for full details on point management solutions verified company",
+   "ln": [
+    "job title junior accountant construction sector",
+    "job type on site permanent full time",
+    "on point management solutions"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T15:00:42.897722+00:00",
+   "tn": "amhara bank vanacy",
+   "bn": "amhara bank vanacy 1 senior capital market investor relations officer place of work head office 2 hr business partner place of work addis ababa adama debre berhan dessie and gondar districts 3 collateral valuator place of work gondar district 4 junior capital market investor relations officer head office https vacancy amharabank com et https ethiojobs net",
+   "ln": [
+    "amhara bank vanacy",
+    "collateral valuator",
+    "head office",
+    "hr business partner",
+    "junior capital market investor relations officer",
+    "place of work gondar district",
+    "place of work head office",
+    "senior capital market investor relations officer"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T14:50:21.087441+00:00",
-  "ethiojobsofficial": "2026-12-25T14:50:21.087441+00:00",
-  "ethreporterjobs": "2026-12-25T14:50:21.087441+00:00",
-  "freelance_ethio": "2026-12-25T14:50:21.087441+00:00",
-  "geezjobs_ethiopia": "2026-12-25T14:50:21.087441+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T14:50:21.087441+00:00",
-  "Ethiojobs2000": "2026-12-25T14:50:21.087441+00:00",
-  "Ethiojobshubs": "2026-12-25T14:50:21.087441+00:00",
-  "ethio_job_vacancy1": "2026-12-25T14:50:21.087441+00:00",
-  "sera7": "2026-12-25T14:50:21.087441+00:00",
-  "vacancyforallethio": "2026-12-25T14:50:21.087441+00:00",
-  "josad_software": "2026-12-25T14:50:21.087441+00:00",
-  "michujobs": "2026-12-25T14:50:21.087441+00:00",
-  "ngojobethiopia": "2026-12-25T14:50:21.087441+00:00",
-  "ngovacancy": "2026-12-25T14:50:21.087441+00:00",
-  "vacancy3": "2026-12-25T14:50:21.087441+00:00",
-  "melat_nigussie_16": "2026-12-25T14:50:21.087441+00:00"
+  "etcareersjobs": "2026-12-25T15:00:42.897722+00:00",
+  "ethiojobsofficial": "2026-12-25T15:00:42.897722+00:00",
+  "ethreporterjobs": "2026-12-25T15:00:42.897722+00:00",
+  "freelance_ethio": "2026-12-25T15:00:42.897722+00:00",
+  "geezjobs_ethiopia": "2026-12-25T15:00:42.897722+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T15:00:42.897722+00:00",
+  "Ethiojobs2000": "2026-12-25T15:00:42.897722+00:00",
+  "Ethiojobshubs": "2026-12-25T15:00:42.897722+00:00",
+  "ethio_job_vacancy1": "2026-12-25T15:00:42.897722+00:00",
+  "sera7": "2026-12-25T15:00:42.897722+00:00",
+  "vacancyforallethio": "2026-12-25T15:00:42.897722+00:00",
+  "josad_software": "2026-12-25T15:00:42.897722+00:00",
+  "michujobs": "2026-12-25T15:00:42.897722+00:00",
+  "ngojobethiopia": "2026-12-25T15:00:42.897722+00:00",
+  "ngovacancy": "2026-12-25T15:00:42.897722+00:00",
+  "vacancy3": "2026-12-25T15:00:42.897722+00:00",
+  "melat_nigussie_16": "2026-12-25T15:00:42.897722+00:00"
  },
  "alerted": {},
  "live": [
@@ -23810,6 +23811,32 @@
    "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 102,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Junior Accountant - Construction Sector",
+   "em": "On Point Management Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 828,
+   "k": "text",
+   "dl": "2026-12-27",
+   "ti": "Junior Accountant - Construction Sector",
+   "em": "On Point Management Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
