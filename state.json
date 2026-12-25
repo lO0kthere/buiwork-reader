@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3744,
-  "ethiojobsofficial": 19052,
+  "ethiojobsofficial": 19053,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109979,
-  "geezjobs_ethiopia": 26790,
+  "freelance_ethio": 109980,
+  "geezjobs_ethiopia": 26791,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T08:30:21.766018+00:00",
-   "tn": "yegna microfinance 6 job vacancies 2026",
-   "bn": "yegna microfinance 6 job vacancies 2026 yegna microfinance is hiring for six positions including trainee officer customer service officers customer service manager and branch manager fresh graduates trainee officer position available 2016 e c graduates and above location addis ababa deadline december 31 2026 apply see details https etcareers com jobs yegna microfinance multiple job vacancies 2026 8dbe871f",
-   "ln": [],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T08:30:21.766018+00:00",
-   "tn": "hr officor and assistant it",
-   "bn": "job title hr officor and assistant it job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description about the role we are looking for a reliable and organized professional to take on a dual role as our hr officer it assistant you will manage daily human resource tasks official office letters an see the original post for full details waryt wood works verified company",
-   "ln": [
-    "about the role",
-    "job title hr officor and assistant it",
-    "job type on site permanent full time",
-    "waryt wood works"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T08:30:21.766018+00:00",
    "tn": "accountant",
@@ -5850,26 +5827,54 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T08:50:26.633951+00:00",
+   "tn": "finance manager",
+   "bn": "finance manager at ag grace business centre categories accounting finance location addis ababa deadline jan 04 2027 career level senior 5 8 years number of people required 1 requirements qualifications and requirements bachelor s degree in accounting finance or a related field a master s degree is an added advantage minimum of 5 years of relevant professional experience preferably in a finance manager or similar financial management position",
+   "ln": [
+    "at ag grace business centre",
+    "career level senior 5 8 years",
+    "categories accounting finance",
+    "finance manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T08:50:26.633951+00:00",
+   "tn": "deputy general manager",
+   "bn": "deputy general manager company ethiopian airlines employment fulltime permanent place of work addis ababa deadline date january 01 2027 7 days left qualification requirements a minimum of a bsc degree in civil engineering architectural engineering or any related field of study from a recognized university college with a minimum of 14 years relevant experience in construction project management out of which a minimum of 5 years as manager or 3 years as a director or in an equivalent capacity or a",
+   "ln": [
+    "deputy general manager",
+    "employment fulltime permanent",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T08:40:20.536364+00:00",
-  "ethiojobsofficial": "2026-12-25T08:40:20.536364+00:00",
-  "ethreporterjobs": "2026-12-25T08:40:20.536364+00:00",
-  "freelance_ethio": "2026-12-25T08:40:20.536364+00:00",
-  "geezjobs_ethiopia": "2026-12-25T08:40:20.536364+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T08:40:20.536364+00:00",
-  "Ethiojobs2000": "2026-12-25T08:40:20.536364+00:00",
-  "Ethiojobshubs": "2026-12-25T08:40:20.536364+00:00",
-  "ethio_job_vacancy1": "2026-12-25T08:40:20.536364+00:00",
-  "sera7": "2026-12-25T08:40:20.536364+00:00",
-  "vacancyforallethio": "2026-12-25T08:40:20.536364+00:00",
-  "josad_software": "2026-12-25T08:40:20.536364+00:00",
-  "michujobs": "2026-12-25T08:40:20.536364+00:00",
-  "ngojobethiopia": "2026-12-25T08:40:20.536364+00:00",
-  "ngovacancy": "2026-12-25T08:40:20.536364+00:00",
-  "vacancy3": "2026-12-25T08:40:20.536364+00:00",
-  "melat_nigussie_16": "2026-12-25T08:40:20.536364+00:00"
+  "etcareersjobs": "2026-12-25T08:50:26.633951+00:00",
+  "ethiojobsofficial": "2026-12-25T08:50:26.633951+00:00",
+  "ethreporterjobs": "2026-12-25T08:50:26.633951+00:00",
+  "freelance_ethio": "2026-12-25T08:50:26.633951+00:00",
+  "geezjobs_ethiopia": "2026-12-25T08:50:26.633951+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T08:50:26.633951+00:00",
+  "Ethiojobs2000": "2026-12-25T08:50:26.633951+00:00",
+  "Ethiojobshubs": "2026-12-25T08:50:26.633951+00:00",
+  "ethio_job_vacancy1": "2026-12-25T08:50:26.633951+00:00",
+  "sera7": "2026-12-25T08:50:26.633951+00:00",
+  "vacancyforallethio": "2026-12-25T08:50:26.633951+00:00",
+  "josad_software": "2026-12-25T08:50:26.633951+00:00",
+  "michujobs": "2026-12-25T08:50:26.633951+00:00",
+  "ngojobethiopia": "2026-12-25T08:50:26.633951+00:00",
+  "ngovacancy": "2026-12-25T08:50:26.633951+00:00",
+  "vacancy3": "2026-12-25T08:50:26.633951+00:00",
+  "melat_nigussie_16": "2026-12-25T08:50:26.633951+00:00"
  },
  "alerted": {},
  "live": [
@@ -22172,6 +22177,58 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "vacancyforallethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 700,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Finance Manager",
+   "em": "Ag Grace Business Centre",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 762,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Finance Manager",
+   "em": "Ag Grace Business Centre",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 701,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Deputy General Manager",
+   "em": "Ethiopian Airlines",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 763,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Deputy General Manager",
+   "em": "Ethiopian Airlines",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
