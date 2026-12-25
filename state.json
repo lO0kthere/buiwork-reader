@@ -3,8 +3,8 @@
   "etcareersjobs": 3746,
   "ethiojobsofficial": 19105,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110004,
-  "geezjobs_ethiopia": 26803,
+  "freelance_ethio": 110006,
+  "geezjobs_ethiopia": 26805,
   "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67124,
   "Ethiojobshubs": 33975,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T13:10:29.237441+00:00",
-   "tn": "sales marketing executive",
-   "bn": "job title sales marketing executive job type on site permanent full time work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline january 5th 2027 description we are hiring sales marketing executive we are an it company developing innovative digital products and solutions for businesses we are looking for an ambitious and results driven individual who see the original post for full details",
-   "ln": [
-    "job title sales marketing executive",
-    "job type on site permanent full time",
-    "we are hiring sales marketing executive"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T13:10:29.237441+00:00",
-   "tn": "para veterinarian",
-   "bn": "job title para veterinarian job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description delta research and consultancy plc vacancy announcement delta research and consultancy plc is seeking qualified dynamic and self motivated professionals to join our growing team for the following see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "delta research and consultancy plc",
-    "job title para veterinarian",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-22T13:10:29.237441+00:00",
    "tn": "senior marketing research analyst",
@@ -5813,26 +5786,57 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T13:50:27.666798+00:00",
+   "tn": "secretary",
+   "bn": "job title secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description we are hiring secretary full time organized confident and ready to grow we want to hear from you location aastu addis ababa candidates must live near aastu your role be the heart of our offi see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title secretary",
+    "job type on site permanent full time",
+    "secretary full time",
+    "we are hiring",
+    "your role"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T13:50:27.666798+00:00",
+   "tn": "emergency and critical care medicine specialist",
+   "bn": "emergency and critical care medicine specialist company lancet general hospital employment fulltime internship place of work addis ababa deadline date january 08 2027 14 days left job summary the emergency and critical care medicine specialist will provide advanced medical care to patients with life threatening emergencies and critical illnesses the specialist will lead emergency assessment resuscitation stabilization and intensive care management perform advanced medical procedures coordinate m",
+   "ln": [
+    "emergency and critical care medicine specialist",
+    "employment fulltime internship",
+    "job summary",
+    "place of work addis ababa",
+    "specialty certificate in emergency and critical care medicine"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T13:30:39.198766+00:00",
-  "ethiojobsofficial": "2026-12-25T13:30:39.198766+00:00",
-  "ethreporterjobs": "2026-12-25T13:30:39.198766+00:00",
-  "freelance_ethio": "2026-12-25T13:30:39.198766+00:00",
-  "geezjobs_ethiopia": "2026-12-25T13:30:39.198766+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T13:30:39.198766+00:00",
-  "Ethiojobs2000": "2026-12-25T13:30:39.198766+00:00",
-  "Ethiojobshubs": "2026-12-25T13:30:39.198766+00:00",
-  "ethio_job_vacancy1": "2026-12-25T13:30:39.198766+00:00",
-  "sera7": "2026-12-25T13:30:39.198766+00:00",
-  "vacancyforallethio": "2026-12-25T13:30:39.198766+00:00",
-  "josad_software": "2026-12-25T13:30:39.198766+00:00",
-  "michujobs": "2026-12-25T13:30:39.198766+00:00",
-  "ngojobethiopia": "2026-12-25T13:30:39.198766+00:00",
-  "ngovacancy": "2026-12-25T13:30:39.198766+00:00",
-  "vacancy3": "2026-12-25T13:30:39.198766+00:00",
-  "melat_nigussie_16": "2026-12-25T13:30:39.198766+00:00"
+  "etcareersjobs": "2026-12-25T13:50:27.666798+00:00",
+  "ethiojobsofficial": "2026-12-25T13:50:27.666798+00:00",
+  "ethreporterjobs": "2026-12-25T13:50:27.666798+00:00",
+  "freelance_ethio": "2026-12-25T13:50:27.666798+00:00",
+  "geezjobs_ethiopia": "2026-12-25T13:50:27.666798+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T13:50:27.666798+00:00",
+  "Ethiojobs2000": "2026-12-25T13:50:27.666798+00:00",
+  "Ethiojobshubs": "2026-12-25T13:50:27.666798+00:00",
+  "ethio_job_vacancy1": "2026-12-25T13:50:27.666798+00:00",
+  "sera7": "2026-12-25T13:50:27.666798+00:00",
+  "vacancyforallethio": "2026-12-25T13:50:27.666798+00:00",
+  "josad_software": "2026-12-25T13:50:27.666798+00:00",
+  "michujobs": "2026-12-25T13:50:27.666798+00:00",
+  "ngojobethiopia": "2026-12-25T13:50:27.666798+00:00",
+  "ngovacancy": "2026-12-25T13:50:27.666798+00:00",
+  "vacancy3": "2026-12-25T13:50:27.666798+00:00",
+  "melat_nigussie_16": "2026-12-25T13:50:27.666798+00:00"
  },
  "alerted": {},
  "live": [
@@ -23411,6 +23415,58 @@
    "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 729,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Secretary",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 813,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Secretary",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 137,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Emergency And Critical Care Medicine Specialist",
+   "em": "Lancet General Hospital",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 814,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Emergency And Critical Care Medicine Specialist",
+   "em": "Lancet General Hospital",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
