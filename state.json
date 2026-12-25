@@ -3,7 +3,7 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19051,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109974,
+  "freelance_ethio": 109975,
   "geezjobs_ethiopia": 26789,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T07:50:38.268720+00:00",
-   "tn": "junior accountant female candidate only",
-   "bn": "junior accountant female candidate only at zenova foreign employment agent plc categories accounting finance socialsciences communityservice location legetafo gari tera deadline jan 22 2027 career level entry level fresh graduate number of people required 1 requirements basic knowledge of accounting principles and financial procedures familiarity with microsoft excel and accounting software is an advantage good numerical analytical and problem solving skills strong attention to detail and organi",
-   "ln": [
-    "at zenova foreign employment agent plc",
-    "career level entry level fresh graduate",
-    "categories accounting finance socialsciences communityservice",
-    "junior accountant female candidate only",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T07:50:38.268720+00:00",
    "tn": "management internship",
@@ -5837,26 +5822,42 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T08:00:48.039076+00:00",
+   "tn": "accountant purchaser",
+   "bn": "job title accountant purchaser job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description job description accounting finance maintain accurate financial records accounting documents and transaction registers prepare verify and process payment requests invoices receipt see the original post for full details",
+   "ln": [
+    "accounting finance",
+    "applicants needed female",
+    "job description",
+    "job title accountant purchaser",
+    "job type on site permanent full time",
+    "maintain accurate financial records accounting documents and transaction registers"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T07:50:42.075303+00:00",
-  "ethiojobsofficial": "2026-12-25T07:50:42.075303+00:00",
-  "ethreporterjobs": "2026-12-25T07:50:42.075303+00:00",
-  "freelance_ethio": "2026-12-25T07:50:42.075303+00:00",
-  "geezjobs_ethiopia": "2026-12-25T07:50:42.075303+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T07:50:42.075303+00:00",
-  "Ethiojobs2000": "2026-12-25T07:50:42.075303+00:00",
-  "Ethiojobshubs": "2026-12-25T07:50:42.075303+00:00",
-  "ethio_job_vacancy1": "2026-12-25T07:50:42.075303+00:00",
-  "sera7": "2026-12-25T07:50:42.075303+00:00",
-  "vacancyforallethio": "2026-12-25T07:50:42.075303+00:00",
-  "josad_software": "2026-12-25T07:50:42.075303+00:00",
-  "michujobs": "2026-12-25T07:50:42.075303+00:00",
-  "ngojobethiopia": "2026-12-25T07:50:42.075303+00:00",
-  "ngovacancy": "2026-12-25T07:50:42.075303+00:00",
-  "vacancy3": "2026-12-25T07:50:42.075303+00:00",
-  "melat_nigussie_16": "2026-12-25T07:50:42.075303+00:00"
+  "etcareersjobs": "2026-12-25T08:00:48.039076+00:00",
+  "ethiojobsofficial": "2026-12-25T08:00:48.039076+00:00",
+  "ethreporterjobs": "2026-12-25T08:00:48.039076+00:00",
+  "freelance_ethio": "2026-12-25T08:00:48.039076+00:00",
+  "geezjobs_ethiopia": "2026-12-25T08:00:48.039076+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T08:00:48.039076+00:00",
+  "Ethiojobs2000": "2026-12-25T08:00:48.039076+00:00",
+  "Ethiojobshubs": "2026-12-25T08:00:48.039076+00:00",
+  "ethio_job_vacancy1": "2026-12-25T08:00:48.039076+00:00",
+  "sera7": "2026-12-25T08:00:48.039076+00:00",
+  "vacancyforallethio": "2026-12-25T08:00:48.039076+00:00",
+  "josad_software": "2026-12-25T08:00:48.039076+00:00",
+  "michujobs": "2026-12-25T08:00:48.039076+00:00",
+  "ngojobethiopia": "2026-12-25T08:00:48.039076+00:00",
+  "ngovacancy": "2026-12-25T08:00:48.039076+00:00",
+  "vacancy3": "2026-12-25T08:00:48.039076+00:00",
+  "melat_nigussie_16": "2026-12-25T08:00:48.039076+00:00"
  },
  "alerted": {},
  "live": [
@@ -21953,6 +21954,32 @@
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 692,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant & Purchaser",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 754,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant & Purchaser",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
