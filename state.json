@@ -4,11 +4,11 @@
   "ethiojobsofficial": 19102,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110004,
-  "geezjobs_ethiopia": 26798,
+  "geezjobs_ethiopia": 26799,
   "Ethiojob1Vacancy": 45698,
-  "Ethiojobs2000": 67123,
+  "Ethiojobs2000": 67124,
   "Ethiojobshubs": 33975,
-  "ethio_job_vacancy1": 23067,
+  "ethio_job_vacancy1": 23068,
   "sera7": 28850,
   "vacancyforallethio": 14674,
   "josad_software": 5939,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T12:40:29.238572+00:00",
-   "tn": "project team leader",
-   "bn": "project team leader at the brooke hospital for animals categories business administration development projectmanagement location woliso jimma bahir dar deadline dec 31 2026 career level mid level 3 5 years number of people required 3 requirements knowledge and experience essentialdesirablefirst degree in an appropriate field such as development planning project management or relevant social science fields degree in veterinary and animal health with considerable experience in project management a",
-   "ln": [
-    "at the brooke hospital for animals",
-    "career level mid level 3 5 years",
-    "categories business administration development projectmanagement",
-    "number of people required 3",
-    "project team leader"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T13:00:58.764095+00:00",
    "tn": "sales digital marketing spesialist",
@@ -5811,26 +5796,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T13:10:25.486191+00:00",
+   "tn": "east african trading house plc vacancy",
+   "bn": "east african trading house plc vacancy deadline december 31 2026 east african trading house eath is ethiopia s foremost and wide spread distribution and wholesaler of fast moving consumer goods fmcg position 1 call center officer inside sales lead qualification position 2 senior sales marketing manager position 3 digital content marketing manager position 4 inventory record controller position 5 sales representative apartments commercial shops position 6 sales supervisor how to apply online http",
+   "ln": [
+    "digital content marketing manager",
+    "inventory record controller",
+    "sales representative apartments commercial shops",
+    "sales supervisor",
+    "senior sales marketing manager"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T13:00:27.717031+00:00",
-  "ethiojobsofficial": "2026-12-25T13:00:27.717031+00:00",
-  "ethreporterjobs": "2026-12-25T13:00:27.717031+00:00",
-  "freelance_ethio": "2026-12-25T13:00:27.717031+00:00",
-  "geezjobs_ethiopia": "2026-12-25T13:00:27.717031+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T13:00:27.717031+00:00",
-  "Ethiojobs2000": "2026-12-25T13:00:27.717031+00:00",
-  "Ethiojobshubs": "2026-12-25T13:00:27.717031+00:00",
-  "ethio_job_vacancy1": "2026-12-25T13:00:27.717031+00:00",
-  "sera7": "2026-12-25T13:00:27.717031+00:00",
-  "vacancyforallethio": "2026-12-25T13:00:27.717031+00:00",
-  "josad_software": "2026-12-25T13:00:27.717031+00:00",
-  "michujobs": "2026-12-25T13:00:27.717031+00:00",
-  "ngojobethiopia": "2026-12-25T13:00:27.717031+00:00",
-  "ngovacancy": "2026-12-25T13:00:27.717031+00:00",
-  "vacancy3": "2026-12-25T13:00:27.717031+00:00",
-  "melat_nigussie_16": "2026-12-25T13:00:27.717031+00:00"
+  "etcareersjobs": "2026-12-25T13:10:25.486191+00:00",
+  "ethiojobsofficial": "2026-12-25T13:10:25.486191+00:00",
+  "ethreporterjobs": "2026-12-25T13:10:25.486191+00:00",
+  "freelance_ethio": "2026-12-25T13:10:25.486191+00:00",
+  "geezjobs_ethiopia": "2026-12-25T13:10:25.486191+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T13:10:25.486191+00:00",
+  "Ethiojobs2000": "2026-12-25T13:10:25.486191+00:00",
+  "Ethiojobshubs": "2026-12-25T13:10:25.486191+00:00",
+  "ethio_job_vacancy1": "2026-12-25T13:10:25.486191+00:00",
+  "sera7": "2026-12-25T13:10:25.486191+00:00",
+  "vacancyforallethio": "2026-12-25T13:10:25.486191+00:00",
+  "josad_software": "2026-12-25T13:10:25.486191+00:00",
+  "michujobs": "2026-12-25T13:10:25.486191+00:00",
+  "ngojobethiopia": "2026-12-25T13:10:25.486191+00:00",
+  "ngovacancy": "2026-12-25T13:10:25.486191+00:00",
+  "vacancy3": "2026-12-25T13:10:25.486191+00:00",
+  "melat_nigussie_16": "2026-12-25T13:10:25.486191+00:00"
  },
  "alerted": {},
  "live": [
@@ -23357,6 +23357,32 @@
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 727,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "East African Trading House PLC Vacancy",
+   "em": "East African Trading House PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 811,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "East African Trading House PLC Vacancy",
+   "em": "East African Trading House PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
