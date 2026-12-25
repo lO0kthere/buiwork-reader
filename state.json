@@ -4,11 +4,11 @@
   "ethiojobsofficial": 19041,
   "ethreporterjobs": 4093,
   "freelance_ethio": 109959,
-  "geezjobs_ethiopia": 26785,
+  "geezjobs_ethiopia": 26786,
   "Ethiojob1Vacancy": 45697,
-  "Ethiojobs2000": 67115,
+  "Ethiojobs2000": 67117,
   "Ethiojobshubs": 33963,
-  "ethio_job_vacancy1": 23058,
+  "ethio_job_vacancy1": 23059,
   "sera7": 28842,
   "vacancyforallethio": 14663,
   "josad_software": 5938,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2907
  },
  "posted": [
-  {
-   "t": "2026-12-22T05:10:25.349932+00:00",
-   "tn": "specialist radio network optimization",
-   "bn": "specialist radio network optimization company safaricom ethiopia employment fulltime permanent place of work addis ababa deadline date december 28 2026 6 days left must have technical professional qualifications bsc honors degree in electrical electronic engineering with bias towards telecommunications minimum 5 years experience in radio access optimization excellent analytical skills and attention to detail communication and interpersonal skills excellent troubleshooting and problem solving ski",
-   "ln": [
-    "employment fulltime permanent",
-    "place of work addis ababa",
-    "specialist radio network optimization"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T05:10:25.349932+00:00",
    "tn": "junior accountant",
@@ -5835,26 +5822,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T05:10:26.678403+00:00",
+   "tn": "0 gebeta saccos job vacancy",
+   "bn": "0 gebeta saccos job vacancy deadline december 29 2026 gebeta savings and credit cooperative society gebeta sacco is a community based financial institution position 1 marketing and sales professional qualification bachelor s degree in marketing accounting and finance business management or other related fields from a government recognized higher education institution zero 0 years and above fresh graduates can apply required number 15 position 2 marketing and sales manager qualification bachelor ",
+   "ln": [
+    "marketing and sales manager",
+    "marketing and sales professional",
+    "required number 15"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T05:00:38.645588+00:00",
-  "ethiojobsofficial": "2026-12-25T05:00:38.645588+00:00",
-  "ethreporterjobs": "2026-12-25T05:00:38.645588+00:00",
-  "freelance_ethio": "2026-12-25T05:00:38.645588+00:00",
-  "geezjobs_ethiopia": "2026-12-25T05:00:38.645588+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T05:00:38.645588+00:00",
-  "Ethiojobs2000": "2026-12-25T05:00:38.645588+00:00",
-  "Ethiojobshubs": "2026-12-25T05:00:38.645588+00:00",
-  "ethio_job_vacancy1": "2026-12-25T05:00:38.645588+00:00",
-  "sera7": "2026-12-25T05:00:38.645588+00:00",
-  "vacancyforallethio": "2026-12-25T05:00:38.645588+00:00",
-  "josad_software": "2026-12-25T05:00:38.645588+00:00",
-  "michujobs": "2026-12-25T05:00:38.645588+00:00",
-  "ngojobethiopia": "2026-12-25T05:00:38.645588+00:00",
-  "ngovacancy": "2026-12-25T05:00:38.645588+00:00",
-  "vacancy3": "2026-12-25T05:00:38.645588+00:00",
-  "melat_nigussie_16": "2026-12-25T05:00:38.645588+00:00"
+  "etcareersjobs": "2026-12-25T05:10:26.678403+00:00",
+  "ethiojobsofficial": "2026-12-25T05:10:26.678403+00:00",
+  "ethreporterjobs": "2026-12-25T05:10:26.678403+00:00",
+  "freelance_ethio": "2026-12-25T05:10:26.678403+00:00",
+  "geezjobs_ethiopia": "2026-12-25T05:10:26.678403+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T05:10:26.678403+00:00",
+  "Ethiojobs2000": "2026-12-25T05:10:26.678403+00:00",
+  "Ethiojobshubs": "2026-12-25T05:10:26.678403+00:00",
+  "ethio_job_vacancy1": "2026-12-25T05:10:26.678403+00:00",
+  "sera7": "2026-12-25T05:10:26.678403+00:00",
+  "vacancyforallethio": "2026-12-25T05:10:26.678403+00:00",
+  "josad_software": "2026-12-25T05:10:26.678403+00:00",
+  "michujobs": "2026-12-25T05:10:26.678403+00:00",
+  "ngojobethiopia": "2026-12-25T05:10:26.678403+00:00",
+  "ngovacancy": "2026-12-25T05:10:26.678403+00:00",
+  "vacancy3": "2026-12-25T05:10:26.678403+00:00",
+  "melat_nigussie_16": "2026-12-25T05:10:26.678403+00:00"
  },
  "alerted": {},
  "live": [
@@ -21378,6 +21378,32 @@
    "tg": "#Accounting #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 673,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "[በ0 አመትና በልምድ] Gebeta SACCOS Job Vacancy",
+   "em": "[በ0 አመትና በልምድ] Gebeta SACCOS",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 728,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "[በ0 አመትና በልምድ] Gebeta SACCOS Job Vacancy",
+   "em": "[በ0 አመትና በልምድ] Gebeta SACCOS",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
  ]
