@@ -3,10 +3,10 @@
   "etcareersjobs": 3744,
   "ethiojobsofficial": 19051,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109973,
+  "freelance_ethio": 109974,
   "geezjobs_ethiopia": 26789,
   "Ethiojob1Vacancy": 45697,
-  "Ethiojobs2000": 67118,
+  "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23061,
   "sera7": 28850,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T07:50:38.268720+00:00",
-   "tn": "sales marketing representative asella metu assosa gambella harar addis ababa",
-   "bn": "sales marketing representative asella metu assosa gambella harar addis ababa at transsion manufacturing plc categories sales marketing location gambella asella metu assosa harar addis ababa deadline jan 22 2027 career level entry level fresh graduate number of people required 1 requirements education experience requirementsbachelor s degree in sales and marketing marketing business management business administration commerce or a related field 0 2 years of experience in sales marketing or a simi",
-   "ln": [
-    "at transsion manufacturing plc",
-    "career level entry level fresh graduate",
-    "categories sales marketing",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T07:50:38.268720+00:00",
    "tn": "junior accountant female candidate only",
@@ -5838,26 +5824,39 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T07:50:42.075303+00:00",
+   "tn": "graphic designer print offset production",
+   "bn": "job title graphic designer print offset production job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline january 8th 2027 description we are looking for an experienced graphic designer with strong hands on skills in adobe photoshop indesign and illustrator plus practical offset printing knowledge you will take projects from init see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title graphic designer print offset production",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T07:40:21.219120+00:00",
-  "ethiojobsofficial": "2026-12-25T07:40:21.219120+00:00",
-  "ethreporterjobs": "2026-12-25T07:40:21.219120+00:00",
-  "freelance_ethio": "2026-12-25T07:40:21.219120+00:00",
-  "geezjobs_ethiopia": "2026-12-25T07:40:21.219120+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T07:40:21.219120+00:00",
-  "Ethiojobs2000": "2026-12-25T07:40:21.219120+00:00",
-  "Ethiojobshubs": "2026-12-25T07:40:21.219120+00:00",
-  "ethio_job_vacancy1": "2026-12-25T07:40:21.219120+00:00",
-  "sera7": "2026-12-25T07:40:21.219120+00:00",
-  "vacancyforallethio": "2026-12-25T07:40:21.219120+00:00",
-  "josad_software": "2026-12-25T07:40:21.219120+00:00",
-  "michujobs": "2026-12-25T07:40:21.219120+00:00",
-  "ngojobethiopia": "2026-12-25T07:40:21.219120+00:00",
-  "ngovacancy": "2026-12-25T07:40:21.219120+00:00",
-  "vacancy3": "2026-12-25T07:40:21.219120+00:00",
-  "melat_nigussie_16": "2026-12-25T07:40:21.219120+00:00"
+  "etcareersjobs": "2026-12-25T07:50:42.075303+00:00",
+  "ethiojobsofficial": "2026-12-25T07:50:42.075303+00:00",
+  "ethreporterjobs": "2026-12-25T07:50:42.075303+00:00",
+  "freelance_ethio": "2026-12-25T07:50:42.075303+00:00",
+  "geezjobs_ethiopia": "2026-12-25T07:50:42.075303+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T07:50:42.075303+00:00",
+  "Ethiojobs2000": "2026-12-25T07:50:42.075303+00:00",
+  "Ethiojobshubs": "2026-12-25T07:50:42.075303+00:00",
+  "ethio_job_vacancy1": "2026-12-25T07:50:42.075303+00:00",
+  "sera7": "2026-12-25T07:50:42.075303+00:00",
+  "vacancyforallethio": "2026-12-25T07:50:42.075303+00:00",
+  "josad_software": "2026-12-25T07:50:42.075303+00:00",
+  "michujobs": "2026-12-25T07:50:42.075303+00:00",
+  "ngojobethiopia": "2026-12-25T07:50:42.075303+00:00",
+  "ngovacancy": "2026-12-25T07:50:42.075303+00:00",
+  "vacancy3": "2026-12-25T07:50:42.075303+00:00",
+  "melat_nigussie_16": "2026-12-25T07:50:42.075303+00:00"
  },
  "alerted": {},
  "live": [
@@ -21926,6 +21925,32 @@
    "pl": "",
    "tg": "#ICT",
    "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 283,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Graphic Designer (Print & Offset Production)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 753,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Graphic Designer (Print & Offset Production)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
   }
