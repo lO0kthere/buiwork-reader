@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19068,
+  "ethiojobsofficial": 19071,
   "ethreporterjobs": 4094,
   "freelance_ethio": 109987,
   "geezjobs_ethiopia": 26793,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T09:50:25.872382+00:00",
-   "tn": "junior liaison officer driver",
-   "bn": "junior liaison officer driver at dodai manufacturing plc categories logistics transport supplychain location addis abeba deadline jan 01 2027 career level mid level 3 5 years number of people required 2 requirements required qualificationsvalid ethiopian driver s license with a clean driving record minimum of 3 years of professional driving experience in a corporate ngo or similar environment good knowledge of addis ababa roads traffic regulations and major government and business locations abil",
-   "ln": [
-    "at dodai manufacturing plc",
-    "career level mid level 3 5 years",
-    "categories logistics transport supplychain",
-    "junior liaison officer driver",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T09:50:25.872382+00:00",
    "tn": "female sales outbound customer service officer",
@@ -5838,26 +5823,41 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T10:50:29.508373+00:00",
+   "tn": "it technical team leader",
+   "bn": "it technical team leader at synertech technology plc categories engineering it computerscience softwareengineering telecommunications location addis ababa deadline dec 29 2026 career level mid level 3 5 years number of people required 1 requirements qualifications bachelor s degree in computer science computer engineering electrical engineering information technology or a related field 3 years of relevant it technical experience preferably with team leadership experience strong practical experie",
+   "ln": [
+    "at synertech technology plc",
+    "career level mid level 3 5 years",
+    "categories engineering it computerscience softwareengineering telecommunications",
+    "it technical team leader",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T10:40:21.990943+00:00",
-  "ethiojobsofficial": "2026-12-25T10:40:21.990943+00:00",
-  "ethreporterjobs": "2026-12-25T10:40:21.990943+00:00",
-  "freelance_ethio": "2026-12-25T10:40:21.990943+00:00",
-  "geezjobs_ethiopia": "2026-12-25T10:40:21.990943+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T10:40:21.990943+00:00",
-  "Ethiojobs2000": "2026-12-25T10:40:21.990943+00:00",
-  "Ethiojobshubs": "2026-12-25T10:40:21.990943+00:00",
-  "ethio_job_vacancy1": "2026-12-25T10:40:21.990943+00:00",
-  "sera7": "2026-12-25T10:40:21.990943+00:00",
-  "vacancyforallethio": "2026-12-25T10:40:21.990943+00:00",
-  "josad_software": "2026-12-25T10:40:21.990943+00:00",
-  "michujobs": "2026-12-25T10:40:21.990943+00:00",
-  "ngojobethiopia": "2026-12-25T10:40:21.990943+00:00",
-  "ngovacancy": "2026-12-25T10:40:21.990943+00:00",
-  "vacancy3": "2026-12-25T10:40:21.990943+00:00",
-  "melat_nigussie_16": "2026-12-25T10:40:21.990943+00:00"
+  "etcareersjobs": "2026-12-25T10:50:29.508373+00:00",
+  "ethiojobsofficial": "2026-12-25T10:50:29.508373+00:00",
+  "ethreporterjobs": "2026-12-25T10:50:29.508373+00:00",
+  "freelance_ethio": "2026-12-25T10:50:29.508373+00:00",
+  "geezjobs_ethiopia": "2026-12-25T10:50:29.508373+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T10:50:29.508373+00:00",
+  "Ethiojobs2000": "2026-12-25T10:50:29.508373+00:00",
+  "Ethiojobshubs": "2026-12-25T10:50:29.508373+00:00",
+  "ethio_job_vacancy1": "2026-12-25T10:50:29.508373+00:00",
+  "sera7": "2026-12-25T10:50:29.508373+00:00",
+  "vacancyforallethio": "2026-12-25T10:50:29.508373+00:00",
+  "josad_software": "2026-12-25T10:50:29.508373+00:00",
+  "michujobs": "2026-12-25T10:50:29.508373+00:00",
+  "ngojobethiopia": "2026-12-25T10:50:29.508373+00:00",
+  "ngovacancy": "2026-12-25T10:50:29.508373+00:00",
+  "vacancy3": "2026-12-25T10:50:29.508373+00:00",
+  "melat_nigussie_16": "2026-12-25T10:50:29.508373+00:00"
  },
  "alerted": {},
  "live": [
@@ -22604,6 +22604,32 @@
    "sc": "etcareersjobs",
    "pd": "25 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 284,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "IT Technical Team Leader",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 779,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "IT Technical Team Leader",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
