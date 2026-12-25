@@ -10,7 +10,7 @@
   "Ethiojobshubs": 33980,
   "ethio_job_vacancy1": 23072,
   "sera7": 28855,
-  "vacancyforallethio": 14678,
+  "vacancyforallethio": 14679,
   "josad_software": 5939,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,25 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T17:10:27.315279+00:00",
-   "tn": "new hope academy elementary school",
-   "bn": "vacancy announcement new hope academy elementary school new hope academy is seeking a qualified school principal to lead its elementary school in torhayloch addis ababa qualifications a degree in education educational leadership or a related field experience in teaching and school leadership fluency in spoken and written english is mandatory experience working at an international school is preferred key responsibilities lead teaching learning and school improvement support teachers and staff mon",
-   "ln": [
-    "fluency in spoken and written english is mandatory",
-    "for more information 251 902 574 777",
-    "key responsibilities",
-    "lead teaching learning and school improvement",
-    "new hope academy elementary school",
-    "oversee daily school operations and student safety",
-    "work closely with parents and guardians"
-   ],
-   "ct": [
-    "902574777"
-   ],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T17:20:42.957597+00:00",
    "tn": "event coordinator",
@@ -5833,26 +5814,38 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T20:10:25.000177+00:00",
+   "tn": "ethiopian construction works corporation ecwc job vacancies",
+   "bn": "ethiopian construction works corporation ecwc job vacancies deadline december 31 2026 1 junior environmental health safety officer 2 junior environmental health safety junior environmental engineer more info apply https hagerejobs com ethiopia job type ethiopia q ethiopian",
+   "ln": [
+    "junior environmental health safety junior environmental engineer",
+    "junior environmental health safety officer"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T20:00:33.800402+00:00",
-  "ethiojobsofficial": "2026-12-25T20:00:33.800402+00:00",
-  "ethreporterjobs": "2026-12-25T20:00:33.800402+00:00",
-  "freelance_ethio": "2026-12-25T20:00:33.800402+00:00",
-  "geezjobs_ethiopia": "2026-12-25T20:00:33.800402+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T20:00:33.800402+00:00",
-  "Ethiojobs2000": "2026-12-25T20:00:33.800402+00:00",
-  "Ethiojobshubs": "2026-12-25T20:00:33.800402+00:00",
-  "ethio_job_vacancy1": "2026-12-25T20:00:33.800402+00:00",
-  "sera7": "2026-12-25T20:00:33.800402+00:00",
-  "vacancyforallethio": "2026-12-25T20:00:33.800402+00:00",
-  "josad_software": "2026-12-25T20:00:33.800402+00:00",
-  "michujobs": "2026-12-25T20:00:33.800402+00:00",
-  "ngojobethiopia": "2026-12-25T20:00:33.800402+00:00",
-  "ngovacancy": "2026-12-25T20:00:33.800402+00:00",
-  "vacancy3": "2026-12-25T20:00:33.800402+00:00",
-  "melat_nigussie_16": "2026-12-25T20:00:33.800402+00:00"
+  "etcareersjobs": "2026-12-25T20:10:25.000177+00:00",
+  "ethiojobsofficial": "2026-12-25T20:10:25.000177+00:00",
+  "ethreporterjobs": "2026-12-25T20:10:25.000177+00:00",
+  "freelance_ethio": "2026-12-25T20:10:25.000177+00:00",
+  "geezjobs_ethiopia": "2026-12-25T20:10:25.000177+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T20:10:25.000177+00:00",
+  "Ethiojobs2000": "2026-12-25T20:10:25.000177+00:00",
+  "Ethiojobshubs": "2026-12-25T20:10:25.000177+00:00",
+  "ethio_job_vacancy1": "2026-12-25T20:10:25.000177+00:00",
+  "sera7": "2026-12-25T20:10:25.000177+00:00",
+  "vacancyforallethio": "2026-12-25T20:10:25.000177+00:00",
+  "josad_software": "2026-12-25T20:10:25.000177+00:00",
+  "michujobs": "2026-12-25T20:10:25.000177+00:00",
+  "ngojobethiopia": "2026-12-25T20:10:25.000177+00:00",
+  "ngovacancy": "2026-12-25T20:10:25.000177+00:00",
+  "vacancy3": "2026-12-25T20:10:25.000177+00:00",
+  "melat_nigussie_16": "2026-12-25T20:10:25.000177+00:00"
  },
  "alerted": {},
  "live": [
@@ -24159,6 +24152,32 @@
    "sc": "Ethiojobshubs",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 104,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Ethiopian Construction Works Corporation (ECWC) Job Vacancies",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "vacancyforallethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 844,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Ethiopian Construction Works Corporation (ECWC) Job Vacancies",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "",
+   "tg": "#Construction",
+   "sc": "vacancyforallethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
