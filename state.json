@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19071,
+  "ethiojobsofficial": 19073,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109987,
+  "freelance_ethio": 109993,
   "geezjobs_ethiopia": 26793,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23064,
   "sera7": 28850,
-  "vacancyforallethio": 14672,
+  "vacancyforallethio": 14673,
   "josad_software": 5939,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,75 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T09:50:25.872382+00:00",
-   "tn": "female sales outbound customer service officer",
-   "bn": "job title female sales outbound customer service officer job type on site permanent full time work location addis ababa ethiopia salary compensation 16 000 etb monthly deadline january 4th 2027 description join the seri team female sales outbound customer service officer are you confident in communication are you passionate about sales can you turn a simple conversation into a successful business see the original post for full details seri skill center trading plc verified company",
-   "ln": [
-    "female sales outbound customer service officer",
-    "job title female sales outbound customer service officer",
-    "job type on site permanent full time",
-    "join the seri team",
-    "seri skill center trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T10:00:26.174668+00:00",
-   "tn": "civil engineer",
-   "bn": "job title civil engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description structural modeling and design assist in structural modeling analysis design and the preparation of accurate engineering drawings and technical specifications quantity surveying an see the original post for full details beam consulting architects and engineers plc verified company",
-   "ln": [
-    "beam consulting architects and engineers plc",
-    "job title civil engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T10:10:20.624777+00:00",
-   "tn": "wonchi eco lodge ethiopian skylight hospitality group 20 job vacancies 2026",
-   "bn": "wonchi eco lodge ethiopian skylight hospitality group 20 job vacancies 2026 location wonchi eco lodge available positions multiple opportunities in hospitality housekeeping food beverage culinary finance engineering security and guest services relevant qualifications and coc required entry level opportunities are available for selected positions deadline december 26 2026 application in person at the wonchi eco lodge hr office apply see details https etcareers com jobs ethiopian skylight hotel wo",
-   "ln": [
-    "available positions"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-22T10:10:20.624777+00:00",
-   "tn": "we re hiring copywriter",
-   "bn": "we re hiring copywriter geezjobs is recruiting a creative and detail oriented copywriter on behalf of our client requirements 1 2 years of relevant work experience excellent writing and communication skills strong creativity and attention to detail location bole dembel addis ababa employment full time permanent must be available to start immediately interview tomorrow december 23 2026 how to apply apply directly through the link below https geezjobs com job application copywriter geezjobs recrui",
-   "ln": [
-    "copywriter hiring geezjobs addisababajobs",
-    "don t miss this opportunity",
-    "employment full time permanent",
-    "excellent writing and communication skills",
-    "interview tomorrow december 23 2026",
-    "must be available to start immediately",
-    "strong creativity and attention to detail",
-    "we re hiring copywriter"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T10:10:20.624777+00:00",
-   "tn": "junior accounting",
-   "bn": "0 pioneer diagnostic centre deadline december 26 2026 pioneer diagnostic centre invites qualified and energetic candidates for the following positions position junior accounting education bachelor s degree in accounting accounting and finance or related experience 0 year and above location addis ababa how to apply online https ethiojobshub com pioneer diagnostic center vacancy 2",
-   "ln": [
-    "0 pioneer diagnostic centre",
-    "junior accounting"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T10:30:23.249611+00:00",
    "tn": "cooperative bank of oromia invites qualified applicants for the following vacancy",
@@ -5838,26 +5769,106 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T11:00:27.807728+00:00",
+   "tn": "junior presales engineer",
+   "bn": "junior presales engineer at synertech technology plc categories it computerscience softwareengineering location addis ababa deadline jan 12 2027 career level entry level fresh graduate experience level 0 1 years number of people required 3 requirements required qualifications and skillsbsc in computer science computer engineering information technology telecommunications or a related field 0 1 year of relevant experience fresh graduates are encouraged to apply basic knowledge of networking it in",
+   "ln": [
+    "at synertech technology plc",
+    "career level entry level fresh graduate",
+    "categories it computerscience softwareengineering",
+    "junior presales engineer",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T11:00:27.807728+00:00",
+   "tn": "furniture designer quality control",
+   "bn": "job title furniture designer quality control job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 23rd 2027 description zafro furniture is looking for a creative and detail oriented furniture designer quality control officer who is passionate about turning innovative ideas into exceptional furniture join our growing see the original post for full details zafro trading plc verified company",
+   "ln": [
+    "job title furniture designer quality control",
+    "job type on site permanent full time",
+    "zafro trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T11:00:27.807728+00:00",
+   "tn": "supermarket supervisor",
+   "bn": "job title supermarket supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description 1 supervise and guide supermarket employees 2 ensure the supermarket is clean and well organized 3 check product availability and ensure shelves are stocked 4 monitor product expiry see the original post for full details tbab trading plc verified company",
+   "ln": [
+    "check product availability and ensure shelves are stocked",
+    "ensure the supermarket is clean and well organized",
+    "job title supermarket supervisor",
+    "job type on site permanent full time",
+    "supervise and guide supermarket employees",
+    "tbab trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T11:00:27.807728+00:00",
+   "tn": "driver",
+   "bn": "job title driver job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 6th 2027 description 1 drive company vehicles safely and responsibly 2 transport goods and materials to the required locations 3 deliver products to customers on time 4 check the vehicle before and after see the original post for full details tbab trading plc verified company",
+   "ln": [
+    "applicants needed male",
+    "deliver products to customers on time",
+    "job title driver",
+    "job type on site permanent full time",
+    "tbab trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T11:00:27.807728+00:00",
+   "tn": "zero year national cement lemi factory l job vacancy announcement",
+   "bn": "zero year national cement lemi factory l job vacancy announcement position 1 trainee mining engineer mining engineering position 2 trainee electrical and instrumentation engineer electrical and instrumentation engineering position 3 trainee mechanical engineer mechanical engineering position 4 trainee process engineer chemical process engineering position 5 trainee chemist applied chemistry eligibility 2018 e c university graduates with a minimum cgpa of 3 6 required number 10 total 2 per each p",
+   "ln": [
+    "1 trainee mining engineer",
+    "2 trainee electrical and instrumentation engineer",
+    "3 trainee mechanical engineer",
+    "4 trainee process engineer",
+    "5 trainee chemist",
+    "applied chemistry",
+    "chemical process engineering",
+    "electrical and instrumentation engineering",
+    "mechanical engineering",
+    "mining engineering",
+    "required number 10 total 2 per each positions"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T10:50:29.508373+00:00",
-  "ethiojobsofficial": "2026-12-25T10:50:29.508373+00:00",
-  "ethreporterjobs": "2026-12-25T10:50:29.508373+00:00",
-  "freelance_ethio": "2026-12-25T10:50:29.508373+00:00",
-  "geezjobs_ethiopia": "2026-12-25T10:50:29.508373+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T10:50:29.508373+00:00",
-  "Ethiojobs2000": "2026-12-25T10:50:29.508373+00:00",
-  "Ethiojobshubs": "2026-12-25T10:50:29.508373+00:00",
-  "ethio_job_vacancy1": "2026-12-25T10:50:29.508373+00:00",
-  "sera7": "2026-12-25T10:50:29.508373+00:00",
-  "vacancyforallethio": "2026-12-25T10:50:29.508373+00:00",
-  "josad_software": "2026-12-25T10:50:29.508373+00:00",
-  "michujobs": "2026-12-25T10:50:29.508373+00:00",
-  "ngojobethiopia": "2026-12-25T10:50:29.508373+00:00",
-  "ngovacancy": "2026-12-25T10:50:29.508373+00:00",
-  "vacancy3": "2026-12-25T10:50:29.508373+00:00",
-  "melat_nigussie_16": "2026-12-25T10:50:29.508373+00:00"
+  "etcareersjobs": "2026-12-25T11:00:27.807728+00:00",
+  "ethiojobsofficial": "2026-12-25T11:00:27.807728+00:00",
+  "ethreporterjobs": "2026-12-25T11:00:27.807728+00:00",
+  "freelance_ethio": "2026-12-25T11:00:27.807728+00:00",
+  "geezjobs_ethiopia": "2026-12-25T11:00:27.807728+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T11:00:27.807728+00:00",
+  "Ethiojobs2000": "2026-12-25T11:00:27.807728+00:00",
+  "Ethiojobshubs": "2026-12-25T11:00:27.807728+00:00",
+  "ethio_job_vacancy1": "2026-12-25T11:00:27.807728+00:00",
+  "sera7": "2026-12-25T11:00:27.807728+00:00",
+  "vacancyforallethio": "2026-12-25T11:00:27.807728+00:00",
+  "josad_software": "2026-12-25T11:00:27.807728+00:00",
+  "michujobs": "2026-12-25T11:00:27.807728+00:00",
+  "ngojobethiopia": "2026-12-25T11:00:27.807728+00:00",
+  "ngovacancy": "2026-12-25T11:00:27.807728+00:00",
+  "vacancy3": "2026-12-25T11:00:27.807728+00:00",
+  "melat_nigussie_16": "2026-12-25T11:00:27.807728+00:00"
  },
  "alerted": {},
  "live": [
@@ -22628,6 +22639,136 @@
    "pl": "Addis Ababa",
    "tg": "#Engineering #Management #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 285,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Junior Presales Engineer",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 780,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Junior Presales Engineer",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 286,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Furniture Designer / Quality Control",
+   "em": "Zafro Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 781,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Furniture Designer / Quality Control",
+   "em": "Zafro Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 711,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Supermarket Supervisor",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 782,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Supermarket Supervisor",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 96,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Driver",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 783,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Driver",
+   "em": "Tbab Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 287,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Zero Year- National Cement Lemi Factory l Job Vacancy Announcement .",
+   "em": "National Cement Lemi Factory l",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 784,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Zero Year- National Cement Lemi Factory l Job Vacancy Announcement .",
+   "em": "National Cement Lemi Factory l",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "vacancyforallethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
   }
