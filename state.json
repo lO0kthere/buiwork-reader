@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19099,
+  "ethiojobsofficial": 19102,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110001,
+  "freelance_ethio": 110003,
   "geezjobs_ethiopia": 26797,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T12:20:22.019532+00:00",
-   "tn": "chief technology officer",
-   "bn": "job title chief technology officer job type hybrid freelance work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline december 28th 2026 description we want to hire an experienced cto with 5 years of experience n b working days will be remote with two 2 days full presence per week in office about us creavers service plc is a well established see the original post for full details creaver s service plc verified company",
-   "ln": [
-    "about us",
-    "creaver s service plc",
-    "job title chief technology officer",
-    "job type hybrid freelance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T12:20:22.019532+00:00",
-   "tn": "chief technology officer",
-   "bn": "chief technology officer company creaver s service plc deadline dec 28 2026 salary 30000 etb monthly job type freelance we want to hire an experienced cto with 5 years of experience n b working days will be remote with two 2 days full presence per week in office about us creavers service plc is a well established ethiopian technology company with over a decade of experience in software and website development in addition to delivering innovative digital soluti freelance ethio chief technology of",
-   "ln": [
-    "about us",
-    "chief technology officer",
-    "freelance ethio chief technology officer josad tech jobs",
-    "job type freelance"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T12:30:27.931677+00:00",
    "tn": "business development specialist",
@@ -5812,26 +5784,55 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:30:28.528777+00:00",
+   "tn": "project intern",
+   "bn": "project intern at center for justice cj categories legal location adama addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements required competencies and skills bachelor s degree in law llb from a recognized university strong interest in human rights access to justice legal aid and criminal justice reform good legal research writing and analytical skills good communication and interpersonal skills ability to work effectively in a team and dem",
+   "ln": [
+    "at center for justice cj",
+    "career level junior level 1 3 years",
+    "categories legal",
+    "number of people required 1",
+    "project intern"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:30:28.528777+00:00",
+   "tn": "marketing executive",
+   "bn": "job title marketing executive job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job summary we are looking for a motivated creative and results oriented marketing executive to support our marketing activities promote company services identify business opportunities and attra see the original post for full details miseso interior design and construction plc verified company",
+   "ln": [
+    "job summary",
+    "job title marketing executive",
+    "job type on site permanent full time",
+    "miseso interior design and construction plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T12:20:22.793544+00:00",
-  "ethiojobsofficial": "2026-12-25T12:20:22.793544+00:00",
-  "ethreporterjobs": "2026-12-25T12:20:22.793544+00:00",
-  "freelance_ethio": "2026-12-25T12:20:22.793544+00:00",
-  "geezjobs_ethiopia": "2026-12-25T12:20:22.793544+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T12:20:22.793544+00:00",
-  "Ethiojobs2000": "2026-12-25T12:20:22.793544+00:00",
-  "Ethiojobshubs": "2026-12-25T12:20:22.793544+00:00",
-  "ethio_job_vacancy1": "2026-12-25T12:20:22.793544+00:00",
-  "sera7": "2026-12-25T12:20:22.793544+00:00",
-  "vacancyforallethio": "2026-12-25T12:20:22.793544+00:00",
-  "josad_software": "2026-12-25T12:20:22.793544+00:00",
-  "michujobs": "2026-12-25T12:20:22.793544+00:00",
-  "ngojobethiopia": "2026-12-25T12:20:22.793544+00:00",
-  "ngovacancy": "2026-12-25T12:20:22.793544+00:00",
-  "vacancy3": "2026-12-25T12:20:22.793544+00:00",
-  "melat_nigussie_16": "2026-12-25T12:20:22.793544+00:00"
+  "etcareersjobs": "2026-12-25T12:30:28.528777+00:00",
+  "ethiojobsofficial": "2026-12-25T12:30:28.528777+00:00",
+  "ethreporterjobs": "2026-12-25T12:30:28.528777+00:00",
+  "freelance_ethio": "2026-12-25T12:30:28.528777+00:00",
+  "geezjobs_ethiopia": "2026-12-25T12:30:28.528777+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T12:30:28.528777+00:00",
+  "Ethiojobs2000": "2026-12-25T12:30:28.528777+00:00",
+  "Ethiojobshubs": "2026-12-25T12:30:28.528777+00:00",
+  "ethio_job_vacancy1": "2026-12-25T12:30:28.528777+00:00",
+  "sera7": "2026-12-25T12:30:28.528777+00:00",
+  "vacancyforallethio": "2026-12-25T12:30:28.528777+00:00",
+  "josad_software": "2026-12-25T12:30:28.528777+00:00",
+  "michujobs": "2026-12-25T12:30:28.528777+00:00",
+  "ngojobethiopia": "2026-12-25T12:30:28.528777+00:00",
+  "ngovacancy": "2026-12-25T12:30:28.528777+00:00",
+  "vacancy3": "2026-12-25T12:30:28.528777+00:00",
+  "melat_nigussie_16": "2026-12-25T12:30:28.528777+00:00"
  },
  "alerted": {},
  "live": [
@@ -23280,6 +23281,58 @@
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 726,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "PROJECT INTERN",
+   "em": "Center for Justice (CJ)",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 808,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "PROJECT INTERN",
+   "em": "Center for Justice (CJ)",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 292,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Marketing-Executive",
+   "em": "MISESO INTERIOR DESIGN AND CONSTRUCTION PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 809,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Marketing-Executive",
+   "em": "MISESO INTERIOR DESIGN AND CONSTRUCTION PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
