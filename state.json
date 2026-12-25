@@ -7,76 +7,18 @@
   "geezjobs_ethiopia": 26789,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67118,
-  "Ethiojobshubs": 33969,
-  "ethio_job_vacancy1": 23059,
+  "Ethiojobshubs": 33972,
+  "ethio_job_vacancy1": 23060,
   "sera7": 28842,
   "vacancyforallethio": 14666,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
   "ngovacancy": 28,
-  "vacancy3": 23181,
+  "vacancy3": 23182,
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T06:50:42.314290+00:00",
-   "tn": "finance administration officer",
-   "bn": "finance administration officer at mesosatek categories accounting finance location addis ababa deadline jan 22 2027 career level junior level 1 3 years number of people required 1 requirements qualificationdiploma or degree in accounting management or business administration 2 3 years of relevant work experience preferred good computer skills ms word and excel good communication skills in amharic and english honesty confidentiality and good organizational skills",
-   "ln": [
-    "at mesosatek",
-    "career level junior level 1 3 years",
-    "categories accounting finance",
-    "finance administration officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T06:50:42.314290+00:00",
-   "tn": "live stream host tiktok",
-   "bn": "job title live stream host tiktok job type on site part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 7th 2027 description kokeb star media digital con production is looking for confident talented and energetic anchors to join our entertainment live streaming team if you love performing engaging with people and see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title live stream host tiktok",
-    "job type on site part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-22T06:50:42.314290+00:00",
-   "tn": "structural engineer",
-   "bn": "job title structural engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description solid 8 years of experience as structural engineer design of from single storey to multistorey building having msc is an advantage can deliver projects in tight schedule have good interpersonal rela see the original post for full details",
-   "ln": [
-    "can deliver projects in tight schedule",
-    "design of from single storey to multistorey building",
-    "having msc is an advantage",
-    "job title structural engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T07:00:51.977209+00:00",
-   "tn": "wash project officer",
-   "bn": "wash project officer at the hunger project ethiopia categories environment naturalresource healthcare location aleletu deadline dec 31 2026 career level mid level 3 5 years number of people required 1 requirements job requirements minimum of first degree in environmental health public health water resource management or a related field of studies at least 3 5 years of relevant experience in wash project planning implementation monitoring and reporting practical experience in rural water supply d",
-   "ln": [
-    "at the hunger project ethiopia",
-    "career level mid level 3 5 years",
-    "categories environment naturalresource healthcare",
-    "number of people required 1",
-    "wash project officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-22T07:10:24.003683+00:00",
    "tn": "health safety and environment hse officer",
@@ -5851,26 +5793,72 @@
    ],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T06:40:40.787003+00:00",
+   "tn": "talent development officer",
+   "bn": "new jobs by international clinical laboratories jobs opportunity dec 25 2026 position talent development officer qualification and work experience first degree in business administration and management and other related fields how to apply https elelanjobs com job talent development officer deadline december 30 2026",
+   "ln": [
+    "talent development officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T06:40:40.787003+00:00",
+   "tn": "new jobs by gebeta savings and credit cooperative society jobs opportunity dec 25 2026",
+   "bn": "new jobs by gebeta savings and credit cooperative society jobs opportunity dec 25 2026 position 1 marketing and sales professional qualification bachelor s degree in marketing accounting and finance business management or other related fields from a government recognized higher education institution position 2 marketing and sales manager qualification bachelor s degree in marketing accounting and finance business management or other related fields from a government recognized higher education in",
+   "ln": [
+    "application period december 22 29 2026",
+    "marketing and sales manager",
+    "marketing and sales professional"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T06:40:40.787003+00:00",
+   "tn": "new jobs by national aviation college jobs opportunity dec 25 2026",
+   "bn": "new jobs by national aviation college jobs opportunity dec 25 2026 position 1 cashier position 2 it systems administrator and digital marketing coordinator position 3 cooperative training and job linkage and accounting and finance department head how to apply https elelanjobs com job national aviation college jobs opportunity dec 25 2026 deadline december 30th 2026",
+   "ln": [
+    "it systems administrator and digital marketing coordinator"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T06:40:40.787003+00:00",
+   "tn": "administrative assistant",
+   "bn": "deadline december 31 2026 zemen bank s c invites qualified applicants for the following senior career positions position administrative assistant education level iv tvet diploma in secretarial science and office management or other relevant field experience at least 2 years of relevant experience in a similar position how to apply online https ethiojobshub com zemen bank job vacancy 8",
+   "ln": [
+    "administrative assistant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T06:30:28.520639+00:00",
-  "ethiojobsofficial": "2026-12-25T06:30:28.520639+00:00",
-  "ethreporterjobs": "2026-12-25T06:30:28.520639+00:00",
-  "freelance_ethio": "2026-12-25T06:30:28.520639+00:00",
-  "geezjobs_ethiopia": "2026-12-25T06:30:28.520639+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T06:30:28.520639+00:00",
-  "Ethiojobs2000": "2026-12-25T06:30:28.520639+00:00",
-  "Ethiojobshubs": "2026-12-25T06:30:28.520639+00:00",
-  "ethio_job_vacancy1": "2026-12-25T06:30:28.520639+00:00",
-  "sera7": "2026-12-25T06:30:28.520639+00:00",
-  "vacancyforallethio": "2026-12-25T06:30:28.520639+00:00",
-  "josad_software": "2026-12-25T06:30:28.520639+00:00",
-  "michujobs": "2026-12-25T06:30:28.520639+00:00",
-  "ngojobethiopia": "2026-12-25T06:30:28.520639+00:00",
-  "ngovacancy": "2026-12-25T06:30:28.520639+00:00",
-  "vacancy3": "2026-12-25T06:30:28.520639+00:00",
-  "melat_nigussie_16": "2026-12-25T06:30:28.520639+00:00"
+  "etcareersjobs": "2026-12-25T06:40:40.787003+00:00",
+  "ethiojobsofficial": "2026-12-25T06:40:40.787003+00:00",
+  "ethreporterjobs": "2026-12-25T06:40:40.787003+00:00",
+  "freelance_ethio": "2026-12-25T06:40:40.787003+00:00",
+  "geezjobs_ethiopia": "2026-12-25T06:40:40.787003+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T06:40:40.787003+00:00",
+  "Ethiojobs2000": "2026-12-25T06:40:40.787003+00:00",
+  "Ethiojobshubs": "2026-12-25T06:40:40.787003+00:00",
+  "ethio_job_vacancy1": "2026-12-25T06:40:40.787003+00:00",
+  "sera7": "2026-12-25T06:40:40.787003+00:00",
+  "vacancyforallethio": "2026-12-25T06:40:40.787003+00:00",
+  "josad_software": "2026-12-25T06:40:40.787003+00:00",
+  "michujobs": "2026-12-25T06:40:40.787003+00:00",
+  "ngojobethiopia": "2026-12-25T06:40:40.787003+00:00",
+  "ngovacancy": "2026-12-25T06:40:40.787003+00:00",
+  "vacancy3": "2026-12-25T06:40:40.787003+00:00",
+  "melat_nigussie_16": "2026-12-25T06:40:40.787003+00:00"
  },
  "alerted": {},
  "live": [
@@ -21627,6 +21615,84 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 680,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Talent Development Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#HR",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 739,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Talent Development Officer",
+   "em": "",
+   "pl": "",
+   "tg": "#HR",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 682,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "[ New ] Jobs by National Aviation College | Jobs Opportunity Dec 25 | 2026",
+   "em": "National Aviation College",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 741,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "[ New ] Jobs by National Aviation College | Jobs Opportunity Dec 25 | 2026",
+   "em": "National Aviation College",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 683,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Administrative Assistant",
+   "em": "Zemen Bank S.C",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 742,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Administrative Assistant",
+   "em": "Zemen Bank S.C",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "ethio_job_vacancy1",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
