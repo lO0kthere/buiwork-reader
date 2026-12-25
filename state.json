@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19123,
+  "ethiojobsofficial": 19124,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110015,
+  "freelance_ethio": 110016,
   "geezjobs_ethiopia": 26807,
   "Ethiojob1Vacancy": 45698,
-  "Ethiojobs2000": 67124,
+  "Ethiojobs2000": 67125,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23069,
   "sera7": 28855,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T14:10:24.198311+00:00",
-   "tn": "",
-   "bn": "deadline december 26 2026 bank of oromia invites qualified applicants for the following banking vacancy position 1 junior district it officer position 2 research market intelligence officer position 3 cyber security and soc analyst position 4 network security engineer position 5 district security officer salary benefits as per the bank s salary scale benefits package how to apply online https ethiojobshub com oromia bank s c job vacancy 2026 16",
-   "ln": [
-    "cyber security and soc analyst",
-    "district security officer",
-    "junior district it officer",
-    "network security engineer",
-    "research market intelligence officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T14:30:31.799703+00:00",
    "tn": "monitoring evaluation accountability and learning manager",
@@ -5822,26 +5807,42 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T15:30:31.373558+00:00",
+   "tn": "field sales promotion representatives",
+   "bn": "job title field sales promotion representatives job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 8th 2027 description key responsibilities visit local businesses and introduce business opportunities promote products and services to potential customers identify interested businesses and potentia see the original post for full details zare innovations llc verified company",
+   "ln": [
+    "job title field sales promotion representatives",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "promote products and services to potential customers",
+    "visit local businesses and introduce business opportunities",
+    "zare innovations llc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T15:20:21.970664+00:00",
-  "ethiojobsofficial": "2026-12-25T15:20:21.970664+00:00",
-  "ethreporterjobs": "2026-12-25T15:20:21.970664+00:00",
-  "freelance_ethio": "2026-12-25T15:20:21.970664+00:00",
-  "geezjobs_ethiopia": "2026-12-25T15:20:21.970664+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T15:20:21.970664+00:00",
-  "Ethiojobs2000": "2026-12-25T15:20:21.970664+00:00",
-  "Ethiojobshubs": "2026-12-25T15:20:21.970664+00:00",
-  "ethio_job_vacancy1": "2026-12-25T15:20:21.970664+00:00",
-  "sera7": "2026-12-25T15:20:21.970664+00:00",
-  "vacancyforallethio": "2026-12-25T15:20:21.970664+00:00",
-  "josad_software": "2026-12-25T15:20:21.970664+00:00",
-  "michujobs": "2026-12-25T15:20:21.970664+00:00",
-  "ngojobethiopia": "2026-12-25T15:20:21.970664+00:00",
-  "ngovacancy": "2026-12-25T15:20:21.970664+00:00",
-  "vacancy3": "2026-12-25T15:20:21.970664+00:00",
-  "melat_nigussie_16": "2026-12-25T15:20:21.970664+00:00"
+  "etcareersjobs": "2026-12-25T15:30:31.373558+00:00",
+  "ethiojobsofficial": "2026-12-25T15:30:31.373558+00:00",
+  "ethreporterjobs": "2026-12-25T15:30:31.373558+00:00",
+  "freelance_ethio": "2026-12-25T15:30:31.373558+00:00",
+  "geezjobs_ethiopia": "2026-12-25T15:30:31.373558+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T15:30:31.373558+00:00",
+  "Ethiojobs2000": "2026-12-25T15:30:31.373558+00:00",
+  "Ethiojobshubs": "2026-12-25T15:30:31.373558+00:00",
+  "ethio_job_vacancy1": "2026-12-25T15:30:31.373558+00:00",
+  "sera7": "2026-12-25T15:30:31.373558+00:00",
+  "vacancyforallethio": "2026-12-25T15:30:31.373558+00:00",
+  "josad_software": "2026-12-25T15:30:31.373558+00:00",
+  "michujobs": "2026-12-25T15:30:31.373558+00:00",
+  "ngojobethiopia": "2026-12-25T15:30:31.373558+00:00",
+  "ngovacancy": "2026-12-25T15:30:31.373558+00:00",
+  "vacancy3": "2026-12-25T15:30:31.373558+00:00",
+  "melat_nigussie_16": "2026-12-25T15:30:31.373558+00:00"
  },
  "alerted": {},
  "live": [
@@ -23888,6 +23889,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 740,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "FIELD SALES & PROMOTION REPRESENTATIVES!",
+   "em": "Zare Innovations, LLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 832,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "FIELD SALES & PROMOTION REPRESENTATIVES!",
+   "em": "Zare Innovations, LLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
