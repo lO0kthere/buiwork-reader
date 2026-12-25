@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26807,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67128,
-  "Ethiojobshubs": 33975,
+  "Ethiojobshubs": 33980,
   "ethio_job_vacancy1": 23072,
   "sera7": 28855,
   "vacancyforallethio": 14676,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T17:10:27.315279+00:00",
-   "tn": "growth marketing specialist",
-   "bn": "job title growth marketing specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description we are looking for a creative energetic and data driven growth marketing specialist to take our digital presence to the next level we re building a platform in the gold market and we need someon see the original post for full details dragonfly trading plc verified company",
-   "ln": [
-    "dragonfly trading plc",
-    "job title growth marketing specialist",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T17:10:27.315279+00:00",
    "tn": "new hope academy elementary school",
@@ -5834,26 +5821,38 @@
    "ct": [],
    "src": "Ethiojob1Vacancy",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T19:20:21.242522+00:00",
+   "tn": "new jobs by ethiopian construction works corporation jobs opportunity dec 25 2026",
+   "bn": "new jobs by ethiopian construction works corporation jobs opportunity dec 25 2026 position 1 junior environmental health safety officer education bsc degree in environmental science environmental health occupational health safety related field of study experience 0 years fresh graduates position 2 junior environmental health safety junior environmental engineer education bsc degree in environmental engineering experience 0 years fresh graduates how to apply https elelanjobs com job ethiopian con",
+   "ln": [
+    "junior environmental health safety junior environmental engineer",
+    "junior environmental health safety officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T19:00:28.446313+00:00",
-  "ethiojobsofficial": "2026-12-25T19:00:28.446313+00:00",
-  "ethreporterjobs": "2026-12-25T19:00:28.446313+00:00",
-  "freelance_ethio": "2026-12-25T19:00:28.446313+00:00",
-  "geezjobs_ethiopia": "2026-12-25T19:00:28.446313+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T19:00:28.446313+00:00",
-  "Ethiojobs2000": "2026-12-25T19:00:28.446313+00:00",
-  "Ethiojobshubs": "2026-12-25T19:00:28.446313+00:00",
-  "ethio_job_vacancy1": "2026-12-25T19:00:28.446313+00:00",
-  "sera7": "2026-12-25T19:00:28.446313+00:00",
-  "vacancyforallethio": "2026-12-25T19:00:28.446313+00:00",
-  "josad_software": "2026-12-25T19:00:28.446313+00:00",
-  "michujobs": "2026-12-25T19:00:28.446313+00:00",
-  "ngojobethiopia": "2026-12-25T19:00:28.446313+00:00",
-  "ngovacancy": "2026-12-25T19:00:28.446313+00:00",
-  "vacancy3": "2026-12-25T19:00:28.446313+00:00",
-  "melat_nigussie_16": "2026-12-25T19:00:28.446313+00:00"
+  "etcareersjobs": "2026-12-25T19:20:21.242522+00:00",
+  "ethiojobsofficial": "2026-12-25T19:20:21.242522+00:00",
+  "ethreporterjobs": "2026-12-25T19:20:21.242522+00:00",
+  "freelance_ethio": "2026-12-25T19:20:21.242522+00:00",
+  "geezjobs_ethiopia": "2026-12-25T19:20:21.242522+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T19:20:21.242522+00:00",
+  "Ethiojobs2000": "2026-12-25T19:20:21.242522+00:00",
+  "Ethiojobshubs": "2026-12-25T19:20:21.242522+00:00",
+  "ethio_job_vacancy1": "2026-12-25T19:20:21.242522+00:00",
+  "sera7": "2026-12-25T19:20:21.242522+00:00",
+  "vacancyforallethio": "2026-12-25T19:20:21.242522+00:00",
+  "josad_software": "2026-12-25T19:20:21.242522+00:00",
+  "michujobs": "2026-12-25T19:20:21.242522+00:00",
+  "ngojobethiopia": "2026-12-25T19:20:21.242522+00:00",
+  "ngovacancy": "2026-12-25T19:20:21.242522+00:00",
+  "vacancy3": "2026-12-25T19:20:21.242522+00:00",
+  "melat_nigussie_16": "2026-12-25T19:20:21.242522+00:00"
  },
  "alerted": {},
  "live": [
@@ -24134,6 +24133,32 @@
    "sc": "Ethiojob1Vacancy",
    "pd": "25 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 297,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Ethiopian Construction Works Corporation | Jobs Opportunity Dec 25 | 2026",
+   "em": "Ethiopian Construction Works Corporation",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 843,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Ethiopian Construction Works Corporation | Jobs Opportunity Dec 25 | 2026",
+   "em": "Ethiopian Construction Works Corporation",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "Ethiojobshubs",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
