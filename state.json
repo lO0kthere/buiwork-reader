@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19075,
+  "ethiojobsofficial": 19081,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109996,
-  "geezjobs_ethiopia": 26793,
+  "freelance_ethio": 110000,
+  "geezjobs_ethiopia": 26794,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
-  "ethio_job_vacancy1": 23064,
+  "ethio_job_vacancy1": 23066,
   "sera7": 28850,
   "vacancyforallethio": 14673,
   "josad_software": 5939,
@@ -19,67 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T11:00:30.284378+00:00",
-   "tn": "enat bank job vacancy announcement",
-   "bn": "enat bank job vacancy announcement 1 branch manager grade c requirements ma mba in banking finance accounting business administration economics management or related fields with 6 5 years experience male or 5 5 years female or ba in same fields with 8 5 years experience male or 7 5 years female in banking including 2 years as customer services manager grade b or 3 years as branch accounts administrator grade a location addis ababa dodola 2 associate civil engineer ii requirements bsc in civil en",
-   "ln": [
-    "associate civil engineer ii",
-    "branch accounts administrator grade b",
-    "branch manager grade c",
-    "manager relationship management division",
-    "senior customer service specialist"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T11:10:23.447590+00:00",
-   "tn": "senior real estate sales agent",
-   "bn": "senior real estate sales agent at summer real estate categories sales marketing location urael deadline dec 31 2026 career level mid level 3 5 years number of people required 10 requirements bachelor s degree in any field minimum 2 years of proven sales experience preferably in real estate strong knowledge of real estate sales and customer relationship management excellent communication negotiation presentation and closing skills strong customer follow up and relationship building skills target ",
-   "ln": [
-    "at summer real estate",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "number of people required 10",
-    "senior real estate sales agent"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T11:10:23.447590+00:00",
-   "tn": "content creator content writing development",
-   "bn": "job title content creator content writing development job type on site permanent full time work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description our company is looking for a creative and talented content creator with strong writing and content development skills to create engaging informative and compelling content that supports the company see the original post for full details akoya properties verified company",
-   "ln": [
-    "akoya properties",
-    "job title content creator content writing development",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T11:20:25.354056+00:00",
-   "tn": "site supervisor",
-   "bn": "job title site supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description bsc in civil engineering or cotm has construction license boq preparation take off skill microsoft excel proficiency good communication skill and teamwork 1 year experience on constructi see the original post for full details majestic trading p l c verified company",
-   "ln": [
-    "boq preparation take off skill",
-    "bsc in civil engineering or cotm",
-    "good communication skill and teamwork",
-    "has construction license",
-    "job title site supervisor",
-    "job type on site permanent full time",
-    "majestic trading p l c",
-    "microsoft excel proficiency"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T11:20:25.354056+00:00",
    "tn": "office manager",
@@ -5837,26 +5776,86 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-25T11:40:27.698394+00:00",
+   "tn": "medical sales engineer",
+   "bn": "medical sales engineer at gms trading one member plc categories healthcare pharmaceutical location addis ababa deadline jan 25 2027 career level junior level 1 3 years number of people required 3 requirements 3 educational qualification experiencebsc degree in biomedical engineering biomedical technology or a related field minimum 2 years of relevant experience in medical equipment sales or technical sales experience in tender preparation and medical equipment procurement knowledge of import pro",
+   "ln": [
+    "at gms trading one member plc",
+    "career level junior level 1 3 years",
+    "categories healthcare pharmaceutical",
+    "medical sales engineer",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-25T11:40:27.698394+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description merchandise accounting transportation accounting import cost build up anage daily financial transactions and bookkeeping prepare payment vouchers receipts and financial records monitor income see the original post for full details merdian trading plc verified company",
+   "ln": [
+    "anage daily financial transactions and bookkeeping",
+    "import cost build up",
+    "job title accountant",
+    "job type on site permanent full time",
+    "merchandise accounting",
+    "merdian trading plc",
+    "monitor income see the original post for full details",
+    "prepare payment vouchers receipts and financial records",
+    "transportation accounting"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T11:40:27.698394+00:00",
+   "tn": "sales representative tele mart app",
+   "bn": "job title sales representative tele mart app job type remote contractual work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description about the role we are looking for a motivated sales representative to help grow the tele mart app your primary focus will be finding active merchants who currently sell on telegram introducing them see the original post for full details",
+   "ln": [
+    "about the role",
+    "job title sales representative tele mart app",
+    "job type remote contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T11:40:27.698394+00:00",
+   "tn": "it officer",
+   "bn": "job title it officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description job vacancy it officer company dil sacco work location addis ababa job summary dil sacco is looking for a motivated and responsible it officer to provide technical support maintain computer system see the original post for full details verified company",
+   "ln": [
+    "job summary",
+    "job title it officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T11:20:23.165325+00:00",
-  "ethiojobsofficial": "2026-12-25T11:20:23.165325+00:00",
-  "ethreporterjobs": "2026-12-25T11:20:23.165325+00:00",
-  "freelance_ethio": "2026-12-25T11:20:23.165325+00:00",
-  "geezjobs_ethiopia": "2026-12-25T11:20:23.165325+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T11:20:23.165325+00:00",
-  "Ethiojobs2000": "2026-12-25T11:20:23.165325+00:00",
-  "Ethiojobshubs": "2026-12-25T11:20:23.165325+00:00",
-  "ethio_job_vacancy1": "2026-12-25T11:20:23.165325+00:00",
-  "sera7": "2026-12-25T11:20:23.165325+00:00",
-  "vacancyforallethio": "2026-12-25T11:20:23.165325+00:00",
-  "josad_software": "2026-12-25T11:20:23.165325+00:00",
-  "michujobs": "2026-12-25T11:20:23.165325+00:00",
-  "ngojobethiopia": "2026-12-25T11:20:23.165325+00:00",
-  "ngovacancy": "2026-12-25T11:20:23.165325+00:00",
-  "vacancy3": "2026-12-25T11:20:23.165325+00:00",
-  "melat_nigussie_16": "2026-12-25T11:20:23.165325+00:00"
+  "etcareersjobs": "2026-12-25T11:40:27.698394+00:00",
+  "ethiojobsofficial": "2026-12-25T11:40:27.698394+00:00",
+  "ethreporterjobs": "2026-12-25T11:40:27.698394+00:00",
+  "freelance_ethio": "2026-12-25T11:40:27.698394+00:00",
+  "geezjobs_ethiopia": "2026-12-25T11:40:27.698394+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T11:40:27.698394+00:00",
+  "Ethiojobs2000": "2026-12-25T11:40:27.698394+00:00",
+  "Ethiojobshubs": "2026-12-25T11:40:27.698394+00:00",
+  "ethio_job_vacancy1": "2026-12-25T11:40:27.698394+00:00",
+  "sera7": "2026-12-25T11:40:27.698394+00:00",
+  "vacancyforallethio": "2026-12-25T11:40:27.698394+00:00",
+  "josad_software": "2026-12-25T11:40:27.698394+00:00",
+  "michujobs": "2026-12-25T11:40:27.698394+00:00",
+  "ngojobethiopia": "2026-12-25T11:40:27.698394+00:00",
+  "ngovacancy": "2026-12-25T11:40:27.698394+00:00",
+  "vacancy3": "2026-12-25T11:40:27.698394+00:00",
+  "melat_nigussie_16": "2026-12-25T11:40:27.698394+00:00"
  },
  "alerted": {},
  "live": [
@@ -22863,6 +22862,110 @@
    "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 135,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Medical Sales Engineer",
+   "em": "GMS Trading One Member PLC",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 789,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Medical Sales Engineer",
+   "em": "GMS Trading One Member PLC",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 712,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Accountant",
+   "em": "Merdian Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 790,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Accountant",
+   "em": "Merdian Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 713,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sales Representative (Tele-Mart App)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 791,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sales Representative (Tele-Mart App)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 289,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "IT Officer",
+   "em": "Dil SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 792,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "IT Officer",
+   "em": "Dil SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
