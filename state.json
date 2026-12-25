@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19089,
+  "ethiojobsofficial": 19097,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 110000,
-  "geezjobs_ethiopia": 26796,
+  "freelance_ethio": 110001,
+  "geezjobs_ethiopia": 26797,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
@@ -19,63 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T12:00:32.262636+00:00",
-   "tn": "cashier iii",
-   "bn": "cashier iii at united steel and metal industry plc usmi categories accounting finance management location mekelle deadline jan 01 2027 career level mid level 3 5 years experience level 5 8 years number of people required 1 requirements level 5 in accounting management relating or 10 4 accounting management relating 2 4 years related work experience respectively",
-   "ln": [
-    "at united steel and metal industry plc usmi",
-    "career level mid level 3 5 years",
-    "cashier iii",
-    "categories accounting finance management",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T12:00:32.262636+00:00",
-   "tn": "liaison officer",
-   "bn": "liaison officer at ethio impact consulting categories business administration economics management location addis ababa deadline jan 10 2027 career level mid level 3 5 years number of people required 1 requirements requirementbachelor s degree in management business administration public administration international relations political science economics or other related fields additional training or certification in administration communication project coordination or public relations is an adva",
-   "ln": [
-    "at ethio impact consulting",
-    "career level mid level 3 5 years",
-    "categories business administration economics management",
-    "liaison officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T12:00:32.262636+00:00",
-   "tn": "carpenter or woodwork",
-   "bn": "job title carpenter or woodwork job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 5th 2027 description we are looking for 5 motivated disciplined and hardworking individuals to join our growing furniture manufacturing team requirements tvet qualification in woodworking furniture making or related see the original post for full details empire general trading verified company",
-   "ln": [
-    "applicants needed male",
-    "empire general trading",
-    "job title carpenter or woodwork",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-22T12:00:32.262636+00:00",
-   "tn": "graphics designer",
-   "bn": "job title graphics designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description responsibilities create high quality visual materials for social media marketing campaigns presentations and other digital and print platforms translate creative briefs and ideas into see the original post for full details ablaze it laboratories and engineering plc verified company",
-   "ln": [
-    "ablaze it laboratories and engineering plc",
-    "job title graphics designer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T12:10:21.680955+00:00",
    "tn": "senior mechanical engineer",
@@ -5830,26 +5773,84 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:10:22.328401+00:00",
+   "tn": "accountant account receivable",
+   "bn": "accountant account receivable at edomias international plc categories accounting finance economics location addis ababa deadline dec 30 2026 career level junior level 1 3 years number of people required 3 requirements qualification and experienceba degree in accounting and finance with a minimum of 2 3 years of experience as an accountant specially on accounts receivable financial accounting or general accounts knowledge preferably in a manufacturing environment or fast moving consumer goods fmc",
+   "ln": [
+    "accountant account receivable",
+    "at edomias international plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance economics",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:10:22.328401+00:00",
+   "tn": "cctv camera operator control room operator",
+   "bn": "cctv camera operator control room operator at edomias international plc categories it computerscience softwareengineering location addis ababa deadline dec 31 2026 career level entry level fresh graduate number of people required 1 requirements job requirement minimum qualification diploma and above in computer science it computer engineering ict and related fields experience 0 1 yearplace of work addis ababagross salary 10 000 etbrequired 10 ten additional skillscompetencies in data entry analy",
+   "ln": [
+    "at edomias international plc",
+    "career level entry level fresh graduate",
+    "categories it computerscience softwareengineering",
+    "cctv camera operator control room operator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-25T12:10:22.328401+00:00",
+   "tn": "junior spare part sales officer",
+   "bn": "junior spare part sales officer at binget holding plc categories management location addis ababa deadline jan 01 2027 career level mid level 3 5 years number of people required 15 requirements educational background experience ba degree in marketing management supply chain management business administration and related fields experience this is a minimum of 2 years experienceknowledge and skillsstrong organizational abilities skillsproficiency in inventory management software and erp systems exc",
+   "ln": [
+    "at binget holding plc",
+    "career level mid level 3 5 years",
+    "categories management",
+    "junior spare part sales officer",
+    "number of people required 15"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T12:10:22.328401+00:00",
+   "tn": "sales person",
+   "bn": "job title sales person job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline january 6th 2027 description we are looking for a motivated responsible and customer oriented salesperson to promote and sell company products or services attract customers achieve sales targets and maintain good customer r see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title sales person",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T12:00:33.278518+00:00",
-  "ethiojobsofficial": "2026-12-25T12:00:33.278518+00:00",
-  "ethreporterjobs": "2026-12-25T12:00:33.278518+00:00",
-  "freelance_ethio": "2026-12-25T12:00:33.278518+00:00",
-  "geezjobs_ethiopia": "2026-12-25T12:00:33.278518+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T12:00:33.278518+00:00",
-  "Ethiojobs2000": "2026-12-25T12:00:33.278518+00:00",
-  "Ethiojobshubs": "2026-12-25T12:00:33.278518+00:00",
-  "ethio_job_vacancy1": "2026-12-25T12:00:33.278518+00:00",
-  "sera7": "2026-12-25T12:00:33.278518+00:00",
-  "vacancyforallethio": "2026-12-25T12:00:33.278518+00:00",
-  "josad_software": "2026-12-25T12:00:33.278518+00:00",
-  "michujobs": "2026-12-25T12:00:33.278518+00:00",
-  "ngojobethiopia": "2026-12-25T12:00:33.278518+00:00",
-  "ngovacancy": "2026-12-25T12:00:33.278518+00:00",
-  "vacancy3": "2026-12-25T12:00:33.278518+00:00",
-  "melat_nigussie_16": "2026-12-25T12:00:33.278518+00:00"
+  "etcareersjobs": "2026-12-25T12:10:22.328401+00:00",
+  "ethiojobsofficial": "2026-12-25T12:10:22.328401+00:00",
+  "ethreporterjobs": "2026-12-25T12:10:22.328401+00:00",
+  "freelance_ethio": "2026-12-25T12:10:22.328401+00:00",
+  "geezjobs_ethiopia": "2026-12-25T12:10:22.328401+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T12:10:22.328401+00:00",
+  "Ethiojobs2000": "2026-12-25T12:10:22.328401+00:00",
+  "Ethiojobshubs": "2026-12-25T12:10:22.328401+00:00",
+  "ethio_job_vacancy1": "2026-12-25T12:10:22.328401+00:00",
+  "sera7": "2026-12-25T12:10:22.328401+00:00",
+  "vacancyforallethio": "2026-12-25T12:10:22.328401+00:00",
+  "josad_software": "2026-12-25T12:10:22.328401+00:00",
+  "michujobs": "2026-12-25T12:10:22.328401+00:00",
+  "ngojobethiopia": "2026-12-25T12:10:22.328401+00:00",
+  "ngovacancy": "2026-12-25T12:10:22.328401+00:00",
+  "vacancy3": "2026-12-25T12:10:22.328401+00:00",
+  "melat_nigussie_16": "2026-12-25T12:10:22.328401+00:00"
  },
  "alerted": {},
  "live": [
@@ -23192,6 +23193,110 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 721,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant(Account Receivable)",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 802,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Accountant(Account Receivable)",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 291,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "CCTV Camera Operator /Control Room Operator",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 803,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "CCTV Camera Operator /Control Room Operator",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 722,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Junior Spare part sales officer",
+   "em": "Binget Holding Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 804,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Junior Spare part sales officer",
+   "em": "Binget Holding Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 723,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales person",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 805,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales person",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
