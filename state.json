@@ -3,7 +3,7 @@
   "etcareersjobs": 3748,
   "ethiojobsofficial": 19126,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110017,
+  "freelance_ethio": 110018,
   "geezjobs_ethiopia": 26807,
   "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67127,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T15:20:25.757411+00:00",
-   "tn": "accountant",
-   "bn": "yemaryam import and export position accountant education ba degree or diploma in accounting finance or a related field how to apply online send your cv and relevant documents to samionline or contact 0940132976 within 5 working days from tomorrow",
-   "ln": [
-    "yemaryam import and export"
-   ],
-   "ct": [
-    "940132976"
-   ],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T15:30:26.589155+00:00",
    "tn": "population services international psi",
@@ -5825,26 +5812,41 @@
    "ct": [],
    "src": "melat_nigussie_16",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T17:30:26.114797+00:00",
+   "tn": "digital marketer social media manager",
+   "bn": "job title digital marketer social media manager job type remote permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 26th 2026 description digital marketer social media manager remote sacon movers cleaning is looking for a proactive creative organized and digitally skilled individual to manage our online presence execute digital see the original post for full details sacon moving and cleanng verified company",
+   "ln": [
+    "applicants needed female",
+    "digital marketer social media manager remote",
+    "job title digital marketer social media manager",
+    "job type remote permanent full time",
+    "sacon moving and cleanng"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T17:10:23.793592+00:00",
-  "ethiojobsofficial": "2026-12-25T17:10:23.793592+00:00",
-  "ethreporterjobs": "2026-12-25T17:10:23.793592+00:00",
-  "freelance_ethio": "2026-12-25T17:10:23.793592+00:00",
-  "geezjobs_ethiopia": "2026-12-25T17:10:23.793592+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T17:10:23.793592+00:00",
-  "Ethiojobs2000": "2026-12-25T17:10:23.793592+00:00",
-  "Ethiojobshubs": "2026-12-25T17:10:23.793592+00:00",
-  "ethio_job_vacancy1": "2026-12-25T17:10:23.793592+00:00",
-  "sera7": "2026-12-25T17:10:23.793592+00:00",
-  "vacancyforallethio": "2026-12-25T17:10:23.793592+00:00",
-  "josad_software": "2026-12-25T17:10:23.793592+00:00",
-  "michujobs": "2026-12-25T17:10:23.793592+00:00",
-  "ngojobethiopia": "2026-12-25T17:10:23.793592+00:00",
-  "ngovacancy": "2026-12-25T17:10:23.793592+00:00",
-  "vacancy3": "2026-12-25T17:10:23.793592+00:00",
-  "melat_nigussie_16": "2026-12-25T17:10:23.793592+00:00"
+  "etcareersjobs": "2026-12-25T17:30:26.114797+00:00",
+  "ethiojobsofficial": "2026-12-25T17:30:26.114797+00:00",
+  "ethreporterjobs": "2026-12-25T17:30:26.114797+00:00",
+  "freelance_ethio": "2026-12-25T17:30:26.114797+00:00",
+  "geezjobs_ethiopia": "2026-12-25T17:30:26.114797+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T17:30:26.114797+00:00",
+  "Ethiojobs2000": "2026-12-25T17:30:26.114797+00:00",
+  "Ethiojobshubs": "2026-12-25T17:30:26.114797+00:00",
+  "ethio_job_vacancy1": "2026-12-25T17:30:26.114797+00:00",
+  "sera7": "2026-12-25T17:30:26.114797+00:00",
+  "vacancyforallethio": "2026-12-25T17:30:26.114797+00:00",
+  "josad_software": "2026-12-25T17:30:26.114797+00:00",
+  "michujobs": "2026-12-25T17:30:26.114797+00:00",
+  "ngojobethiopia": "2026-12-25T17:30:26.114797+00:00",
+  "ngovacancy": "2026-12-25T17:30:26.114797+00:00",
+  "vacancy3": "2026-12-25T17:30:26.114797+00:00",
+  "melat_nigussie_16": "2026-12-25T17:30:26.114797+00:00"
  },
  "alerted": {},
  "live": [
@@ -23969,6 +23971,32 @@
    "sc": "etcareersjobs",
    "pd": "25 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 743,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Digital Marketer & Social Media Manager",
+   "em": "Sacon moving and cleanng",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 836,
+   "k": "text",
+   "dl": "2026-12-26",
+   "ti": "Digital Marketer & Social Media Manager",
+   "em": "Sacon moving and cleanng",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
