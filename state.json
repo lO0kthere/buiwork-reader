@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19116,
+  "ethiojobsofficial": 19119,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110010,
+  "freelance_ethio": 110013,
   "geezjobs_ethiopia": 26807,
   "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67124,
@@ -19,66 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T13:20:20.881818+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description promote our products sale our products bring new customer to our company going to shop supermarket hotel restaurant and other outlets to find customer outdoor sales general group beverage p l c verified company",
-   "ln": [
-    "general group beverage p l c",
-    "job title sales",
-    "job type on site contractual",
-    "outdoor sales",
-    "promote our products",
-    "sale our products"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T13:30:50.393450+00:00",
-   "tn": "company nurse catering restaurant operations",
-   "bn": "company nurse catering restaurant operations at nur hussin yassin importer categories healthcare location addis ababa deadline jan 22 2027 career level junior level 1 3 years number of people required 1 requirements qualificationsbsc in nursinga valid practicing license is added advantage experience 2 years of clinical nursing or occupational health experience is advantageous skills strong first aid and emergency response skills basic infection control knowledge and accurate medical record keepi",
-   "ln": [
-    "at nur hussin yassin importer",
-    "career level junior level 1 3 years",
-    "categories healthcare",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-22T13:30:50.393450+00:00",
-   "tn": "food beverage f b cost control officer",
-   "bn": "food beverage f b cost control officer at nur hussin yassin importer categories accounting finance location addis ababa deadline jan 22 2027 career level junior level 1 3 years number of people required 3 requirements qualificationsbachelor s degree in accounting and finance hospitality management or a related field professional certification in cost control or accounting is an added advantage experience2 years professional experience as an f b cost control officer is an added advantage required",
-   "ln": [
-    "at nur hussin yassin importer",
-    "career level junior level 1 3 years",
-    "categories accounting finance",
-    "food beverage f b cost control officer",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T13:30:50.393450+00:00",
-   "tn": "out door sales",
-   "bn": "job title out door sales job type remote freelance work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 19th 2027 description description 5000 commission outdoor 1 see the original post for full details",
-   "ln": [
-    "5000 commission",
-    "applicants needed female",
-    "job title out door sales",
-    "job type remote freelance",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T13:40:22.137969+00:00",
    "tn": "office administration assistant",
@@ -5822,26 +5762,86 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T14:30:48.182612+00:00",
+   "tn": "livestock officer",
+   "bn": "livestock officer at cesvi categories environment naturalresource naturalsciences socialsciences communityservice location gode deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements requirementsessential requirementsuniversity degree in veterinary medicine animal science livestock production rangeland management or a related field at least five years of relevant field experience in livestock health pastoral livelihoods or livestock development includin",
+   "ln": [
+    "at cesvi",
+    "career level junior level 1 3 years",
+    "categories environment naturalresource naturalsciences socialsciences communityservice",
+    "livestock officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T14:30:48.182612+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description we are a software company that builds systems to solve real problems for businesses in ethiopia we are looking for a salesperson who will find new customers show them our product and sign them up see the original post for full details avid plc verified company",
+   "ln": [
+    "avid plc",
+    "job title sales representative",
+    "job type on site contractual",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T14:30:48.182612+00:00",
+   "tn": "call center representative",
+   "bn": "job title call center representative job type remote contractual work location addis ababa ethiopia salary compensation fixed one time deadline december 30th 2026 description our company is looking for motivated and reliable individuals to join our team as call agents for a short term project on three different languages amharic afaan oromoo and tigrigna job responsibi see the original post for full details",
+   "ln": [
+    "job responsibi see the original post for full details",
+    "job title call center representative",
+    "job type remote contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T14:30:48.182612+00:00",
+   "tn": "junior liaison officer driver",
+   "bn": "job title junior liaison officer driver job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 7th 2027 description department supply chain type of employment full time reports to local procurement and logistics manager location addis ababa ethiopia about dodai dodai manufacturing plc dodai is a recently i see the original post for full details dodai manufacturing plc verified company",
+   "ln": [
+    "about dodai",
+    "applicants needed male",
+    "department supply chain",
+    "dodai manufacturing plc",
+    "job title junior liaison officer driver",
+    "job type on site permanent full time",
+    "reports to local procurement and logistics manager",
+    "type of employment full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T14:20:40.877586+00:00",
-  "ethiojobsofficial": "2026-12-25T14:20:40.877586+00:00",
-  "ethreporterjobs": "2026-12-25T14:20:40.877586+00:00",
-  "freelance_ethio": "2026-12-25T14:20:40.877586+00:00",
-  "geezjobs_ethiopia": "2026-12-25T14:20:40.877586+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T14:20:40.877586+00:00",
-  "Ethiojobs2000": "2026-12-25T14:20:40.877586+00:00",
-  "Ethiojobshubs": "2026-12-25T14:20:40.877586+00:00",
-  "ethio_job_vacancy1": "2026-12-25T14:20:40.877586+00:00",
-  "sera7": "2026-12-25T14:20:40.877586+00:00",
-  "vacancyforallethio": "2026-12-25T14:20:40.877586+00:00",
-  "josad_software": "2026-12-25T14:20:40.877586+00:00",
-  "michujobs": "2026-12-25T14:20:40.877586+00:00",
-  "ngojobethiopia": "2026-12-25T14:20:40.877586+00:00",
-  "ngovacancy": "2026-12-25T14:20:40.877586+00:00",
-  "vacancy3": "2026-12-25T14:20:40.877586+00:00",
-  "melat_nigussie_16": "2026-12-25T14:20:40.877586+00:00"
+  "etcareersjobs": "2026-12-25T14:30:48.182612+00:00",
+  "ethiojobsofficial": "2026-12-25T14:30:48.182612+00:00",
+  "ethreporterjobs": "2026-12-25T14:30:48.182612+00:00",
+  "freelance_ethio": "2026-12-25T14:30:48.182612+00:00",
+  "geezjobs_ethiopia": "2026-12-25T14:30:48.182612+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T14:30:48.182612+00:00",
+  "Ethiojobs2000": "2026-12-25T14:30:48.182612+00:00",
+  "Ethiojobshubs": "2026-12-25T14:30:48.182612+00:00",
+  "ethio_job_vacancy1": "2026-12-25T14:30:48.182612+00:00",
+  "sera7": "2026-12-25T14:30:48.182612+00:00",
+  "vacancyforallethio": "2026-12-25T14:30:48.182612+00:00",
+  "josad_software": "2026-12-25T14:30:48.182612+00:00",
+  "michujobs": "2026-12-25T14:30:48.182612+00:00",
+  "ngojobethiopia": "2026-12-25T14:30:48.182612+00:00",
+  "ngovacancy": "2026-12-25T14:30:48.182612+00:00",
+  "vacancy3": "2026-12-25T14:30:48.182612+00:00",
+  "melat_nigussie_16": "2026-12-25T14:30:48.182612+00:00"
  },
  "alerted": {},
  "live": [
@@ -23677,6 +23677,110 @@
    "em": "BHM General Trading and Manufacturing PLC",
    "pl": "Addis Ababa",
    "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 101,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Livestock Officer",
+   "em": "CESVI",
+   "pl": "Gode",
+   "tg": "#Agriculture #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 823,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Livestock Officer",
+   "em": "CESVI",
+   "pl": "Gode",
+   "tg": "#Agriculture #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 734,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Sales Representative",
+   "em": "Avid PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 824,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Sales Representative",
+   "em": "Avid PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 735,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Call center representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 825,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Call center representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 736,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Liaison Officer (Driver)",
+   "em": "Dodai Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 826,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Junior Liaison Officer (Driver)",
+   "em": "Dodai Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
