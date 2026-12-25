@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3746,
-  "ethiojobsofficial": 19074,
+  "ethiojobsofficial": 19075,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109995,
+  "freelance_ethio": 109996,
   "geezjobs_ethiopia": 26793,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2909
  },
  "posted": [
-  {
-   "t": "2026-12-22T10:50:28.475857+00:00",
-   "tn": "0",
-   "bn": "0 deadline december 31 2026 yegna m f invites qualified applicants for the following positions position 1 trainee officer education ba degree in civil engineering mechanical engineering agribusiness agricultural economics information technology information systems or related fields experience no experience is required position 2 customer service officer position 3 senior customer service officer cash position 4 senior customer service officer position 5 customer service manager i position 6 bran",
-   "ln": [
-    "branch manager iii",
-    "customer service manager i",
-    "customer service officer",
-    "senior customer service officer",
-    "senior customer service officer cash",
-    "trainee officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T11:00:30.284378+00:00",
    "tn": "enat bank job vacancy announcement",
@@ -5838,26 +5822,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T11:20:23.165325+00:00",
+   "tn": "program officer",
+   "bn": "program officer at nexus ethiopia categories socialsciences communityservice location addis ababa deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements required qualifications and experienceeducationmaster s degree in gender studies social work sociology social sciences public health development studies humanitarian studies or a closely related field is preferred a bachelor s degree in the above mentioned or other relevant fields combined with substantial an",
+   "ln": [
+    "at nexus ethiopia",
+    "career level senior 5 8 years",
+    "categories socialsciences communityservice",
+    "number of people required 1",
+    "program officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T11:10:22.118986+00:00",
-  "ethiojobsofficial": "2026-12-25T11:10:22.118986+00:00",
-  "ethreporterjobs": "2026-12-25T11:10:22.118986+00:00",
-  "freelance_ethio": "2026-12-25T11:10:22.118986+00:00",
-  "geezjobs_ethiopia": "2026-12-25T11:10:22.118986+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T11:10:22.118986+00:00",
-  "Ethiojobs2000": "2026-12-25T11:10:22.118986+00:00",
-  "Ethiojobshubs": "2026-12-25T11:10:22.118986+00:00",
-  "ethio_job_vacancy1": "2026-12-25T11:10:22.118986+00:00",
-  "sera7": "2026-12-25T11:10:22.118986+00:00",
-  "vacancyforallethio": "2026-12-25T11:10:22.118986+00:00",
-  "josad_software": "2026-12-25T11:10:22.118986+00:00",
-  "michujobs": "2026-12-25T11:10:22.118986+00:00",
-  "ngojobethiopia": "2026-12-25T11:10:22.118986+00:00",
-  "ngovacancy": "2026-12-25T11:10:22.118986+00:00",
-  "vacancy3": "2026-12-25T11:10:22.118986+00:00",
-  "melat_nigussie_16": "2026-12-25T11:10:22.118986+00:00"
+  "etcareersjobs": "2026-12-25T11:20:23.165325+00:00",
+  "ethiojobsofficial": "2026-12-25T11:20:23.165325+00:00",
+  "ethreporterjobs": "2026-12-25T11:20:23.165325+00:00",
+  "freelance_ethio": "2026-12-25T11:20:23.165325+00:00",
+  "geezjobs_ethiopia": "2026-12-25T11:20:23.165325+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T11:20:23.165325+00:00",
+  "Ethiojobs2000": "2026-12-25T11:20:23.165325+00:00",
+  "Ethiojobshubs": "2026-12-25T11:20:23.165325+00:00",
+  "ethio_job_vacancy1": "2026-12-25T11:20:23.165325+00:00",
+  "sera7": "2026-12-25T11:20:23.165325+00:00",
+  "vacancyforallethio": "2026-12-25T11:20:23.165325+00:00",
+  "josad_software": "2026-12-25T11:20:23.165325+00:00",
+  "michujobs": "2026-12-25T11:20:23.165325+00:00",
+  "ngojobethiopia": "2026-12-25T11:20:23.165325+00:00",
+  "ngovacancy": "2026-12-25T11:20:23.165325+00:00",
+  "vacancy3": "2026-12-25T11:20:23.165325+00:00",
+  "melat_nigussie_16": "2026-12-25T11:20:23.165325+00:00"
  },
  "alerted": {},
  "live": [
@@ -22838,6 +22837,32 @@
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 133,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Program Officer",
+   "em": "Nexus Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 788,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Program Officer",
+   "em": "Nexus Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
