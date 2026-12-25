@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45698,
   "Ethiojobs2000": 67127,
   "Ethiojobshubs": 33975,
-  "ethio_job_vacancy1": 23070,
+  "ethio_job_vacancy1": 23071,
   "sera7": 28855,
   "vacancyforallethio": 14676,
   "josad_software": 5939,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T15:30:26.589155+00:00",
-   "tn": "population services international psi",
-   "bn": "population services international psi manager business development and sustainability addis ababa master s degree in business administration mba business management health administration health economics public health healthcare management or other relevant fields at least five years of demonstrated professional experience in healthcare facility management healthcare business development business management or related fields at least 7 years including at least 3 years in a senior facility manage",
-   "ln": [
-    "addis ababa",
-    "by following our 3 step application process",
-    "institutionalization in the subject line",
-    "manager business development and sustainability",
-    "population services international psi"
-   ],
-   "ct": [
-    "recruitment@psiet.org"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T16:20:23.902388+00:00",
    "tn": "sales marketing representative transsion manufacturing plc 6 positions",
@@ -5827,26 +5810,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T17:40:25.653956+00:00",
+   "tn": "0 centre for justice vacancy interns",
+   "bn": "0 centre for justice vacancy interns deadline 31 december 2026 centre for justice cj is one of ethiopia s main independent civil society organizations position 1 legal aid service provider intern required qualification bachelor of laws llb in law experience relevant experience in legal aid legal counselling human rights protection or legal service provision is an advantage fresh graduates with strong motivation and demonstrated interest in legal aid may also apply position 2 projects intern requ",
+   "ln": [
+    "legal aid service provider intern",
+    "projects intern"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T17:30:26.114797+00:00",
-  "ethiojobsofficial": "2026-12-25T17:30:26.114797+00:00",
-  "ethreporterjobs": "2026-12-25T17:30:26.114797+00:00",
-  "freelance_ethio": "2026-12-25T17:30:26.114797+00:00",
-  "geezjobs_ethiopia": "2026-12-25T17:30:26.114797+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T17:30:26.114797+00:00",
-  "Ethiojobs2000": "2026-12-25T17:30:26.114797+00:00",
-  "Ethiojobshubs": "2026-12-25T17:30:26.114797+00:00",
-  "ethio_job_vacancy1": "2026-12-25T17:30:26.114797+00:00",
-  "sera7": "2026-12-25T17:30:26.114797+00:00",
-  "vacancyforallethio": "2026-12-25T17:30:26.114797+00:00",
-  "josad_software": "2026-12-25T17:30:26.114797+00:00",
-  "michujobs": "2026-12-25T17:30:26.114797+00:00",
-  "ngojobethiopia": "2026-12-25T17:30:26.114797+00:00",
-  "ngovacancy": "2026-12-25T17:30:26.114797+00:00",
-  "vacancy3": "2026-12-25T17:30:26.114797+00:00",
-  "melat_nigussie_16": "2026-12-25T17:30:26.114797+00:00"
+  "etcareersjobs": "2026-12-25T17:40:25.653956+00:00",
+  "ethiojobsofficial": "2026-12-25T17:40:25.653956+00:00",
+  "ethreporterjobs": "2026-12-25T17:40:25.653956+00:00",
+  "freelance_ethio": "2026-12-25T17:40:25.653956+00:00",
+  "geezjobs_ethiopia": "2026-12-25T17:40:25.653956+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T17:40:25.653956+00:00",
+  "Ethiojobs2000": "2026-12-25T17:40:25.653956+00:00",
+  "Ethiojobshubs": "2026-12-25T17:40:25.653956+00:00",
+  "ethio_job_vacancy1": "2026-12-25T17:40:25.653956+00:00",
+  "sera7": "2026-12-25T17:40:25.653956+00:00",
+  "vacancyforallethio": "2026-12-25T17:40:25.653956+00:00",
+  "josad_software": "2026-12-25T17:40:25.653956+00:00",
+  "michujobs": "2026-12-25T17:40:25.653956+00:00",
+  "ngojobethiopia": "2026-12-25T17:40:25.653956+00:00",
+  "ngovacancy": "2026-12-25T17:40:25.653956+00:00",
+  "vacancy3": "2026-12-25T17:40:25.653956+00:00",
+  "melat_nigussie_16": "2026-12-25T17:40:25.653956+00:00"
  },
  "alerted": {},
  "live": [
@@ -23995,6 +23990,32 @@
    "pl": "Addis Ababa",
    "tg": "#Marketing #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 744,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ0 አመት] Centre for Justice Vacancy - Interns",
+   "em": "[በ0 አመት] Centre for Justice",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "ethio_job_vacancy1",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 837,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[በ0 አመት] Centre for Justice Vacancy - Interns",
+   "em": "[በ0 አመት] Centre for Justice",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "ethio_job_vacancy1",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
