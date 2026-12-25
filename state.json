@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3744,
-  "ethiojobsofficial": 19053,
+  "ethiojobsofficial": 19057,
   "ethreporterjobs": 4094,
-  "freelance_ethio": 109980,
+  "freelance_ethio": 109983,
   "geezjobs_ethiopia": 26791,
   "Ethiojob1Vacancy": 45697,
   "Ethiojobs2000": 67123,
   "Ethiojobshubs": 33975,
   "ethio_job_vacancy1": 23062,
   "sera7": 28850,
-  "vacancyforallethio": 14670,
+  "vacancyforallethio": 14672,
   "josad_software": 5938,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,80 +19,6 @@
   "melat_nigussie_16": 2908
  },
  "posted": [
-  {
-   "t": "2026-12-22T08:30:21.766018+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description position accountant accounts receivable disbursements department finance accounting job title accountant reports to finance manager chief accountant duty station addis ababa ethiopia emp see the original post for full details",
-   "ln": [
-    "accountant accounts receivable disbursements",
-    "department finance accounting",
-    "duty station addis ababa ethiopia",
-    "emp see the original post for full details",
-    "job title accountant",
-    "job type on site permanent full time",
-    "reports to finance manager chief accountant"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T08:40:26.840686+00:00",
-   "tn": "foeign procurement officer",
-   "bn": "foeign procurement officer at ambassador garment and trade plc categories purchasing procurement location addis ababa deadline dec 30 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements bachelor s degree in procurement supply chain management or a related field professional certifications e g cips are a plus proven experience as a procurement officer or in a similar procurement role with a minimum of x years of experience knowledge of procure",
-   "ln": [
-    "at ambassador garment and trade plc",
-    "career level mid level 3 5 years",
-    "categories purchasing procurement",
-    "foeign procurement officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T08:40:26.840686+00:00",
-   "tn": "technician general maintenance",
-   "bn": "technician general maintenance at ambassador garment and trade plc categories engineering it computerscience softwareengineering location addis ababa deadline jan 21 2027 career level junior level 1 3 years number of people required 1 requirements qualifications requirementseducation tvet diploma level iii iv v or bachelor s degree in electrical engineering mechanical engineering electronics it or a related technical field coc certification is often required in ethiopia experience 2 years of han",
-   "ln": [
-    "at ambassador garment and trade plc",
-    "career level junior level 1 3 years",
-    "categories engineering it computerscience softwareengineering",
-    "number of people required 1",
-    "technician general maintenance"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-22T08:40:26.840686+00:00",
-   "tn": "junior hr officer",
-   "bn": "junior hr officer at ambassador garment and trade plc categories humanresource recruitment location addis ababa deadline jan 21 2027 career level entry level fresh graduate number of people required 1 requirements qualifications requirementseducation bachelor s degree in human resource management business administration management public administration or a related field experience 0 2 years of experience in an hr administrative or internship role legal technical knowledge basic familiarity with",
-   "ln": [
-    "at ambassador garment and trade plc",
-    "career level entry level fresh graduate",
-    "categories humanresource recruitment",
-    "junior hr officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T08:40:26.840686+00:00",
-   "tn": "editor photoshop specialist",
-   "bn": "job title editor photoshop specialist job type remote freelance work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description we are looking for a creative and detail oriented photo editor who is highly skilled in adobe photoshop to edit retouch and enhance photographs according to our requirements the ideal candidate sho see the original post for full details",
-   "ln": [
-    "job title editor photoshop specialist",
-    "job type remote freelance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T08:40:26.840686+00:00",
    "tn": "korean hospital new job vacancy",
@@ -5855,26 +5781,100 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-25T09:00:27.449133+00:00",
+   "tn": "junior environmental health safety officer",
+   "bn": "junior environmental health safety officer at ethiopian construction works corporation ecwc categories environment naturalresource location addis ababa deadline dec 31 2026 career level entry level fresh graduate number of people required 1 requirements junior environmental health safety officer",
+   "ln": [
+    "at ethiopian construction works corporation ecwc",
+    "career level entry level fresh graduate",
+    "categories environment naturalresource",
+    "junior environmental health safety officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-25T09:00:27.449133+00:00",
+   "tn": "operational effectiveness evaluation of community based tb",
+   "bn": "operational effectiveness evaluation of community based tb at reach ethiopia categories healthcare location afar deadline jan 08 2027 career level executive vp director number of people required 1 requirements consultant qualifications and experienceinterested consultants or consulting firms should demonstrate a team leader with an md or bsc in health sciences or equivalent complemented by a master s degree or higher in public health epidemiology biostatistics or a related discipline at least 10",
+   "ln": [
+    "at reach ethiopia",
+    "career level executive vp director",
+    "categories healthcare",
+    "number of people required 1",
+    "operational effectiveness evaluation of community based tb"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-25T09:00:27.449133+00:00",
+   "tn": "sales promoter",
+   "bn": "job title sales promoter job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description job title sales women tecno samsung branding shop job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly commissi see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title sales promoter",
+    "job title sales women",
+    "job type on site permanent full time",
+    "tecno samsung branding shop"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T09:00:27.449133+00:00",
+   "tn": "sales agent",
+   "bn": "job title sales agent job type hybrid permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description we are looking for energetic ambitious and highly motivated sales agents to join our growing coffee business the role involves promoting and selling our coffee products across various locations in see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title sales agent",
+    "job type hybrid permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-25T09:00:27.449133+00:00",
+   "tn": "junior finance officer",
+   "bn": "job title junior finance officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description student payment management produce tuition fee payment receipts for students register new students on awash e school for payment processing enter and categorize payments in awash e school tui see the original post for full details new english private school neps verified company",
+   "ln": [
+    "applicants needed female",
+    "job title junior finance officer",
+    "job type on site permanent full time",
+    "new english private school neps",
+    "produce tuition fee payment receipts for students",
+    "student payment management"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-25T08:50:26.633951+00:00",
-  "ethiojobsofficial": "2026-12-25T08:50:26.633951+00:00",
-  "ethreporterjobs": "2026-12-25T08:50:26.633951+00:00",
-  "freelance_ethio": "2026-12-25T08:50:26.633951+00:00",
-  "geezjobs_ethiopia": "2026-12-25T08:50:26.633951+00:00",
-  "Ethiojob1Vacancy": "2026-12-25T08:50:26.633951+00:00",
-  "Ethiojobs2000": "2026-12-25T08:50:26.633951+00:00",
-  "Ethiojobshubs": "2026-12-25T08:50:26.633951+00:00",
-  "ethio_job_vacancy1": "2026-12-25T08:50:26.633951+00:00",
-  "sera7": "2026-12-25T08:50:26.633951+00:00",
-  "vacancyforallethio": "2026-12-25T08:50:26.633951+00:00",
-  "josad_software": "2026-12-25T08:50:26.633951+00:00",
-  "michujobs": "2026-12-25T08:50:26.633951+00:00",
-  "ngojobethiopia": "2026-12-25T08:50:26.633951+00:00",
-  "ngovacancy": "2026-12-25T08:50:26.633951+00:00",
-  "vacancy3": "2026-12-25T08:50:26.633951+00:00",
-  "melat_nigussie_16": "2026-12-25T08:50:26.633951+00:00"
+  "etcareersjobs": "2026-12-25T09:00:27.449133+00:00",
+  "ethiojobsofficial": "2026-12-25T09:00:27.449133+00:00",
+  "ethreporterjobs": "2026-12-25T09:00:27.449133+00:00",
+  "freelance_ethio": "2026-12-25T09:00:27.449133+00:00",
+  "geezjobs_ethiopia": "2026-12-25T09:00:27.449133+00:00",
+  "Ethiojob1Vacancy": "2026-12-25T09:00:27.449133+00:00",
+  "Ethiojobs2000": "2026-12-25T09:00:27.449133+00:00",
+  "Ethiojobshubs": "2026-12-25T09:00:27.449133+00:00",
+  "ethio_job_vacancy1": "2026-12-25T09:00:27.449133+00:00",
+  "sera7": "2026-12-25T09:00:27.449133+00:00",
+  "vacancyforallethio": "2026-12-25T09:00:27.449133+00:00",
+  "josad_software": "2026-12-25T09:00:27.449133+00:00",
+  "michujobs": "2026-12-25T09:00:27.449133+00:00",
+  "ngojobethiopia": "2026-12-25T09:00:27.449133+00:00",
+  "ngovacancy": "2026-12-25T09:00:27.449133+00:00",
+  "vacancy3": "2026-12-25T09:00:27.449133+00:00",
+  "melat_nigussie_16": "2026-12-25T09:00:27.449133+00:00"
  },
  "alerted": {},
  "live": [
@@ -22229,6 +22229,136 @@
    "pl": "Addis Ababa",
    "tg": "#Management #AddisAbaba",
    "sc": "geezjobs_ethiopia",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 92,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Environmental, Health & Safety Officer",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 764,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior Environmental, Health & Safety Officer",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 131,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Operational Effectiveness Evaluation of Community-Based TB",
+   "em": "REACH Ethiopia",
+   "pl": "Afar",
+   "tg": "#PublicHealth #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 765,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Operational Effectiveness Evaluation of Community-Based TB",
+   "em": "REACH Ethiopia",
+   "pl": "Afar",
+   "tg": "#PublicHealth #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 702,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales promoter",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 766,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales promoter",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 703,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales agent",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 767,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales agent",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 704,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Junior Finance Officer",
+   "em": "New English Private School (NEPS)",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "25 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 768,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Junior Finance Officer",
+   "em": "New English Private School (NEPS)",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
    "f": "@buiwork_business"
   }
