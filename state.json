@@ -3,15 +3,15 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19135,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110042,
+  "freelance_ethio": 110043,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
-  "Ethiojobshubs": 33982,
+  "Ethiojobshubs": 33985,
   "ethio_job_vacancy1": 23078,
   "sera7": 28861,
   "vacancyforallethio": 14683,
-  "josad_software": 5940,
+  "josad_software": 5941,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
   "ngovacancy": 28,
@@ -19,65 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T06:20:24.283882+00:00",
-   "tn": "senior project change analyst",
-   "bn": "senior project change analyst at otech engineering technology solution categories it computerscience softwareengineering location addis ababa deadline dec 30 2026 career level mid level 3 5 years number of people required 1 requirements work experience and professional qualificationsqualification bsc msc degree in computer science software engineering information technology project management or a related field a minimum of 3 2 years of relevant professional experience in project change manageme",
-   "ln": [
-    "at otech engineering technology solution",
-    "career level mid level 3 5 years",
-    "categories it computerscience softwareengineering",
-    "number of people required 1",
-    "senior project change analyst"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T06:30:44.276347+00:00",
-   "tn": "customer support officer paid internship",
-   "bn": "job title customer support officer paid internship job type on site intern paid work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 25th 2026 description we are looking for a sharp confident and highly organized recent graduate female applicants only to manage customer inquiries support our internal team and coordinate with our external network see the original post for full details afri flame holding verified company",
-   "ln": [
-    "afri flame holding",
-    "applicants needed female",
-    "job title customer support officer paid internship",
-    "job type on site intern paid",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T06:30:44.276347+00:00",
-   "tn": "new jobs by sof umar natural mineral water industry plc jobs opportunity dec 23 2026",
-   "bn": "new jobs by sof umar natural mineral water industry plc jobs opportunity dec 23 2026 ba in supplies management stores administration accounting or business management how to apply https elelanjobs com job sof umar natural mineral water industry plc jobs opportunity dec 23 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "now hiring yencomad construction",
-   "bn": "now hiring yencomad construction yencomad construction is hiring view open roles for experienced professionals on reporter jobs categories automotive marketing mechanic location project ethiopia available positions senior auto electrician senior welder senior marketing officer barbender and more your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert construction",
-   "ln": [
-    "and more",
-    "available positions",
-    "categories automotive marketing mechanic",
-    "find your perfect fit",
-    "now hiring yencomad construction",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert construction",
-    "senior auto electrician",
-    "senior marketing officer",
-    "senior welder"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-23T06:40:38.310081+00:00",
    "tn": "human hair sales",
@@ -5827,26 +5768,72 @@
    ],
    "src": "vacancyforallethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T09:00:31.369451+00:00",
+   "tn": "software sales executive",
+   "bn": "job title software sales executive job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 7th 2027 description software sales executive company alta computec plc location addis ababa employment type full time about us alta computec plc is an ict solutions provider delivering custom software development er see the original post for full details alta computec plc verified company",
+   "ln": [
+    "about us",
+    "alta computec plc",
+    "applicants needed female",
+    "employment type full time",
+    "job title software sales executive",
+    "job type on site permanent full time",
+    "software sales executive"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T09:00:31.369451+00:00",
+   "tn": "new jobs by edomias international plc jobs opportunity dec 26 2026",
+   "bn": "new jobs by edomias international plc jobs opportunity dec 26 2026 minimum qualification diploma and above in computer science it computer engineering ict and related fields experience 0 1 year how to apply https elelanjobs com job edomias international plc jobs opportunity dec 26 2026 deadline december 31st 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T09:00:31.369451+00:00",
+   "tn": "new jobs by medcare trading plc jobs opportunity dec 26 2026",
+   "bn": "new jobs by medcare trading plc jobs opportunity dec 26 2026 career level entry level fresh graduate experience 0 years education bachelor s degree in marketing marketing management business administration or a related field from a recognized university how to apply https elelanjobs com job jobs by medcare trading plc deadline december 31st 2026",
+   "ln": [
+    "career level entry level fresh graduate"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:00:31.369451+00:00",
+   "tn": "new jobs by breakthrough trading jobs opportunity dec 26 2026",
+   "bn": "new jobs by breakthrough trading jobs opportunity dec 26 2026 ba in marketing management business management or other related fields work experience 0 years experience how to apply https elelanjobs com job breakthrough trading jobs opportunity dec 26 2026 deadline december 31st 2026",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T08:50:23.775235+00:00",
-  "ethiojobsofficial": "2026-12-26T08:50:23.775235+00:00",
-  "ethreporterjobs": "2026-12-26T08:50:23.775235+00:00",
-  "freelance_ethio": "2026-12-26T08:50:23.775235+00:00",
-  "geezjobs_ethiopia": "2026-12-26T08:50:23.775235+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T08:50:23.775235+00:00",
-  "Ethiojobs2000": "2026-12-26T08:50:23.775235+00:00",
-  "Ethiojobshubs": "2026-12-26T08:50:23.775235+00:00",
-  "ethio_job_vacancy1": "2026-12-26T08:50:23.775235+00:00",
-  "sera7": "2026-12-26T08:50:23.775235+00:00",
-  "vacancyforallethio": "2026-12-26T08:50:23.775235+00:00",
-  "josad_software": "2026-12-26T08:50:23.775235+00:00",
-  "michujobs": "2026-12-26T08:50:23.775235+00:00",
-  "ngojobethiopia": "2026-12-26T08:50:23.775235+00:00",
-  "ngovacancy": "2026-12-26T08:50:23.775235+00:00",
-  "vacancy3": "2026-12-26T08:50:23.775235+00:00",
-  "melat_nigussie_16": "2026-12-26T08:50:23.775235+00:00"
+  "etcareersjobs": "2026-12-26T09:00:31.369451+00:00",
+  "ethiojobsofficial": "2026-12-26T09:00:31.369451+00:00",
+  "ethreporterjobs": "2026-12-26T09:00:31.369451+00:00",
+  "freelance_ethio": "2026-12-26T09:00:31.369451+00:00",
+  "geezjobs_ethiopia": "2026-12-26T09:00:31.369451+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T09:00:31.369451+00:00",
+  "Ethiojobs2000": "2026-12-26T09:00:31.369451+00:00",
+  "Ethiojobshubs": "2026-12-26T09:00:31.369451+00:00",
+  "ethio_job_vacancy1": "2026-12-26T09:00:31.369451+00:00",
+  "sera7": "2026-12-26T09:00:31.369451+00:00",
+  "vacancyforallethio": "2026-12-26T09:00:31.369451+00:00",
+  "josad_software": "2026-12-26T09:00:31.369451+00:00",
+  "michujobs": "2026-12-26T09:00:31.369451+00:00",
+  "ngojobethiopia": "2026-12-26T09:00:31.369451+00:00",
+  "ngovacancy": "2026-12-26T09:00:31.369451+00:00",
+  "vacancy3": "2026-12-26T09:00:31.369451+00:00",
+  "melat_nigussie_16": "2026-12-26T09:00:31.369451+00:00"
  },
  "alerted": {},
  "live": [
@@ -23503,6 +23490,110 @@
    "sc": "vacancyforallethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 303,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Software Sales Executive",
+   "em": "ALTA Computec PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 864,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Software Sales Executive",
+   "em": "ALTA Computec PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 304,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Edomias International Plc | Jobs Opportunity Dec 26 | 2026",
+   "em": "Edomias International Plc",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 865,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Edomias International Plc | Jobs Opportunity Dec 26 | 2026",
+   "em": "Edomias International Plc",
+   "pl": "",
+   "tg": "#ICT",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 758,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Medcare Trading PLC | Jobs Opportunity Dec 26 | 2026",
+   "em": "Medcare Trading PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 866,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Medcare Trading PLC | Jobs Opportunity Dec 26 | 2026",
+   "em": "Medcare Trading PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 759,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Breakthrough Trading | Jobs Opportunity Dec 26 | 2026",
+   "em": "Breakthrough Trading",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 867,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Breakthrough Trading | Jobs Opportunity Dec 26 | 2026",
+   "em": "Breakthrough Trading",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
