@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3755,
-  "ethiojobsofficial": 19141,
+  "ethiojobsofficial": 19143,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110069,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
   "Ethiojobshubs": 33991,
-  "ethio_job_vacancy1": 23084,
+  "ethio_job_vacancy1": 23085,
   "sera7": 28870,
   "vacancyforallethio": 14685,
   "josad_software": 5943,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T09:20:22.405229+00:00",
-   "tn": "secretary maternity cover",
-   "bn": "secretary maternity cover at valam global trading plc categories admin secretarial clerical location addis ababa deadline jan 01 2027 career level junior level 1 3 years number of people required 1 requirements quantity required 1 minimum years of experience deadline january 01 2027",
-   "ln": [
-    "at valam global trading plc",
-    "career level junior level 1 3 years",
-    "categories admin secretarial clerical",
-    "number of people required 1",
-    "quantity required 1",
-    "secretary maternity cover"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T09:20:22.405229+00:00",
-   "tn": "weighbridge machine cashier",
-   "bn": "job title weighbridge machine cashier job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description operate the weighbridge scale system accurately to record gross tare and net weights of incoming and outgoing trucks issue official weighbridge tickets and verify vehicle plates and dr see the original post for full details kmy trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title weighbridge machine cashier",
-    "job type on site permanent full time",
-    "kmy trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T09:20:22.405229+00:00",
    "tn": "farm and production manager",
@@ -5807,26 +5777,52 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-26T17:50:22.263078+00:00",
+   "tn": "sales executive",
+   "bn": "sales executive at tewos technologies categories businessdevelopment it computerscience softwareengineering sales marketing location addis ababa deadline jan 25 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements bachelor s degree in marketing business administration management it or a related field minimum of 2 years of relevant sales experience strong communication negotiation and presentation skills knowledge of erp or technology produc",
+   "ln": [
+    "at tewos technologies",
+    "career level junior level 1 3 years",
+    "categories businessdevelopment it computerscience softwareengineering sales marketing",
+    "number of people required 1",
+    "sales executive"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T17:50:22.263078+00:00",
+   "tn": "sales officer",
+   "bn": "0 aga holding job vacancy deadline january 26 2027 aga holding is looking for motivated energetic and results oriented sales officers to join its team position sales officer required qualifications diploma or above in marketing sales management business administration or a related field zero years of experience and above fresh graduates are welcome how to apply online https ethiojobshub com aga holding job vacancy",
+   "ln": [
+    "sales officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T17:40:36.791570+00:00",
-  "ethiojobsofficial": "2026-12-26T17:40:36.791570+00:00",
-  "ethreporterjobs": "2026-12-26T17:40:36.791570+00:00",
-  "freelance_ethio": "2026-12-26T17:40:36.791570+00:00",
-  "geezjobs_ethiopia": "2026-12-26T17:40:36.791570+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T17:40:36.791570+00:00",
-  "Ethiojobs2000": "2026-12-26T17:40:36.791570+00:00",
-  "Ethiojobshubs": "2026-12-26T17:40:36.791570+00:00",
-  "ethio_job_vacancy1": "2026-12-26T17:40:36.791570+00:00",
-  "sera7": "2026-12-26T17:40:36.791570+00:00",
-  "vacancyforallethio": "2026-12-26T17:40:36.791570+00:00",
-  "josad_software": "2026-12-26T17:40:36.791570+00:00",
-  "michujobs": "2026-12-26T17:40:36.791570+00:00",
-  "ngojobethiopia": "2026-12-26T17:40:36.791570+00:00",
-  "ngovacancy": "2026-12-26T17:40:36.791570+00:00",
-  "vacancy3": "2026-12-26T17:40:36.791570+00:00",
-  "melat_nigussie_16": "2026-12-26T17:40:36.791570+00:00"
+  "etcareersjobs": "2026-12-26T17:50:22.263078+00:00",
+  "ethiojobsofficial": "2026-12-26T17:50:22.263078+00:00",
+  "ethreporterjobs": "2026-12-26T17:50:22.263078+00:00",
+  "freelance_ethio": "2026-12-26T17:50:22.263078+00:00",
+  "geezjobs_ethiopia": "2026-12-26T17:50:22.263078+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T17:50:22.263078+00:00",
+  "Ethiojobs2000": "2026-12-26T17:50:22.263078+00:00",
+  "Ethiojobshubs": "2026-12-26T17:50:22.263078+00:00",
+  "ethio_job_vacancy1": "2026-12-26T17:50:22.263078+00:00",
+  "sera7": "2026-12-26T17:50:22.263078+00:00",
+  "vacancyforallethio": "2026-12-26T17:50:22.263078+00:00",
+  "josad_software": "2026-12-26T17:50:22.263078+00:00",
+  "michujobs": "2026-12-26T17:50:22.263078+00:00",
+  "ngojobethiopia": "2026-12-26T17:50:22.263078+00:00",
+  "ngovacancy": "2026-12-26T17:50:22.263078+00:00",
+  "vacancy3": "2026-12-26T17:50:22.263078+00:00",
+  "melat_nigussie_16": "2026-12-26T17:50:22.263078+00:00"
  },
  "alerted": {},
  "live": [
@@ -24627,6 +24623,58 @@
    "sc": "etcareersjobs",
    "pd": "26 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 787,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Sales Executive",
+   "em": "Tewos Technologies",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 909,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Sales Executive",
+   "em": "Tewos Technologies",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 788,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer",
+   "em": "AGA Holding",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 910,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer",
+   "em": "AGA Holding",
+   "pl": "",
+   "tg": "#Sales",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
