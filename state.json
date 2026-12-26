@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3752,
+  "etcareersjobs": 3753,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110054,
+  "freelance_ethio": 110055,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:10:26.929452+00:00",
-   "tn": "social media manager",
-   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description social media manager lomi marketing is looking for a creative organized and proactive social media manager to join our team location piassa addis ababa employment full time on site impor see the original post for full details",
-   "ln": [
-    "employment full time on site",
-    "impor see the original post for full details",
-    "job title social media manager",
-    "job type on site permanent full time",
-    "social media manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T08:10:26.929452+00:00",
-   "tn": "coffee processing plant machine operator",
-   "bn": "job title coffee processing plant machine operator job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 6th 2027 description operate coffee hullers graders gravity separators lodestones and color sorters adjust machine settings to achieve target coffee grade quality and minimize breakage monitor ma see the original post for full details kyt trading plc verified company",
-   "ln": [
-    "applicants needed male",
-    "job title coffee processing plant machine operator",
-    "job type on site permanent full time",
-    "kyt trading plc",
-    "monitor ma see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-23T08:20:25.516327+00:00",
    "tn": "software engineer intern 2026 graduates",
@@ -5821,26 +5791,52 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T12:40:23.398285+00:00",
+   "tn": "retail sales associate kihan trading plc",
+   "bn": "retail sales associate kihan trading plc kihan trading plc is hiring 2 retail sales associates for its footwear store location bole addis ababa career level entry level fresh graduates experience 0 1 year deadline december 31 2026 how to apply kihantradingplc gmail com apply see details https etcareers com jobs retail sales associate f81bfc86",
+   "ln": [
+    "career level entry level fresh graduates",
+    "retail sales associate kihan trading plc"
+   ],
+   "ct": [
+    "kihantradingplc@gmail.com"
+   ],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T12:40:23.398285+00:00",
+   "tn": "marketing and operation manager",
+   "bn": "job title marketing and operation manager job type on site permanent full time work location addis ababa ethiopia salary compensation 25 000 etb monthly deadline january 15th 2027 description english guru is seeking a highly organized proactive and results driven operations manager to oversee the daily operations of our educational institution across its branches the successful candidate see the original post for full details",
+   "ln": [
+    "job title marketing and operation manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T12:30:30.027936+00:00",
-  "ethiojobsofficial": "2026-12-26T12:30:30.027936+00:00",
-  "ethreporterjobs": "2026-12-26T12:30:30.027936+00:00",
-  "freelance_ethio": "2026-12-26T12:30:30.027936+00:00",
-  "geezjobs_ethiopia": "2026-12-26T12:30:30.027936+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T12:30:30.027936+00:00",
-  "Ethiojobs2000": "2026-12-26T12:30:30.027936+00:00",
-  "Ethiojobshubs": "2026-12-26T12:30:30.027936+00:00",
-  "ethio_job_vacancy1": "2026-12-26T12:30:30.027936+00:00",
-  "sera7": "2026-12-26T12:30:30.027936+00:00",
-  "vacancyforallethio": "2026-12-26T12:30:30.027936+00:00",
-  "josad_software": "2026-12-26T12:30:30.027936+00:00",
-  "michujobs": "2026-12-26T12:30:30.027936+00:00",
-  "ngojobethiopia": "2026-12-26T12:30:30.027936+00:00",
-  "ngovacancy": "2026-12-26T12:30:30.027936+00:00",
-  "vacancy3": "2026-12-26T12:30:30.027936+00:00",
-  "melat_nigussie_16": "2026-12-26T12:30:30.027936+00:00"
+  "etcareersjobs": "2026-12-26T12:40:23.398285+00:00",
+  "ethiojobsofficial": "2026-12-26T12:40:23.398285+00:00",
+  "ethreporterjobs": "2026-12-26T12:40:23.398285+00:00",
+  "freelance_ethio": "2026-12-26T12:40:23.398285+00:00",
+  "geezjobs_ethiopia": "2026-12-26T12:40:23.398285+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T12:40:23.398285+00:00",
+  "Ethiojobs2000": "2026-12-26T12:40:23.398285+00:00",
+  "Ethiojobshubs": "2026-12-26T12:40:23.398285+00:00",
+  "ethio_job_vacancy1": "2026-12-26T12:40:23.398285+00:00",
+  "sera7": "2026-12-26T12:40:23.398285+00:00",
+  "vacancyforallethio": "2026-12-26T12:40:23.398285+00:00",
+  "josad_software": "2026-12-26T12:40:23.398285+00:00",
+  "michujobs": "2026-12-26T12:40:23.398285+00:00",
+  "ngojobethiopia": "2026-12-26T12:40:23.398285+00:00",
+  "ngovacancy": "2026-12-26T12:40:23.398285+00:00",
+  "vacancy3": "2026-12-26T12:40:23.398285+00:00",
+  "melat_nigussie_16": "2026-12-26T12:40:23.398285+00:00"
  },
  "alerted": {},
  "live": [
@@ -24197,6 +24193,58 @@
    "pl": "Addis Ababa",
    "tg": "#Banking #AddisAbaba",
    "sc": "vacancy3",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 779,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Retail Sales Associate – Kihan Trading PLC",
+   "em": "Kihan Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 892,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Retail Sales Associate – Kihan Trading PLC",
+   "em": "Kihan Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 780,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "marketing and operation manager",
+   "em": "English Guru",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 893,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "marketing and operation manager",
+   "em": "English Guru",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   }
