@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
-  "Ethiojobshubs": 33985,
+  "Ethiojobshubs": 33986,
   "ethio_job_vacancy1": 23078,
   "sera7": 28861,
   "vacancyforallethio": 14683,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "human hair sales",
-   "bn": "job title human hair sales job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline january 6th 2027 description salary commission we are looking for a motivated and enthusiastic female sales representative to join our team the role involves selling high quality human hair products and providing excellent cus see the original post for full details kidist michael ayalew verified company",
-   "ln": [
-    "applicants needed female",
-    "job title human hair sales",
-    "job type on site permanent full time",
-    "kidist michael ayalew"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T06:40:38.310081+00:00",
    "tn": "junior sales representative",
@@ -5814,26 +5800,37 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:10:19.841485+00:00",
+   "tn": "new jobs by lancet health service jobs opportunity dec 26 2026",
+   "bn": "new jobs by lancet health service jobs opportunity dec 26 2026 bachelor s degree bsc in human nutrition dietetics food science nutrition or applied human nutrition or equivalent from a recognized university an msc in clinical nutrition is an added advantage bsc degree in anesthesia doctor of medicine md how to apply https elelanjobs com job lancet health service jobs opportunity dec 26 2026 deadline january 25th 2027",
+   "ln": [
+    "doctor of medicine md"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T09:00:31.369451+00:00",
-  "ethiojobsofficial": "2026-12-26T09:00:31.369451+00:00",
-  "ethreporterjobs": "2026-12-26T09:00:31.369451+00:00",
-  "freelance_ethio": "2026-12-26T09:00:31.369451+00:00",
-  "geezjobs_ethiopia": "2026-12-26T09:00:31.369451+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T09:00:31.369451+00:00",
-  "Ethiojobs2000": "2026-12-26T09:00:31.369451+00:00",
-  "Ethiojobshubs": "2026-12-26T09:00:31.369451+00:00",
-  "ethio_job_vacancy1": "2026-12-26T09:00:31.369451+00:00",
-  "sera7": "2026-12-26T09:00:31.369451+00:00",
-  "vacancyforallethio": "2026-12-26T09:00:31.369451+00:00",
-  "josad_software": "2026-12-26T09:00:31.369451+00:00",
-  "michujobs": "2026-12-26T09:00:31.369451+00:00",
-  "ngojobethiopia": "2026-12-26T09:00:31.369451+00:00",
-  "ngovacancy": "2026-12-26T09:00:31.369451+00:00",
-  "vacancy3": "2026-12-26T09:00:31.369451+00:00",
-  "melat_nigussie_16": "2026-12-26T09:00:31.369451+00:00"
+  "etcareersjobs": "2026-12-26T09:10:19.841485+00:00",
+  "ethiojobsofficial": "2026-12-26T09:10:19.841485+00:00",
+  "ethreporterjobs": "2026-12-26T09:10:19.841485+00:00",
+  "freelance_ethio": "2026-12-26T09:10:19.841485+00:00",
+  "geezjobs_ethiopia": "2026-12-26T09:10:19.841485+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T09:10:19.841485+00:00",
+  "Ethiojobs2000": "2026-12-26T09:10:19.841485+00:00",
+  "Ethiojobshubs": "2026-12-26T09:10:19.841485+00:00",
+  "ethio_job_vacancy1": "2026-12-26T09:10:19.841485+00:00",
+  "sera7": "2026-12-26T09:10:19.841485+00:00",
+  "vacancyforallethio": "2026-12-26T09:10:19.841485+00:00",
+  "josad_software": "2026-12-26T09:10:19.841485+00:00",
+  "michujobs": "2026-12-26T09:10:19.841485+00:00",
+  "ngojobethiopia": "2026-12-26T09:10:19.841485+00:00",
+  "ngovacancy": "2026-12-26T09:10:19.841485+00:00",
+  "vacancy3": "2026-12-26T09:10:19.841485+00:00",
+  "melat_nigussie_16": "2026-12-26T09:10:19.841485+00:00"
  },
  "alerted": {},
  "live": [
@@ -23594,6 +23591,32 @@
    "sc": "Ethiojobshubs",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 142,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "[ New ] Jobs by Lancet Health Service | Jobs Opportunity Dec 26 | 2026",
+   "em": "Lancet Health Service",
+   "pl": "",
+   "tg": "#Doctor",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 868,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "[ New ] Jobs by Lancet Health Service | Jobs Opportunity Dec 26 | 2026",
+   "em": "Lancet Health Service",
+   "pl": "",
+   "tg": "#Doctor",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
