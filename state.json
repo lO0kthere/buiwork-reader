@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3749,
+  "etcareersjobs": 3751,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110052,
@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
   "Ethiojobshubs": 33991,
-  "ethio_job_vacancy1": 23079,
+  "ethio_job_vacancy1": 23080,
   "sera7": 28867,
   "vacancyforallethio": 14685,
   "josad_software": 5942,
@@ -19,51 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:00:31.153974+00:00",
-   "tn": "key account sales representative",
-   "bn": "key account sales representative at al impex business plc categories accounting finance economics management location addis ababa deadline jan 22 2027 career level mid level 3 5 years experience level 1 3 years number of people required 1 requirements qualifications requirementsba bsc degree in marketing business management sales economics or a related field minimum 3 5 years of proven sales experience in fmcg distribution or b2b key account management strong negotiation relationship building an",
-   "ln": [
-    "at al impex business plc",
-    "career level mid level 3 5 years",
-    "categories accounting finance economics management",
-    "key account sales representative",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T08:00:31.153974+00:00",
-   "tn": "office operations",
-   "bn": "job title office operations job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description support daily office operations and administrative activities organize maintain and manage office documents records and filing systems assist with preparing letters reports see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title office operations",
-    "job type on site permanent full time",
-    "support daily office operations and administrative activities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T08:00:31.153974+00:00",
-   "tn": "hr and operations officer urgent",
-   "bn": "job title hr and operations officer urgent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job description human resource duties recruitment and employee administration coordinate recruitment and onboarding including youth trainee intake with the government labor office prepa see the original post for full details intelmotionplc verified company",
-   "ln": [
-    "human resource duties",
-    "job description",
-    "job title hr and operations officer urgent",
-    "job type on site permanent full time",
-    "prepa see the original post for full details",
-    "recruitment and employee administration"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T08:00:31.153974+00:00",
    "tn": "cashier accountant",
@@ -5832,26 +5787,67 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T11:40:22.741007+00:00",
+   "tn": "awash bank 6 job vacancies 2026",
+   "bn": "awash bank 6 job vacancies 2026 awash bank s c is inviting qualified applicants for the following positions 1 branch manager class iv branch 4 vacancies 2 principal employee service and succession planning officer 3 audio visual and documentation officer locations addis ababa senbete wogdi afidera jimma deadline december 31 2026 apply see details https etcareers com jobs awash bank job vacancy 2026 multiple positions 7e0c90bc",
+   "ln": [
+    "audio visual and documentation officer",
+    "principal employee service and succession planning officer"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T11:40:22.741007+00:00",
+   "tn": "fairway school multiple job vacancies 2027",
+   "bn": "fairway school multiple job vacancies 2027 fairway school is recruiting qualified applicants for teaching and non teaching positions primary secondary school teachers various subjects kindergarten staff finance department librarian laboratory technician human resource officer secretary academic principal vice principal location abado gedera addis ababa diploma and bachelor s degree holders are encouraged to apply fresh graduates are welcome deadline january 20 2027 apply see details https etcare",
+   "ln": [
+    "academic principal vice principal",
+    "finance department",
+    "human resource officer secretary",
+    "kindergarten staff",
+    "librarian laboratory technician",
+    "primary secondary school teachers various subjects"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T11:40:22.741007+00:00",
+   "tn": "",
+   "bn": "closing date dec 29 2026 visionfund fund mfi is currently looking for candidates for the following vacant job positions position 1 branch manager d position 2 financial control reporting officer professions university degree diploma in economics accounting business administration management banking marketing cooperative agricultural economics accounting finance accounting and finance or related social sciences and business fields location addis ababa how to apply online https ethiojobshub com vi",
+   "ln": [
+    "branch manager d",
+    "closing date dec 29 2026",
+    "financial control reporting officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T11:30:26.815445+00:00",
-  "ethiojobsofficial": "2026-12-26T11:30:26.815445+00:00",
-  "ethreporterjobs": "2026-12-26T11:30:26.815445+00:00",
-  "freelance_ethio": "2026-12-26T11:30:26.815445+00:00",
-  "geezjobs_ethiopia": "2026-12-26T11:30:26.815445+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T11:30:26.815445+00:00",
-  "Ethiojobs2000": "2026-12-26T11:30:26.815445+00:00",
-  "Ethiojobshubs": "2026-12-26T11:30:26.815445+00:00",
-  "ethio_job_vacancy1": "2026-12-26T11:30:26.815445+00:00",
-  "sera7": "2026-12-26T11:30:26.815445+00:00",
-  "vacancyforallethio": "2026-12-26T11:30:26.815445+00:00",
-  "josad_software": "2026-12-26T11:30:26.815445+00:00",
-  "michujobs": "2026-12-26T11:30:26.815445+00:00",
-  "ngojobethiopia": "2026-12-26T11:30:26.815445+00:00",
-  "ngovacancy": "2026-12-26T11:30:26.815445+00:00",
-  "vacancy3": "2026-12-26T11:30:26.815445+00:00",
-  "melat_nigussie_16": "2026-12-26T11:30:26.815445+00:00"
+  "etcareersjobs": "2026-12-26T11:40:22.741007+00:00",
+  "ethiojobsofficial": "2026-12-26T11:40:22.741007+00:00",
+  "ethreporterjobs": "2026-12-26T11:40:22.741007+00:00",
+  "freelance_ethio": "2026-12-26T11:40:22.741007+00:00",
+  "geezjobs_ethiopia": "2026-12-26T11:40:22.741007+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T11:40:22.741007+00:00",
+  "Ethiojobs2000": "2026-12-26T11:40:22.741007+00:00",
+  "Ethiojobshubs": "2026-12-26T11:40:22.741007+00:00",
+  "ethio_job_vacancy1": "2026-12-26T11:40:22.741007+00:00",
+  "sera7": "2026-12-26T11:40:22.741007+00:00",
+  "vacancyforallethio": "2026-12-26T11:40:22.741007+00:00",
+  "josad_software": "2026-12-26T11:40:22.741007+00:00",
+  "michujobs": "2026-12-26T11:40:22.741007+00:00",
+  "ngojobethiopia": "2026-12-26T11:40:22.741007+00:00",
+  "ngovacancy": "2026-12-26T11:40:22.741007+00:00",
+  "vacancy3": "2026-12-26T11:40:22.741007+00:00",
+  "melat_nigussie_16": "2026-12-26T11:40:22.741007+00:00"
  },
  "alerted": {},
  "live": [
@@ -24054,6 +24050,84 @@
    "sc": "josad_software",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 774,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Awash Bank – 6 Job Vacancies | 2026",
+   "em": "Awash Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 886,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Awash Bank – 6 Job Vacancies | 2026",
+   "em": "Awash Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 308,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Fairway School – Multiple Job Vacancies | 2027",
+   "em": "Fairway School – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 887,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Fairway School – Multiple Job Vacancies | 2027",
+   "em": "Fairway School – Multiple",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 775,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "ቪዥን ፈንድ ማይክሮ ፋይናንስ አዲስ የስራ ማስታወቂያ",
+   "em": "VisionFund Fund MFI",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 888,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "ቪዥን ፈንድ ማይክሮ ፋይናንስ አዲስ የስራ ማስታወቂያ",
+   "em": "VisionFund Fund MFI",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
