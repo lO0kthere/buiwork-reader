@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19134,
+  "ethiojobsofficial": 19135,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110039,
+  "freelance_ethio": 110041,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
-  "Ethiojobs2000": 67130,
+  "Ethiojobs2000": 67131,
   "Ethiojobshubs": 33982,
   "ethio_job_vacancy1": 23077,
   "sera7": 28861,
@@ -19,31 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T05:20:23.442947+00:00",
-   "tn": "national election board of ethiopia nebe job vacancy announcement",
-   "bn": "national election board of ethiopia nebe job vacancy announcement position 1 junior finance expert ii job requirements masters or ba degree in accounting and finance management or related fields 2 years for masters or 4 years relevant experience for ba place of work addis ababa position 2 executive assistant job requirements ba or ma degree in management secretarial and office management public administration law political science or related fields 4 or 2 years relevant experience position 3 pol",
-   "ln": [
-    "1 junior finance expert ii",
-    "2 executive assistant",
-    "3 political parties liaison expert",
-    "4 political parties support expert",
-    "5 head hrm department",
-    "5 years for masters or 7 years for ba",
-    "6 logistics expert",
-    "7 head regional office",
-    "7 years and bachelor 5 years and masters",
-    "8 political party affairs and election operation expert",
-    "9 human resources and administration expert",
-    "duration permanent",
-    "duty station mekelle",
-    "job summary",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T05:20:23.442947+00:00",
    "tn": "global bank ethiopia external job vacancy announcement",
@@ -5827,26 +5802,42 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T08:20:39.973841+00:00",
+   "tn": "local procurement and logistics intern",
+   "bn": "job title local procurement and logistics intern job type on site intern paid work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description type of employment internship reports to procurement team lead location addis ababa ethiopia about dodai dodai manufacturing plc dodai is a recently incorporated organization launched in add see the original post for full details dodai manufacturing plc verified company",
+   "ln": [
+    "about dodai",
+    "dodai manufacturing plc",
+    "job title local procurement and logistics intern",
+    "job type on site intern paid",
+    "reports to procurement team lead",
+    "type of employment internship"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T08:10:19.978526+00:00",
-  "ethiojobsofficial": "2026-12-26T08:10:19.978526+00:00",
-  "ethreporterjobs": "2026-12-26T08:10:19.978526+00:00",
-  "freelance_ethio": "2026-12-26T08:10:19.978526+00:00",
-  "geezjobs_ethiopia": "2026-12-26T08:10:19.978526+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T08:10:19.978526+00:00",
-  "Ethiojobs2000": "2026-12-26T08:10:19.978526+00:00",
-  "Ethiojobshubs": "2026-12-26T08:10:19.978526+00:00",
-  "ethio_job_vacancy1": "2026-12-26T08:10:19.978526+00:00",
-  "sera7": "2026-12-26T08:10:19.978526+00:00",
-  "vacancyforallethio": "2026-12-26T08:10:19.978526+00:00",
-  "josad_software": "2026-12-26T08:10:19.978526+00:00",
-  "michujobs": "2026-12-26T08:10:19.978526+00:00",
-  "ngojobethiopia": "2026-12-26T08:10:19.978526+00:00",
-  "ngovacancy": "2026-12-26T08:10:19.978526+00:00",
-  "vacancy3": "2026-12-26T08:10:19.978526+00:00",
-  "melat_nigussie_16": "2026-12-26T08:10:19.978526+00:00"
+  "etcareersjobs": "2026-12-26T08:20:39.973841+00:00",
+  "ethiojobsofficial": "2026-12-26T08:20:39.973841+00:00",
+  "ethreporterjobs": "2026-12-26T08:20:39.973841+00:00",
+  "freelance_ethio": "2026-12-26T08:20:39.973841+00:00",
+  "geezjobs_ethiopia": "2026-12-26T08:20:39.973841+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T08:20:39.973841+00:00",
+  "Ethiojobs2000": "2026-12-26T08:20:39.973841+00:00",
+  "Ethiojobshubs": "2026-12-26T08:20:39.973841+00:00",
+  "ethio_job_vacancy1": "2026-12-26T08:20:39.973841+00:00",
+  "sera7": "2026-12-26T08:20:39.973841+00:00",
+  "vacancyforallethio": "2026-12-26T08:20:39.973841+00:00",
+  "josad_software": "2026-12-26T08:20:39.973841+00:00",
+  "michujobs": "2026-12-26T08:20:39.973841+00:00",
+  "ngojobethiopia": "2026-12-26T08:20:39.973841+00:00",
+  "ngovacancy": "2026-12-26T08:20:39.973841+00:00",
+  "vacancy3": "2026-12-26T08:20:39.973841+00:00",
+  "melat_nigussie_16": "2026-12-26T08:20:39.973841+00:00"
  },
  "alerted": {},
  "live": [
@@ -23423,6 +23414,32 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 756,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Local Procurement and Logistics Intern",
+   "em": "Dodai Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 861,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Local Procurement and Logistics Intern",
+   "em": "Dodai Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   }
