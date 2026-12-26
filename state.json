@@ -3,12 +3,12 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110046,
+  "freelance_ethio": 110047,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
   "Ethiojobshubs": 33991,
-  "ethio_job_vacancy1": 23078,
+  "ethio_job_vacancy1": 23079,
   "sera7": 28861,
   "vacancyforallethio": 14685,
   "josad_software": 5941,
@@ -19,27 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "hatcon construction p l c is inviting qualified candidates to apply for the following positions",
-   "bn": "job vacancies hatcon construction p l c hatcon construction p l c is inviting qualified candidates to apply for the following positions 1 graduate engineer vacancies 5 qualification bsc in civil engineering or construction technology management cotm experience 0 years fresh graduates can apply workplace project sites addis ababa employment permanent 2 project manager vacancies 3 qualification bsc in civil engineering or cotm experience 10 years in mid high rise building construction including at",
-   "ln": [
-    "applicants may also submit their applications in person at",
-    "employment permanent",
-    "graduate engineer",
-    "office engineer",
-    "project manager",
-    "telegram 251 995 557 737",
-    "workplace head office addis ababa",
-    "workplace project sites addis ababa"
-   ],
-   "ct": [
-    "995557737",
-    "hatcon83@gmail.com"
-   ],
-   "src": "sera7",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T07:30:24.672642+00:00",
    "tn": "data incoder office admin",
@@ -5828,26 +5807,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T10:00:27.465129+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 28th 2026 description our company is an ethiopian technology company providing digital solutions that help businesses improve their operations and financial management we are looking for motivated confident and results see the original post for full details",
+   "ln": [
+    "job title sales representative",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T09:50:27.110230+00:00",
-  "ethiojobsofficial": "2026-12-26T09:50:27.110230+00:00",
-  "ethreporterjobs": "2026-12-26T09:50:27.110230+00:00",
-  "freelance_ethio": "2026-12-26T09:50:27.110230+00:00",
-  "geezjobs_ethiopia": "2026-12-26T09:50:27.110230+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T09:50:27.110230+00:00",
-  "Ethiojobs2000": "2026-12-26T09:50:27.110230+00:00",
-  "Ethiojobshubs": "2026-12-26T09:50:27.110230+00:00",
-  "ethio_job_vacancy1": "2026-12-26T09:50:27.110230+00:00",
-  "sera7": "2026-12-26T09:50:27.110230+00:00",
-  "vacancyforallethio": "2026-12-26T09:50:27.110230+00:00",
-  "josad_software": "2026-12-26T09:50:27.110230+00:00",
-  "michujobs": "2026-12-26T09:50:27.110230+00:00",
-  "ngojobethiopia": "2026-12-26T09:50:27.110230+00:00",
-  "ngovacancy": "2026-12-26T09:50:27.110230+00:00",
-  "vacancy3": "2026-12-26T09:50:27.110230+00:00",
-  "melat_nigussie_16": "2026-12-26T09:50:27.110230+00:00"
+  "etcareersjobs": "2026-12-26T10:00:27.465129+00:00",
+  "ethiojobsofficial": "2026-12-26T10:00:27.465129+00:00",
+  "ethreporterjobs": "2026-12-26T10:00:27.465129+00:00",
+  "freelance_ethio": "2026-12-26T10:00:27.465129+00:00",
+  "geezjobs_ethiopia": "2026-12-26T10:00:27.465129+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T10:00:27.465129+00:00",
+  "Ethiojobs2000": "2026-12-26T10:00:27.465129+00:00",
+  "Ethiojobshubs": "2026-12-26T10:00:27.465129+00:00",
+  "ethio_job_vacancy1": "2026-12-26T10:00:27.465129+00:00",
+  "sera7": "2026-12-26T10:00:27.465129+00:00",
+  "vacancyforallethio": "2026-12-26T10:00:27.465129+00:00",
+  "josad_software": "2026-12-26T10:00:27.465129+00:00",
+  "michujobs": "2026-12-26T10:00:27.465129+00:00",
+  "ngojobethiopia": "2026-12-26T10:00:27.465129+00:00",
+  "ngovacancy": "2026-12-26T10:00:27.465129+00:00",
+  "vacancy3": "2026-12-26T10:00:27.465129+00:00",
+  "melat_nigussie_16": "2026-12-26T10:00:27.465129+00:00"
  },
  "alerted": {},
  "live": [
@@ -23891,6 +23882,32 @@
    "em": "ድል የገንዘብ ቁጠባና ብድር ኃላፊነቱ የተወሰነ የህብረት ሥራ ማኅበር",
    "pl": "Addis Ababa",
    "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 770,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 880,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
