@@ -3,13 +3,13 @@
   "etcareersjobs": 3753,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110064,
+  "freelance_ethio": 110066,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
   "Ethiojobshubs": 33991,
   "ethio_job_vacancy1": 23082,
-  "sera7": 28867,
+  "sera7": 28870,
   "vacancyforallethio": 14685,
   "josad_software": 5943,
   "michujobs": 8325,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:40:23.743851+00:00",
-   "tn": "sales representative",
-   "bn": "job title sales representative job type remote freelance work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description strong communication and interpersonal skills ability to work independently and remotely teachers university students and individuals with strong networks are encouraged to apply sales e see the original post for full details ahxis tech soluions p l c verified company",
-   "ln": [
-    "ability to work independently and remotely",
-    "ahxis tech soluions p l c",
-    "job title sales representative",
-    "job type remote freelance",
-    "sales e see the original post for full details",
-    "strong communication and interpersonal skills"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T08:40:23.743851+00:00",
-   "tn": "senior machine operator",
-   "bn": "job title senior machine operator job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 6th 2027 description lead shift machine operations and optimize processing line throughput and quality calibrate complex sorting and grading machinery e g optical color sorters gravity tables for different co see the original post for full details kmy trading plc verified company",
-   "ln": [
-    "applicants needed male",
-    "job title senior machine operator",
-    "job type on site permanent full time",
-    "kmy trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-23T08:40:23.743851+00:00",
    "tn": "video editor",
@@ -5808,26 +5778,53 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T14:50:22.010495+00:00",
+   "tn": "administrative executive assistant",
+   "bn": "job title administrative executive assistant job type hybrid part time work location addis ababa ethiopia salary compensation 10 000 etb fixed one time deadline january 14th 2027 description we re looking for a fast dependable assistant to support our managing director this is an active on your feet role for someone who takes a task follows it through and gets it done without being c see the original post for full details",
+   "ln": [
+    "job title administrative executive assistant",
+    "job type hybrid part time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T14:50:22.010495+00:00",
+   "tn": "junior architect in interior finishing",
+   "bn": "job title junior architect in interior finishing job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description we are looking for 20 motivated and detail oriented junior architects to join our team on a six month contract with the possibility of extension key responsibilities coordinate and follow up on see the original post for full details flintstone engineering sc verified company",
+   "ln": [
+    "flintstone engineering sc",
+    "job title junior architect in interior finishing",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "we are looking for 20"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T14:40:28.843382+00:00",
-  "ethiojobsofficial": "2026-12-26T14:40:28.843382+00:00",
-  "ethreporterjobs": "2026-12-26T14:40:28.843382+00:00",
-  "freelance_ethio": "2026-12-26T14:40:28.843382+00:00",
-  "geezjobs_ethiopia": "2026-12-26T14:40:28.843382+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T14:40:28.843382+00:00",
-  "Ethiojobs2000": "2026-12-26T14:40:28.843382+00:00",
-  "Ethiojobshubs": "2026-12-26T14:40:28.843382+00:00",
-  "ethio_job_vacancy1": "2026-12-26T14:40:28.843382+00:00",
-  "sera7": "2026-12-26T14:40:28.843382+00:00",
-  "vacancyforallethio": "2026-12-26T14:40:28.843382+00:00",
-  "josad_software": "2026-12-26T14:40:28.843382+00:00",
-  "michujobs": "2026-12-26T14:40:28.843382+00:00",
-  "ngojobethiopia": "2026-12-26T14:40:28.843382+00:00",
-  "ngovacancy": "2026-12-26T14:40:28.843382+00:00",
-  "vacancy3": "2026-12-26T14:40:28.843382+00:00",
-  "melat_nigussie_16": "2026-12-26T14:40:28.843382+00:00"
+  "etcareersjobs": "2026-12-26T14:50:22.010495+00:00",
+  "ethiojobsofficial": "2026-12-26T14:50:22.010495+00:00",
+  "ethreporterjobs": "2026-12-26T14:50:22.010495+00:00",
+  "freelance_ethio": "2026-12-26T14:50:22.010495+00:00",
+  "geezjobs_ethiopia": "2026-12-26T14:50:22.010495+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T14:50:22.010495+00:00",
+  "Ethiojobs2000": "2026-12-26T14:50:22.010495+00:00",
+  "Ethiojobshubs": "2026-12-26T14:50:22.010495+00:00",
+  "ethio_job_vacancy1": "2026-12-26T14:50:22.010495+00:00",
+  "sera7": "2026-12-26T14:50:22.010495+00:00",
+  "vacancyforallethio": "2026-12-26T14:50:22.010495+00:00",
+  "josad_software": "2026-12-26T14:50:22.010495+00:00",
+  "michujobs": "2026-12-26T14:50:22.010495+00:00",
+  "ngojobethiopia": "2026-12-26T14:50:22.010495+00:00",
+  "ngovacancy": "2026-12-26T14:50:22.010495+00:00",
+  "vacancy3": "2026-12-26T14:50:22.010495+00:00",
+  "melat_nigussie_16": "2026-12-26T14:50:22.010495+00:00"
  },
  "alerted": {},
  "live": [
@@ -24417,6 +24414,58 @@
    "em": "Sheger Wedding Store",
    "pl": "Addis Ababa",
    "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 784,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Administrative & Executive Assistant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 901,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Administrative & Executive Assistant",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 312,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Junior Architect in Interior Finishing",
+   "em": "Flintstone Engineering SC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 902,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Junior Architect in Interior Finishing",
+   "em": "Flintstone Engineering SC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
