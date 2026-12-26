@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19126,
+  "ethiojobsofficial": 19127,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110022,
+  "freelance_ethio": 110023,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
-  "Ethiojobshubs": 33980,
+  "Ethiojobshubs": 33981,
   "ethio_job_vacancy1": 23073,
   "sera7": 28860,
   "vacancyforallethio": 14679,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T17:30:33.259182+00:00",
-   "tn": "brewhouse operator",
-   "bn": "new jobs by habesha breweries share company jobs opportunity dec 22 2026 position brewhouse operator level of education b sc in food engineering chemical engineering or related fields experience fresh graduates of 2025 2026 how to apply https elelanjobs com job habesha breweries share company jobs opportunity dec 22 2026 deadline january 05 2027",
-   "ln": [
-    "brewhouse operator"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-22T18:00:26.408666+00:00",
    "tn": "global bank s c 4 job vacancies 2026",
@@ -5828,26 +5817,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T06:00:31.929789+00:00",
+   "tn": "human resources and admin manager",
+   "bn": "job title human resources and admin manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description tedla ambulance services plc vacancy announcement hr and administration manager tedla ambulance services plc is an ambulance and emergency medical services company based in addis ababa we are lookin see the original post for full details tedla ambulance verified company",
+   "ln": [
+    "job title human resources and admin manager",
+    "job type on site permanent full time",
+    "tedla ambulance",
+    "tedla ambulance services plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T05:50:23.648095+00:00",
-  "ethiojobsofficial": "2026-12-26T05:50:23.648095+00:00",
-  "ethreporterjobs": "2026-12-26T05:50:23.648095+00:00",
-  "freelance_ethio": "2026-12-26T05:50:23.648095+00:00",
-  "geezjobs_ethiopia": "2026-12-26T05:50:23.648095+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T05:50:23.648095+00:00",
-  "Ethiojobs2000": "2026-12-26T05:50:23.648095+00:00",
-  "Ethiojobshubs": "2026-12-26T05:50:23.648095+00:00",
-  "ethio_job_vacancy1": "2026-12-26T05:50:23.648095+00:00",
-  "sera7": "2026-12-26T05:50:23.648095+00:00",
-  "vacancyforallethio": "2026-12-26T05:50:23.648095+00:00",
-  "josad_software": "2026-12-26T05:50:23.648095+00:00",
-  "michujobs": "2026-12-26T05:50:23.648095+00:00",
-  "ngojobethiopia": "2026-12-26T05:50:23.648095+00:00",
-  "ngovacancy": "2026-12-26T05:50:23.648095+00:00",
-  "vacancy3": "2026-12-26T05:50:23.648095+00:00",
-  "melat_nigussie_16": "2026-12-26T05:50:23.648095+00:00"
+  "etcareersjobs": "2026-12-26T06:00:31.929789+00:00",
+  "ethiojobsofficial": "2026-12-26T06:00:31.929789+00:00",
+  "ethreporterjobs": "2026-12-26T06:00:31.929789+00:00",
+  "freelance_ethio": "2026-12-26T06:00:31.929789+00:00",
+  "geezjobs_ethiopia": "2026-12-26T06:00:31.929789+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T06:00:31.929789+00:00",
+  "Ethiojobs2000": "2026-12-26T06:00:31.929789+00:00",
+  "Ethiojobshubs": "2026-12-26T06:00:31.929789+00:00",
+  "ethio_job_vacancy1": "2026-12-26T06:00:31.929789+00:00",
+  "sera7": "2026-12-26T06:00:31.929789+00:00",
+  "vacancyforallethio": "2026-12-26T06:00:31.929789+00:00",
+  "josad_software": "2026-12-26T06:00:31.929789+00:00",
+  "michujobs": "2026-12-26T06:00:31.929789+00:00",
+  "ngojobethiopia": "2026-12-26T06:00:31.929789+00:00",
+  "ngovacancy": "2026-12-26T06:00:31.929789+00:00",
+  "vacancy3": "2026-12-26T06:00:31.929789+00:00",
+  "melat_nigussie_16": "2026-12-26T06:00:31.929789+00:00"
  },
  "alerted": {},
  "live": [
@@ -23085,6 +23088,32 @@
    "em": "Afriwork Recruitment",
    "pl": "Addis Ababa",
    "tg": "#Legal #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 749,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Human resources and Admin manager",
+   "em": "Tedla Ambulance",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 846,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Human resources and Admin manager",
+   "em": "Tedla Ambulance",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
