@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19135,
+  "ethiojobsofficial": 19136,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110043,
+  "freelance_ethio": 110044,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
-  "Ethiojobshubs": 33986,
+  "Ethiojobshubs": 33988,
   "ethio_job_vacancy1": 23078,
   "sera7": 28861,
   "vacancyforallethio": 14683,
@@ -19,55 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "junior sales representative",
-   "bn": "job title junior sales representative job type hybrid permanent full time work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline january 11th 2027 description main role and responsibilities promote and sell kuri lactation tea through pharmacies and maternal and child health centres visit existing outlets check stock and secure repeat orders see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title junior sales representative",
-    "job type hybrid permanent full time",
-    "main role and responsibilities",
-    "see the original post for full details",
-    "visit existing outlets check stock and secure repeat orders"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "new jobs by huawei technologies ethiopia jobs opportunity dec 23 2026",
-   "bn": "new jobs by huawei technologies ethiopia jobs opportunity dec 23 2026 education bachelor s degree or above in computer science network engineering telecommunications or a related field bachelor s degree in management business administration marketing international relations languages or a related field how to apply https elelanjobs com job huawei technologies ethiopia jobs opportunity dec 23 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "junior area sales representative",
-   "bn": "new jobs by komari beverage jobs opportunity dec 23 2026 position junior area sales representative ba degree in sales marketing or any other related field from a recognized university how to apply https elelanjobs com job komari beverage jobs opportunity dec 23 2026 deadline january 21 2027",
-   "ln": [
-    "junior area sales representative"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T06:40:38.310081+00:00",
-   "tn": "senior full stack developer",
-   "bn": "senior full stack developer company otech engineering technology solution deadline dec 30 2026 otech engineering and technology solution plc vacancy announcement otech engineering and technology solution p l c is a leading technology company committed to innovating and transforming businesses and governments with cutting edge solutions our mission is to empower clients to thrive in the digital age by combining expertise with steadfas ethiojobs senior fullstack developer josad tech jobs",
-   "ln": [
-    "ethiojobs senior fullstack developer josad tech jobs",
-    "otech engineering and technology solution plc",
-    "senior full stack developer"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T07:00:27.485600+00:00",
    "tn": "manager youth development and engagement division",
@@ -5811,26 +5762,79 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-26T09:20:21.202192+00:00",
+   "tn": "account manager",
+   "bn": "account manager at pitron tech solutions categories it computerscience softwareengineering location adiss ababa deadline jan 09 2027 career level mid level 3 5 years experience level 1 3 years number of people required 1 requirements requirementsbachelor s degree in business administration marketing management information technology computer science or a related fieldat least 2 years of experience in account management key account management or b2b client relationship rolesexperience managing in",
+   "ln": [
+    "account manager",
+    "at pitron tech solutions",
+    "career level mid level 3 5 years",
+    "categories it computerscience softwareengineering",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T09:20:21.202192+00:00",
+   "tn": "sales and marketing",
+   "bn": "job title sales and marketing job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job vacancy announcement position sales and marketing officer mjey trading plc is inviting motivated energetic and hardworking applicants to join our team gender male and female education see the original post for full details",
+   "ln": [
+    "job title sales and marketing",
+    "job type on site permanent full time",
+    "sales and marketing officer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:20:21.202192+00:00",
+   "tn": "new jobs by pagumen tour and travel share company jobs opportunity dec 26 2026",
+   "bn": "new jobs by pagumen tour and travel share company jobs opportunity dec 26 2026 position 1 junior fleet management officer job requirements experience and qualification ba degree in marketing marketing management accounting accounting and finance or related fields position 2 senior car rental transportation officer position 3 finance and investment manager how to apply https elelanjobs com job pagumen tour and travel share company jobs opportunity dec 26 2026 deadline january 1 2027",
+   "ln": [
+    "finance and investment manager",
+    "junior fleet management officer",
+    "senior car rental transportation officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:20:21.202192+00:00",
+   "tn": "new jobs by centre for justice jobs opportunity dec 26 2026",
+   "bn": "new jobs by centre for justice jobs opportunity dec 26 2026 position 1 legal aid service provider intern required qualification bachelor of laws llb in law position 2 projects intern how to apply https elelanjobs com job centre for justice jobs opportunity dec 26 2026 application deadline 31 december 2026",
+   "ln": [
+    "legal aid service provider intern",
+    "projects intern"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T09:10:19.841485+00:00",
-  "ethiojobsofficial": "2026-12-26T09:10:19.841485+00:00",
-  "ethreporterjobs": "2026-12-26T09:10:19.841485+00:00",
-  "freelance_ethio": "2026-12-26T09:10:19.841485+00:00",
-  "geezjobs_ethiopia": "2026-12-26T09:10:19.841485+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T09:10:19.841485+00:00",
-  "Ethiojobs2000": "2026-12-26T09:10:19.841485+00:00",
-  "Ethiojobshubs": "2026-12-26T09:10:19.841485+00:00",
-  "ethio_job_vacancy1": "2026-12-26T09:10:19.841485+00:00",
-  "sera7": "2026-12-26T09:10:19.841485+00:00",
-  "vacancyforallethio": "2026-12-26T09:10:19.841485+00:00",
-  "josad_software": "2026-12-26T09:10:19.841485+00:00",
-  "michujobs": "2026-12-26T09:10:19.841485+00:00",
-  "ngojobethiopia": "2026-12-26T09:10:19.841485+00:00",
-  "ngovacancy": "2026-12-26T09:10:19.841485+00:00",
-  "vacancy3": "2026-12-26T09:10:19.841485+00:00",
-  "melat_nigussie_16": "2026-12-26T09:10:19.841485+00:00"
+  "etcareersjobs": "2026-12-26T09:20:21.202192+00:00",
+  "ethiojobsofficial": "2026-12-26T09:20:21.202192+00:00",
+  "ethreporterjobs": "2026-12-26T09:20:21.202192+00:00",
+  "freelance_ethio": "2026-12-26T09:20:21.202192+00:00",
+  "geezjobs_ethiopia": "2026-12-26T09:20:21.202192+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T09:20:21.202192+00:00",
+  "Ethiojobs2000": "2026-12-26T09:20:21.202192+00:00",
+  "Ethiojobshubs": "2026-12-26T09:20:21.202192+00:00",
+  "ethio_job_vacancy1": "2026-12-26T09:20:21.202192+00:00",
+  "sera7": "2026-12-26T09:20:21.202192+00:00",
+  "vacancyforallethio": "2026-12-26T09:20:21.202192+00:00",
+  "josad_software": "2026-12-26T09:20:21.202192+00:00",
+  "michujobs": "2026-12-26T09:20:21.202192+00:00",
+  "ngojobethiopia": "2026-12-26T09:20:21.202192+00:00",
+  "ngovacancy": "2026-12-26T09:20:21.202192+00:00",
+  "vacancy3": "2026-12-26T09:20:21.202192+00:00",
+  "melat_nigussie_16": "2026-12-26T09:20:21.202192+00:00"
  },
  "alerted": {},
  "live": [
@@ -23617,6 +23621,110 @@
    "sc": "Ethiojobshubs",
    "pd": "26 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 305,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Account Manager",
+   "em": "Pitron Tech Solutions",
+   "pl": "Adiss Ababa",
+   "tg": "#ICT #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 869,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Account Manager",
+   "em": "Pitron Tech Solutions",
+   "pl": "Adiss Ababa",
+   "tg": "#ICT #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 760,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Sales and Marketing",
+   "em": "MJEY Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 870,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Sales and Marketing",
+   "em": "MJEY Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 761,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Pagumen Tour and Travel Share Company | Jobs Opportunity Dec 26 | 2026",
+   "em": "Pagumen Tour and Travel Share Company",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 871,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Pagumen Tour and Travel Share Company | Jobs Opportunity Dec 26 | 2026",
+   "em": "Pagumen Tour and Travel Share Company",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 762,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Centre for Justice | Jobs Opportunity Dec 26 | 2026",
+   "em": "Centre for Justice",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 872,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "[ New ] Jobs by Centre for Justice | Jobs Opportunity Dec 26 | 2026",
+   "em": "Centre for Justice",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
