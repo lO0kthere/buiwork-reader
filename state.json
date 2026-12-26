@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19127,
+  "ethiojobsofficial": 19128,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110023,
+  "freelance_ethio": 110024,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T18:00:26.408666+00:00",
-   "tn": "global bank s c 4 job vacancies 2026",
-   "bn": "global bank s c 4 job vacancies 2026 location addis ababa head office branches available positions senior attorney principal attorney branch manager i consultant securities exchange investment banking business project qualifications llb ba bsc ma mba msc depending on position banking and relevant professional experience required deadline december 26 2026 apply see details https etcareers com jobs global bank job vacancies 2026 4 positions 93e2ec85",
-   "ln": [
-    "available positions",
-    "branch manager i",
-    "consultant securities exchange investment banking business project",
-    "principal attorney",
-    "senior attorney"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T18:00:26.408666+00:00",
    "tn": "etcareers com jobs in ethiopia pinned sales marketing representative transsion",
@@ -5831,26 +5816,44 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T06:10:23.798634+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description description 1 previous sales experience 2 social media managment experience 3 who lives close to bole 4 good customer service 5 very active person 6 who can see the original post for full details mac pro import verified company",
+   "ln": [
+    "applicants needed female",
+    "good customer service",
+    "job title sales",
+    "job type on site permanent full time",
+    "mac pro import",
+    "very active person",
+    "who can see the original post for full details",
+    "who lives close to bole"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T06:00:31.929789+00:00",
-  "ethiojobsofficial": "2026-12-26T06:00:31.929789+00:00",
-  "ethreporterjobs": "2026-12-26T06:00:31.929789+00:00",
-  "freelance_ethio": "2026-12-26T06:00:31.929789+00:00",
-  "geezjobs_ethiopia": "2026-12-26T06:00:31.929789+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T06:00:31.929789+00:00",
-  "Ethiojobs2000": "2026-12-26T06:00:31.929789+00:00",
-  "Ethiojobshubs": "2026-12-26T06:00:31.929789+00:00",
-  "ethio_job_vacancy1": "2026-12-26T06:00:31.929789+00:00",
-  "sera7": "2026-12-26T06:00:31.929789+00:00",
-  "vacancyforallethio": "2026-12-26T06:00:31.929789+00:00",
-  "josad_software": "2026-12-26T06:00:31.929789+00:00",
-  "michujobs": "2026-12-26T06:00:31.929789+00:00",
-  "ngojobethiopia": "2026-12-26T06:00:31.929789+00:00",
-  "ngovacancy": "2026-12-26T06:00:31.929789+00:00",
-  "vacancy3": "2026-12-26T06:00:31.929789+00:00",
-  "melat_nigussie_16": "2026-12-26T06:00:31.929789+00:00"
+  "etcareersjobs": "2026-12-26T06:10:23.798634+00:00",
+  "ethiojobsofficial": "2026-12-26T06:10:23.798634+00:00",
+  "ethreporterjobs": "2026-12-26T06:10:23.798634+00:00",
+  "freelance_ethio": "2026-12-26T06:10:23.798634+00:00",
+  "geezjobs_ethiopia": "2026-12-26T06:10:23.798634+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T06:10:23.798634+00:00",
+  "Ethiojobs2000": "2026-12-26T06:10:23.798634+00:00",
+  "Ethiojobshubs": "2026-12-26T06:10:23.798634+00:00",
+  "ethio_job_vacancy1": "2026-12-26T06:10:23.798634+00:00",
+  "sera7": "2026-12-26T06:10:23.798634+00:00",
+  "vacancyforallethio": "2026-12-26T06:10:23.798634+00:00",
+  "josad_software": "2026-12-26T06:10:23.798634+00:00",
+  "michujobs": "2026-12-26T06:10:23.798634+00:00",
+  "ngojobethiopia": "2026-12-26T06:10:23.798634+00:00",
+  "ngovacancy": "2026-12-26T06:10:23.798634+00:00",
+  "vacancy3": "2026-12-26T06:10:23.798634+00:00",
+  "melat_nigussie_16": "2026-12-26T06:10:23.798634+00:00"
  },
  "alerted": {},
  "live": [
@@ -23114,6 +23117,32 @@
    "em": "Tedla Ambulance",
    "pl": "Addis Ababa",
    "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 750,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales",
+   "em": "Mac Pro import",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 847,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales",
+   "em": "Mac Pro import",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
