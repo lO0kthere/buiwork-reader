@@ -3,7 +3,7 @@
   "etcareersjobs": 3757,
   "ethiojobsofficial": 19143,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110075,
+  "freelance_ethio": 110076,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
@@ -19,15 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T11:00:01.097644+00:00",
-   "tn": "afriwork freelance ethiopia pinned job title english teacher job type onsite",
-   "bn": "afriwork freelance ethiopia pinned job title english teacher job type onsite permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 25th 2026 description use this telegram account to send us your cv https t me learnetastudent",
-   "ln": [],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T11:10:27.561582+00:00",
    "tn": "summer real estate plc 30 sales vacancies 2026",
@@ -5790,26 +5781,38 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-26T21:40:19.873699+00:00",
+   "tn": "computer science",
+   "bn": "job title computer science job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 2nd 2027 description education bachelor s degree or diploma in information technology computer science information systems computer engineering and related it field experience",
+   "ln": [
+    "job title computer science",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T21:30:24.050732+00:00",
-  "ethiojobsofficial": "2026-12-26T21:30:24.050732+00:00",
-  "ethreporterjobs": "2026-12-26T21:30:24.050732+00:00",
-  "freelance_ethio": "2026-12-26T21:30:24.050732+00:00",
-  "geezjobs_ethiopia": "2026-12-26T21:30:24.050732+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T21:30:24.050732+00:00",
-  "Ethiojobs2000": "2026-12-26T21:30:24.050732+00:00",
-  "Ethiojobshubs": "2026-12-26T21:30:24.050732+00:00",
-  "ethio_job_vacancy1": "2026-12-26T21:30:24.050732+00:00",
-  "sera7": "2026-12-26T21:30:24.050732+00:00",
-  "vacancyforallethio": "2026-12-26T21:30:24.050732+00:00",
-  "josad_software": "2026-12-26T21:30:24.050732+00:00",
-  "michujobs": "2026-12-26T21:30:24.050732+00:00",
-  "ngojobethiopia": "2026-12-26T21:30:24.050732+00:00",
-  "ngovacancy": "2026-12-26T21:30:24.050732+00:00",
-  "vacancy3": "2026-12-26T21:30:24.050732+00:00",
-  "melat_nigussie_16": "2026-12-26T21:30:24.050732+00:00"
+  "etcareersjobs": "2026-12-26T21:40:19.873699+00:00",
+  "ethiojobsofficial": "2026-12-26T21:40:19.873699+00:00",
+  "ethreporterjobs": "2026-12-26T21:40:19.873699+00:00",
+  "freelance_ethio": "2026-12-26T21:40:19.873699+00:00",
+  "geezjobs_ethiopia": "2026-12-26T21:40:19.873699+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T21:40:19.873699+00:00",
+  "Ethiojobs2000": "2026-12-26T21:40:19.873699+00:00",
+  "Ethiojobshubs": "2026-12-26T21:40:19.873699+00:00",
+  "ethio_job_vacancy1": "2026-12-26T21:40:19.873699+00:00",
+  "sera7": "2026-12-26T21:40:19.873699+00:00",
+  "vacancyforallethio": "2026-12-26T21:40:19.873699+00:00",
+  "josad_software": "2026-12-26T21:40:19.873699+00:00",
+  "michujobs": "2026-12-26T21:40:19.873699+00:00",
+  "ngojobethiopia": "2026-12-26T21:40:19.873699+00:00",
+  "ngovacancy": "2026-12-26T21:40:19.873699+00:00",
+  "vacancy3": "2026-12-26T21:40:19.873699+00:00",
+  "melat_nigussie_16": "2026-12-26T21:40:19.873699+00:00"
  },
  "alerted": {},
  "live": [
@@ -23752,6 +23755,32 @@
    "sc": "etcareersjobs",
    "pd": "26 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 315,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Computer science",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 922,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Computer science",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
