@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19131,
+  "ethiojobsofficial": 19134,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110038,
+  "freelance_ethio": 110039,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-22T18:40:23.931150+00:00",
-   "tn": "junior accountant and administration hr officer",
-   "bn": "0 getasew ayalew import export vacancy deadline december 31 2026 getasew ayalew import export invites fresh graduates and qualified applicants for the following job positions position junior accountant and administration hr officer education bachelor s degree or diploma in accounting marketing management business administration or related fields experience 0 1 year of experience in any field how to apply online https ethiojobshub com getasew ayalew import export vacancy 2",
-   "ln": [
-    "junior accountant and administration hr officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T05:20:23.442947+00:00",
-   "tn": "sales marketing representative",
-   "bn": "0 transsion manufacturing plc vacancy deadline jan 22 2027 transsion manufacturing plc invites fresh graduates for the following job position position sales marketing representative education bachelor s degree in sales and marketing marketing business management business administration commerce or a related field experience 0 year and above location asella metu assosa gambella harar addis ababa how to apply online https ethiojobshub com transsion manufacturing vacancy 5",
-   "ln": [
-    "addis ababa",
-    "sales marketing representative"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T05:20:23.442947+00:00",
    "tn": "national election board of ethiopia nebe job vacancy announcement",
@@ -5820,26 +5797,56 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T08:10:19.978526+00:00",
+   "tn": "retail sales associate",
+   "bn": "retail sales associate at kihan trading plc categories sales marketing location addis ababa deadline dec 31 2026 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements requirements and qualificationsgood english communication skills speaking and writing are required excellent communication and interpersonal skills friendly confident presentable and customer oriented personality strong interest in sales fashion and footwear responsible punctual org",
+   "ln": [
+    "at kihan trading plc",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "number of people required 2",
+    "retail sales associate"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T08:10:19.978526+00:00",
+   "tn": "sales officer",
+   "bn": "sales officer at aga holding categories sales marketing location addis ababa deadline jan 26 2027 career level entry level fresh graduate experience level 0 1 years number of people required 10 requirements work experiencezero years and above fresh graduates are encouraged to apply salary and benefitssalary is negotiable based on qualifications and experience attractive performance based incentives and commissions compensation package consisting of a basic salary plus performance based earnings",
+   "ln": [
+    "at aga holding",
+    "career level entry level fresh graduate",
+    "categories sales marketing",
+    "number of people required 10",
+    "sales officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T08:00:30.263743+00:00",
-  "ethiojobsofficial": "2026-12-26T08:00:30.263743+00:00",
-  "ethreporterjobs": "2026-12-26T08:00:30.263743+00:00",
-  "freelance_ethio": "2026-12-26T08:00:30.263743+00:00",
-  "geezjobs_ethiopia": "2026-12-26T08:00:30.263743+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T08:00:30.263743+00:00",
-  "Ethiojobs2000": "2026-12-26T08:00:30.263743+00:00",
-  "Ethiojobshubs": "2026-12-26T08:00:30.263743+00:00",
-  "ethio_job_vacancy1": "2026-12-26T08:00:30.263743+00:00",
-  "sera7": "2026-12-26T08:00:30.263743+00:00",
-  "vacancyforallethio": "2026-12-26T08:00:30.263743+00:00",
-  "josad_software": "2026-12-26T08:00:30.263743+00:00",
-  "michujobs": "2026-12-26T08:00:30.263743+00:00",
-  "ngojobethiopia": "2026-12-26T08:00:30.263743+00:00",
-  "ngovacancy": "2026-12-26T08:00:30.263743+00:00",
-  "vacancy3": "2026-12-26T08:00:30.263743+00:00",
-  "melat_nigussie_16": "2026-12-26T08:00:30.263743+00:00"
+  "etcareersjobs": "2026-12-26T08:10:19.978526+00:00",
+  "ethiojobsofficial": "2026-12-26T08:10:19.978526+00:00",
+  "ethreporterjobs": "2026-12-26T08:10:19.978526+00:00",
+  "freelance_ethio": "2026-12-26T08:10:19.978526+00:00",
+  "geezjobs_ethiopia": "2026-12-26T08:10:19.978526+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T08:10:19.978526+00:00",
+  "Ethiojobs2000": "2026-12-26T08:10:19.978526+00:00",
+  "Ethiojobshubs": "2026-12-26T08:10:19.978526+00:00",
+  "ethio_job_vacancy1": "2026-12-26T08:10:19.978526+00:00",
+  "sera7": "2026-12-26T08:10:19.978526+00:00",
+  "vacancyforallethio": "2026-12-26T08:10:19.978526+00:00",
+  "josad_software": "2026-12-26T08:10:19.978526+00:00",
+  "michujobs": "2026-12-26T08:10:19.978526+00:00",
+  "ngojobethiopia": "2026-12-26T08:10:19.978526+00:00",
+  "ngovacancy": "2026-12-26T08:10:19.978526+00:00",
+  "vacancy3": "2026-12-26T08:10:19.978526+00:00",
+  "melat_nigussie_16": "2026-12-26T08:10:19.978526+00:00"
  },
  "alerted": {},
  "live": [
@@ -23366,6 +23373,58 @@
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 754,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Retail Sales Associate",
+   "em": "Kihan Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 859,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Retail Sales Associate",
+   "em": "Kihan Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 755,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer",
+   "em": "AGA Holding",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 860,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer",
+   "em": "AGA Holding",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
