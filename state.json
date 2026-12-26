@@ -3,7 +3,7 @@
   "etcareersjobs": 3753,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110057,
+  "freelance_ethio": 110059,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23080,
   "sera7": 28867,
   "vacancyforallethio": 14685,
-  "josad_software": 5942,
+  "josad_software": 5943,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
   "ngovacancy": 28,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:20:25.516327+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 25th 2026 description 1 identify and approach potential customers to promote sanitary products 2 3 develop new customers including construction companies contractors plumbers architects interior designers see the original post for full details yonab family trading plc verified company",
-   "ln": [
-    "applicants needed male",
-    "identify and approach potential customers to promote sanitary products",
-    "job title sales",
-    "job type on site permanent full time",
-    "yonab family trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T08:20:25.516327+00:00",
    "tn": "english teacher",
@@ -5814,26 +5799,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T13:00:28.027260+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description main role and responsibilities daily bookkeeping general ledger record daily clinic transactions in etb journal entries accruals prepaid expenses fixed assets ap ar and lab payables a see the original post for full details royal dental center verified company",
+   "ln": [
+    "applicants needed female",
+    "job title accountant",
+    "job type on site permanent full time",
+    "main role and responsibilities",
+    "royal dental center"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T12:50:22.498166+00:00",
-  "ethiojobsofficial": "2026-12-26T12:50:22.498166+00:00",
-  "ethreporterjobs": "2026-12-26T12:50:22.498166+00:00",
-  "freelance_ethio": "2026-12-26T12:50:22.498166+00:00",
-  "geezjobs_ethiopia": "2026-12-26T12:50:22.498166+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T12:50:22.498166+00:00",
-  "Ethiojobs2000": "2026-12-26T12:50:22.498166+00:00",
-  "Ethiojobshubs": "2026-12-26T12:50:22.498166+00:00",
-  "ethio_job_vacancy1": "2026-12-26T12:50:22.498166+00:00",
-  "sera7": "2026-12-26T12:50:22.498166+00:00",
-  "vacancyforallethio": "2026-12-26T12:50:22.498166+00:00",
-  "josad_software": "2026-12-26T12:50:22.498166+00:00",
-  "michujobs": "2026-12-26T12:50:22.498166+00:00",
-  "ngojobethiopia": "2026-12-26T12:50:22.498166+00:00",
-  "ngovacancy": "2026-12-26T12:50:22.498166+00:00",
-  "vacancy3": "2026-12-26T12:50:22.498166+00:00",
-  "melat_nigussie_16": "2026-12-26T12:50:22.498166+00:00"
+  "etcareersjobs": "2026-12-26T13:00:28.027260+00:00",
+  "ethiojobsofficial": "2026-12-26T13:00:28.027260+00:00",
+  "ethreporterjobs": "2026-12-26T13:00:28.027260+00:00",
+  "freelance_ethio": "2026-12-26T13:00:28.027260+00:00",
+  "geezjobs_ethiopia": "2026-12-26T13:00:28.027260+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T13:00:28.027260+00:00",
+  "Ethiojobs2000": "2026-12-26T13:00:28.027260+00:00",
+  "Ethiojobshubs": "2026-12-26T13:00:28.027260+00:00",
+  "ethio_job_vacancy1": "2026-12-26T13:00:28.027260+00:00",
+  "sera7": "2026-12-26T13:00:28.027260+00:00",
+  "vacancyforallethio": "2026-12-26T13:00:28.027260+00:00",
+  "josad_software": "2026-12-26T13:00:28.027260+00:00",
+  "michujobs": "2026-12-26T13:00:28.027260+00:00",
+  "ngojobethiopia": "2026-12-26T13:00:28.027260+00:00",
+  "ngovacancy": "2026-12-26T13:00:28.027260+00:00",
+  "vacancy3": "2026-12-26T13:00:28.027260+00:00",
+  "melat_nigussie_16": "2026-12-26T13:00:28.027260+00:00"
  },
  "alerted": {},
  "live": [
@@ -24270,6 +24270,32 @@
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 781,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "accountant",
+   "em": "Royal Dental Center",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 895,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "accountant",
+   "em": "Royal Dental Center",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
