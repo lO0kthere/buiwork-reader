@@ -3,7 +3,7 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19130,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110034,
+  "freelance_ethio": 110038,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
@@ -19,38 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T18:30:30.168200+00:00",
-   "tn": "new jobs by barko savings and credit cooperative societies jobs opportunity dec 22 2026",
-   "bn": "new jobs by barko savings and credit cooperative societies jobs opportunity dec 22 2026 fresh graduates and exp education bachelor s or master s degree in marketing management accounting and finance economics or other related fields how to apply https elelanjobs com job jobs by barko savings and credit cooperative societies",
-   "ln": [
-    "fresh graduates and exp"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-22T18:30:30.168200+00:00",
-   "tn": "new jobs by addis ababa city administration plan and development bureau jobs",
-   "bn": "new jobs by addis ababa city administration plan and development bureau jobs opportunity dec 22 2026 1 human resource administration expert iv 2 archive management officer document center iii 3 dispatch and mail clerk ii 4 procurement service officer iv 5 planning programmer iv 6 driver ii 7 administration and finance director 8 ict technician ii 9 strategic member and public relations director 10 strategic member and public relations officer iv 11 cameraman iii how to apply https elelanjobs com",
-   "ln": [
-    "administration and finance director",
-    "archive management officer document center iii",
-    "cameraman iii",
-    "dispatch and mail clerk ii",
-    "driver ii",
-    "human resource administration expert iv",
-    "ict technician ii",
-    "planning programmer iv",
-    "procurement service officer iv",
-    "strategic member and public relations director",
-    "strategic member and public relations officer iv"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-22T18:40:23.931150+00:00",
    "tn": "new jobs by zamu company jobs opportunity dec 22 2026",
@@ -5838,26 +5806,57 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T07:30:24.189131+00:00",
+   "tn": "junior architect",
+   "bn": "job title junior architect job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline december 31st 2026 description key responsibilities prepare architectural drawings floor plans elevations and sections develop 2d and 3d architectural designs and presentations prepare detailed working drawings and constructi see the original post for full details sahcon general construction plc verified company",
+   "ln": [
+    "applicants needed male",
+    "develop 2d and 3d architectural designs and presentations",
+    "job title junior architect",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "prepare architectural drawings floor plans elevations and sections",
+    "sahcon general construction plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T07:30:24.189131+00:00",
+   "tn": "live stream anchors",
+   "bn": "job title live stream anchors job type on site part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 23rd 2027 description we re hiring live stream anchors kokeb star media digital content production is looking for confident talented and energetic anchors to join our entertainment live streaming team if you love pe see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title live stream anchors",
+    "job type on site part time",
+    "we re hiring live stream anchors"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T07:20:25.164643+00:00",
-  "ethiojobsofficial": "2026-12-26T07:20:25.164643+00:00",
-  "ethreporterjobs": "2026-12-26T07:20:25.164643+00:00",
-  "freelance_ethio": "2026-12-26T07:20:25.164643+00:00",
-  "geezjobs_ethiopia": "2026-12-26T07:20:25.164643+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T07:20:25.164643+00:00",
-  "Ethiojobs2000": "2026-12-26T07:20:25.164643+00:00",
-  "Ethiojobshubs": "2026-12-26T07:20:25.164643+00:00",
-  "ethio_job_vacancy1": "2026-12-26T07:20:25.164643+00:00",
-  "sera7": "2026-12-26T07:20:25.164643+00:00",
-  "vacancyforallethio": "2026-12-26T07:20:25.164643+00:00",
-  "josad_software": "2026-12-26T07:20:25.164643+00:00",
-  "michujobs": "2026-12-26T07:20:25.164643+00:00",
-  "ngojobethiopia": "2026-12-26T07:20:25.164643+00:00",
-  "ngovacancy": "2026-12-26T07:20:25.164643+00:00",
-  "vacancy3": "2026-12-26T07:20:25.164643+00:00",
-  "melat_nigussie_16": "2026-12-26T07:20:25.164643+00:00"
+  "etcareersjobs": "2026-12-26T07:30:24.189131+00:00",
+  "ethiojobsofficial": "2026-12-26T07:30:24.189131+00:00",
+  "ethreporterjobs": "2026-12-26T07:30:24.189131+00:00",
+  "freelance_ethio": "2026-12-26T07:30:24.189131+00:00",
+  "geezjobs_ethiopia": "2026-12-26T07:30:24.189131+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T07:30:24.189131+00:00",
+  "Ethiojobs2000": "2026-12-26T07:30:24.189131+00:00",
+  "Ethiojobshubs": "2026-12-26T07:30:24.189131+00:00",
+  "ethio_job_vacancy1": "2026-12-26T07:30:24.189131+00:00",
+  "sera7": "2026-12-26T07:30:24.189131+00:00",
+  "vacancyforallethio": "2026-12-26T07:30:24.189131+00:00",
+  "josad_software": "2026-12-26T07:30:24.189131+00:00",
+  "michujobs": "2026-12-26T07:30:24.189131+00:00",
+  "ngojobethiopia": "2026-12-26T07:30:24.189131+00:00",
+  "ngovacancy": "2026-12-26T07:30:24.189131+00:00",
+  "vacancy3": "2026-12-26T07:30:24.189131+00:00",
+  "melat_nigussie_16": "2026-12-26T07:30:24.189131+00:00"
  },
  "alerted": {},
  "live": [
@@ -23332,6 +23331,58 @@
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 300,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior architect",
+   "em": "Sahcon general construction plc",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 856,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Junior architect",
+   "em": "Sahcon general construction plc",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 107,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Live-Stream Anchors!",
+   "em": "Kokeb Star Media & Digital Content Production",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 857,
+   "k": "text",
+   "dl": "2027-01-23",
+   "ti": "Live-Stream Anchors!",
+   "em": "Kokeb Star Media & Digital Content Production",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
