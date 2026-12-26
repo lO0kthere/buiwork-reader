@@ -1,14 +1,14 @@
 {
  "last_id": {
-  "etcareersjobs": 3755,
+  "etcareersjobs": 3756,
   "ethiojobsofficial": 19143,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110069,
+  "freelance_ethio": 110071,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
   "Ethiojobshubs": 33991,
-  "ethio_job_vacancy1": 23085,
+  "ethio_job_vacancy1": 23086,
   "sera7": 28870,
   "vacancyforallethio": 14685,
   "josad_software": 5943,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T09:20:22.405229+00:00",
-   "tn": "farm and production manager",
-   "bn": "job title farm and production manager job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 6th 2027 description hamlin trading plc invites qualified and experienced applicants who are interested in working at its farm located in wellisso woreda south west shewa zone oromia regional state to apply for the fol see the original post for full details hamlin trading plc verified company",
-   "ln": [
-    "hamlin trading plc",
-    "job title farm and production manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-23T09:30:29.306128+00:00",
-   "tn": "chinese translator",
-   "bn": "chinese translator at baijia ceramic manufacturing co ltd categories admin secretarial clerical location amhara region in north shewa tulefa deadline jan 13 2027 career level junior level 1 3 years experience level 1 3 years number of people required 5 requirements skill excellent chinese",
-   "ln": [
-    "at baijia ceramic manufacturing co ltd",
-    "career level junior level 1 3 years",
-    "categories admin secretarial clerical",
-    "chinese translator",
-    "number of people required 5",
-    "skill excellent chinese"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T09:30:29.306128+00:00",
    "tn": "social media manager",
@@ -5803,26 +5774,53 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T18:20:20.804817+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type remote permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description key responsibilities contact potential sellers by phone and introduce yene suk s services identify and reach out to potential sellers through tiktok telegram and other online platforms expl see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "expl see the original post for full details",
+    "job title sales representative",
+    "job type remote permanent full time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T18:20:20.804817+00:00",
+   "tn": "",
+   "bn": "deadline 01 04 2027 u s mission in addis ababa ethiopia is seeking eligible and qualified applicants position 1 dhapp program specialist education requirements a master s level degree or host country equivalent in public health epidemiology is required a progressively responsible experience in the coordination administration or support of public health or development programs with a focus on hiv aids and other medical issues that present a concern to the ethiopian population salary usd 22 239 pe",
+   "ln": [
+    "dhapp program specialist",
+    "program specialist dhapp program manager"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T18:00:28.660270+00:00",
-  "ethiojobsofficial": "2026-12-26T18:00:28.660270+00:00",
-  "ethreporterjobs": "2026-12-26T18:00:28.660270+00:00",
-  "freelance_ethio": "2026-12-26T18:00:28.660270+00:00",
-  "geezjobs_ethiopia": "2026-12-26T18:00:28.660270+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T18:00:28.660270+00:00",
-  "Ethiojobs2000": "2026-12-26T18:00:28.660270+00:00",
-  "Ethiojobshubs": "2026-12-26T18:00:28.660270+00:00",
-  "ethio_job_vacancy1": "2026-12-26T18:00:28.660270+00:00",
-  "sera7": "2026-12-26T18:00:28.660270+00:00",
-  "vacancyforallethio": "2026-12-26T18:00:28.660270+00:00",
-  "josad_software": "2026-12-26T18:00:28.660270+00:00",
-  "michujobs": "2026-12-26T18:00:28.660270+00:00",
-  "ngojobethiopia": "2026-12-26T18:00:28.660270+00:00",
-  "ngovacancy": "2026-12-26T18:00:28.660270+00:00",
-  "vacancy3": "2026-12-26T18:00:28.660270+00:00",
-  "melat_nigussie_16": "2026-12-26T18:00:28.660270+00:00"
+  "etcareersjobs": "2026-12-26T18:20:20.804817+00:00",
+  "ethiojobsofficial": "2026-12-26T18:20:20.804817+00:00",
+  "ethreporterjobs": "2026-12-26T18:20:20.804817+00:00",
+  "freelance_ethio": "2026-12-26T18:20:20.804817+00:00",
+  "geezjobs_ethiopia": "2026-12-26T18:20:20.804817+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T18:20:20.804817+00:00",
+  "Ethiojobs2000": "2026-12-26T18:20:20.804817+00:00",
+  "Ethiojobshubs": "2026-12-26T18:20:20.804817+00:00",
+  "ethio_job_vacancy1": "2026-12-26T18:20:20.804817+00:00",
+  "sera7": "2026-12-26T18:20:20.804817+00:00",
+  "vacancyforallethio": "2026-12-26T18:20:20.804817+00:00",
+  "josad_software": "2026-12-26T18:20:20.804817+00:00",
+  "michujobs": "2026-12-26T18:20:20.804817+00:00",
+  "ngojobethiopia": "2026-12-26T18:20:20.804817+00:00",
+  "ngovacancy": "2026-12-26T18:20:20.804817+00:00",
+  "vacancy3": "2026-12-26T18:20:20.804817+00:00",
+  "melat_nigussie_16": "2026-12-26T18:20:20.804817+00:00"
  },
  "alerted": {},
  "live": [
@@ -24675,6 +24673,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 789,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 911,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 145,
+   "k": "text",
+   "dl": "2027-04-01",
+   "ti": "አሜሪካን ኢምባሲ የስራ ማስታወቂያ",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 912,
+   "k": "text",
+   "dl": "2027-04-01",
+   "ti": "አሜሪካን ኢምባሲ የስራ ማስታወቂያ",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
