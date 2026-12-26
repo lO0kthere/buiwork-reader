@@ -3,7 +3,7 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110049,
+  "freelance_ethio": 110052,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23079,
   "sera7": 28867,
   "vacancyforallethio": 14685,
-  "josad_software": 5941,
+  "josad_software": 5942,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
   "ngovacancy": 28,
@@ -19,43 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T07:30:24.672642+00:00",
-   "tn": "new jobs by ahadu bank jobs opportunity dec 23 2026",
-   "bn": "new jobs by ahadu bank jobs opportunity dec 23 2026 ba in secretarial science and office management hotel and tourism marketing management or related fields of study how to apply https elelanjobs com job ahadu bank jobs opportunity dec 23 2026 deadline december 28th 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T07:50:23.309708+00:00",
-   "tn": "coffee production finished goods warehouse inventory controller",
-   "bn": "job title coffee production finished goods warehouse inventory controller job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description receive verify and stock processed export ready coffee bags by grade lot and batch manage dispatch documentation loading tallies and waybills for outbound shipments enforce see the original post for full details kyt trading plc verified company",
-   "ln": [
-    "enforce see the original post for full details",
-    "job title coffee production finished goods warehouse inventory controller",
-    "job type on site permanent full time",
-    "kyt trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-23T08:00:31.153974+00:00",
-   "tn": "geda transport and logistics s c procurement human resources finance accounting",
-   "bn": "geda transport and logistics s c procurement human resources finance accounting at worksimple software categories accounting finance humanresource recruitment purchasing procurement location addis ababa deadline dec 28 2026 career level mid level 3 5 years number of people required 4 requirements 1 procurementsenior procurement officer first degree with 6 years or master s degree with 4 years of related work experience in purchasing management economics accounting logistics supply chain manageme",
-   "ln": [
-    "at worksimple software",
-    "career level mid level 3 5 years",
-    "categories accounting finance humanresource recruitment purchasing procurement",
-    "number of people required 4"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T08:00:31.153974+00:00",
    "tn": "key account sales representative",
@@ -5825,26 +5788,70 @@
    "ct": [],
    "src": "sera7",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T11:20:24.865210+00:00",
+   "tn": "ai engineer",
+   "bn": "job title ai engineer job type remote contractual work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities fine tune and train open source llms using domain specific datasets develop locally hosted ai models tailored to specific fields and applications optimize models for performanc see the original post for full details new tech trading plc verified company",
+   "ln": [
+    "job title ai engineer",
+    "job type remote contractual",
+    "key responsibilities",
+    "new tech trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T11:20:24.865210+00:00",
+   "tn": "senior digital marketing expert",
+   "bn": "job title senior digital marketing expert job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities 1 develop and implement digital marketing strategies aligned with business and sales objectives 2 manage google ads meta ads facebook and instagram tiktok ads and oth see the original post for full details new tech trading plc verified company",
+   "ln": [
+    "job title senior digital marketing expert",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "new tech trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T11:20:24.865210+00:00",
+   "tn": "ai engineer",
+   "bn": "ai engineer company new tech trading plc deadline jan 10 2027 salary monthly job type contractual key responsibilities company fine tune and train open source llms using domain specific datasets place of work develop locally hosted ai models tailored to specific fields and applications optimize models for performance memory consumption and inference speed benchmark models on cpu environments before evaluating gpu acceleration apply m freelance ethio ai engineer josad tech jobs",
+   "ln": [
+    "ai engineer",
+    "benchmark models on cpu environments before evaluating gpu acceleration",
+    "freelance ethio ai engineer josad tech jobs",
+    "job type contractual",
+    "key responsibilities",
+    "optimize models for performance memory consumption and inference speed"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T11:10:21.317653+00:00",
-  "ethiojobsofficial": "2026-12-26T11:10:21.317653+00:00",
-  "ethreporterjobs": "2026-12-26T11:10:21.317653+00:00",
-  "freelance_ethio": "2026-12-26T11:10:21.317653+00:00",
-  "geezjobs_ethiopia": "2026-12-26T11:10:21.317653+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T11:10:21.317653+00:00",
-  "Ethiojobs2000": "2026-12-26T11:10:21.317653+00:00",
-  "Ethiojobshubs": "2026-12-26T11:10:21.317653+00:00",
-  "ethio_job_vacancy1": "2026-12-26T11:10:21.317653+00:00",
-  "sera7": "2026-12-26T11:10:21.317653+00:00",
-  "vacancyforallethio": "2026-12-26T11:10:21.317653+00:00",
-  "josad_software": "2026-12-26T11:10:21.317653+00:00",
-  "michujobs": "2026-12-26T11:10:21.317653+00:00",
-  "ngojobethiopia": "2026-12-26T11:10:21.317653+00:00",
-  "ngovacancy": "2026-12-26T11:10:21.317653+00:00",
-  "vacancy3": "2026-12-26T11:10:21.317653+00:00",
-  "melat_nigussie_16": "2026-12-26T11:10:21.317653+00:00"
+  "etcareersjobs": "2026-12-26T11:20:24.865210+00:00",
+  "ethiojobsofficial": "2026-12-26T11:20:24.865210+00:00",
+  "ethreporterjobs": "2026-12-26T11:20:24.865210+00:00",
+  "freelance_ethio": "2026-12-26T11:20:24.865210+00:00",
+  "geezjobs_ethiopia": "2026-12-26T11:20:24.865210+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T11:20:24.865210+00:00",
+  "Ethiojobs2000": "2026-12-26T11:20:24.865210+00:00",
+  "Ethiojobshubs": "2026-12-26T11:20:24.865210+00:00",
+  "ethio_job_vacancy1": "2026-12-26T11:20:24.865210+00:00",
+  "sera7": "2026-12-26T11:20:24.865210+00:00",
+  "vacancyforallethio": "2026-12-26T11:20:24.865210+00:00",
+  "josad_software": "2026-12-26T11:20:24.865210+00:00",
+  "michujobs": "2026-12-26T11:20:24.865210+00:00",
+  "ngojobethiopia": "2026-12-26T11:20:24.865210+00:00",
+  "ngovacancy": "2026-12-26T11:20:24.865210+00:00",
+  "vacancy3": "2026-12-26T11:20:24.865210+00:00",
+  "melat_nigussie_16": "2026-12-26T11:20:24.865210+00:00"
  },
  "alerted": {},
  "live": [
@@ -23969,6 +23976,84 @@
    "sc": "sera7",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 306,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "AI Engineer",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 883,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "AI Engineer",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 773,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Senior Digital Marketing Expert",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 884,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Senior Digital Marketing Expert",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 307,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "AI Engineer",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "josad_software",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 885,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "AI Engineer",
+   "em": "NEW TECH TRADING PLC",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "josad_software",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
