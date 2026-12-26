@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
   "Ethiojobshubs": 33982,
-  "ethio_job_vacancy1": 23075,
+  "ethio_job_vacancy1": 23077,
   "sera7": 28861,
   "vacancyforallethio": 14682,
   "josad_software": 5940,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T18:40:23.931150+00:00",
-   "tn": "new jobs by zamu company jobs opportunity dec 22 2026",
-   "bn": "new jobs by zamu company jobs opportunity dec 22 2026 1 mechanical engineer 2 injection machine operator 3 chemical engineer 4 quality control manager 5 paint chemist 6 foam chemist 7 civil engineer 8 marketing manager 9 accounting auditors and tax officers 10 senior accountants 11 senior store keeper 12 junior store keeper 13 sales manager paint 14 marketing manager paint 15 project manager paint 16 outdoor sales officer 17 junior importer 18 admin assistance 19 senior cashier 20 cost accountan",
-   "ln": [
-    "accounting auditors and tax officers",
-    "admin assistance",
-    "chemical engineer",
-    "civil engineer",
-    "cost accountant",
-    "foam chemist",
-    "injection machine operator",
-    "junior importer",
-    "junior store keeper",
-    "marketing manager",
-    "marketing manager paint",
-    "mechanical engineer",
-    "outdoor sales officer",
-    "paint chemist",
-    "project manager paint",
-    "quality control manager",
-    "sales manager paint",
-    "senior accountants",
-    "senior cashier",
-    "senior store keeper"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T18:40:23.931150+00:00",
    "tn": "junior accountant and administration hr officer",
@@ -5837,26 +5807,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-26T07:40:27.072332+00:00",
+   "tn": "cctv camera control room operator",
+   "bn": "0 edomias international plc closing date dec 31 2027 position cctv camera control room operator qualification bsc in computer science it computer engineering ict and related fields of study experience 0 year not required how to apply online https ethiojobshub com edomias international vacancy 2",
+   "ln": [
+    "0 edomias international plc",
+    "cctv camera control room operator",
+    "closing date dec 31 2027"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T07:30:24.189131+00:00",
-  "ethiojobsofficial": "2026-12-26T07:30:24.189131+00:00",
-  "ethreporterjobs": "2026-12-26T07:30:24.189131+00:00",
-  "freelance_ethio": "2026-12-26T07:30:24.189131+00:00",
-  "geezjobs_ethiopia": "2026-12-26T07:30:24.189131+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T07:30:24.189131+00:00",
-  "Ethiojobs2000": "2026-12-26T07:30:24.189131+00:00",
-  "Ethiojobshubs": "2026-12-26T07:30:24.189131+00:00",
-  "ethio_job_vacancy1": "2026-12-26T07:30:24.189131+00:00",
-  "sera7": "2026-12-26T07:30:24.189131+00:00",
-  "vacancyforallethio": "2026-12-26T07:30:24.189131+00:00",
-  "josad_software": "2026-12-26T07:30:24.189131+00:00",
-  "michujobs": "2026-12-26T07:30:24.189131+00:00",
-  "ngojobethiopia": "2026-12-26T07:30:24.189131+00:00",
-  "ngovacancy": "2026-12-26T07:30:24.189131+00:00",
-  "vacancy3": "2026-12-26T07:30:24.189131+00:00",
-  "melat_nigussie_16": "2026-12-26T07:30:24.189131+00:00"
+  "etcareersjobs": "2026-12-26T07:40:27.072332+00:00",
+  "ethiojobsofficial": "2026-12-26T07:40:27.072332+00:00",
+  "ethreporterjobs": "2026-12-26T07:40:27.072332+00:00",
+  "freelance_ethio": "2026-12-26T07:40:27.072332+00:00",
+  "geezjobs_ethiopia": "2026-12-26T07:40:27.072332+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T07:40:27.072332+00:00",
+  "Ethiojobs2000": "2026-12-26T07:40:27.072332+00:00",
+  "Ethiojobshubs": "2026-12-26T07:40:27.072332+00:00",
+  "ethio_job_vacancy1": "2026-12-26T07:40:27.072332+00:00",
+  "sera7": "2026-12-26T07:40:27.072332+00:00",
+  "vacancyforallethio": "2026-12-26T07:40:27.072332+00:00",
+  "josad_software": "2026-12-26T07:40:27.072332+00:00",
+  "michujobs": "2026-12-26T07:40:27.072332+00:00",
+  "ngojobethiopia": "2026-12-26T07:40:27.072332+00:00",
+  "ngovacancy": "2026-12-26T07:40:27.072332+00:00",
+  "vacancy3": "2026-12-26T07:40:27.072332+00:00",
+  "melat_nigussie_16": "2026-12-26T07:40:27.072332+00:00"
  },
  "alerted": {},
  "live": [
