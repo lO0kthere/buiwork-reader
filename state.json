@@ -3,13 +3,13 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110047,
+  "freelance_ethio": 110048,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
   "Ethiojobshubs": 33991,
   "ethio_job_vacancy1": 23079,
-  "sera7": 28861,
+  "sera7": 28867,
   "vacancyforallethio": 14685,
   "josad_software": 5941,
   "michujobs": 8325,
@@ -19,31 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T07:30:24.672642+00:00",
-   "tn": "data incoder office admin",
-   "bn": "job title data incoder office admin job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description position data incoder office admin diploma or degree in related field 0 office admin see the original post for full details ethio dov trading p l c verified company",
-   "ln": [
-    "applicants needed female",
-    "data incoder office admin",
-    "ethio dov trading p l c",
-    "job title data incoder office admin",
-    "job type on site permanent full time",
-    "office admin see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T07:30:24.672642+00:00",
-   "tn": "new jobs by plan international jobs opportunity dec 23 2026",
-   "bn": "new jobs by plan international jobs opportunity dec 23 2026 ba degree or diploma in supply chain management purchasing supplies business administration accounting or a related field mph bsc in public health nursing nutrition or a related field with tsfp project management experience diploma or degree in nursing midwifery nutrition public health or a related health discipline how to apply https elelanjobs com job plan international jobs opportunity dec 23 2026 deadline december 276th 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "health"
-  },
   {
    "t": "2026-12-23T07:30:24.672642+00:00",
    "tn": "new jobs by ahadu bank jobs opportunity dec 23 2026",
@@ -5819,26 +5794,57 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T10:10:22.887000+00:00",
+   "tn": "customer service representative",
+   "bn": "job title customer service representative job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description horizon trading plc is seeking a motivated friendly and customer oriented customer service representative to join our team the successful candidate will serve as the first point of contact for clie see the original post for full details horizon trading plc verified company",
+   "ln": [
+    "horizon trading plc",
+    "job title customer service representative",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T10:10:22.887000+00:00",
+   "tn": "amhara bank job vacancy announcement",
+   "bn": "amhara bank job vacancy announcement position 1 junior capital market investor relations officer qualification ba in accounting finance corporate finance economics financial engineering or related fields experience one 1 year of experience preferably in banking place of work addis ababa position 2 collateral valuator qualification bsc in engineering or any other related fields experience three 3 years of relevant experience preferably in banking industry of which one 1 year as junior officer pos",
+   "ln": [
+    "1 junior capital market investor relations officer",
+    "2 collateral valuator",
+    "3 hr business partner",
+    "4 senior capital market investor relations officer",
+    "female applicants highly encouraged",
+    "hard copy or physical applications will not be accepted",
+    "only shortlisted candidates will be communicated",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T10:00:27.465129+00:00",
-  "ethiojobsofficial": "2026-12-26T10:00:27.465129+00:00",
-  "ethreporterjobs": "2026-12-26T10:00:27.465129+00:00",
-  "freelance_ethio": "2026-12-26T10:00:27.465129+00:00",
-  "geezjobs_ethiopia": "2026-12-26T10:00:27.465129+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T10:00:27.465129+00:00",
-  "Ethiojobs2000": "2026-12-26T10:00:27.465129+00:00",
-  "Ethiojobshubs": "2026-12-26T10:00:27.465129+00:00",
-  "ethio_job_vacancy1": "2026-12-26T10:00:27.465129+00:00",
-  "sera7": "2026-12-26T10:00:27.465129+00:00",
-  "vacancyforallethio": "2026-12-26T10:00:27.465129+00:00",
-  "josad_software": "2026-12-26T10:00:27.465129+00:00",
-  "michujobs": "2026-12-26T10:00:27.465129+00:00",
-  "ngojobethiopia": "2026-12-26T10:00:27.465129+00:00",
-  "ngovacancy": "2026-12-26T10:00:27.465129+00:00",
-  "vacancy3": "2026-12-26T10:00:27.465129+00:00",
-  "melat_nigussie_16": "2026-12-26T10:00:27.465129+00:00"
+  "etcareersjobs": "2026-12-26T10:10:22.887000+00:00",
+  "ethiojobsofficial": "2026-12-26T10:10:22.887000+00:00",
+  "ethreporterjobs": "2026-12-26T10:10:22.887000+00:00",
+  "freelance_ethio": "2026-12-26T10:10:22.887000+00:00",
+  "geezjobs_ethiopia": "2026-12-26T10:10:22.887000+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T10:10:22.887000+00:00",
+  "Ethiojobs2000": "2026-12-26T10:10:22.887000+00:00",
+  "Ethiojobshubs": "2026-12-26T10:10:22.887000+00:00",
+  "ethio_job_vacancy1": "2026-12-26T10:10:22.887000+00:00",
+  "sera7": "2026-12-26T10:10:22.887000+00:00",
+  "vacancyforallethio": "2026-12-26T10:10:22.887000+00:00",
+  "josad_software": "2026-12-26T10:10:22.887000+00:00",
+  "michujobs": "2026-12-26T10:10:22.887000+00:00",
+  "ngojobethiopia": "2026-12-26T10:10:22.887000+00:00",
+  "ngovacancy": "2026-12-26T10:10:22.887000+00:00",
+  "vacancy3": "2026-12-26T10:10:22.887000+00:00",
+  "melat_nigussie_16": "2026-12-26T10:10:22.887000+00:00"
  },
  "alerted": {},
  "live": [
@@ -23909,6 +23915,58 @@
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 771,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Customer Service Representative",
+   "em": "Horizon Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 881,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Customer Service Representative",
+   "em": "Horizon Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 772,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Amhara Bank Job Vacancy Announcement.",
+   "em": "Amhara Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 882,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Amhara Bank Job Vacancy Announcement.",
+   "em": "Amhara Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   }
