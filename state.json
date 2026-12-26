@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3751,
+  "etcareersjobs": 3752,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110052,
+  "freelance_ethio": 110053,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:00:31.153974+00:00",
-   "tn": "cashier accountant",
-   "bn": "job title cashier accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 6th 2027 description receive cash and make payments to customers handle customer payments professionally maintain proper financial documents and records deposit money into the bank when requi see the original post for full details tbab trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "handle customer payments professionally",
-    "job title cashier accountant",
-    "job type on site permanent full time",
-    "maintain proper financial documents and records",
-    "receive cash and make payments to customers",
-    "tbab trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T08:10:26.929452+00:00",
    "tn": "call centre operator and data encoder",
@@ -5828,26 +5811,39 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T11:50:21.832410+00:00",
+   "tn": "sales officer aga holding 2026",
+   "bn": "sales officer aga holding 2026 aga holding is hiring 10 sales officers in addis ababa qualification diploma or above in marketing sales management business administration or a related field experience 0 1 year fresh graduates are welcome salary negotiable with performance based incentives and commissions deadline january 26 2027 apply ghionsolution gmail com apply see details https etcareers com jobs sales officer job vacancy at aga holding 10 positions d50fbe17",
+   "ln": [
+    "sales officer aga holding 2026"
+   ],
+   "ct": [
+    "ghionsolution@gmail.com"
+   ],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T11:40:22.741007+00:00",
-  "ethiojobsofficial": "2026-12-26T11:40:22.741007+00:00",
-  "ethreporterjobs": "2026-12-26T11:40:22.741007+00:00",
-  "freelance_ethio": "2026-12-26T11:40:22.741007+00:00",
-  "geezjobs_ethiopia": "2026-12-26T11:40:22.741007+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T11:40:22.741007+00:00",
-  "Ethiojobs2000": "2026-12-26T11:40:22.741007+00:00",
-  "Ethiojobshubs": "2026-12-26T11:40:22.741007+00:00",
-  "ethio_job_vacancy1": "2026-12-26T11:40:22.741007+00:00",
-  "sera7": "2026-12-26T11:40:22.741007+00:00",
-  "vacancyforallethio": "2026-12-26T11:40:22.741007+00:00",
-  "josad_software": "2026-12-26T11:40:22.741007+00:00",
-  "michujobs": "2026-12-26T11:40:22.741007+00:00",
-  "ngojobethiopia": "2026-12-26T11:40:22.741007+00:00",
-  "ngovacancy": "2026-12-26T11:40:22.741007+00:00",
-  "vacancy3": "2026-12-26T11:40:22.741007+00:00",
-  "melat_nigussie_16": "2026-12-26T11:40:22.741007+00:00"
+  "etcareersjobs": "2026-12-26T11:50:21.832410+00:00",
+  "ethiojobsofficial": "2026-12-26T11:50:21.832410+00:00",
+  "ethreporterjobs": "2026-12-26T11:50:21.832410+00:00",
+  "freelance_ethio": "2026-12-26T11:50:21.832410+00:00",
+  "geezjobs_ethiopia": "2026-12-26T11:50:21.832410+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T11:50:21.832410+00:00",
+  "Ethiojobs2000": "2026-12-26T11:50:21.832410+00:00",
+  "Ethiojobshubs": "2026-12-26T11:50:21.832410+00:00",
+  "ethio_job_vacancy1": "2026-12-26T11:50:21.832410+00:00",
+  "sera7": "2026-12-26T11:50:21.832410+00:00",
+  "vacancyforallethio": "2026-12-26T11:50:21.832410+00:00",
+  "josad_software": "2026-12-26T11:50:21.832410+00:00",
+  "michujobs": "2026-12-26T11:50:21.832410+00:00",
+  "ngojobethiopia": "2026-12-26T11:50:21.832410+00:00",
+  "ngovacancy": "2026-12-26T11:50:21.832410+00:00",
+  "vacancy3": "2026-12-26T11:50:21.832410+00:00",
+  "melat_nigussie_16": "2026-12-26T11:50:21.832410+00:00"
  },
  "alerted": {},
  "live": [
@@ -24126,6 +24122,32 @@
    "pl": "Addis Ababa",
    "tg": "#Banking #AddisAbaba",
    "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 776,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer – AGA Holding | 2026",
+   "em": "AGA Holding",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 889,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Sales Officer – AGA Holding | 2026",
+   "em": "AGA Holding",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   }
