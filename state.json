@@ -3,7 +3,7 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110044,
+  "freelance_ethio": 110046,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
@@ -19,26 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "new jobs by lalo import and export jobs opportunity dec 23 2026",
-   "bn": "new jobs by lalo import and export jobs opportunity dec 23 2026 education bachelor s degree in marketing management digital marketing brand management communications business administration or a related field how to apply https elelanjobs com job digital marketing and branding officer deadline december 27th 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "graduate trainee",
-   "bn": "0 akufada micro finance job vacancy deadline december 28 2026 akufada micro finance invites qualified applicants for the following job positions position graduate trainee education bachelor s degree in accounting economics management or a related field experience no experience required 0 years advantage applicants living near the branch area are preferred assosa how to apply online https ethiojobshub com akufada micro finance job vacancy 2026",
-   "ln": [
-    "graduate trainee"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T07:20:20.918955+00:00",
    "tn": "hatcon construction p l c is inviting qualified candidates to apply for the following positions",
@@ -5821,26 +5801,53 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:50:27.110230+00:00",
+   "tn": "talent acquisition officer",
+   "bn": "job title talent acquisition officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 18th 2027 description job overview saria consultancy a leading recruitment firm in ethiopia we are seeking a talent acquisition officer in this role you will lead full cycle recruitment to source attract and secure t see the original post for full details saria consultancy p l c verified company",
+   "ln": [
+    "job overview",
+    "job title talent acquisition officer",
+    "job type on site permanent full time",
+    "saria consultancy p l c"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:50:27.110230+00:00",
+   "tn": "customer service officer accounting background",
+   "bn": "job title customer service officer accounting background job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description customer service officer accounting background dil sacco is looking for motivated customer oriented and responsible fresh graduates with an educational background in accounting and finance to join see the original post for full details verified company",
+   "ln": [
+    "customer service officer accounting background",
+    "job title customer service officer accounting background",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T09:40:35.332428+00:00",
-  "ethiojobsofficial": "2026-12-26T09:40:35.332428+00:00",
-  "ethreporterjobs": "2026-12-26T09:40:35.332428+00:00",
-  "freelance_ethio": "2026-12-26T09:40:35.332428+00:00",
-  "geezjobs_ethiopia": "2026-12-26T09:40:35.332428+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T09:40:35.332428+00:00",
-  "Ethiojobs2000": "2026-12-26T09:40:35.332428+00:00",
-  "Ethiojobshubs": "2026-12-26T09:40:35.332428+00:00",
-  "ethio_job_vacancy1": "2026-12-26T09:40:35.332428+00:00",
-  "sera7": "2026-12-26T09:40:35.332428+00:00",
-  "vacancyforallethio": "2026-12-26T09:40:35.332428+00:00",
-  "josad_software": "2026-12-26T09:40:35.332428+00:00",
-  "michujobs": "2026-12-26T09:40:35.332428+00:00",
-  "ngojobethiopia": "2026-12-26T09:40:35.332428+00:00",
-  "ngovacancy": "2026-12-26T09:40:35.332428+00:00",
-  "vacancy3": "2026-12-26T09:40:35.332428+00:00",
-  "melat_nigussie_16": "2026-12-26T09:40:35.332428+00:00"
+  "etcareersjobs": "2026-12-26T09:50:27.110230+00:00",
+  "ethiojobsofficial": "2026-12-26T09:50:27.110230+00:00",
+  "ethreporterjobs": "2026-12-26T09:50:27.110230+00:00",
+  "freelance_ethio": "2026-12-26T09:50:27.110230+00:00",
+  "geezjobs_ethiopia": "2026-12-26T09:50:27.110230+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T09:50:27.110230+00:00",
+  "Ethiojobs2000": "2026-12-26T09:50:27.110230+00:00",
+  "Ethiojobshubs": "2026-12-26T09:50:27.110230+00:00",
+  "ethio_job_vacancy1": "2026-12-26T09:50:27.110230+00:00",
+  "sera7": "2026-12-26T09:50:27.110230+00:00",
+  "vacancyforallethio": "2026-12-26T09:50:27.110230+00:00",
+  "josad_software": "2026-12-26T09:50:27.110230+00:00",
+  "michujobs": "2026-12-26T09:50:27.110230+00:00",
+  "ngojobethiopia": "2026-12-26T09:50:27.110230+00:00",
+  "ngovacancy": "2026-12-26T09:50:27.110230+00:00",
+  "vacancy3": "2026-12-26T09:50:27.110230+00:00",
+  "melat_nigussie_16": "2026-12-26T09:50:27.110230+00:00"
  },
  "alerted": {},
  "live": [
@@ -23833,6 +23840,58 @@
    "pl": "",
    "tg": "#Banking",
    "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 768,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Talent Acquisition Officer",
+   "em": "SARIA CONSULTANCY P L C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 878,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Talent Acquisition Officer",
+   "em": "SARIA CONSULTANCY P L C",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 769,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Customer Service Officer / Accounting Background",
+   "em": "ድል የገንዘብ ቁጠባና ብድር ኃላፊነቱ የተወሰነ የህብረት ሥራ ማኅበር",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 879,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "Customer Service Officer / Accounting Background",
+   "em": "ድል የገንዘብ ቁጠባና ብድር ኃላፊነቱ የተወሰነ የህብረት ሥራ ማኅበር",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   }
