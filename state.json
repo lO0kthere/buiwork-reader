@@ -3,12 +3,12 @@
   "etcareersjobs": 3753,
   "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110066,
+  "freelance_ethio": 110067,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67136,
   "Ethiojobshubs": 33991,
-  "ethio_job_vacancy1": 23082,
+  "ethio_job_vacancy1": 23083,
   "sera7": 28870,
   "vacancyforallethio": 14685,
   "josad_software": 5943,
@@ -19,38 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T08:40:23.743851+00:00",
-   "tn": "video editor",
-   "bn": "job title video editor job type on site permanent full time work location addis ababa ethiopia salary compensation 20 000 etb monthly deadline december 30th 2026 description job description video editor company geray real estate department marketing reports to digital marketing manager location addis ababa ethiopia employment type full time role summary geray real see the original post for full details geray real estate verified company",
-   "ln": [
-    "department marketing",
-    "employment type full time",
-    "geray real estate",
-    "geray real see the original post for full details",
-    "job description video editor",
-    "job title video editor",
-    "job type on site permanent full time",
-    "reports to digital marketing manager",
-    "role summary"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T08:40:23.743851+00:00",
-   "tn": "field officer market intelligence",
-   "bn": "job title field officer market intelligence job type on site permanent full time work location dire dawa ethiopia salary compensation monthly deadline january 14th 2027 description the field officer will be the client s eyes and ears in the local market gathering reliable information on prices competitors distribution and consumer demand in the assigned city and surrounding a see the original post for full details bridge investment consultancy verified company",
-   "ln": [
-    "bridge investment consultancy",
-    "job title field officer market intelligence",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T08:40:23.743851+00:00",
    "tn": "sales supervisor",
@@ -5805,26 +5773,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T15:20:39.468803+00:00",
+   "tn": "senior acountant",
+   "bn": "job title senior acountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description abm technologies plc installs telecom equipment across ethiopia our crews work at many sites at once so money moves every day labour transport materials and subcontractors we need a senior acco see the original post for full details abm technologies plc verified company",
+   "ln": [
+    "abm technologies plc",
+    "job title senior acountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T15:20:39.468803+00:00",
+   "tn": "",
+   "bn": "deadline december 31 2026 bank of oromia invites qualified applicants for the following banking vacancy position 1 digital applications auditor position 2 system auditor position 3 human capital expert position 4 talent attraction onboarding officer position 5 district attorney salary benefits as per the bank s salary scale benefits package how to apply online https ethiojobshub com oromia bank s c job vacancy 2026 17",
+   "ln": [
+    "digital applications auditor",
+    "district attorney",
+    "human capital expert",
+    "system auditor",
+    "talent attraction onboarding officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T15:00:30.485270+00:00",
-  "ethiojobsofficial": "2026-12-26T15:00:30.485270+00:00",
-  "ethreporterjobs": "2026-12-26T15:00:30.485270+00:00",
-  "freelance_ethio": "2026-12-26T15:00:30.485270+00:00",
-  "geezjobs_ethiopia": "2026-12-26T15:00:30.485270+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T15:00:30.485270+00:00",
-  "Ethiojobs2000": "2026-12-26T15:00:30.485270+00:00",
-  "Ethiojobshubs": "2026-12-26T15:00:30.485270+00:00",
-  "ethio_job_vacancy1": "2026-12-26T15:00:30.485270+00:00",
-  "sera7": "2026-12-26T15:00:30.485270+00:00",
-  "vacancyforallethio": "2026-12-26T15:00:30.485270+00:00",
-  "josad_software": "2026-12-26T15:00:30.485270+00:00",
-  "michujobs": "2026-12-26T15:00:30.485270+00:00",
-  "ngojobethiopia": "2026-12-26T15:00:30.485270+00:00",
-  "ngovacancy": "2026-12-26T15:00:30.485270+00:00",
-  "vacancy3": "2026-12-26T15:00:30.485270+00:00",
-  "melat_nigussie_16": "2026-12-26T15:00:30.485270+00:00"
+  "etcareersjobs": "2026-12-26T15:20:39.468803+00:00",
+  "ethiojobsofficial": "2026-12-26T15:20:39.468803+00:00",
+  "ethreporterjobs": "2026-12-26T15:20:39.468803+00:00",
+  "freelance_ethio": "2026-12-26T15:20:39.468803+00:00",
+  "geezjobs_ethiopia": "2026-12-26T15:20:39.468803+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T15:20:39.468803+00:00",
+  "Ethiojobs2000": "2026-12-26T15:20:39.468803+00:00",
+  "Ethiojobshubs": "2026-12-26T15:20:39.468803+00:00",
+  "ethio_job_vacancy1": "2026-12-26T15:20:39.468803+00:00",
+  "sera7": "2026-12-26T15:20:39.468803+00:00",
+  "vacancyforallethio": "2026-12-26T15:20:39.468803+00:00",
+  "josad_software": "2026-12-26T15:20:39.468803+00:00",
+  "michujobs": "2026-12-26T15:20:39.468803+00:00",
+  "ngojobethiopia": "2026-12-26T15:20:39.468803+00:00",
+  "ngovacancy": "2026-12-26T15:20:39.468803+00:00",
+  "vacancy3": "2026-12-26T15:20:39.468803+00:00",
+  "melat_nigussie_16": "2026-12-26T15:20:39.468803+00:00"
  },
  "alerted": {},
  "live": [
@@ -24469,6 +24465,58 @@
    "sc": "freelance_ethio",
    "pd": "26 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 313,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "senior acountant",
+   "em": "ABM Technologies PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Networking #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 903,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "senior acountant",
+   "em": "ABM Technologies PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Networking #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 785,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "ኦሮሚያ ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Bank of Oromia",
+   "pl": "",
+   "tg": "#HR",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 904,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "ኦሮሚያ ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Bank of Oromia",
+   "pl": "",
+   "tg": "#HR",
+   "sc": "ethio_job_vacancy1",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
