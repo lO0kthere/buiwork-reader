@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3749,
-  "ethiojobsofficial": 19137,
+  "ethiojobsofficial": 19141,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110044,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67131,
-  "Ethiojobshubs": 33990,
+  "Ethiojobshubs": 33991,
   "ethio_job_vacancy1": 23078,
   "sera7": 28861,
-  "vacancyforallethio": 14683,
+  "vacancyforallethio": 14685,
   "josad_software": 5941,
   "michujobs": 8325,
   "ngojobethiopia": 1320,
@@ -19,45 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "senior financial accountant",
-   "bn": "senior financial accountant at digaf micro credit provider sc categories accounting finance banking insurance location addis ababa deadline dec 28 2026 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements qualifications and experienceeducation master s or bachelor s degree in accounting finance or business administration professional certification cpa acca or equivalent mandatory or strongly preferred experience minimum 5 8 years of progressive accoun",
-   "ln": [
-    "at digaf micro credit provider sc",
-    "career level senior 5 8 years",
-    "categories accounting finance banking insurance",
-    "number of people required 1",
-    "senior financial accountant"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "project sales officer",
-   "bn": "project sales officer at yunabek investment plc categories engineering it computerscience softwareengineering sales marketing location addis ababa deadline dec 28 2026 career level mid level 3 5 years number of people required 3 requirements educational qualifications ba degree in civil engineering chemical engineering sales and marketing management and related fieldsyears of experience 3 years and above as project sales officer in paint industry sales",
-   "ln": [
-    "at yunabek investment plc",
-    "career level mid level 3 5 years",
-    "categories engineering it computerscience softwareengineering sales marketing",
-    "number of people required 3",
-    "project sales officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T07:20:20.918955+00:00",
-   "tn": "new jobs by transsion ethiopia jobs opportunity dec 23 2026",
-   "bn": "new jobs by transsion ethiopia jobs opportunity dec 23 2026 bachelor s degree in sales and marketing marketing business management business administration commerce or a related field how to apply https elelanjobs com job transsion ethiopia jobs opportunity dec 23 2026 deadline january 22 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T07:20:20.918955+00:00",
    "tn": "new jobs by lalo import and export jobs opportunity dec 23 2026",
@@ -5808,26 +5769,78 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:40:35.332428+00:00",
+   "tn": "director operations",
+   "bn": "director operations at digaf micro credit provider sc categories banking insurance business administration development projectmanagement location addis ababa deadline jan 01 2027 career level executive vp director number of people required 1 requirements education bachelor s degree in business administration management finance economics or a related field master s degree preferred experience minimum of 8 years proposed in banking or microfinance including at least 4 years in managerial roles in ",
+   "ln": [
+    "at digaf micro credit provider sc",
+    "career level executive vp director",
+    "categories banking insurance business administration development projectmanagement",
+    "director operations",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:40:35.332428+00:00",
+   "tn": "new jobs by awash bank jobs opportunity dec 26 2026",
+   "bn": "new jobs by awash bank jobs opportunity dec 26 2026 ba degree in business administration management accounting banking finance and economics ba degree in hr management public administration or a related field diploma level iv and above in electronics photography video or related fields how to apply https elelanjobs com job awash bank jobs opportunity dec 26 2026 closing date january 02 2027",
+   "ln": [
+    "closing date january 02 2027"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-26T09:40:35.332428+00:00",
+   "tn": "external vacancy announcement",
+   "bn": "external vacancy announcement build your career with awash bank at awash bank we grow together grounded in trust driven by purpose and united by pride our people are at the heart of everything we do learning leading and thriving in a culture that values respect growth and belonging all while shaping the financial future of ethiopia competent and qualified candidates are invited to apply for the following positions 1 branch manager class iv branch qualification experience ba degree in business ad",
+   "ln": [
+    "addis ababa",
+    "audio visual and documentation officer",
+    "awash bank",
+    "branch manager class iv branch",
+    "branch under dessie region",
+    "branch under south west region",
+    "build your career with awash bank",
+    "chief human capital management officer office",
+    "job summary",
+    "n b incomplete applications will not be considered",
+    "place of work",
+    "principal employee service and succession planning officer",
+    "professional course in hr added advantage",
+    "term of employment permanent",
+    "v n ho 00043 26",
+    "v no ho ext 00044 26"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T09:30:23.601843+00:00",
-  "ethiojobsofficial": "2026-12-26T09:30:23.601843+00:00",
-  "ethreporterjobs": "2026-12-26T09:30:23.601843+00:00",
-  "freelance_ethio": "2026-12-26T09:30:23.601843+00:00",
-  "geezjobs_ethiopia": "2026-12-26T09:30:23.601843+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T09:30:23.601843+00:00",
-  "Ethiojobs2000": "2026-12-26T09:30:23.601843+00:00",
-  "Ethiojobshubs": "2026-12-26T09:30:23.601843+00:00",
-  "ethio_job_vacancy1": "2026-12-26T09:30:23.601843+00:00",
-  "sera7": "2026-12-26T09:30:23.601843+00:00",
-  "vacancyforallethio": "2026-12-26T09:30:23.601843+00:00",
-  "josad_software": "2026-12-26T09:30:23.601843+00:00",
-  "michujobs": "2026-12-26T09:30:23.601843+00:00",
-  "ngojobethiopia": "2026-12-26T09:30:23.601843+00:00",
-  "ngovacancy": "2026-12-26T09:30:23.601843+00:00",
-  "vacancy3": "2026-12-26T09:30:23.601843+00:00",
-  "melat_nigussie_16": "2026-12-26T09:30:23.601843+00:00"
+  "etcareersjobs": "2026-12-26T09:40:35.332428+00:00",
+  "ethiojobsofficial": "2026-12-26T09:40:35.332428+00:00",
+  "ethreporterjobs": "2026-12-26T09:40:35.332428+00:00",
+  "freelance_ethio": "2026-12-26T09:40:35.332428+00:00",
+  "geezjobs_ethiopia": "2026-12-26T09:40:35.332428+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T09:40:35.332428+00:00",
+  "Ethiojobs2000": "2026-12-26T09:40:35.332428+00:00",
+  "Ethiojobshubs": "2026-12-26T09:40:35.332428+00:00",
+  "ethio_job_vacancy1": "2026-12-26T09:40:35.332428+00:00",
+  "sera7": "2026-12-26T09:40:35.332428+00:00",
+  "vacancyforallethio": "2026-12-26T09:40:35.332428+00:00",
+  "josad_software": "2026-12-26T09:40:35.332428+00:00",
+  "michujobs": "2026-12-26T09:40:35.332428+00:00",
+  "ngojobethiopia": "2026-12-26T09:40:35.332428+00:00",
+  "ngovacancy": "2026-12-26T09:40:35.332428+00:00",
+  "vacancy3": "2026-12-26T09:40:35.332428+00:00",
+  "melat_nigussie_16": "2026-12-26T09:40:35.332428+00:00"
  },
  "alerted": {},
  "live": [
@@ -23765,6 +23778,58 @@
    "dl": "2027-01-04",
    "ti": "[ New ] Jobs by Dashen Bank | Jobs Opportunity Dec 26 | 2026",
    "em": "Dashen Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 765,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Director Operations",
+   "em": "Digaf & Micro-Credit Provider SC",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 875,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Director Operations",
+   "em": "Digaf & Micro-Credit Provider SC",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 766,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "[ New ] Jobs by Awash Bank | Jobs Opportunity Dec 26 | 2026",
+   "em": "Awash Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "26 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 876,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "[ New ] Jobs by Awash Bank | Jobs Opportunity Dec 26 | 2026",
+   "em": "Awash Bank",
    "pl": "",
    "tg": "#Banking",
    "sc": "Ethiojobshubs",
