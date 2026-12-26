@@ -3,12 +3,12 @@
   "etcareersjobs": 3749,
   "ethiojobsofficial": 19130,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110033,
+  "freelance_ethio": 110034,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45709,
   "Ethiojobs2000": 67130,
   "Ethiojobshubs": 33982,
-  "ethio_job_vacancy1": 23074,
+  "ethio_job_vacancy1": 23075,
   "sera7": 28861,
   "vacancyforallethio": 14682,
   "josad_software": 5940,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2911
  },
  "posted": [
-  {
-   "t": "2026-12-22T18:20:25.363073+00:00",
-   "tn": "data engineer",
-   "bn": "data engineer company unverified client experience level mid senior job type remote full time working hours flexible working hours deadline december 31 2026 description hiring experienced data engineer remote data dash llc us data company build etl elt pipelines into snowflake transform with dbt orchestrate with airflow and deploy on aws azure with terraform ci cd stack python sql snowflake dbt airflow aws azure terraform ci cd 2 yrs data engineering strong sql p expressjobs",
-   "ln": [
-    "2 yrs data engineering",
-    "data engineer",
-    "job type remote full time",
-    "strong sql p",
-    "working hours flexible working hours"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-22T18:30:30.168200+00:00",
    "tn": "new jobs by barko savings and credit cooperative societies jobs opportunity dec 22 2026",
@@ -5839,26 +5824,40 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-26T07:10:25.066019+00:00",
+   "tn": "deadline jan 5 2027",
+   "bn": "vacancy at elibat management and technology solution plc deadline jan 5 2027 position 1 e health project lead consultant position 2 digital projects lead consultant position 3 office manager position 4 program manager consultant education md degree business administration management business education development studies project management business administration management public health or related fields experience 0 year and above how to apply online https forms gle ve5thpfycdxd2bmh9",
+   "ln": [
+    "digital projects lead consultant",
+    "e health project lead consultant",
+    "office manager",
+    "program manager consultant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-26T07:00:30.538530+00:00",
-  "ethiojobsofficial": "2026-12-26T07:00:30.538530+00:00",
-  "ethreporterjobs": "2026-12-26T07:00:30.538530+00:00",
-  "freelance_ethio": "2026-12-26T07:00:30.538530+00:00",
-  "geezjobs_ethiopia": "2026-12-26T07:00:30.538530+00:00",
-  "Ethiojob1Vacancy": "2026-12-26T07:00:30.538530+00:00",
-  "Ethiojobs2000": "2026-12-26T07:00:30.538530+00:00",
-  "Ethiojobshubs": "2026-12-26T07:00:30.538530+00:00",
-  "ethio_job_vacancy1": "2026-12-26T07:00:30.538530+00:00",
-  "sera7": "2026-12-26T07:00:30.538530+00:00",
-  "vacancyforallethio": "2026-12-26T07:00:30.538530+00:00",
-  "josad_software": "2026-12-26T07:00:30.538530+00:00",
-  "michujobs": "2026-12-26T07:00:30.538530+00:00",
-  "ngojobethiopia": "2026-12-26T07:00:30.538530+00:00",
-  "ngovacancy": "2026-12-26T07:00:30.538530+00:00",
-  "vacancy3": "2026-12-26T07:00:30.538530+00:00",
-  "melat_nigussie_16": "2026-12-26T07:00:30.538530+00:00"
+  "etcareersjobs": "2026-12-26T07:10:25.066019+00:00",
+  "ethiojobsofficial": "2026-12-26T07:10:25.066019+00:00",
+  "ethreporterjobs": "2026-12-26T07:10:25.066019+00:00",
+  "freelance_ethio": "2026-12-26T07:10:25.066019+00:00",
+  "geezjobs_ethiopia": "2026-12-26T07:10:25.066019+00:00",
+  "Ethiojob1Vacancy": "2026-12-26T07:10:25.066019+00:00",
+  "Ethiojobs2000": "2026-12-26T07:10:25.066019+00:00",
+  "Ethiojobshubs": "2026-12-26T07:10:25.066019+00:00",
+  "ethio_job_vacancy1": "2026-12-26T07:10:25.066019+00:00",
+  "sera7": "2026-12-26T07:10:25.066019+00:00",
+  "vacancyforallethio": "2026-12-26T07:10:25.066019+00:00",
+  "josad_software": "2026-12-26T07:10:25.066019+00:00",
+  "michujobs": "2026-12-26T07:10:25.066019+00:00",
+  "ngojobethiopia": "2026-12-26T07:10:25.066019+00:00",
+  "ngovacancy": "2026-12-26T07:10:25.066019+00:00",
+  "vacancy3": "2026-12-26T07:10:25.066019+00:00",
+  "melat_nigussie_16": "2026-12-26T07:10:25.066019+00:00"
  },
  "alerted": {},
  "live": [
