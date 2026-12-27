@@ -4,7 +4,7 @@
   "ethiojobsofficial": 19157,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110093,
-  "geezjobs_ethiopia": 26810,
+  "geezjobs_ethiopia": 26811,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
   "Ethiojobshubs": 33994,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:10:24.333283+00:00",
-   "tn": "english teachers",
-   "bn": "job title english teachers job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description the english language teacher is responsible for planning preparing and delivering effective english language lessons to students of different proficiency levels the teacher should create an engagin see the original post for full details language training center verified startup",
-   "ln": [
-    "applicants needed female",
-    "job title english teachers",
-    "job type on site permanent full time",
-    "language training center",
-    "verified startup"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "marketing manager",
@@ -5803,26 +5788,44 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-27T13:40:19.059771+00:00",
+   "tn": "new job alert",
+   "bn": "new job alert project coordinator urgent readvert geezjobs addis ababa full time permanent etb 18k 20k net deadline january 09 2027 13 days left job summary geezjobs is seeking a highly organized proactive and results driven project coordinator to lead and coordinate employment related projects in collaboration with ngos government institutions development organizations and other key partners the ideal candidate should possess excellent communication coordination and relationship management skil",
+   "ln": [
+    "addis ababa",
+    "etb 18k 20k net",
+    "excellent communication presentation and stakeholder management abilities",
+    "full time permanent",
+    "job summary",
+    "new job alert",
+    "project coordinator urgent readvert",
+    "strong proposal writing and reporting skills"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T13:30:24.105560+00:00",
-  "ethiojobsofficial": "2026-12-27T13:30:24.105560+00:00",
-  "ethreporterjobs": "2026-12-27T13:30:24.105560+00:00",
-  "freelance_ethio": "2026-12-27T13:30:24.105560+00:00",
-  "geezjobs_ethiopia": "2026-12-27T13:30:24.105560+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T13:30:24.105560+00:00",
-  "Ethiojobs2000": "2026-12-27T13:30:24.105560+00:00",
-  "Ethiojobshubs": "2026-12-27T13:30:24.105560+00:00",
-  "ethio_job_vacancy1": "2026-12-27T13:30:24.105560+00:00",
-  "sera7": "2026-12-27T13:30:24.105560+00:00",
-  "vacancyforallethio": "2026-12-27T13:30:24.105560+00:00",
-  "josad_software": "2026-12-27T13:30:24.105560+00:00",
-  "michujobs": "2026-12-27T13:30:24.105560+00:00",
-  "ngojobethiopia": "2026-12-27T13:30:24.105560+00:00",
-  "ngovacancy": "2026-12-27T13:30:24.105560+00:00",
-  "vacancy3": "2026-12-27T13:30:24.105560+00:00",
-  "melat_nigussie_16": "2026-12-27T13:30:24.105560+00:00"
+  "etcareersjobs": "2026-12-27T13:40:19.059771+00:00",
+  "ethiojobsofficial": "2026-12-27T13:40:19.059771+00:00",
+  "ethreporterjobs": "2026-12-27T13:40:19.059771+00:00",
+  "freelance_ethio": "2026-12-27T13:40:19.059771+00:00",
+  "geezjobs_ethiopia": "2026-12-27T13:40:19.059771+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T13:40:19.059771+00:00",
+  "Ethiojobs2000": "2026-12-27T13:40:19.059771+00:00",
+  "Ethiojobshubs": "2026-12-27T13:40:19.059771+00:00",
+  "ethio_job_vacancy1": "2026-12-27T13:40:19.059771+00:00",
+  "sera7": "2026-12-27T13:40:19.059771+00:00",
+  "vacancyforallethio": "2026-12-27T13:40:19.059771+00:00",
+  "josad_software": "2026-12-27T13:40:19.059771+00:00",
+  "michujobs": "2026-12-27T13:40:19.059771+00:00",
+  "ngojobethiopia": "2026-12-27T13:40:19.059771+00:00",
+  "ngovacancy": "2026-12-27T13:40:19.059771+00:00",
+  "vacancy3": "2026-12-27T13:40:19.059771+00:00",
+  "melat_nigussie_16": "2026-12-27T13:40:19.059771+00:00"
  },
  "alerted": {},
  "live": [
@@ -24363,6 +24366,32 @@
    "sc": "etcareersjobs",
    "pd": "27 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 149,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "NEW JOB ALERT!",
+   "em": "GeezJobs",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 946,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "NEW JOB ALERT!",
+   "em": "GeezJobs",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
