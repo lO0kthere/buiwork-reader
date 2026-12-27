@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
   "Ethiojobshubs": 33993,
-  "ethio_job_vacancy1": 23090,
+  "ethio_job_vacancy1": 23091,
   "sera7": 28873,
   "vacancyforallethio": 14686,
   "josad_software": 5944,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:10:24.333283+00:00",
-   "tn": "operations manager",
-   "bn": "job title operations manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description role lead daily client onboarding and rollout operations supervise implementation trainer and customer support teams manage sla performance and coordinate smoothly across engineering sales see the original post for full details zainx technology plc verified company",
-   "ln": [
-    "job title operations manager",
-    "job type on site permanent full time",
-    "zainx technology plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "telemarketing",
@@ -5801,26 +5788,38 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-27T11:10:51.935825+00:00",
+   "tn": "0 habesha steel mills plc job vacancy",
+   "bn": "0 habesha steel mills plc job vacancy deadline january 25 2027 habesha steel mills plc is looking for a dynamic and results driven employees position 1 safety officer education bachelor s degree bsc in occupational health and safety ohs environmental health or a related field position 2 lab technician education bachelor s degree bsc in chemical engineering or mechanical engineering experience 0 year and above how to apply online https ethiojobshub com habesha steel mills plc vacancy 4",
+   "ln": [
+    "lab technician",
+    "safety officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T11:00:29.373681+00:00",
-  "ethiojobsofficial": "2026-12-27T11:00:29.373681+00:00",
-  "ethreporterjobs": "2026-12-27T11:00:29.373681+00:00",
-  "freelance_ethio": "2026-12-27T11:00:29.373681+00:00",
-  "geezjobs_ethiopia": "2026-12-27T11:00:29.373681+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T11:00:29.373681+00:00",
-  "Ethiojobs2000": "2026-12-27T11:00:29.373681+00:00",
-  "Ethiojobshubs": "2026-12-27T11:00:29.373681+00:00",
-  "ethio_job_vacancy1": "2026-12-27T11:00:29.373681+00:00",
-  "sera7": "2026-12-27T11:00:29.373681+00:00",
-  "vacancyforallethio": "2026-12-27T11:00:29.373681+00:00",
-  "josad_software": "2026-12-27T11:00:29.373681+00:00",
-  "michujobs": "2026-12-27T11:00:29.373681+00:00",
-  "ngojobethiopia": "2026-12-27T11:00:29.373681+00:00",
-  "ngovacancy": "2026-12-27T11:00:29.373681+00:00",
-  "vacancy3": "2026-12-27T11:00:29.373681+00:00",
-  "melat_nigussie_16": "2026-12-27T11:00:29.373681+00:00"
+  "etcareersjobs": "2026-12-27T11:10:51.935825+00:00",
+  "ethiojobsofficial": "2026-12-27T11:10:51.935825+00:00",
+  "ethreporterjobs": "2026-12-27T11:10:51.935825+00:00",
+  "freelance_ethio": "2026-12-27T11:10:51.935825+00:00",
+  "geezjobs_ethiopia": "2026-12-27T11:10:51.935825+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T11:10:51.935825+00:00",
+  "Ethiojobs2000": "2026-12-27T11:10:51.935825+00:00",
+  "Ethiojobshubs": "2026-12-27T11:10:51.935825+00:00",
+  "ethio_job_vacancy1": "2026-12-27T11:10:51.935825+00:00",
+  "sera7": "2026-12-27T11:10:51.935825+00:00",
+  "vacancyforallethio": "2026-12-27T11:10:51.935825+00:00",
+  "josad_software": "2026-12-27T11:10:51.935825+00:00",
+  "michujobs": "2026-12-27T11:10:51.935825+00:00",
+  "ngojobethiopia": "2026-12-27T11:10:51.935825+00:00",
+  "ngovacancy": "2026-12-27T11:10:51.935825+00:00",
+  "vacancy3": "2026-12-27T11:10:51.935825+00:00",
+  "melat_nigussie_16": "2026-12-27T11:10:51.935825+00:00"
  },
  "alerted": {},
  "live": [
@@ -24281,6 +24280,32 @@
    "pl": "Addis Ababa",
    "tg": "#Program #NGO #AddisAbaba",
    "sc": "etcareersjobs",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 148,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "[በ0 አመት እና በልምድ] Habesha Steel Mills PLC Job Vacancy",
+   "em": "[በ0 አመት እና በልምድ] Habesha Steel Mills PLC",
+   "pl": "",
+   "tg": "#Laboratory",
+   "sc": "ethio_job_vacancy1",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 942,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "[በ0 አመት እና በልምድ] Habesha Steel Mills PLC Job Vacancy",
+   "em": "[በ0 አመት እና በልምድ] Habesha Steel Mills PLC",
+   "pl": "",
+   "tg": "#Laboratory",
+   "sc": "ethio_job_vacancy1",
    "pd": "27 Dec 2026",
    "f": "@buiwork_health"
   }
