@@ -9,7 +9,7 @@
   "Ethiojobs2000": 67137,
   "Ethiojobshubs": 33993,
   "ethio_job_vacancy1": 23088,
-  "sera7": 28870,
+  "sera7": 28873,
   "vacancyforallethio": 14686,
   "josad_software": 5943,
   "michujobs": 8325,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T12:10:22.871030+00:00",
-   "tn": "pre order sales representative",
-   "bn": "job title pre order sales representative job type remote permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description we are hiring pre order sales representative are you passionate about sales building relationships and turning customer visits into business opportunities join jemla jemla an fmcg distribu see the original post for full details mad technologies plc verified company",
-   "ln": [
-    "job title pre order sales representative",
-    "job type remote permanent full time",
-    "mad technologies plc",
-    "we are hiring pre order sales representative"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T12:10:22.871030+00:00",
-   "tn": "new jobs by kifiya financial technologies jobs opportunity dec 23 2026",
-   "bn": "new jobs by kifiya financial technologies jobs opportunity dec 23 2026 bachelor s degree in communications journalism development studies social sciences or a related field how to apply https elelanjobs com job kifiya financial technologies jobs opportunity dec 23 2026 deadline january 1st 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T12:20:36.030146+00:00",
    "tn": "chief vehicle maintenance technician",
@@ -5787,26 +5764,68 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-27T07:10:40.435133+00:00",
+   "tn": "zero year ethiopian construction works corporation job vacancy announcement",
+   "bn": "zero year ethiopian construction works corporation job vacancy announcement position 1 junior environmental health safety officer education level bachelor degree field of study environmental science environmental health occupational health safety related field of study notice inviting only graduates of the 2025 2026 academic years cgpa is 3 0 and above for males and 2 8 and above for females female applicants are encouraged required number 10 place of work head office projects position 2 junior ",
+   "ln": [
+    "1 junior environmental health safety officer",
+    "2 junior environmental health safety junior environmental engineer",
+    "environmental engineering",
+    "female applicants are encouraged",
+    "field of study",
+    "inviting only graduates of the 2025 2026 academic years",
+    "place of work head office projects",
+    "required number 10"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-27T07:10:40.435133+00:00",
+   "tn": "awash bank external job vacancy announcement",
+   "bn": "awash bank external job vacancy announcement position 1 branch manager class iv branch qualification experience ba degree in business administration management accounting banking finance and economics plus a minimum of eight 8 years of relevant banking experience of which three 3 years in a supervisory position job summary the job holder is responsible to plan organize lead and control the banking activities of a branch office s he ensures that operating procedures rules regulations and code of ",
+   "ln": [
+    "1 branch manager class iv branch",
+    "2 principal employee service and succession planning officer",
+    "3 audio visual and documentation officer",
+    "afidera branch afidera town",
+    "job summary",
+    "mabrook branch senbete town",
+    "n b incomplete applications will not be considered",
+    "place of work addis ababa",
+    "place of work branch under dessie region",
+    "place of work branch under south west region",
+    "professional course in hr added advantage",
+    "term of employment permanent",
+    "wifaq ifb branch jimma town",
+    "wogdi branch wogdi town"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T07:00:26.904806+00:00",
-  "ethiojobsofficial": "2026-12-27T07:00:26.904806+00:00",
-  "ethreporterjobs": "2026-12-27T07:00:26.904806+00:00",
-  "freelance_ethio": "2026-12-27T07:00:26.904806+00:00",
-  "geezjobs_ethiopia": "2026-12-27T07:00:26.904806+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T07:00:26.904806+00:00",
-  "Ethiojobs2000": "2026-12-27T07:00:26.904806+00:00",
-  "Ethiojobshubs": "2026-12-27T07:00:26.904806+00:00",
-  "ethio_job_vacancy1": "2026-12-27T07:00:26.904806+00:00",
-  "sera7": "2026-12-27T07:00:26.904806+00:00",
-  "vacancyforallethio": "2026-12-27T07:00:26.904806+00:00",
-  "josad_software": "2026-12-27T07:00:26.904806+00:00",
-  "michujobs": "2026-12-27T07:00:26.904806+00:00",
-  "ngojobethiopia": "2026-12-27T07:00:26.904806+00:00",
-  "ngovacancy": "2026-12-27T07:00:26.904806+00:00",
-  "vacancy3": "2026-12-27T07:00:26.904806+00:00",
-  "melat_nigussie_16": "2026-12-27T07:00:26.904806+00:00"
+  "etcareersjobs": "2026-12-27T07:10:40.435133+00:00",
+  "ethiojobsofficial": "2026-12-27T07:10:40.435133+00:00",
+  "ethreporterjobs": "2026-12-27T07:10:40.435133+00:00",
+  "freelance_ethio": "2026-12-27T07:10:40.435133+00:00",
+  "geezjobs_ethiopia": "2026-12-27T07:10:40.435133+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T07:10:40.435133+00:00",
+  "Ethiojobs2000": "2026-12-27T07:10:40.435133+00:00",
+  "Ethiojobshubs": "2026-12-27T07:10:40.435133+00:00",
+  "ethio_job_vacancy1": "2026-12-27T07:10:40.435133+00:00",
+  "sera7": "2026-12-27T07:10:40.435133+00:00",
+  "vacancyforallethio": "2026-12-27T07:10:40.435133+00:00",
+  "josad_software": "2026-12-27T07:10:40.435133+00:00",
+  "michujobs": "2026-12-27T07:10:40.435133+00:00",
+  "ngojobethiopia": "2026-12-27T07:10:40.435133+00:00",
+  "ngovacancy": "2026-12-27T07:10:40.435133+00:00",
+  "vacancy3": "2026-12-27T07:10:40.435133+00:00",
+  "melat_nigussie_16": "2026-12-27T07:10:40.435133+00:00"
  },
  "alerted": {},
  "live": [
@@ -23955,6 +23974,58 @@
    "pl": "",
    "tg": "#Sales",
    "sc": "ethio_job_vacancy1",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 317,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Zero Year- Ethiopian Construction Works Corporation Job Vacancy Announcement.",
+   "em": "Ethiopian Construction Works Corporation",
+   "pl": "Head Office & Projects",
+   "tg": "#Engineering #Other",
+   "sc": "sera7",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 930,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Zero Year- Ethiopian Construction Works Corporation Job Vacancy Announcement.",
+   "em": "Ethiopian Construction Works Corporation",
+   "pl": "Head Office & Projects",
+   "tg": "#Engineering #Other",
+   "sc": "sera7",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 804,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Awash Bank External Job Vacancy Announcement.",
+   "em": "Awash Bank External",
+   "pl": "Dessie",
+   "tg": "#Banking #Other",
+   "sc": "sera7",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 931,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Awash Bank External Job Vacancy Announcement.",
+   "em": "Awash Bank External",
+   "pl": "Dessie",
+   "tg": "#Banking #Other",
+   "sc": "sera7",
    "pd": "27 Dec 2026",
    "f": "@buiwork_business"
   }
