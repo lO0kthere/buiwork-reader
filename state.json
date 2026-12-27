@@ -3,7 +3,7 @@
   "etcareersjobs": 3757,
   "ethiojobsofficial": 19157,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110091,
+  "freelance_ethio": 110092,
   "geezjobs_ethiopia": 26809,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:00:31.010481+00:00",
-   "tn": "software system trainers",
-   "bn": "job title software system trainers job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 26th 2026 description role deliver practical on site and training center sessions for clients finance teams cashiers branch users and admins on erp pos and mor e invoicing compliant system prepare user guides see the original post for full details zainx technology plc verified company",
-   "ln": [
-    "job title software system trainers",
-    "job type on site permanent full time",
-    "zainx technology plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "accountant",
@@ -5800,26 +5787,43 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-27T10:40:18.622611+00:00",
+   "tn": "sales representatives",
+   "bn": "job title sales representatives job type on site permanent full time work location addis ababa ethiopia salary compensation 6000 etb monthly deadline january 6th 2027 description identify potential customers in the construction material market develop new customer relationships convert potential customers into active buyers achieve daily weekly and monthly sales targets see the original post for full details",
+   "ln": [
+    "achieve daily weekly and monthly sales targets",
+    "convert potential customers into active buyers",
+    "develop new customer relationships",
+    "identify potential customers in the construction material market",
+    "job title sales representatives",
+    "job type on site permanent full time",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T10:30:25.878430+00:00",
-  "ethiojobsofficial": "2026-12-27T10:30:25.878430+00:00",
-  "ethreporterjobs": "2026-12-27T10:30:25.878430+00:00",
-  "freelance_ethio": "2026-12-27T10:30:25.878430+00:00",
-  "geezjobs_ethiopia": "2026-12-27T10:30:25.878430+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T10:30:25.878430+00:00",
-  "Ethiojobs2000": "2026-12-27T10:30:25.878430+00:00",
-  "Ethiojobshubs": "2026-12-27T10:30:25.878430+00:00",
-  "ethio_job_vacancy1": "2026-12-27T10:30:25.878430+00:00",
-  "sera7": "2026-12-27T10:30:25.878430+00:00",
-  "vacancyforallethio": "2026-12-27T10:30:25.878430+00:00",
-  "josad_software": "2026-12-27T10:30:25.878430+00:00",
-  "michujobs": "2026-12-27T10:30:25.878430+00:00",
-  "ngojobethiopia": "2026-12-27T10:30:25.878430+00:00",
-  "ngovacancy": "2026-12-27T10:30:25.878430+00:00",
-  "vacancy3": "2026-12-27T10:30:25.878430+00:00",
-  "melat_nigussie_16": "2026-12-27T10:30:25.878430+00:00"
+  "etcareersjobs": "2026-12-27T10:40:18.622611+00:00",
+  "ethiojobsofficial": "2026-12-27T10:40:18.622611+00:00",
+  "ethreporterjobs": "2026-12-27T10:40:18.622611+00:00",
+  "freelance_ethio": "2026-12-27T10:40:18.622611+00:00",
+  "geezjobs_ethiopia": "2026-12-27T10:40:18.622611+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T10:40:18.622611+00:00",
+  "Ethiojobs2000": "2026-12-27T10:40:18.622611+00:00",
+  "Ethiojobshubs": "2026-12-27T10:40:18.622611+00:00",
+  "ethio_job_vacancy1": "2026-12-27T10:40:18.622611+00:00",
+  "sera7": "2026-12-27T10:40:18.622611+00:00",
+  "vacancyforallethio": "2026-12-27T10:40:18.622611+00:00",
+  "josad_software": "2026-12-27T10:40:18.622611+00:00",
+  "michujobs": "2026-12-27T10:40:18.622611+00:00",
+  "ngojobethiopia": "2026-12-27T10:40:18.622611+00:00",
+  "ngovacancy": "2026-12-27T10:40:18.622611+00:00",
+  "vacancy3": "2026-12-27T10:40:18.622611+00:00",
+  "melat_nigussie_16": "2026-12-27T10:40:18.622611+00:00"
  },
  "alerted": {},
  "live": [
@@ -24228,6 +24232,32 @@
    "pl": "",
    "tg": "#Procurement",
    "sc": "ethio_job_vacancy1",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 811,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales Representatives",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 940,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Sales Representatives",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "27 Dec 2026",
    "f": "@buiwork_business"
   }
