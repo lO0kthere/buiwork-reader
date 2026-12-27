@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3757,
+  "etcareersjobs": 3758,
   "ethiojobsofficial": 19157,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110092,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:10:24.333283+00:00",
-   "tn": "accountant",
-   "bn": "accountant at mame steel mill plc categories accounting finance location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 2 requirements educational back ground ba degree in accounting and financerequired experiences and skills02 years and above work experiences in manufacturing or import export trading sectors computerized accounting software proficiency in peachtree and ms excel is mandatory",
-   "ln": [
-    "at mame steel mill plc",
-    "career level junior level 1 3 years",
-    "categories accounting finance",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "operations manager",
@@ -5804,26 +5790,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-27T10:50:25.798278+00:00",
+   "tn": "project officer amref health africa ethiopia",
+   "bn": "project officer amref health africa ethiopia amref health africa is hiring project officers for its trachoma surveys and mass drug administration mda programme location addis ababa frequent regional travel qualification master s degree in public health epidemiology or related fields experience 5 7 years deadline january 1 2027 apply see details https etcareers com jobs project officer trachoma surveys and mda short term 3d2942d9",
+   "ln": [
+    "project officer amref health africa ethiopia"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T10:40:18.622611+00:00",
-  "ethiojobsofficial": "2026-12-27T10:40:18.622611+00:00",
-  "ethreporterjobs": "2026-12-27T10:40:18.622611+00:00",
-  "freelance_ethio": "2026-12-27T10:40:18.622611+00:00",
-  "geezjobs_ethiopia": "2026-12-27T10:40:18.622611+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T10:40:18.622611+00:00",
-  "Ethiojobs2000": "2026-12-27T10:40:18.622611+00:00",
-  "Ethiojobshubs": "2026-12-27T10:40:18.622611+00:00",
-  "ethio_job_vacancy1": "2026-12-27T10:40:18.622611+00:00",
-  "sera7": "2026-12-27T10:40:18.622611+00:00",
-  "vacancyforallethio": "2026-12-27T10:40:18.622611+00:00",
-  "josad_software": "2026-12-27T10:40:18.622611+00:00",
-  "michujobs": "2026-12-27T10:40:18.622611+00:00",
-  "ngojobethiopia": "2026-12-27T10:40:18.622611+00:00",
-  "ngovacancy": "2026-12-27T10:40:18.622611+00:00",
-  "vacancy3": "2026-12-27T10:40:18.622611+00:00",
-  "melat_nigussie_16": "2026-12-27T10:40:18.622611+00:00"
+  "etcareersjobs": "2026-12-27T10:50:25.798278+00:00",
+  "ethiojobsofficial": "2026-12-27T10:50:25.798278+00:00",
+  "ethreporterjobs": "2026-12-27T10:50:25.798278+00:00",
+  "freelance_ethio": "2026-12-27T10:50:25.798278+00:00",
+  "geezjobs_ethiopia": "2026-12-27T10:50:25.798278+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T10:50:25.798278+00:00",
+  "Ethiojobs2000": "2026-12-27T10:50:25.798278+00:00",
+  "Ethiojobshubs": "2026-12-27T10:50:25.798278+00:00",
+  "ethio_job_vacancy1": "2026-12-27T10:50:25.798278+00:00",
+  "sera7": "2026-12-27T10:50:25.798278+00:00",
+  "vacancyforallethio": "2026-12-27T10:50:25.798278+00:00",
+  "josad_software": "2026-12-27T10:50:25.798278+00:00",
+  "michujobs": "2026-12-27T10:50:25.798278+00:00",
+  "ngojobethiopia": "2026-12-27T10:50:25.798278+00:00",
+  "ngovacancy": "2026-12-27T10:50:25.798278+00:00",
+  "vacancy3": "2026-12-27T10:50:25.798278+00:00",
+  "melat_nigussie_16": "2026-12-27T10:50:25.798278+00:00"
  },
  "alerted": {},
  "live": [
@@ -24260,6 +24257,32 @@
    "sc": "freelance_ethio",
    "pd": "27 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 147,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Project Officer – Amref Health Africa | Ethiopia",
+   "em": "Amref Health Africa",
+   "pl": "Addis Ababa",
+   "tg": "#Program #NGO #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 941,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Project Officer – Amref Health Africa | Ethiopia",
+   "em": "Amref Health Africa",
+   "pl": "Addis Ababa",
+   "tg": "#Program #NGO #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
