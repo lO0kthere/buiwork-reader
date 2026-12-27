@@ -4,7 +4,7 @@
   "ethiojobsofficial": 19157,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110092,
-  "geezjobs_ethiopia": 26809,
+  "geezjobs_ethiopia": 26810,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
   "Ethiojobshubs": 33994,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:10:24.333283+00:00",
-   "tn": "telemarketing",
-   "bn": "job title telemarketing job type hybrid contractual work location addis ababa ethiopia applicants needed female salary compensation 10 000 etb monthly deadline december 31st 2026 description key responsibilities conduct high volume outbound cold calls daily using provided databases and lead lists to introduce real estate projects and investment opportunities follow and adap see the original post for full details safela trading one member plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title telemarketing",
-    "job type hybrid contractual",
-    "key responsibilities",
-    "safela trading one member plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "operational manager",
@@ -5800,26 +5785,45 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-27T12:00:35.569574+00:00",
+   "tn": "featured jobs this week",
+   "bn": "featured jobs this week general manager auditor specialized nurse senior accountant junior nurse human resource coordinator project coordinator urgent readvert don t miss out on these fantastic opportunities check more vacancies at geezjobs com stay ahead with real time updates",
+   "ln": [
+    "don t miss out on these fantastic opportunities",
+    "featured jobs this week",
+    "general manager",
+    "human resource coordinator",
+    "junior nurse",
+    "project coordinator urgent readvert",
+    "senior accountant",
+    "specialized nurse",
+    "stay ahead with real time updates"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T11:50:25.453885+00:00",
-  "ethiojobsofficial": "2026-12-27T11:50:25.453885+00:00",
-  "ethreporterjobs": "2026-12-27T11:50:25.453885+00:00",
-  "freelance_ethio": "2026-12-27T11:50:25.453885+00:00",
-  "geezjobs_ethiopia": "2026-12-27T11:50:25.453885+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T11:50:25.453885+00:00",
-  "Ethiojobs2000": "2026-12-27T11:50:25.453885+00:00",
-  "Ethiojobshubs": "2026-12-27T11:50:25.453885+00:00",
-  "ethio_job_vacancy1": "2026-12-27T11:50:25.453885+00:00",
-  "sera7": "2026-12-27T11:50:25.453885+00:00",
-  "vacancyforallethio": "2026-12-27T11:50:25.453885+00:00",
-  "josad_software": "2026-12-27T11:50:25.453885+00:00",
-  "michujobs": "2026-12-27T11:50:25.453885+00:00",
-  "ngojobethiopia": "2026-12-27T11:50:25.453885+00:00",
-  "ngovacancy": "2026-12-27T11:50:25.453885+00:00",
-  "vacancy3": "2026-12-27T11:50:25.453885+00:00",
-  "melat_nigussie_16": "2026-12-27T11:50:25.453885+00:00"
+  "etcareersjobs": "2026-12-27T12:00:35.569574+00:00",
+  "ethiojobsofficial": "2026-12-27T12:00:35.569574+00:00",
+  "ethreporterjobs": "2026-12-27T12:00:35.569574+00:00",
+  "freelance_ethio": "2026-12-27T12:00:35.569574+00:00",
+  "geezjobs_ethiopia": "2026-12-27T12:00:35.569574+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T12:00:35.569574+00:00",
+  "Ethiojobs2000": "2026-12-27T12:00:35.569574+00:00",
+  "Ethiojobshubs": "2026-12-27T12:00:35.569574+00:00",
+  "ethio_job_vacancy1": "2026-12-27T12:00:35.569574+00:00",
+  "sera7": "2026-12-27T12:00:35.569574+00:00",
+  "vacancyforallethio": "2026-12-27T12:00:35.569574+00:00",
+  "josad_software": "2026-12-27T12:00:35.569574+00:00",
+  "michujobs": "2026-12-27T12:00:35.569574+00:00",
+  "ngojobethiopia": "2026-12-27T12:00:35.569574+00:00",
+  "ngovacancy": "2026-12-27T12:00:35.569574+00:00",
+  "vacancy3": "2026-12-27T12:00:35.569574+00:00",
+  "melat_nigussie_16": "2026-12-27T12:00:35.569574+00:00"
  },
  "alerted": {},
  "live": [
