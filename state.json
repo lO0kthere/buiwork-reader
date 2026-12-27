@@ -15,41 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1322,
   "ngovacancy": 28,
-  "vacancy3": 23190,
+  "vacancy3": 23191,
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T13:10:24.333283+00:00",
-   "tn": "sales representative",
-   "bn": "sales representative company netela trading plc location addis ababa ethiopia 4 kilo number of vacancy 15 job summary netela trading plc is looking for a motivated confident and results oriented sales representative to promote the company s engineering products and services identify new business opportunities and develop strong relationships with clients in the construction real estate and engineering sectors key responsibilities identify and approach potential customers and business partners pr",
-   "ln": [
-    "ability to work independently and conduct field visits",
-    "contact 0951792440",
-    "engineering background is preferred but not mandatory",
-    "excellent communication and negotiation skills",
-    "experince 3 years and above on sales sector",
-    "generate sales leads and convert prospects into customers",
-    "identify and approach potential customers and business partners",
-    "identify new market opportunities and support business growth",
-    "job summary",
-    "key responsibilities",
-    "maintain relationships with existing and potential customers",
-    "negotiate with prospective clients and secure sales agreements",
-    "prepare and follow up on quotations and sales proposals",
-    "sales representative",
-    "self motivated proactive and target oriented",
-    "strong networking and customer relationship skills",
-    "subject application sales representative",
-    "work towards achieving agreed sales targets"
-   ],
-   "ct": [
-    "951792440",
-    "netelatrading@gmail.com"
-   ],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T13:10:24.333283+00:00",
    "tn": "social media brand marketing specialist",
@@ -5809,26 +5778,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-27T17:30:31.909939+00:00",
+   "tn": "dhapp program specialist",
+   "bn": "job title dhapp program specialist job type on site full time work location addis ababa salary compensation 22 239 usd annually deadline january 4 2027 description candidates must possess a master s degree or its equivalent within the host nation awarded in either public health or epidemiology please incorporate this consideration into the education section of your era application experience at least five years of progressively advanced experience coordinating administering or supporting public ",
+   "ln": [
+    "job title dhapp program specialist",
+    "job type on site full time",
+    "usa embassy"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-27T17:10:26.691364+00:00",
-  "ethiojobsofficial": "2026-12-27T17:10:26.691364+00:00",
-  "ethreporterjobs": "2026-12-27T17:10:26.691364+00:00",
-  "freelance_ethio": "2026-12-27T17:10:26.691364+00:00",
-  "geezjobs_ethiopia": "2026-12-27T17:10:26.691364+00:00",
-  "Ethiojob1Vacancy": "2026-12-27T17:10:26.691364+00:00",
-  "Ethiojobs2000": "2026-12-27T17:10:26.691364+00:00",
-  "Ethiojobshubs": "2026-12-27T17:10:26.691364+00:00",
-  "ethio_job_vacancy1": "2026-12-27T17:10:26.691364+00:00",
-  "sera7": "2026-12-27T17:10:26.691364+00:00",
-  "vacancyforallethio": "2026-12-27T17:10:26.691364+00:00",
-  "josad_software": "2026-12-27T17:10:26.691364+00:00",
-  "michujobs": "2026-12-27T17:10:26.691364+00:00",
-  "ngojobethiopia": "2026-12-27T17:10:26.691364+00:00",
-  "ngovacancy": "2026-12-27T17:10:26.691364+00:00",
-  "vacancy3": "2026-12-27T17:10:26.691364+00:00",
-  "melat_nigussie_16": "2026-12-27T17:10:26.691364+00:00"
+  "etcareersjobs": "2026-12-27T17:30:31.909939+00:00",
+  "ethiojobsofficial": "2026-12-27T17:30:31.909939+00:00",
+  "ethreporterjobs": "2026-12-27T17:30:31.909939+00:00",
+  "freelance_ethio": "2026-12-27T17:30:31.909939+00:00",
+  "geezjobs_ethiopia": "2026-12-27T17:30:31.909939+00:00",
+  "Ethiojob1Vacancy": "2026-12-27T17:30:31.909939+00:00",
+  "Ethiojobs2000": "2026-12-27T17:30:31.909939+00:00",
+  "Ethiojobshubs": "2026-12-27T17:30:31.909939+00:00",
+  "ethio_job_vacancy1": "2026-12-27T17:30:31.909939+00:00",
+  "sera7": "2026-12-27T17:30:31.909939+00:00",
+  "vacancyforallethio": "2026-12-27T17:30:31.909939+00:00",
+  "josad_software": "2026-12-27T17:30:31.909939+00:00",
+  "michujobs": "2026-12-27T17:30:31.909939+00:00",
+  "ngojobethiopia": "2026-12-27T17:30:31.909939+00:00",
+  "ngovacancy": "2026-12-27T17:30:31.909939+00:00",
+  "vacancy3": "2026-12-27T17:30:31.909939+00:00",
+  "melat_nigussie_16": "2026-12-27T17:30:31.909939+00:00"
  },
  "alerted": {},
  "live": [
@@ -24473,6 +24455,32 @@
    "sc": "freelance_ethio",
    "pd": "27 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 150,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "DHAPP Program Specialist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 950,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "DHAPP Program Specialist",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "27 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
