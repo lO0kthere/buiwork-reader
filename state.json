@@ -7,10 +7,10 @@
   "geezjobs_ethiopia": 26815,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
-  "Ethiojobshubs": 33994,
+  "Ethiojobshubs": 33995,
   "ethio_job_vacancy1": 23094,
   "sera7": 28893,
-  "vacancyforallethio": 14692,
+  "vacancyforallethio": 14694,
   "josad_software": 5945,
   "michujobs": 8325,
   "ngojobethiopia": 1322,
@@ -19,38 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "software developer it expert",
-   "bn": "software developer it expert company central ethiopia design and construction supervision enterprise cedcese deadline jan 08 2027 job description organization central ethiopia design and construction supervision enterprise cedcse job title software developer it expert number of positions 1 job grade g 12 employment type contract work location head office hossana ethiopia basic monthly salary 27 251 00 birr requirements requirements ethiojobs software developer it expert josad tech jobs",
-   "ln": [
-    "employment type contract",
-    "ethiojobs software developer it expert josad tech jobs",
-    "job description",
-    "job grade g 12",
-    "job title software developer it expert",
-    "number of positions 1",
-    "organization central ethiopia design and construction supervision enterprise cedcse",
-    "software developer it expert"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T14:10:22.893377+00:00",
-   "tn": "tiktok live presenter brand promoter",
-   "bn": "job title tiktok live presenter brand promoter job type on site part time work location addis ababa ethiopia applicants needed female salary compensation 15 500 etb monthly deadline january 6th 2027 description we are looking for energetic confident and engaging female hosts to lead our live broadcasts as the face of our live sessions you will interact with viewers in real time showcase products or bran see the original post for full details dongtang business consultancy plc verified company",
-   "ln": [
-    "applicants needed female",
-    "dongtang business consultancy plc",
-    "job title tiktok live presenter brand promoter",
-    "job type on site part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T14:10:22.893377+00:00",
    "tn": "content creator",
@@ -5777,26 +5745,54 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:50:28.220872+00:00",
+   "tn": "fresh graduates jobs by wegagen bank jobs opportunity dec 28 2026",
+   "bn": "fresh graduates jobs by wegagen bank jobs opportunity dec 28 2026 educational requirements bachelor s degree in management business administration economics accounting banking and finance marketing and other banking business related fields how to apply https elelanjobs com job wegagen bank jobs opportunity dec 28 2026 closing date january 01 2027",
+   "ln": [
+    "closing date january 01 2027"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:50:28.220872+00:00",
+   "tn": "global bank ethiopia external job vacancy announcement",
+   "bn": "global bank ethiopia external job vacancy announcement job title 1 director legal expert education minimum llm degree or llb degree experience 8 10 years of relevant experience 3 of which in managerial position place of work head office terms of employment contractual job title 2 director consultant security exchange investment bank subsidiary business project education minimum ma mba msc or ba bsc in business management accounting business administration and economics or related field experienc",
+   "ln": [
+    "job title 1 director legal expert",
+    "job title 3 branch manager i",
+    "number required 10",
+    "place of work city branches addis ababa",
+    "place of work head office",
+    "terms of employment contractual",
+    "terms of employment permanent"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T05:40:23.582381+00:00",
-  "ethiojobsofficial": "2026-12-28T05:40:23.582381+00:00",
-  "ethreporterjobs": "2026-12-28T05:40:23.582381+00:00",
-  "freelance_ethio": "2026-12-28T05:40:23.582381+00:00",
-  "geezjobs_ethiopia": "2026-12-28T05:40:23.582381+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T05:40:23.582381+00:00",
-  "Ethiojobs2000": "2026-12-28T05:40:23.582381+00:00",
-  "Ethiojobshubs": "2026-12-28T05:40:23.582381+00:00",
-  "ethio_job_vacancy1": "2026-12-28T05:40:23.582381+00:00",
-  "sera7": "2026-12-28T05:40:23.582381+00:00",
-  "vacancyforallethio": "2026-12-28T05:40:23.582381+00:00",
-  "josad_software": "2026-12-28T05:40:23.582381+00:00",
-  "michujobs": "2026-12-28T05:40:23.582381+00:00",
-  "ngojobethiopia": "2026-12-28T05:40:23.582381+00:00",
-  "ngovacancy": "2026-12-28T05:40:23.582381+00:00",
-  "vacancy3": "2026-12-28T05:40:23.582381+00:00",
-  "melat_nigussie_16": "2026-12-28T05:40:23.582381+00:00"
+  "etcareersjobs": "2026-12-28T05:50:28.220872+00:00",
+  "ethiojobsofficial": "2026-12-28T05:50:28.220872+00:00",
+  "ethreporterjobs": "2026-12-28T05:50:28.220872+00:00",
+  "freelance_ethio": "2026-12-28T05:50:28.220872+00:00",
+  "geezjobs_ethiopia": "2026-12-28T05:50:28.220872+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T05:50:28.220872+00:00",
+  "Ethiojobs2000": "2026-12-28T05:50:28.220872+00:00",
+  "Ethiojobshubs": "2026-12-28T05:50:28.220872+00:00",
+  "ethio_job_vacancy1": "2026-12-28T05:50:28.220872+00:00",
+  "sera7": "2026-12-28T05:50:28.220872+00:00",
+  "vacancyforallethio": "2026-12-28T05:50:28.220872+00:00",
+  "josad_software": "2026-12-28T05:50:28.220872+00:00",
+  "michujobs": "2026-12-28T05:50:28.220872+00:00",
+  "ngojobethiopia": "2026-12-28T05:50:28.220872+00:00",
+  "ngovacancy": "2026-12-28T05:50:28.220872+00:00",
+  "vacancy3": "2026-12-28T05:50:28.220872+00:00",
+  "melat_nigussie_16": "2026-12-28T05:50:28.220872+00:00"
  },
  "alerted": {},
  "live": [
@@ -24127,6 +24123,58 @@
    "pl": "Addis Ababa",
    "tg": "#HR #AddisAbaba",
    "sc": "vacancy3",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 827,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ Fresh Graduates ] Jobs by Wegagen Bank | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 963,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ Fresh Graduates ] Jobs by Wegagen Bank | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 828,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Global Bank Ethiopia External Job Vacancy Announcement.",
+   "em": "Global Bank Ethiopia External",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 964,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Global Bank Ethiopia External Job Vacancy Announcement.",
+   "em": "Global Bank Ethiopia External",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "vacancyforallethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
