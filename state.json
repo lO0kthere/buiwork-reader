@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3763,
-  "ethiojobsofficial": 19209,
+  "ethiojobsofficial": 19211,
   "ethreporterjobs": 4096,
   "freelance_ethio": 110135,
   "geezjobs_ethiopia": 26825,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T07:30:25.419048+00:00",
-   "tn": "senior manager child protection ending violence against children",
-   "bn": "senior manager child protection ending violence against children company children s investment fund foundation employment fulltime contract place of work addis ababa and nairobi deadline date january 25 2027 32 days left job summary the senior manager will lead the development implementation and performance management of child protection programmes aimed at preventing and responding to violence against children across africa the role focuses particularly on sexual violence and exploitation while",
-   "ln": [
-    "employment fulltime contract",
-    "job summary",
-    "place of work addis ababa and nairobi",
-    "senior manager child protection ending violence against children"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T07:50:21.839206+00:00",
-   "tn": "graphics designer part time",
-   "bn": "graphics designer part time company deluxe properties employment parttime permanent place of work addis ababa deadline date january 02 2027 9 days left job summary the graphic designer will be responsible for creating visually appealing and effective designs for digital and print marketing materials the role involves developing creative content that supports marketing and promotional activities while maintaining brand consistency across all communication channels educational requirements diploma",
-   "ln": [
-    "employment parttime permanent",
-    "graphics designer part time",
-    "job summary",
-    "place of work addis ababa"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T07:50:21.839206+00:00",
    "tn": "driver logistics assistant position driver logistics assistant location bule hora",
@@ -5810,26 +5782,56 @@
    "ct": [],
    "src": "etcareersjobs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T10:00:32.969907+00:00",
+   "tn": "heavy vehicle mechanic",
+   "bn": "heavy vehicle mechanic at mbf investment group plc categories automotive location addis abeba deadline jan 04 2027 career level mid level 3 5 years number of people required 1 requirements requirements diploma or degree in automotive heavy vehicle or mechanical technology at least 4 years hands on experience on heavy trucks and construction machines strong knowledge of diesel engines hydraulics air brakes transmissions and basic vehicle electrics able to identify genuine and good quality spare p",
+   "ln": [
+    "at mbf investment group plc",
+    "career level mid level 3 5 years",
+    "categories automotive",
+    "heavy vehicle mechanic",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T10:00:32.969907+00:00",
+   "tn": "production manager and technical manager",
+   "bn": "production manager and technical manager at lifecare pharmaceuticals categories pharmaceutical location addis ababa deadline jan 12 2027 career level mid level 3 5 years number of people required 1 requirements education bsc degree in pharmacy bpharm or an officially recognized equivalent qualification valid professional license and registration where required experience requirementsapplicants with more than 3 years of experience in the medical industry pharmaceutical manufacturing or medical de",
+   "ln": [
+    "at lifecare pharmaceuticals",
+    "career level mid level 3 5 years",
+    "categories pharmaceutical",
+    "number of people required 1",
+    "production manager and technical manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T09:50:26.252550+00:00",
-  "ethiojobsofficial": "2026-12-28T09:50:26.252550+00:00",
-  "ethreporterjobs": "2026-12-28T09:50:26.252550+00:00",
-  "freelance_ethio": "2026-12-28T09:50:26.252550+00:00",
-  "geezjobs_ethiopia": "2026-12-28T09:50:26.252550+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T09:50:26.252550+00:00",
-  "Ethiojobs2000": "2026-12-28T09:50:26.252550+00:00",
-  "Ethiojobshubs": "2026-12-28T09:50:26.252550+00:00",
-  "ethio_job_vacancy1": "2026-12-28T09:50:26.252550+00:00",
-  "sera7": "2026-12-28T09:50:26.252550+00:00",
-  "vacancyforallethio": "2026-12-28T09:50:26.252550+00:00",
-  "josad_software": "2026-12-28T09:50:26.252550+00:00",
-  "michujobs": "2026-12-28T09:50:26.252550+00:00",
-  "ngojobethiopia": "2026-12-28T09:50:26.252550+00:00",
-  "ngovacancy": "2026-12-28T09:50:26.252550+00:00",
-  "vacancy3": "2026-12-28T09:50:26.252550+00:00",
-  "melat_nigussie_16": "2026-12-28T09:50:26.252550+00:00"
+  "etcareersjobs": "2026-12-28T10:00:32.969907+00:00",
+  "ethiojobsofficial": "2026-12-28T10:00:32.969907+00:00",
+  "ethreporterjobs": "2026-12-28T10:00:32.969907+00:00",
+  "freelance_ethio": "2026-12-28T10:00:32.969907+00:00",
+  "geezjobs_ethiopia": "2026-12-28T10:00:32.969907+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T10:00:32.969907+00:00",
+  "Ethiojobs2000": "2026-12-28T10:00:32.969907+00:00",
+  "Ethiojobshubs": "2026-12-28T10:00:32.969907+00:00",
+  "ethio_job_vacancy1": "2026-12-28T10:00:32.969907+00:00",
+  "sera7": "2026-12-28T10:00:32.969907+00:00",
+  "vacancyforallethio": "2026-12-28T10:00:32.969907+00:00",
+  "josad_software": "2026-12-28T10:00:32.969907+00:00",
+  "michujobs": "2026-12-28T10:00:32.969907+00:00",
+  "ngojobethiopia": "2026-12-28T10:00:32.969907+00:00",
+  "ngovacancy": "2026-12-28T10:00:32.969907+00:00",
+  "vacancy3": "2026-12-28T10:00:32.969907+00:00",
+  "melat_nigussie_16": "2026-12-28T10:00:32.969907+00:00"
  },
  "alerted": {},
  "live": [
@@ -25748,6 +25750,58 @@
    "sc": "etcareersjobs",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 120,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Heavy Vehicle Mechanic",
+   "em": "MBF Investment Group PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1026,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Heavy Vehicle Mechanic",
+   "em": "MBF Investment Group PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanic #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 121,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Production Manager and Technical Manager",
+   "em": "LifeCare Pharmaceuticals",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1027,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Production Manager and Technical Manager",
+   "em": "LifeCare Pharmaceuticals",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
