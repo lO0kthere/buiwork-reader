@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3764,
-  "ethiojobsofficial": 19221,
+  "ethiojobsofficial": 19225,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110156,
-  "geezjobs_ethiopia": 26826,
+  "freelance_ethio": 110158,
+  "geezjobs_ethiopia": 26827,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
-  "Ethiojobshubs": 34003,
+  "Ethiojobshubs": 34005,
   "ethio_job_vacancy1": 23100,
   "sera7": 28893,
   "vacancyforallethio": 14697,
@@ -19,84 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T10:20:22.386444+00:00",
-   "tn": "ethiopian airlines job vacancy 2026",
-   "bn": "ethiopian airlines job vacancy 2026 ethiopian airlines group is inviting eligible applicants for jr flight dispatcher in its flight dispatch and navigation department eligibility applicants previously admitted to the ethiopian aviation university et sponsored pilot training program but did not complete it age limit 18 35 years external applicants location addis ababa registration december 24 28 2026 application method in person registration at ethiopian airlines headquarters airport building 1st",
-   "ln": [
-    "age limit 18 35 years external applicants",
-    "registration december 24 28 2026"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T10:20:22.386444+00:00",
-   "tn": "junior customer service specialist",
-   "bn": "0 deadline december 29 2026 enat bank s c invites fresh graduates for the following vacant positions position junior customer service specialist ba degree in accounting banking and insurance banking and finance management business administration sales marketing economics or related fields minimum cumulative gpa 3 00 for male applicants and 2 75 for female applicants exit exam certificate is mandatory work location woliso branch sululta branch gefersa nano branch burayu branch how to apply intere",
-   "ln": [
-    "enat bank burayu branch",
-    "enat bank gefersa nano branch",
-    "enat bank s c human capital management department",
-    "enat bank sululta branch",
-    "enat bank woliso branch",
-    "exit exam certificate is mandatory",
-    "junior customer service specialist"
-   ],
-   "ct": [
-    "115522835"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T10:50:41.439560+00:00",
-   "tn": "cashier",
-   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description about the position we are looking for a responsible honest and detail oriented cashier to join our team the successful candidate will be responsible for handling daily cash transactions processing see the original post for full details elite ent head and neck speciality center one member plc verified company",
-   "ln": [
-    "about the position",
-    "elite ent head and neck",
-    "job title cashier",
-    "job type on site permanent full time",
-    "speciality center one member"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T10:50:41.439560+00:00",
-   "tn": "electromechanical engineer",
-   "bn": "job title electromechanical engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description sayun juice manufacturing plc job vacancy electromechanical engineer posting date december 24 2026 application deadline december 31 2026 work location kality addis ababa ethiopia job type o see the original post for full details",
-   "ln": [
-    "job title electromechanical engineer",
-    "job type on site permanent full time",
-    "posting date december 24 2026",
-    "sayun juice manufacturing plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-24T11:00:52.591106+00:00",
-   "tn": "now hiring nib international bank s c",
-   "bn": "now hiring nib international bank s c nib international bank s c is hiring view open roles for experienced professionals on reporter jobs categories legal accounting management economics location ethiopia available positions senior attorney banking business officer bbo your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert banking",
-   "ln": [
-    "available positions",
-    "banking business officer bbo",
-    "categories legal accounting management economics",
-    "find your perfect fit",
-    "now hiring nib international bank s c",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert banking",
-    "senior attorney"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T11:00:52.591106+00:00",
    "tn": "content creator",
@@ -5799,26 +5721,88 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T13:00:34.253679+00:00",
+   "tn": "specialty sales business development executive",
+   "bn": "specialty sales business development executive at novel industrial group categories pharmaceutical location addis ababa deadline jan 04 2027 career level junior level 1 3 years number of people required 1 requirements qualifications experienceeducation bachelor s degree in pharmacy pharmaceutical sciences or a related field experience minimum of 2 3 years of proven experience in sales business development or institutional sales experience in pharmaceutical medical supplies healthcare or medical ",
+   "ln": [
+    "at novel industrial group",
+    "career level junior level 1 3 years",
+    "categories pharmaceutical",
+    "number of people required 1",
+    "specialty sales business development executive"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T13:00:34.253679+00:00",
+   "tn": "cashier",
+   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description handles guest billing cash and digital payments and end of shift reconciliations accurately and courteously to ensure a smooth fast checkout experience key responsibilities billing payment see the original post for full details noora resort verified company",
+   "ln": [
+    "billing payment see the original post for full details",
+    "job title cashier",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "noora resort"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T13:00:34.253679+00:00",
+   "tn": "national volunteer peacebuilding drr advisor",
+   "bn": "national volunteer peacebuilding drr advisor company vso employment fulltime volunteer place of work addis ababa deadline date january 11 2027 14 days left job summary the national volunteer peacebuilding drr advisor supports the implementation of conflict sensitive peacebuilding and disaster risk reduction interventions under the recap project educational requirements a formal qualification or equivalent experience in agriculture agribusiness economics development studies rural development natu",
+   "ln": [
+    "employment fulltime volunteer",
+    "job summary",
+    "national volunteer peacebuilding drr advisor",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-28T13:00:34.253679+00:00",
+   "tn": "fresh graduates jobs by yango jobs opportunity dec 28 2026",
+   "bn": "fresh graduates jobs by yango jobs opportunity dec 28 2026 education diploma in accounting finance or a related field how to apply https elelanjobs com job junior accountant account clerk deadline january 5th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T13:00:34.253679+00:00",
+   "tn": "fresh graduates jobs by ethio telecom jobs opportunity dec 28 2026",
+   "bn": "fresh graduates jobs by ethio telecom jobs opportunity dec 28 2026 ba degree or level v with coc in marketing management business administration business management management economics or accounting how to apply https elelanjobs com job sales representative jobs by ethio telecom deadline january 6th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T12:50:22.511331+00:00",
-  "ethiojobsofficial": "2026-12-28T12:50:22.511331+00:00",
-  "ethreporterjobs": "2026-12-28T12:50:22.511331+00:00",
-  "freelance_ethio": "2026-12-28T12:50:22.511331+00:00",
-  "geezjobs_ethiopia": "2026-12-28T12:50:22.511331+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T12:50:22.511331+00:00",
-  "Ethiojobs2000": "2026-12-28T12:50:22.511331+00:00",
-  "Ethiojobshubs": "2026-12-28T12:50:22.511331+00:00",
-  "ethio_job_vacancy1": "2026-12-28T12:50:22.511331+00:00",
-  "sera7": "2026-12-28T12:50:22.511331+00:00",
-  "vacancyforallethio": "2026-12-28T12:50:22.511331+00:00",
-  "josad_software": "2026-12-28T12:50:22.511331+00:00",
-  "michujobs": "2026-12-28T12:50:22.511331+00:00",
-  "ngojobethiopia": "2026-12-28T12:50:22.511331+00:00",
-  "ngovacancy": "2026-12-28T12:50:22.511331+00:00",
-  "vacancy3": "2026-12-28T12:50:22.511331+00:00",
-  "melat_nigussie_16": "2026-12-28T12:50:22.511331+00:00"
+  "etcareersjobs": "2026-12-28T13:00:34.253679+00:00",
+  "ethiojobsofficial": "2026-12-28T13:00:34.253679+00:00",
+  "ethreporterjobs": "2026-12-28T13:00:34.253679+00:00",
+  "freelance_ethio": "2026-12-28T13:00:34.253679+00:00",
+  "geezjobs_ethiopia": "2026-12-28T13:00:34.253679+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T13:00:34.253679+00:00",
+  "Ethiojobs2000": "2026-12-28T13:00:34.253679+00:00",
+  "Ethiojobshubs": "2026-12-28T13:00:34.253679+00:00",
+  "ethio_job_vacancy1": "2026-12-28T13:00:34.253679+00:00",
+  "sera7": "2026-12-28T13:00:34.253679+00:00",
+  "vacancyforallethio": "2026-12-28T13:00:34.253679+00:00",
+  "josad_software": "2026-12-28T13:00:34.253679+00:00",
+  "michujobs": "2026-12-28T13:00:34.253679+00:00",
+  "ngojobethiopia": "2026-12-28T13:00:34.253679+00:00",
+  "ngovacancy": "2026-12-28T13:00:34.253679+00:00",
+  "vacancy3": "2026-12-28T13:00:34.253679+00:00",
+  "melat_nigussie_16": "2026-12-28T13:00:34.253679+00:00"
  },
  "alerted": {},
  "live": [
@@ -26569,6 +26553,136 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 877,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Specialty Sales & Business Development Executive",
+   "em": "Novel Industrial Group",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1059,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Specialty Sales & Business Development Executive",
+   "em": "Novel Industrial Group",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 878,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Cashier",
+   "em": "Noora Resort",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1060,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Cashier",
+   "em": "Noora Resort",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 159,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "National Volunteer – Peacebuilding & DRR Advisor",
+   "em": "VSO",
+   "pl": "Addis Ababa",
+   "tg": "#Humanitarian #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1061,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "National Volunteer – Peacebuilding & DRR Advisor",
+   "em": "VSO",
+   "pl": "Addis Ababa",
+   "tg": "#Humanitarian #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 879,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "[ Fresh Graduates ] Jobs by Yango | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1062,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "[ Fresh Graduates ] Jobs by Yango | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 340,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[ Fresh Graduates ] Jobs by Ethio telecom | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Networking",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1063,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[ Fresh Graduates ] Jobs by Ethio telecom | Jobs Opportunity Dec 28 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Networking",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
