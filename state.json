@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19157,
+  "ethiojobsofficial": 19158,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110098,
+  "freelance_ethio": 110099,
   "geezjobs_ethiopia": 26815,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
@@ -15,47 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1322,
   "ngovacancy": 28,
-  "vacancy3": 23194,
+  "vacancy3": 23195,
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "video editers",
-   "bn": "job title video editers job type remote part time work location addis ababa ethiopia salary compensation 9500 etb monthly deadline january 6th 2027 description apply through telegram daily addis we are looking for creative video editors who can combine professional editing skills with modern ai tools responsibilities edit promotional videos for bu see the original post for full details",
-   "ln": [
-    "job title video editers",
-    "job type remote part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "deputy manager factory manager",
-   "bn": "job title deputy manager factory manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description urgent role overview we are seeking a hands on results driven deputy manager factory manager with proven experience in the sanitary pad and baby diaper manufacturing industry the successful cand see the original post for full details",
-   "ln": [
-    "job title deputy manager factory manager",
-    "job type on site permanent full time",
-    "role overview"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "system development engineer i for addis ababa",
-   "bn": "system development engineer i for addis ababa company dashen bank s c deadline jan 01 2027 system development engineer i for addis ababa vacancy details vacancy number db ex ho 069 26 vacancy posting end date 01 01 2027 job summary system development engineer i is responsible for the design architecture and development of in house digital solutions platforms and provide high levels of system support the engineer must b ethiojobs system development engineer i for addis ababa josad tech jobs",
-   "ln": [
-    "job summary",
-    "system development engineer i for addis ababa"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T14:00:34.623483+00:00",
    "tn": "software developer it expert",
@@ -5767,26 +5730,73 @@
    ],
    "src": "sera7",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:40:23.582381+00:00",
+   "tn": "branch manager i",
+   "bn": "branch manager i at zamzam bank categories accounting finance business administration location kelela deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements minimum qualification experienceeducational qualification bachelor s degree in business administration finance accounting or a related field work experience minimum of 5 years of banking experience with at least 2 years in a supervisory or managerial role such as assistant branch manager or csm css requir",
+   "ln": [
+    "at zamzam bank",
+    "branch manager i",
+    "career level senior 5 8 years",
+    "categories accounting finance business administration",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:40:23.582381+00:00",
+   "tn": "sales supervisor",
+   "bn": "job title sales supervisor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities assign leads to salespeople and monitor daily sales activities monitor follow ups overdue and stalled opportunities and pipeline movement ensure the see the original post for full details tongfang system integration p l c verified company",
+   "ln": [
+    "assign leads to salespeople and monitor daily sales activities",
+    "ensure the see the original post for full details",
+    "job title sales supervisor",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "tongfang system integration p l c"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:40:23.582381+00:00",
+   "tn": "trainee human resource management development officer",
+   "bn": "job title trainee human resource management development officer job type on site full time work location addis ababa applicants needed 5 deadline december 31 2026 description eligibility requires a first degree qualification in human resource management public administration business administration management or comparable disciplines professional experience first degree qualification with zero years of practical work experience tenure is guaranteed in accordance with the bank s established sala",
+   "ln": [
+    "applicants needed 5",
+    "development bank of ethiopia",
+    "head office 5",
+    "job title trainee human resource management development officer",
+    "job type on site full time",
+    "place of work"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T05:30:25.686817+00:00",
-  "ethiojobsofficial": "2026-12-28T05:30:25.686817+00:00",
-  "ethreporterjobs": "2026-12-28T05:30:25.686817+00:00",
-  "freelance_ethio": "2026-12-28T05:30:25.686817+00:00",
-  "geezjobs_ethiopia": "2026-12-28T05:30:25.686817+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T05:30:25.686817+00:00",
-  "Ethiojobs2000": "2026-12-28T05:30:25.686817+00:00",
-  "Ethiojobshubs": "2026-12-28T05:30:25.686817+00:00",
-  "ethio_job_vacancy1": "2026-12-28T05:30:25.686817+00:00",
-  "sera7": "2026-12-28T05:30:25.686817+00:00",
-  "vacancyforallethio": "2026-12-28T05:30:25.686817+00:00",
-  "josad_software": "2026-12-28T05:30:25.686817+00:00",
-  "michujobs": "2026-12-28T05:30:25.686817+00:00",
-  "ngojobethiopia": "2026-12-28T05:30:25.686817+00:00",
-  "ngovacancy": "2026-12-28T05:30:25.686817+00:00",
-  "vacancy3": "2026-12-28T05:30:25.686817+00:00",
-  "melat_nigussie_16": "2026-12-28T05:30:25.686817+00:00"
+  "etcareersjobs": "2026-12-28T05:40:23.582381+00:00",
+  "ethiojobsofficial": "2026-12-28T05:40:23.582381+00:00",
+  "ethreporterjobs": "2026-12-28T05:40:23.582381+00:00",
+  "freelance_ethio": "2026-12-28T05:40:23.582381+00:00",
+  "geezjobs_ethiopia": "2026-12-28T05:40:23.582381+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T05:40:23.582381+00:00",
+  "Ethiojobs2000": "2026-12-28T05:40:23.582381+00:00",
+  "Ethiojobshubs": "2026-12-28T05:40:23.582381+00:00",
+  "ethio_job_vacancy1": "2026-12-28T05:40:23.582381+00:00",
+  "sera7": "2026-12-28T05:40:23.582381+00:00",
+  "vacancyforallethio": "2026-12-28T05:40:23.582381+00:00",
+  "josad_software": "2026-12-28T05:40:23.582381+00:00",
+  "michujobs": "2026-12-28T05:40:23.582381+00:00",
+  "ngojobethiopia": "2026-12-28T05:40:23.582381+00:00",
+  "ngovacancy": "2026-12-28T05:40:23.582381+00:00",
+  "vacancy3": "2026-12-28T05:40:23.582381+00:00",
+  "melat_nigussie_16": "2026-12-28T05:40:23.582381+00:00"
  },
  "alerted": {},
  "live": [
@@ -24039,6 +24049,84 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 824,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Branch Manager I",
+   "em": "ZamZam Bank",
+   "pl": "Kelela",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 960,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Branch Manager I",
+   "em": "ZamZam Bank",
+   "pl": "Kelela",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 825,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales Supervisor",
+   "em": "Tongfang system Integration p.l.c",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 961,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Sales Supervisor",
+   "em": "Tongfang system Integration p.l.c",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 826,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Trainee Human Resource Management / Development Officer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 962,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Trainee Human Resource Management / Development Officer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "vacancy3",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
