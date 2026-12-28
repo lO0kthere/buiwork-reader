@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19188,
+  "ethiojobsofficial": 19189,
   "ethreporterjobs": 4096,
-  "freelance_ethio": 110125,
-  "geezjobs_ethiopia": 26823,
+  "freelance_ethio": 110126,
+  "geezjobs_ethiopia": 26824,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67144,
   "Ethiojobshubs": 34001,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T06:30:28.796189+00:00",
-   "tn": "new jobs by ziad mohamed import and export jobs opportunity dec 24 2026",
-   "bn": "new jobs by ziad mohamed import and export jobs opportunity dec 24 2026 position 1 junior cost accountant position 2 junior sales officer position 3 procurement officer position 4 senior sales officer position 5 senior cost accountant position 6 quarry supervisor how to apply https elelanjobs com job jobs by ziad mohamed import and export application deadline january 1 2027",
-   "ln": [
-    "junior cost accountant",
-    "junior sales officer",
-    "procurement officer",
-    "quarry supervisor",
-    "senior cost accountant",
-    "senior sales officer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T06:40:19.804010+00:00",
    "tn": "now hiring school of tomorrow",
@@ -5822,26 +5806,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T08:30:45.930744+00:00",
+   "tn": "bio medical equimpmnt officer",
+   "bn": "job title bio medical equimpmnt officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description 1 install calibrate and test new medical equipment and devices 2 perform regular preventive maintenance and troubleshoot technical faults 3 train medical and clinical staff on the safe see the original post for full details besufikad solomon gc verified company",
+   "ln": [
+    "besufikad solomon gc",
+    "install calibrate and test new medical equipment and devices",
+    "job title bio medical equimpmnt officer",
+    "job type hybrid permanent full time",
+    "perform regular preventive maintenance and troubleshoot technical faults"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T08:20:21.902179+00:00",
-  "ethiojobsofficial": "2026-12-28T08:20:21.902179+00:00",
-  "ethreporterjobs": "2026-12-28T08:20:21.902179+00:00",
-  "freelance_ethio": "2026-12-28T08:20:21.902179+00:00",
-  "geezjobs_ethiopia": "2026-12-28T08:20:21.902179+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T08:20:21.902179+00:00",
-  "Ethiojobs2000": "2026-12-28T08:20:21.902179+00:00",
-  "Ethiojobshubs": "2026-12-28T08:20:21.902179+00:00",
-  "ethio_job_vacancy1": "2026-12-28T08:20:21.902179+00:00",
-  "sera7": "2026-12-28T08:20:21.902179+00:00",
-  "vacancyforallethio": "2026-12-28T08:20:21.902179+00:00",
-  "josad_software": "2026-12-28T08:20:21.902179+00:00",
-  "michujobs": "2026-12-28T08:20:21.902179+00:00",
-  "ngojobethiopia": "2026-12-28T08:20:21.902179+00:00",
-  "ngovacancy": "2026-12-28T08:20:21.902179+00:00",
-  "vacancy3": "2026-12-28T08:20:21.902179+00:00",
-  "melat_nigussie_16": "2026-12-28T08:20:21.902179+00:00"
+  "etcareersjobs": "2026-12-28T08:30:45.930744+00:00",
+  "ethiojobsofficial": "2026-12-28T08:30:45.930744+00:00",
+  "ethreporterjobs": "2026-12-28T08:30:45.930744+00:00",
+  "freelance_ethio": "2026-12-28T08:30:45.930744+00:00",
+  "geezjobs_ethiopia": "2026-12-28T08:30:45.930744+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T08:30:45.930744+00:00",
+  "Ethiojobs2000": "2026-12-28T08:30:45.930744+00:00",
+  "Ethiojobshubs": "2026-12-28T08:30:45.930744+00:00",
+  "ethio_job_vacancy1": "2026-12-28T08:30:45.930744+00:00",
+  "sera7": "2026-12-28T08:30:45.930744+00:00",
+  "vacancyforallethio": "2026-12-28T08:30:45.930744+00:00",
+  "josad_software": "2026-12-28T08:30:45.930744+00:00",
+  "michujobs": "2026-12-28T08:30:45.930744+00:00",
+  "ngojobethiopia": "2026-12-28T08:30:45.930744+00:00",
+  "ngovacancy": "2026-12-28T08:30:45.930744+00:00",
+  "vacancy3": "2026-12-28T08:30:45.930744+00:00",
+  "melat_nigussie_16": "2026-12-28T08:30:45.930744+00:00"
  },
  "alerted": {},
  "live": [
@@ -25344,6 +25343,32 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 155,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "bio medical equimpmnt officer",
+   "em": "Besufikad Solomon GC",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1010,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "bio medical equimpmnt officer",
+   "em": "Besufikad Solomon GC",
+   "pl": "Addis Ababa",
+   "tg": "#PublicHealth #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
