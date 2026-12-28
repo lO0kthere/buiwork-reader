@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19166,
+  "ethiojobsofficial": 19173,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110103,
-  "geezjobs_ethiopia": 26815,
+  "freelance_ethio": 110104,
+  "geezjobs_ethiopia": 26816,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67140,
   "Ethiojobshubs": 33998,
@@ -19,58 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T16:00:37.846005+00:00",
-   "tn": "junior legal officer",
-   "bn": "0 deadline december 26 2026 global insurance wants to recruit the following professionals position junior legal officer education ba in law llb experience fresh graduates are encouraged to apply no prior work experience is required how to apply online https ethiojobshub com global insurance vacancy fresh graduates 6",
-   "ln": [
-    "global insurance wants to recruit the following professionals",
-    "junior legal officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T16:20:24.963581+00:00",
-   "tn": "senior sanitary designer",
-   "bn": "job title senior sanitary designer job type remote permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 30th 2026 description key responsibilities design water supply drainage and sewerage systems prepare plumbing layouts schematics and detailed construction drawings design septic tanks manholes and wastewater treatm see the original post for full details",
-   "ln": [
-    "design water supply drainage and sewerage systems",
-    "job title senior sanitary designer",
-    "job type remote permanent full time",
-    "key responsibilities",
-    "prepare plumbing layouts schematics and detailed construction drawings"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T16:20:24.963581+00:00",
-   "tn": "senior structural designer",
-   "bn": "job title senior structural designer job type remote contractual work location addis ababa ethiopia salary compensation fixed one time deadline december 29th 2026 description open to structural engineers above 5 years experience please do not apply if you don t have relevant qualifications our studio seeks a qualified contract structural designer to provide structural en see the original post for full details",
-   "ln": [
-    "job title senior structural designer",
-    "job type remote contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T16:30:42.237173+00:00",
-   "tn": "senior technology sales consultant enterprise corporate",
-   "bn": "job title senior technology sales consultant enterprise corporate job type on site part time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description you know how to open doors we have opportunities worth opening we re looking for a commercially driven technology sales professional who understands the corporate world and knows how to turn relatio see the original post for full details dragonfly trading plc verified company",
-   "ln": [
-    "dragonfly trading plc",
-    "job title senior technology sales consultant enterprise corporate",
-    "job type on site part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T16:40:24.041005+00:00",
    "tn": "0",
@@ -5783,26 +5731,86 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T06:50:22.065911+00:00",
+   "tn": "precast concrete production supervisor foreman",
+   "bn": "precast concrete production supervisor foreman at jenboro real estate categories architecture construction location addis ababa deadline jan 05 2027 career level mid level 3 5 years number of people required 2 requirements number of positions 02education level ii iii in construction management or related fields experience 2 4 years of experience in precast concrete production concrete manufacturing or construction materials production experience supervising production workers and coordinating da",
+   "ln": [
+    "at jenboro real estate",
+    "career level mid level 3 5 years",
+    "categories architecture construction",
+    "number of people required 2",
+    "precast concrete production supervisor foreman"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T06:50:22.065911+00:00",
+   "tn": "batching plant operator",
+   "bn": "batching plant operator at jenboro real estate categories automotive engineering location addis ababa deadline jan 05 2027 career level mid level 3 5 years number of people required 4 requirements number of positions 04education level ii iii certificate in automotive technology mechanical technology or related technical fields experience 4 years of practical experience operating concrete batching plants relevant technical or vocational training in related fields basic computer operation and know",
+   "ln": [
+    "at jenboro real estate",
+    "batching plant operator",
+    "career level mid level 3 5 years",
+    "categories automotive engineering",
+    "number of people required 4"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T06:50:22.065911+00:00",
+   "tn": "max truder operator",
+   "bn": "max truder operator at jenboro real estate categories automotive engineering location addis ababa deadline jan 05 2027 career level junior level 1 3 years number of people required 2 requirements number of positions 02education level ii certificate in automotive technology industrial technology or related technical fields experience 3 years of experience operating concrete extrusion machines concrete production equipment or similar industrial concrete production machinery technical or vocational",
+   "ln": [
+    "at jenboro real estate",
+    "career level junior level 1 3 years",
+    "categories automotive engineering",
+    "max truder operator",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T06:50:22.065911+00:00",
+   "tn": "reception",
+   "bn": "job title reception job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 7th 2027 description the receptionist is responsible for welcoming students visitors and prospective customers while managing daily reception and administrative activities key responsibilities welcome and assist see the original post for full details mesob studios plc verified company",
+   "ln": [
+    "applicants needed female",
+    "job title reception",
+    "job type on site permanent full time",
+    "key responsibilities",
+    "mesob studios plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T06:40:24.993259+00:00",
-  "ethiojobsofficial": "2026-12-28T06:40:24.993259+00:00",
-  "ethreporterjobs": "2026-12-28T06:40:24.993259+00:00",
-  "freelance_ethio": "2026-12-28T06:40:24.993259+00:00",
-  "geezjobs_ethiopia": "2026-12-28T06:40:24.993259+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T06:40:24.993259+00:00",
-  "Ethiojobs2000": "2026-12-28T06:40:24.993259+00:00",
-  "Ethiojobshubs": "2026-12-28T06:40:24.993259+00:00",
-  "ethio_job_vacancy1": "2026-12-28T06:40:24.993259+00:00",
-  "sera7": "2026-12-28T06:40:24.993259+00:00",
-  "vacancyforallethio": "2026-12-28T06:40:24.993259+00:00",
-  "josad_software": "2026-12-28T06:40:24.993259+00:00",
-  "michujobs": "2026-12-28T06:40:24.993259+00:00",
-  "ngojobethiopia": "2026-12-28T06:40:24.993259+00:00",
-  "ngovacancy": "2026-12-28T06:40:24.993259+00:00",
-  "vacancy3": "2026-12-28T06:40:24.993259+00:00",
-  "melat_nigussie_16": "2026-12-28T06:40:24.993259+00:00"
+  "etcareersjobs": "2026-12-28T06:50:22.065911+00:00",
+  "ethiojobsofficial": "2026-12-28T06:50:22.065911+00:00",
+  "ethreporterjobs": "2026-12-28T06:50:22.065911+00:00",
+  "freelance_ethio": "2026-12-28T06:50:22.065911+00:00",
+  "geezjobs_ethiopia": "2026-12-28T06:50:22.065911+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T06:50:22.065911+00:00",
+  "Ethiojobs2000": "2026-12-28T06:50:22.065911+00:00",
+  "Ethiojobshubs": "2026-12-28T06:50:22.065911+00:00",
+  "ethio_job_vacancy1": "2026-12-28T06:50:22.065911+00:00",
+  "sera7": "2026-12-28T06:50:22.065911+00:00",
+  "vacancyforallethio": "2026-12-28T06:50:22.065911+00:00",
+  "josad_software": "2026-12-28T06:50:22.065911+00:00",
+  "michujobs": "2026-12-28T06:50:22.065911+00:00",
+  "ngojobethiopia": "2026-12-28T06:50:22.065911+00:00",
+  "ngovacancy": "2026-12-28T06:50:22.065911+00:00",
+  "vacancy3": "2026-12-28T06:50:22.065911+00:00",
+  "melat_nigussie_16": "2026-12-28T06:50:22.065911+00:00"
  },
  "alerted": {},
  "live": [
@@ -24471,6 +24479,110 @@
    "pl": "Addis Ababa",
    "tg": "#Finance #AddisAbaba",
    "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 112,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Precast Concrete Production Supervisor/Foreman",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Production #Architecture #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 976,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Precast Concrete Production Supervisor/Foreman",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Production #Architecture #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 321,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Batching Plant Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 977,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Batching Plant Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 322,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "MAX-truder Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 978,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "MAX-truder Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 836,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Reception",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 979,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Reception",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
