@@ -3,7 +3,7 @@
   "etcareersjobs": 3767,
   "ethiojobsofficial": 19239,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110186,
+  "freelance_ethio": 110187,
   "geezjobs_ethiopia": 26828,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T14:00:33.083473+00:00",
-   "tn": "social media manager",
-   "bn": "job title social media manager job type on site permanent full time work location addis ababa ethiopia salary compensation 39 568 etb monthly deadline december 25th 2026 description we are looking for a creative and strategic social media manager to manage our company s social media platforms develop engaging content strategies grow online presence and drive audience engagemen see the original post for full details akoya properties verified company",
-   "ln": [
-    "akoya properties",
-    "job title social media manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T14:00:33.083473+00:00",
    "tn": "international clinical laboratories icl",
@@ -5770,26 +5757,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T20:10:28.662375+00:00",
+   "tn": "project manager",
+   "bn": "job title project manager job type hybrid permanent full time work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline january 15th 2027 description the role gebeya stars connects businesses with ethiopian tiktok creators we measure which creators are really being watched match them with businesses and run the campaign videos posting ads an see the original post for full details",
+   "ln": [
+    "job title project manager",
+    "job type hybrid permanent full time",
+    "the role"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T20:00:34.441190+00:00",
-  "ethiojobsofficial": "2026-12-28T20:00:34.441190+00:00",
-  "ethreporterjobs": "2026-12-28T20:00:34.441190+00:00",
-  "freelance_ethio": "2026-12-28T20:00:34.441190+00:00",
-  "geezjobs_ethiopia": "2026-12-28T20:00:34.441190+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T20:00:34.441190+00:00",
-  "Ethiojobs2000": "2026-12-28T20:00:34.441190+00:00",
-  "Ethiojobshubs": "2026-12-28T20:00:34.441190+00:00",
-  "ethio_job_vacancy1": "2026-12-28T20:00:34.441190+00:00",
-  "sera7": "2026-12-28T20:00:34.441190+00:00",
-  "vacancyforallethio": "2026-12-28T20:00:34.441190+00:00",
-  "josad_software": "2026-12-28T20:00:34.441190+00:00",
-  "michujobs": "2026-12-28T20:00:34.441190+00:00",
-  "ngojobethiopia": "2026-12-28T20:00:34.441190+00:00",
-  "ngovacancy": "2026-12-28T20:00:34.441190+00:00",
-  "vacancy3": "2026-12-28T20:00:34.441190+00:00",
-  "melat_nigussie_16": "2026-12-28T20:00:34.441190+00:00"
+  "etcareersjobs": "2026-12-28T20:10:28.662375+00:00",
+  "ethiojobsofficial": "2026-12-28T20:10:28.662375+00:00",
+  "ethreporterjobs": "2026-12-28T20:10:28.662375+00:00",
+  "freelance_ethio": "2026-12-28T20:10:28.662375+00:00",
+  "geezjobs_ethiopia": "2026-12-28T20:10:28.662375+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T20:10:28.662375+00:00",
+  "Ethiojobs2000": "2026-12-28T20:10:28.662375+00:00",
+  "Ethiojobshubs": "2026-12-28T20:10:28.662375+00:00",
+  "ethio_job_vacancy1": "2026-12-28T20:10:28.662375+00:00",
+  "sera7": "2026-12-28T20:10:28.662375+00:00",
+  "vacancyforallethio": "2026-12-28T20:10:28.662375+00:00",
+  "josad_software": "2026-12-28T20:10:28.662375+00:00",
+  "michujobs": "2026-12-28T20:10:28.662375+00:00",
+  "ngojobethiopia": "2026-12-28T20:10:28.662375+00:00",
+  "ngovacancy": "2026-12-28T20:10:28.662375+00:00",
+  "vacancy3": "2026-12-28T20:10:28.662375+00:00",
+  "melat_nigussie_16": "2026-12-28T20:10:28.662375+00:00"
  },
  "alerted": {},
  "live": [
@@ -27840,6 +27840,32 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 164,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Project Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1110,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Project Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
