@@ -1,7 +1,7 @@
 {
  "last_id": {
-  "etcareersjobs": 3763,
-  "ethiojobsofficial": 19212,
+  "etcareersjobs": 3764,
+  "ethiojobsofficial": 19213,
   "ethreporterjobs": 4096,
   "freelance_ethio": 110136,
   "geezjobs_ethiopia": 26825,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T08:10:26.165140+00:00",
-   "tn": "graphics design",
-   "bn": "job title graphics design job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 31st 2026 description gofere sportswear manufacturing plc department production graphics design position sportswear graphic designer reports to graphics design supervisor production manager work location factor see the original post for full details",
-   "ln": [
-    "department production graphics design",
-    "gofere sportswear manufacturing plc",
-    "job title graphics design",
-    "job type on site permanent full time",
-    "reports to graphics design supervisor production manager",
-    "sportswear graphic designer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-24T08:20:20.471667+00:00",
-   "tn": "nurse",
-   "bn": "job title nurse job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are looking for a qualified and committed nurse to join our team and provide medical support to employees while contributing to the company s safety health environment she activities at the pr see the original post for full details elmi olindo contractors plc verified company",
-   "ln": [
-    "elmi olindo contractors plc",
-    "job title nurse",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-24T08:20:20.471667+00:00",
    "tn": "senior manager construction engineering technical delivery africa",
@@ -5819,26 +5790,51 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T11:00:27.156497+00:00",
+   "tn": "east africa bottling s c 3 job vacancies 2026",
+   "bn": "east africa bottling s c 3 job vacancies 2026 opportunities for a people and culture specialist packaging engineer and cooler technician locations dire dawa addis ababa and sebeta deadline january 4 2027 apply see details https etcareers com jobs east africa bottling multiple job vacancies 8fc048a3 share these opportunities with qualified professionals in your network",
+   "ln": [
+    "share these opportunities with qualified professionals in your network"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T11:00:27.156497+00:00",
+   "tn": "chanoly noodles plc supervisor 2 positions",
+   "bn": "chanoly noodles plc supervisor 2 positions at worksimple software categories hotel hospitality management location addis ababa deadline jan 06 2027 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements bachelor s degree in hotel management hospitality management business management or a related fieldminimum of 1 year of relevant supervisory experience in a restaurant hotel or food service industrystrong leadership and team management skillsexcell",
+   "ln": [
+    "at worksimple software",
+    "career level junior level 1 3 years",
+    "chanoly noodles plc supervisor 2 positions",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T10:52:24.974830+00:00",
-  "ethiojobsofficial": "2026-12-28T10:52:24.974830+00:00",
-  "ethreporterjobs": "2026-12-28T10:52:24.974830+00:00",
-  "freelance_ethio": "2026-12-28T10:52:24.974830+00:00",
-  "geezjobs_ethiopia": "2026-12-28T10:52:24.974830+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T10:52:24.974830+00:00",
-  "Ethiojobs2000": "2026-12-28T10:52:24.974830+00:00",
-  "Ethiojobshubs": "2026-12-28T10:52:24.974830+00:00",
-  "ethio_job_vacancy1": "2026-12-28T10:52:24.974830+00:00",
-  "sera7": "2026-12-28T10:52:24.974830+00:00",
-  "vacancyforallethio": "2026-12-28T10:52:24.974830+00:00",
-  "josad_software": "2026-12-28T10:52:24.974830+00:00",
-  "michujobs": "2026-12-28T10:52:24.974830+00:00",
-  "ngojobethiopia": "2026-12-28T10:52:24.974830+00:00",
-  "ngovacancy": "2026-12-28T10:52:24.974830+00:00",
-  "vacancy3": "2026-12-28T10:52:24.974830+00:00",
-  "melat_nigussie_16": "2026-12-28T10:52:24.974830+00:00"
+  "etcareersjobs": "2026-12-28T11:00:27.156497+00:00",
+  "ethiojobsofficial": "2026-12-28T11:00:27.156497+00:00",
+  "ethreporterjobs": "2026-12-28T11:00:27.156497+00:00",
+  "freelance_ethio": "2026-12-28T11:00:27.156497+00:00",
+  "geezjobs_ethiopia": "2026-12-28T11:00:27.156497+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T11:00:27.156497+00:00",
+  "Ethiojobs2000": "2026-12-28T11:00:27.156497+00:00",
+  "Ethiojobshubs": "2026-12-28T11:00:27.156497+00:00",
+  "ethio_job_vacancy1": "2026-12-28T11:00:27.156497+00:00",
+  "sera7": "2026-12-28T11:00:27.156497+00:00",
+  "vacancyforallethio": "2026-12-28T11:00:27.156497+00:00",
+  "josad_software": "2026-12-28T11:00:27.156497+00:00",
+  "michujobs": "2026-12-28T11:00:27.156497+00:00",
+  "ngojobethiopia": "2026-12-28T11:00:27.156497+00:00",
+  "ngovacancy": "2026-12-28T11:00:27.156497+00:00",
+  "vacancy3": "2026-12-28T11:00:27.156497+00:00",
+  "melat_nigussie_16": "2026-12-28T11:00:27.156497+00:00"
  },
  "alerted": {},
  "live": [
@@ -25859,6 +25855,58 @@
    "pl": "Addis Ababa",
    "tg": "#Hospitality #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 335,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "East Africa Bottling S.C. – 3 Job Vacancies | 2026",
+   "em": "East Africa Bottling S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Technical #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1030,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "East Africa Bottling S.C. – 3 Job Vacancies | 2026",
+   "em": "East Africa Bottling S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Technical #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 123,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Chanoly Noodles plc | Supervisor (2 positions)",
+   "em": "Worksimple Software",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1031,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Chanoly Noodles plc | Supervisor (2 positions)",
+   "em": "Worksimple Software",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "28 Dec 2026",
    "f": "@buiwork_skilled"
   }
