@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3764,
-  "ethiojobsofficial": 19220,
+  "ethiojobsofficial": 19221,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110155,
+  "freelance_ethio": 110156,
   "geezjobs_ethiopia": 26826,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T10:10:30.177427+00:00",
-   "tn": "senior bid on solar energy project specialist",
-   "bn": "job title senior bid on solar energy project specialist job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 27th 2026 description qualifications bsc msc in electrical engineering renewable energy engineering solar energy engineering or related fields minimum 5 years of relevant professional experience proven experience in s see the original post for full details sungo solar importplc verified company",
-   "ln": [
-    "job title senior bid on solar energy project specialist",
-    "job type on site permanent full time",
-    "sungo solar importplc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T10:20:22.386444+00:00",
    "tn": "ethiopian airlines job vacancy 2026",
@@ -5797,26 +5784,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T12:50:22.511331+00:00",
+   "tn": "customer support officer call center",
+   "bn": "job title customer support officer call center job type on site part time work location addis ababa ethiopia salary compensation 12 000 etb fixed one time deadline january 5th 2027 description the customer support officer will manage inbound and outbound communication with drivers provide operational assistance resolve issues and ensure positive driver experience key responsibilities ha see the original post for full details melke tour and travel agency verified company",
+   "ln": [
+    "ha see the original post for full details",
+    "job title customer support officer call center",
+    "job type on site part time",
+    "key responsibilities",
+    "melke tour and travel agency"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T12:30:26.172177+00:00",
-  "ethiojobsofficial": "2026-12-28T12:30:26.172177+00:00",
-  "ethreporterjobs": "2026-12-28T12:30:26.172177+00:00",
-  "freelance_ethio": "2026-12-28T12:30:26.172177+00:00",
-  "geezjobs_ethiopia": "2026-12-28T12:30:26.172177+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T12:30:26.172177+00:00",
-  "Ethiojobs2000": "2026-12-28T12:30:26.172177+00:00",
-  "Ethiojobshubs": "2026-12-28T12:30:26.172177+00:00",
-  "ethio_job_vacancy1": "2026-12-28T12:30:26.172177+00:00",
-  "sera7": "2026-12-28T12:30:26.172177+00:00",
-  "vacancyforallethio": "2026-12-28T12:30:26.172177+00:00",
-  "josad_software": "2026-12-28T12:30:26.172177+00:00",
-  "michujobs": "2026-12-28T12:30:26.172177+00:00",
-  "ngojobethiopia": "2026-12-28T12:30:26.172177+00:00",
-  "ngovacancy": "2026-12-28T12:30:26.172177+00:00",
-  "vacancy3": "2026-12-28T12:30:26.172177+00:00",
-  "melat_nigussie_16": "2026-12-28T12:30:26.172177+00:00"
+  "etcareersjobs": "2026-12-28T12:50:22.511331+00:00",
+  "ethiojobsofficial": "2026-12-28T12:50:22.511331+00:00",
+  "ethreporterjobs": "2026-12-28T12:50:22.511331+00:00",
+  "freelance_ethio": "2026-12-28T12:50:22.511331+00:00",
+  "geezjobs_ethiopia": "2026-12-28T12:50:22.511331+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T12:50:22.511331+00:00",
+  "Ethiojobs2000": "2026-12-28T12:50:22.511331+00:00",
+  "Ethiojobshubs": "2026-12-28T12:50:22.511331+00:00",
+  "ethio_job_vacancy1": "2026-12-28T12:50:22.511331+00:00",
+  "sera7": "2026-12-28T12:50:22.511331+00:00",
+  "vacancyforallethio": "2026-12-28T12:50:22.511331+00:00",
+  "josad_software": "2026-12-28T12:50:22.511331+00:00",
+  "michujobs": "2026-12-28T12:50:22.511331+00:00",
+  "ngojobethiopia": "2026-12-28T12:50:22.511331+00:00",
+  "ngovacancy": "2026-12-28T12:50:22.511331+00:00",
+  "vacancy3": "2026-12-28T12:50:22.511331+00:00",
+  "melat_nigussie_16": "2026-12-28T12:50:22.511331+00:00"
  },
  "alerted": {},
  "live": [
@@ -26541,6 +26543,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "28 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 876,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Customer Support Officer /Call center",
+   "em": "Melke tour and travel agency",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1058,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Customer Support Officer /Call center",
+   "em": "Melke tour and travel agency",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
