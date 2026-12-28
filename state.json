@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3764,
-  "ethiojobsofficial": 19217,
+  "ethiojobsofficial": 19219,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110149,
+  "freelance_ethio": 110150,
   "geezjobs_ethiopia": 26825,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,39 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T09:10:21.939055+00:00",
-   "tn": "midwife",
-   "bn": "job title midwife job type on site permanent full time work location shashamane ethiopia salary compensation 15 000 etb monthly deadline january 15th 2027 description attending labor and delivery postnatal care monitoring post operative patients providing varieties of family planning options antenatal follow up immunization",
-   "ln": [
-    "antenatal follow up",
-    "attending labor and delivery",
-    "job title midwife",
-    "job type on site permanent full time",
-    "monitoring post operative patients",
-    "postnatal care",
-    "providing varieties of family planning options"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-24T09:20:28.562376+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site permanent full time work location adama ethiopia salary compensation monthly deadline january 21st 2027 description pheonix telecom 8 document national id mandatory 10 5 500 phoenix telecom plc verified company",
-   "ln": [
-    "5 500",
-    "8 document national id mandatory",
-    "job title sales",
-    "job type on site permanent full time",
-    "pheonix telecom",
-    "phoenix telecom plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T09:20:28.562376+00:00",
    "tn": "junior architect",
@@ -5802,26 +5769,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T12:10:25.319174+00:00",
+   "tn": "junior sales engineer elevator and escalator",
+   "bn": "junior sales engineer elevator and escalator at sintec ethiopia plc categories engineering location addis ababa deadline jan 28 2027 career level junior level 1 3 years number of people required 1 requirements responsibilities generate inquires for the sales of elevator and escalatormeasure the site for price quotationsupport the sales team in bid processfollow up with clients in order to close the dealruns site visits basic assessments demos or product fit checks alongside senior engineers anda",
+   "ln": [
+    "at sintec ethiopia plc",
+    "career level junior level 1 3 years",
+    "categories engineering",
+    "junior sales engineer elevator and escalator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T12:10:25.319174+00:00",
+   "tn": "lawyer",
+   "bn": "job title lawyer job type on site part time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job title lawyer job description we are looking for a qualified and experienced lawyer with a minimum of 2 years of professional work experience in a legal position within an institution or organizat see the original post for full details elite ent head and neck speciality center one member plc verified company",
+   "ln": [
+    "elite ent head and neck",
+    "job description",
+    "job title lawyer",
+    "job type on site part time",
+    "speciality center one member"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T12:00:34.067164+00:00",
-  "ethiojobsofficial": "2026-12-28T12:00:34.067164+00:00",
-  "ethreporterjobs": "2026-12-28T12:00:34.067164+00:00",
-  "freelance_ethio": "2026-12-28T12:00:34.067164+00:00",
-  "geezjobs_ethiopia": "2026-12-28T12:00:34.067164+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T12:00:34.067164+00:00",
-  "Ethiojobs2000": "2026-12-28T12:00:34.067164+00:00",
-  "Ethiojobshubs": "2026-12-28T12:00:34.067164+00:00",
-  "ethio_job_vacancy1": "2026-12-28T12:00:34.067164+00:00",
-  "sera7": "2026-12-28T12:00:34.067164+00:00",
-  "vacancyforallethio": "2026-12-28T12:00:34.067164+00:00",
-  "josad_software": "2026-12-28T12:00:34.067164+00:00",
-  "michujobs": "2026-12-28T12:00:34.067164+00:00",
-  "ngojobethiopia": "2026-12-28T12:00:34.067164+00:00",
-  "ngovacancy": "2026-12-28T12:00:34.067164+00:00",
-  "vacancy3": "2026-12-28T12:00:34.067164+00:00",
-  "melat_nigussie_16": "2026-12-28T12:00:34.067164+00:00"
+  "etcareersjobs": "2026-12-28T12:10:25.319174+00:00",
+  "ethiojobsofficial": "2026-12-28T12:10:25.319174+00:00",
+  "ethreporterjobs": "2026-12-28T12:10:25.319174+00:00",
+  "freelance_ethio": "2026-12-28T12:10:25.319174+00:00",
+  "geezjobs_ethiopia": "2026-12-28T12:10:25.319174+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T12:10:25.319174+00:00",
+  "Ethiojobs2000": "2026-12-28T12:10:25.319174+00:00",
+  "Ethiojobshubs": "2026-12-28T12:10:25.319174+00:00",
+  "ethio_job_vacancy1": "2026-12-28T12:10:25.319174+00:00",
+  "sera7": "2026-12-28T12:10:25.319174+00:00",
+  "vacancyforallethio": "2026-12-28T12:10:25.319174+00:00",
+  "josad_software": "2026-12-28T12:10:25.319174+00:00",
+  "michujobs": "2026-12-28T12:10:25.319174+00:00",
+  "ngojobethiopia": "2026-12-28T12:10:25.319174+00:00",
+  "ngovacancy": "2026-12-28T12:10:25.319174+00:00",
+  "vacancy3": "2026-12-28T12:10:25.319174+00:00",
+  "melat_nigussie_16": "2026-12-28T12:10:25.319174+00:00"
  },
  "alerted": {},
  "live": [
@@ -26309,6 +26306,58 @@
    "em": "",
    "pl": "Addis Ababa",
    "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 338,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Junior Sales Engineer, Elevator and Escalator",
+   "em": "Sintec Ethiopia PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1049,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Junior Sales Engineer, Elevator and Escalator",
+   "em": "Sintec Ethiopia PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 872,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Lawyer",
+   "em": "ELITE ENT HEAD AND NECK SPECIALITY CENTER ONE MEMBER PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1050,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Lawyer",
+   "em": "ELITE ENT HEAD AND NECK SPECIALITY CENTER ONE MEMBER PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
