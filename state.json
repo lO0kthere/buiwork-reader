@@ -3,7 +3,7 @@
   "etcareersjobs": 3764,
   "ethiojobsofficial": 19238,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110173,
+  "freelance_ethio": 110174,
   "geezjobs_ethiopia": 26828,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T12:10:24.040068+00:00",
-   "tn": "short form video editor",
-   "bn": "job title short form video editor job type remote part time work location addis ababa ethiopia salary compensation 15 000 etb monthly deadline january 7th 2027 description short form video editor gym fitness niche instagram reels we are looking for a talented detail oriented video editor to turn raw gym and fitness footage into clean high retention instagram reels see the original post for full details",
-   "ln": [
-    "job title short form video editor",
-    "job type remote part time",
-    "short form video editor gym fitness niche instagram reels"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T12:10:24.040068+00:00",
    "tn": "new jobs by ccecc ethiopian branch jobs opportunity dec 24 2026",
@@ -5770,26 +5757,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T15:40:24.840786+00:00",
+   "tn": "senior accountant and erp trainer",
+   "bn": "job title senior accountant and erp trainer job type hybrid permanent full time work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline january 15th 2027 description senior accountant erp trainer job summary we are looking for a tech savvy senior accountant with strong accounting knowledge excellent communication skills and the ability to deliver practical erp see the original post for full details bit weavers plc verified company",
+   "ln": [
+    "bit weavers plc",
+    "job summary",
+    "job title senior accountant and erp trainer",
+    "job type hybrid permanent full time",
+    "senior accountant erp trainer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T15:20:20.895598+00:00",
-  "ethiojobsofficial": "2026-12-28T15:20:20.895598+00:00",
-  "ethreporterjobs": "2026-12-28T15:20:20.895598+00:00",
-  "freelance_ethio": "2026-12-28T15:20:20.895598+00:00",
-  "geezjobs_ethiopia": "2026-12-28T15:20:20.895598+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T15:20:20.895598+00:00",
-  "Ethiojobs2000": "2026-12-28T15:20:20.895598+00:00",
-  "Ethiojobshubs": "2026-12-28T15:20:20.895598+00:00",
-  "ethio_job_vacancy1": "2026-12-28T15:20:20.895598+00:00",
-  "sera7": "2026-12-28T15:20:20.895598+00:00",
-  "vacancyforallethio": "2026-12-28T15:20:20.895598+00:00",
-  "josad_software": "2026-12-28T15:20:20.895598+00:00",
-  "michujobs": "2026-12-28T15:20:20.895598+00:00",
-  "ngojobethiopia": "2026-12-28T15:20:20.895598+00:00",
-  "ngovacancy": "2026-12-28T15:20:20.895598+00:00",
-  "vacancy3": "2026-12-28T15:20:20.895598+00:00",
-  "melat_nigussie_16": "2026-12-28T15:20:20.895598+00:00"
+  "etcareersjobs": "2026-12-28T15:40:24.840786+00:00",
+  "ethiojobsofficial": "2026-12-28T15:40:24.840786+00:00",
+  "ethreporterjobs": "2026-12-28T15:40:24.840786+00:00",
+  "freelance_ethio": "2026-12-28T15:40:24.840786+00:00",
+  "geezjobs_ethiopia": "2026-12-28T15:40:24.840786+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T15:40:24.840786+00:00",
+  "Ethiojobs2000": "2026-12-28T15:40:24.840786+00:00",
+  "Ethiojobshubs": "2026-12-28T15:40:24.840786+00:00",
+  "ethio_job_vacancy1": "2026-12-28T15:40:24.840786+00:00",
+  "sera7": "2026-12-28T15:40:24.840786+00:00",
+  "vacancyforallethio": "2026-12-28T15:40:24.840786+00:00",
+  "josad_software": "2026-12-28T15:40:24.840786+00:00",
+  "michujobs": "2026-12-28T15:40:24.840786+00:00",
+  "ngojobethiopia": "2026-12-28T15:40:24.840786+00:00",
+  "ngovacancy": "2026-12-28T15:40:24.840786+00:00",
+  "vacancy3": "2026-12-28T15:40:24.840786+00:00",
+  "melat_nigussie_16": "2026-12-28T15:40:24.840786+00:00"
  },
  "alerted": {},
  "live": [
@@ -27239,6 +27241,32 @@
    "em": "Lizhuyuan Plastic Manufacturing",
    "pl": "Addis Ababa",
    "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 893,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Accountant and ERP trainer",
+   "em": "Bit Weavers PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1086,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Accountant and ERP trainer",
+   "em": "Bit Weavers PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
