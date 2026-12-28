@@ -1,15 +1,15 @@
 {
  "last_id": {
-  "etcareersjobs": 3761,
+  "etcareersjobs": 3762,
   "ethiojobsofficial": 19157,
   "ethreporterjobs": 4095,
   "freelance_ethio": 110098,
-  "geezjobs_ethiopia": 26813,
+  "geezjobs_ethiopia": 26815,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67137,
   "Ethiojobshubs": 33994,
   "ethio_job_vacancy1": 23094,
-  "sera7": 28873,
+  "sera7": 28893,
   "vacancyforallethio": 14692,
   "josad_software": 5945,
   "michujobs": 8325,
@@ -19,76 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "software developer it expert",
-   "bn": "software developer it expert at central ethiopia design and construction supervision enterprise cedcese categories it computerscience softwareengineering location hossana deadline jan 08 2027 career level senior 5 8 years number of people required 1 requirements requirementseducation msc or bsc in computer engineering software engineering computer sciences or another relevant field of studywork experience with msc minimum of 5 years of direct work experience in a software developer it expert pos",
-   "ln": [
-    "at central ethiopia design and construction supervision enterprise cedcese",
-    "career level senior 5 8 years",
-    "categories it computerscience softwareengineering",
-    "number of people required 1",
-    "software developer it expert"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "terms of reference tile hiring actor talent agent",
-   "bn": "terms of reference tile hiring actor talent agent at bbc media action categories socialsciences communityservice location addis ababa deadline jan 23 2027 career level junior level 1 3 years number of people required 1 requirements experienceminimum of 2 years of proven experience in casting talent scouting or production coordination experience working on commercial photo shoots television productions or social media awareness campaigns in ethiopia required skills and knowledgestrong talent scou",
-   "ln": [
-    "at bbc media action",
-    "career level junior level 1 3 years",
-    "categories socialsciences communityservice",
-    "number of people required 1",
-    "terms of reference tile hiring actor talent agent"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "junior laboratory engineer",
-   "bn": "junior laboratory engineer at ethiopian engineering corporation categories qualityassurance location adama deadline dec 25 2026 career level junior level 1 3 years number of people required 1 requirements job requirementseducationbachelor s degree in civil engineering or related engineering field work experience0 years of relevant work experience",
-   "ln": [
-    "at ethiopian engineering corporation",
-    "career level junior level 1 3 years",
-    "categories qualityassurance",
-    "junior laboratory engineer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "marketing manager",
-   "bn": "job title marketing manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description key requirements marketing agency experience required hands on experience working inside a marketing agency managing campaigns clients brands and fast paced deliverables proven abi see the original post for full details",
-   "ln": [
-    "job title marketing manager",
-    "job type on site permanent full time",
-    "proven abi see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T14:00:34.623483+00:00",
-   "tn": "hotel maintenance technician electrical plumbing bishoftu only",
-   "bn": "job title hotel maintenance technician electrical plumbing bishoftu only job type on site permanent full time work location bishoftu ethiopia salary compensation monthly deadline january 6th 2027 description location requirement bishoftu debre zeit only this position is strictly on site at dreamland hotel resort lake bishoftu debre zeit oromia candidates must already live in bishoftu and be ab see the original post for full details dreamland hotels and restore plc verified company",
-   "ln": [
-    "dreamland hotels and restore",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-23T14:00:34.623483+00:00",
    "tn": "video editers",
@@ -5762,26 +5692,101 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:30:25.686817+00:00",
+   "tn": "development bank of ethiopia 12 fresh graduate job vacancies 2027",
+   "bn": "development bank of ethiopia 12 fresh graduate job vacancies 2027 the development bank of ethiopia is recruiting 2026 fresh graduates for the following permanent positions 1 trainee attorney legal trainee 4 positions 2 trainee junior procurement officer 3 positions 3 trainee human resource management development officer 5 positions qualification relevant bachelor s degree minimum cgpa 3 0 experience no experience required location addis ababa total vacancies 12 deadline january 1 2027 eligibilit",
+   "ln": [
+    "eligibility 2026 graduates who passed the university exit exam",
+    "minimum cgpa 3 0",
+    "trainee attorney legal trainee 4 positions",
+    "trainee human resource management development officer 5 positions",
+    "trainee junior procurement officer 3 positions"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:30:25.686817+00:00",
+   "tn": "external vacancy announcement no 10 2026",
+   "bn": "external vacancy announcement no 10 2026 bunna insurance s c invites qualified and competent candidates for the following posts salary benefits as per the salary scale benefit packages of the company terms of employment permanent interested and qualified applicants who fulfilling the above requirements can submit non returnable application letter cv and copies of supporting credentials along with the original document in person to human capital management department located at sarbet behind afri",
+   "ln": [
+    "bunna insurance s c",
+    "human capital management department",
+    "terms of employment permanent"
+   ],
+   "ct": [
+    "114706302"
+   ],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:30:25.686817+00:00",
+   "tn": "addis ababa city administration general auditor office job vacancy announcement",
+   "bn": "addis ababa city administration general auditor office job vacancy announcement position 1 auditor i education bachelor s degree in accounting accounting finance accounting auditing business management business administration management cooperative accounting public financial management public finance or cooperative auditing experience 0 years required number 17 position 2 performance audit specialist i education bachelor s degree in economics statistics marketing management management business ",
+   "ln": [
+    "1 auditor i",
+    "2 performance audit specialist i",
+    "3 legal expert vi legal division",
+    "4 driver",
+    "required number 17",
+    "required number 3"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T05:30:25.686817+00:00",
+   "tn": "dire dawa administration health bureau job vacancy announcement",
+   "bn": "dire dawa administration health bureau job vacancy announcement position 1 integrated emergency surgery obstetrics gynecology specialist i vacancies 2 grade xv salary 21 238 experience 0 years requirement graduate in integrated emergency surgery obstetrics gynecology specialization terms permanent duty station assigned by the bureau position 2 surgical nurse professional i vacancies 6 grade xi salary 14 983 experience 0 years requirement graduate in surgical nursing terms permanent duty station ",
+   "ln": [
+    "1 integrated emergency surgery obstetrics gynecology specialist i",
+    "2 surgical nurse professional i",
+    "terms permanent duty station assigned by the bureau"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-28T05:30:25.686817+00:00",
+   "tn": "branch manager iv",
+   "bn": "berhan insurance external job vacancy announcement position branch manager iv education ba bsc in economics management accounting statistics or a related field from a recognized college university experience at least 8 years in insurance operations including 2 years as branch manager iii terms permanent work location addis ababa branches compensation listed as very attractive process submit an application letter cv and supporting credentials in person within 7 working days of the announcement da",
+   "ln": [
+    "branch manager iv",
+    "compensation listed as very attractive",
+    "terms permanent"
+   ],
+   "ct": [
+    "114674423",
+    "114674446"
+   ],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T05:20:25.064588+00:00",
-  "ethiojobsofficial": "2026-12-28T05:20:25.064588+00:00",
-  "ethreporterjobs": "2026-12-28T05:20:25.064588+00:00",
-  "freelance_ethio": "2026-12-28T05:20:25.064588+00:00",
-  "geezjobs_ethiopia": "2026-12-28T05:20:25.064588+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T05:20:25.064588+00:00",
-  "Ethiojobs2000": "2026-12-28T05:20:25.064588+00:00",
-  "Ethiojobshubs": "2026-12-28T05:20:25.064588+00:00",
-  "ethio_job_vacancy1": "2026-12-28T05:20:25.064588+00:00",
-  "sera7": "2026-12-28T05:20:25.064588+00:00",
-  "vacancyforallethio": "2026-12-28T05:20:25.064588+00:00",
-  "josad_software": "2026-12-28T05:20:25.064588+00:00",
-  "michujobs": "2026-12-28T05:20:25.064588+00:00",
-  "ngojobethiopia": "2026-12-28T05:20:25.064588+00:00",
-  "ngovacancy": "2026-12-28T05:20:25.064588+00:00",
-  "vacancy3": "2026-12-28T05:20:25.064588+00:00",
-  "melat_nigussie_16": "2026-12-28T05:20:25.064588+00:00"
+  "etcareersjobs": "2026-12-28T05:30:25.686817+00:00",
+  "ethiojobsofficial": "2026-12-28T05:30:25.686817+00:00",
+  "ethreporterjobs": "2026-12-28T05:30:25.686817+00:00",
+  "freelance_ethio": "2026-12-28T05:30:25.686817+00:00",
+  "geezjobs_ethiopia": "2026-12-28T05:30:25.686817+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T05:30:25.686817+00:00",
+  "Ethiojobs2000": "2026-12-28T05:30:25.686817+00:00",
+  "Ethiojobshubs": "2026-12-28T05:30:25.686817+00:00",
+  "ethio_job_vacancy1": "2026-12-28T05:30:25.686817+00:00",
+  "sera7": "2026-12-28T05:30:25.686817+00:00",
+  "vacancyforallethio": "2026-12-28T05:30:25.686817+00:00",
+  "josad_software": "2026-12-28T05:30:25.686817+00:00",
+  "michujobs": "2026-12-28T05:30:25.686817+00:00",
+  "ngojobethiopia": "2026-12-28T05:30:25.686817+00:00",
+  "ngovacancy": "2026-12-28T05:30:25.686817+00:00",
+  "vacancy3": "2026-12-28T05:30:25.686817+00:00",
+  "melat_nigussie_16": "2026-12-28T05:30:25.686817+00:00"
  },
  "alerted": {},
  "live": [
@@ -23930,6 +23935,110 @@
    "pl": "",
    "tg": "#HR",
    "sc": "ethio_job_vacancy1",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 820,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Development Bank of Ethiopia – 12 Fresh Graduate Job Vacancies | 2027",
+   "em": "Development Bank of Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 955,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Development Bank of Ethiopia – 12 Fresh Graduate Job Vacancies | 2027",
+   "em": "Development Bank of Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Legal #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 822,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Addis Ababa City Administration General Auditor Office Job Vacancy Announcement.",
+   "em": "Addis Ababa City Administration General Auditor Office",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 957,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Addis Ababa City Administration General Auditor Office Job Vacancy Announcement.",
+   "em": "Addis Ababa City Administration General Auditor Office",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 151,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Dire Dawa Administration Health Bureau Job Vacancy Announcement.",
+   "em": "Dire Dawa Administration Health Bureau",
+   "pl": "Dire Dawa",
+   "tg": "#Nurse #DireDawa",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 958,
+   "k": "text",
+   "dl": "2026-12-28",
+   "ti": "Dire Dawa Administration Health Bureau Job Vacancy Announcement.",
+   "em": "Dire Dawa Administration Health Bureau",
+   "pl": "Dire Dawa",
+   "tg": "#Nurse #DireDawa",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 823,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Branch Manager IV",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 959,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Branch Manager IV",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "sera7",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
