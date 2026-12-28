@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3763,
-  "ethiojobsofficial": 19211,
+  "ethiojobsofficial": 19212,
   "ethreporterjobs": 4096,
   "freelance_ethio": 110135,
   "geezjobs_ethiopia": 26825,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
   "Ethiojobshubs": 34001,
-  "ethio_job_vacancy1": 23097,
+  "ethio_job_vacancy1": 23098,
   "sera7": 28893,
   "vacancyforallethio": 14697,
   "josad_software": 5946,
@@ -19,15 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T07:50:21.839206+00:00",
-   "tn": "driver logistics assistant position driver logistics assistant location bule hora",
-   "bn": "driver logistics assistant position driver logistics assistant location bule hora south oromia salary usd 220 per month plus benefits vacancies 3 positionsabout the role education development trust edt is looking for 3 driver and logistics assistants to ensure safe reliable and timely transportation of staff visitors and programme materials while providing essential logistics and administrative support the role includes coordinating vehicle operations supporting procurement processes managing de",
-   "ln": [],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-24T08:10:26.165140+00:00",
    "tn": "telecom engineer on behalf of our client",
@@ -5812,26 +5803,42 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T10:10:29.191451+00:00",
+   "tn": "0 gasha micro finance vacancy",
+   "bn": "0 gasha micro finance vacancy deadline january 1 2027 gasha micro financing sc invites fresh graduates for the following job position position 1 cashier i position 2 branch manager i position 3 accountant clerk i position 4 chief internal audit risk management position 5 senior secretary cashier position 6 saving credit officer i position 7 accountant experience 0 year and above location addis ababa outlet how to apply https ethiojobshub com gasha microfinance job vacancy 3",
+   "ln": [
+    "accountant clerk i",
+    "branch manager i",
+    "cashier i",
+    "chief internal audit risk management",
+    "saving credit officer i",
+    "senior secretary cashier"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T10:00:32.969907+00:00",
-  "ethiojobsofficial": "2026-12-28T10:00:32.969907+00:00",
-  "ethreporterjobs": "2026-12-28T10:00:32.969907+00:00",
-  "freelance_ethio": "2026-12-28T10:00:32.969907+00:00",
-  "geezjobs_ethiopia": "2026-12-28T10:00:32.969907+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T10:00:32.969907+00:00",
-  "Ethiojobs2000": "2026-12-28T10:00:32.969907+00:00",
-  "Ethiojobshubs": "2026-12-28T10:00:32.969907+00:00",
-  "ethio_job_vacancy1": "2026-12-28T10:00:32.969907+00:00",
-  "sera7": "2026-12-28T10:00:32.969907+00:00",
-  "vacancyforallethio": "2026-12-28T10:00:32.969907+00:00",
-  "josad_software": "2026-12-28T10:00:32.969907+00:00",
-  "michujobs": "2026-12-28T10:00:32.969907+00:00",
-  "ngojobethiopia": "2026-12-28T10:00:32.969907+00:00",
-  "ngovacancy": "2026-12-28T10:00:32.969907+00:00",
-  "vacancy3": "2026-12-28T10:00:32.969907+00:00",
-  "melat_nigussie_16": "2026-12-28T10:00:32.969907+00:00"
+  "etcareersjobs": "2026-12-28T10:10:29.191451+00:00",
+  "ethiojobsofficial": "2026-12-28T10:10:29.191451+00:00",
+  "ethreporterjobs": "2026-12-28T10:10:29.191451+00:00",
+  "freelance_ethio": "2026-12-28T10:10:29.191451+00:00",
+  "geezjobs_ethiopia": "2026-12-28T10:10:29.191451+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T10:10:29.191451+00:00",
+  "Ethiojobs2000": "2026-12-28T10:10:29.191451+00:00",
+  "Ethiojobshubs": "2026-12-28T10:10:29.191451+00:00",
+  "ethio_job_vacancy1": "2026-12-28T10:10:29.191451+00:00",
+  "sera7": "2026-12-28T10:10:29.191451+00:00",
+  "vacancyforallethio": "2026-12-28T10:10:29.191451+00:00",
+  "josad_software": "2026-12-28T10:10:29.191451+00:00",
+  "michujobs": "2026-12-28T10:10:29.191451+00:00",
+  "ngojobethiopia": "2026-12-28T10:10:29.191451+00:00",
+  "ngovacancy": "2026-12-28T10:10:29.191451+00:00",
+  "vacancy3": "2026-12-28T10:10:29.191451+00:00",
+  "melat_nigussie_16": "2026-12-28T10:10:29.191451+00:00"
  },
  "alerted": {},
  "live": [
@@ -25802,6 +25809,32 @@
    "sc": "ethiojobsofficial",
    "pd": "28 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 861,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[በ 0 አመት እና በ ልምድ] Gasha Micro Finance Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] Gasha Micro Finance",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1028,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[በ 0 አመት እና በ ልምድ] Gasha Micro Finance Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] Gasha Micro Finance",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
