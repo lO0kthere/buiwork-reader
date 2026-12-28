@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3764,
-  "ethiojobsofficial": 19229,
+  "ethiojobsofficial": 19233,
   "ethreporterjobs": 4097,
   "freelance_ethio": 110163,
   "geezjobs_ethiopia": 26827,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23100,
   "sera7": 28893,
   "vacancyforallethio": 14698,
-  "josad_software": 5946,
+  "josad_software": 5947,
   "michujobs": 8325,
   "ngojobethiopia": 1322,
   "ngovacancy": 28,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T11:30:26.862540+00:00",
-   "tn": "project officer po",
-   "bn": "project officer po at hospice ethiopia categories development projectmanagement location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements required educational qualifications minimum of a bachelor s degree bsc in project management or a relevant health or other related field msc in project management or public health or related field is preferredrequired experience and skillsdemonstrated experience in project management or project coord",
-   "ln": [
-    "at hospice ethiopia",
-    "career level junior level 1 3 years",
-    "categories development projectmanagement",
-    "number of people required 1",
-    "project officer po"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-24T11:30:26.862540+00:00",
-   "tn": "civil engineer structural site engineer",
-   "bn": "job title civil engineer structural site engineer job type on site permanent full time work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline december 30th 2026 description 1 main responsibility structural assessment of the existing building the engineer s most important responsibility will be to conduct a thorough technical assessment of the existing building before a see the original post for full details",
-   "ln": [
-    "job title civil engineer structural site engineer",
-    "job type on site permanent full time",
-    "main responsibility structural assessment of the existing building"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T11:30:26.862540+00:00",
    "tn": "communication and media specialist",
@@ -5786,26 +5758,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T13:20:29.368662+00:00",
+   "tn": "field sales representative retail channel",
+   "bn": "field sales representative retail channel at novel industrial group categories sales marketing location addis ababa deadline jan 07 2027 career level junior level 1 3 years number of people required 3 requirements required qualifications experiencediploma or bachelor s degree in marketing sales business administration management or a related field minimum of two years of proven experience in field sales direct sales retail distribution or customer acquisition previous experience in cosmetics per",
+   "ln": [
+    "at novel industrial group",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "field sales representative retail channel",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T13:20:29.368662+00:00",
+   "tn": "branch manager",
+   "bn": "branch manager at digaf micro credit provider sc categories accounting finance business administration economics management location arsi negele deadline jan 01 2027 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements minimum of 3 5 years of experience preferable in mfi or banks with at least 1 years of experience in managerial level",
+   "ln": [
+    "at digaf micro credit provider sc",
+    "branch manager",
+    "career level mid level 3 5 years",
+    "categories accounting finance business administration economics management",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T13:10:44.043033+00:00",
-  "ethiojobsofficial": "2026-12-28T13:10:44.043033+00:00",
-  "ethreporterjobs": "2026-12-28T13:10:44.043033+00:00",
-  "freelance_ethio": "2026-12-28T13:10:44.043033+00:00",
-  "geezjobs_ethiopia": "2026-12-28T13:10:44.043033+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T13:10:44.043033+00:00",
-  "Ethiojobs2000": "2026-12-28T13:10:44.043033+00:00",
-  "Ethiojobshubs": "2026-12-28T13:10:44.043033+00:00",
-  "ethio_job_vacancy1": "2026-12-28T13:10:44.043033+00:00",
-  "sera7": "2026-12-28T13:10:44.043033+00:00",
-  "vacancyforallethio": "2026-12-28T13:10:44.043033+00:00",
-  "josad_software": "2026-12-28T13:10:44.043033+00:00",
-  "michujobs": "2026-12-28T13:10:44.043033+00:00",
-  "ngojobethiopia": "2026-12-28T13:10:44.043033+00:00",
-  "ngovacancy": "2026-12-28T13:10:44.043033+00:00",
-  "vacancy3": "2026-12-28T13:10:44.043033+00:00",
-  "melat_nigussie_16": "2026-12-28T13:10:44.043033+00:00"
+  "etcareersjobs": "2026-12-28T13:20:29.368662+00:00",
+  "ethiojobsofficial": "2026-12-28T13:20:29.368662+00:00",
+  "ethreporterjobs": "2026-12-28T13:20:29.368662+00:00",
+  "freelance_ethio": "2026-12-28T13:20:29.368662+00:00",
+  "geezjobs_ethiopia": "2026-12-28T13:20:29.368662+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T13:20:29.368662+00:00",
+  "Ethiojobs2000": "2026-12-28T13:20:29.368662+00:00",
+  "Ethiojobshubs": "2026-12-28T13:20:29.368662+00:00",
+  "ethio_job_vacancy1": "2026-12-28T13:20:29.368662+00:00",
+  "sera7": "2026-12-28T13:20:29.368662+00:00",
+  "vacancyforallethio": "2026-12-28T13:20:29.368662+00:00",
+  "josad_software": "2026-12-28T13:20:29.368662+00:00",
+  "michujobs": "2026-12-28T13:20:29.368662+00:00",
+  "ngojobethiopia": "2026-12-28T13:20:29.368662+00:00",
+  "ngovacancy": "2026-12-28T13:20:29.368662+00:00",
+  "vacancy3": "2026-12-28T13:20:29.368662+00:00",
+  "melat_nigussie_16": "2026-12-28T13:20:29.368662+00:00"
  },
  "alerted": {},
  "live": [
@@ -26842,6 +26844,58 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 883,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Field Sales Representative – Retail Channel",
+   "em": "Novel Industrial Group",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1070,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Field Sales Representative – Retail Channel",
+   "em": "Novel Industrial Group",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 884,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Branch Manager",
+   "em": "Digaf & Micro-Credit Provider SC",
+   "pl": "Arsi Negele",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1071,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Branch Manager",
+   "em": "Digaf & Micro-Credit Provider SC",
+   "pl": "Arsi Negele",
+   "tg": "#Accounting #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
