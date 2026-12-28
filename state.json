@@ -3,7 +3,7 @@
   "etcareersjobs": 3767,
   "ethiojobsofficial": 19239,
   "ethreporterjobs": 4097,
-  "freelance_ethio": 110184,
+  "freelance_ethio": 110185,
   "geezjobs_ethiopia": 26828,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T13:40:25.002685+00:00",
-   "tn": "digital marketing officer",
-   "bn": "job title digital marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description access ethio trading plc position digital marketing officer international trade export promotion about access ethio trading plc about access ethio trading plc access ethio trading plc is a growin see the original post for full details access ethio trading plc verified company",
-   "ln": [
-    "about access ethio trading plc",
-    "access ethio trading plc",
-    "digital marketing officer international trade export promotion",
-    "job title digital marketing officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T13:50:23.841604+00:00",
    "tn": "junior accountant",
@@ -5772,26 +5757,40 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T18:50:25.608396+00:00",
+   "tn": "entry level sales",
+   "bn": "job title entry level sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description entry level sales representative we re a growing digital services company looking for motivated people to join our sales team no long track record needed if you communicate well and like working tow see the original post for full details seri skill center trading plc verified company",
+   "ln": [
+    "entry level sales representative",
+    "job title entry level sales",
+    "job type on site permanent full time",
+    "seri skill center trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T18:40:27.603980+00:00",
-  "ethiojobsofficial": "2026-12-28T18:40:27.603980+00:00",
-  "ethreporterjobs": "2026-12-28T18:40:27.603980+00:00",
-  "freelance_ethio": "2026-12-28T18:40:27.603980+00:00",
-  "geezjobs_ethiopia": "2026-12-28T18:40:27.603980+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T18:40:27.603980+00:00",
-  "Ethiojobs2000": "2026-12-28T18:40:27.603980+00:00",
-  "Ethiojobshubs": "2026-12-28T18:40:27.603980+00:00",
-  "ethio_job_vacancy1": "2026-12-28T18:40:27.603980+00:00",
-  "sera7": "2026-12-28T18:40:27.603980+00:00",
-  "vacancyforallethio": "2026-12-28T18:40:27.603980+00:00",
-  "josad_software": "2026-12-28T18:40:27.603980+00:00",
-  "michujobs": "2026-12-28T18:40:27.603980+00:00",
-  "ngojobethiopia": "2026-12-28T18:40:27.603980+00:00",
-  "ngovacancy": "2026-12-28T18:40:27.603980+00:00",
-  "vacancy3": "2026-12-28T18:40:27.603980+00:00",
-  "melat_nigussie_16": "2026-12-28T18:40:27.603980+00:00"
+  "etcareersjobs": "2026-12-28T18:50:25.608396+00:00",
+  "ethiojobsofficial": "2026-12-28T18:50:25.608396+00:00",
+  "ethreporterjobs": "2026-12-28T18:50:25.608396+00:00",
+  "freelance_ethio": "2026-12-28T18:50:25.608396+00:00",
+  "geezjobs_ethiopia": "2026-12-28T18:50:25.608396+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T18:50:25.608396+00:00",
+  "Ethiojobs2000": "2026-12-28T18:50:25.608396+00:00",
+  "Ethiojobshubs": "2026-12-28T18:50:25.608396+00:00",
+  "ethio_job_vacancy1": "2026-12-28T18:50:25.608396+00:00",
+  "sera7": "2026-12-28T18:50:25.608396+00:00",
+  "vacancyforallethio": "2026-12-28T18:50:25.608396+00:00",
+  "josad_software": "2026-12-28T18:50:25.608396+00:00",
+  "michujobs": "2026-12-28T18:50:25.608396+00:00",
+  "ngojobethiopia": "2026-12-28T18:50:25.608396+00:00",
+  "ngovacancy": "2026-12-28T18:50:25.608396+00:00",
+  "vacancy3": "2026-12-28T18:50:25.608396+00:00",
+  "melat_nigussie_16": "2026-12-28T18:50:25.608396+00:00"
  },
  "alerted": {},
  "live": [
@@ -27788,6 +27787,32 @@
    "pl": "Addis Ababa",
    "tg": "#Banking #AddisAbaba",
    "sc": "vacancyforallethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 909,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Entry level Sales",
+   "em": "Seri Skill Center Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1108,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Entry level Sales",
+   "em": "Seri Skill Center Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
