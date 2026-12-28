@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19173,
+  "ethiojobsofficial": 19184,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110104,
-  "geezjobs_ethiopia": 26816,
+  "freelance_ethio": 110107,
+  "geezjobs_ethiopia": 26817,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67140,
   "Ethiojobshubs": 33998,
@@ -19,57 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T16:40:24.041005+00:00",
-   "tn": "0",
-   "bn": "0 deadline january 15 2027 school of tomorrow is looking for fresh and qualified applicants for the following job positions position 1 cashier education degree or diploma in accounting computer science information technology marketing secretarial science office management or related fields from a recognized institution experience 0 years of experience required position 2 elementary and kg teachers education ba or bsc degree in social and natural science fields from a recognized institution exper",
-   "ln": [
-    "elementary and kg teachers"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T17:10:26.524566+00:00",
-   "tn": "accountant fresh graduate",
-   "bn": "daye bensa business plc vacancy 0 deadline december 29 2026 daye bensa business plc is seeking fresh graduate accountant to join our team position accountant fresh graduate requirements bachelor s degree in accounting and finance only experience 0 how to apply https ethiojobshub com daye bensa business plc vacancy 2",
-   "ln": [
-    "accountant fresh graduate"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T17:30:25.765161+00:00",
-   "tn": "field sales officer merchant acquisition",
-   "bn": "job title field sales officer merchant acquisition job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description about lehisab lehisab is a growing ethiopian technology company based in bole addis ababa we help businesses accept digital payments track their sales and run their operations with confidence we r see the original post for full details lehisab technologies verified company",
-   "ln": [
-    "about lehisab",
-    "job title field sales officer merchant acquisition",
-    "job type hybrid permanent full time",
-    "lehisab technologies",
-    "we r see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T17:40:24.741395+00:00",
-   "tn": "video editor intern graphic designer intern",
-   "bn": "job title video editor intern graphic designer intern job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 24th 2026 description mizan institute of technology mit seeks exceptionally creative passionate tech savvy and committed individuals to join its marketing and creative production team in the following positions 1 v see the original post for full details mizan institute of technology verified company",
-   "ln": [
-    "job title video editor intern graphic designer intern",
-    "job type on site permanent full time",
-    "mizan institute of technology",
-    "v see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-23T17:50:22.120759+00:00",
    "tn": "software engineer intern 2026 graduates",
@@ -5791,26 +5740,85 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T07:00:27.329362+00:00",
+   "tn": "head general service and fixed asset administration division",
+   "bn": "head general service and fixed asset administration division at fahem general trading plc fgtp categories business administration logistics transport supplychain management location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements job requirementseducation ba degree in business administration management public administration supplies management or a related field experience 7 years of progressive experience in general services facility manag",
+   "ln": [
+    "at fahem general trading plc fgtp",
+    "career level senior 5 8 years",
+    "categories business administration logistics transport supplychain management",
+    "head general service and fixed asset administration division",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T07:00:27.329362+00:00",
+   "tn": "senior marketing and sales officer",
+   "bn": "senior marketing and sales officer at fahem general trading plc fgtp categories business administration businessdevelopment sales marketing location addis ababa deadline jan 02 2027 career level mid level 3 5 years number of people required 1 requirements job requirementseducation ba degree in marketing management business management or a related field experience 4 to 5 years of proven experience in sales and marketing experience in agricultural inputs veterinary products or import export sector",
+   "ln": [
+    "at fahem general trading plc fgtp",
+    "career level mid level 3 5 years",
+    "categories business administration businessdevelopment sales marketing",
+    "number of people required 1",
+    "senior marketing and sales officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T07:00:27.329362+00:00",
+   "tn": "stressing equipment operator",
+   "bn": "stressing equipment operator at jenboro real estate categories automotive engineering technology location addis ababa deadline jan 05 2027 career level junior level 1 3 years number of people required 1 requirements number of positions 02education level ii iii certificate in automotive technology mechanical technology or related technical fields experience 3 years of experience in prestressing operations hydraulic stressing equipment prestressed concrete production and post tensioning operations",
+   "ln": [
+    "at jenboro real estate",
+    "career level junior level 1 3 years",
+    "categories automotive engineering technology",
+    "number of people required 1",
+    "stressing equipment operator"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T07:00:27.329362+00:00",
+   "tn": "customer service and sov",
+   "bn": "job title customer service and sov job type remote permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 11th 2027 description online customer service social media assistant responsibilities manage customer inquiries and orders through tiktok telegram and other social media platforms post 2 tiktok videos da see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title customer service and sov",
+    "job type remote permanent full time",
+    "online customer service social media assistant"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T06:50:22.065911+00:00",
-  "ethiojobsofficial": "2026-12-28T06:50:22.065911+00:00",
-  "ethreporterjobs": "2026-12-28T06:50:22.065911+00:00",
-  "freelance_ethio": "2026-12-28T06:50:22.065911+00:00",
-  "geezjobs_ethiopia": "2026-12-28T06:50:22.065911+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T06:50:22.065911+00:00",
-  "Ethiojobs2000": "2026-12-28T06:50:22.065911+00:00",
-  "Ethiojobshubs": "2026-12-28T06:50:22.065911+00:00",
-  "ethio_job_vacancy1": "2026-12-28T06:50:22.065911+00:00",
-  "sera7": "2026-12-28T06:50:22.065911+00:00",
-  "vacancyforallethio": "2026-12-28T06:50:22.065911+00:00",
-  "josad_software": "2026-12-28T06:50:22.065911+00:00",
-  "michujobs": "2026-12-28T06:50:22.065911+00:00",
-  "ngojobethiopia": "2026-12-28T06:50:22.065911+00:00",
-  "ngovacancy": "2026-12-28T06:50:22.065911+00:00",
-  "vacancy3": "2026-12-28T06:50:22.065911+00:00",
-  "melat_nigussie_16": "2026-12-28T06:50:22.065911+00:00"
+  "etcareersjobs": "2026-12-28T07:00:27.329362+00:00",
+  "ethiojobsofficial": "2026-12-28T07:00:27.329362+00:00",
+  "ethreporterjobs": "2026-12-28T07:00:27.329362+00:00",
+  "freelance_ethio": "2026-12-28T07:00:27.329362+00:00",
+  "geezjobs_ethiopia": "2026-12-28T07:00:27.329362+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T07:00:27.329362+00:00",
+  "Ethiojobs2000": "2026-12-28T07:00:27.329362+00:00",
+  "Ethiojobshubs": "2026-12-28T07:00:27.329362+00:00",
+  "ethio_job_vacancy1": "2026-12-28T07:00:27.329362+00:00",
+  "sera7": "2026-12-28T07:00:27.329362+00:00",
+  "vacancyforallethio": "2026-12-28T07:00:27.329362+00:00",
+  "josad_software": "2026-12-28T07:00:27.329362+00:00",
+  "michujobs": "2026-12-28T07:00:27.329362+00:00",
+  "ngojobethiopia": "2026-12-28T07:00:27.329362+00:00",
+  "ngovacancy": "2026-12-28T07:00:27.329362+00:00",
+  "vacancy3": "2026-12-28T07:00:27.329362+00:00",
+  "melat_nigussie_16": "2026-12-28T07:00:27.329362+00:00"
  },
  "alerted": {},
  "live": [
@@ -24582,6 +24590,110 @@
    "em": "",
    "pl": "Addis Ababa",
    "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 837,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Head, General Service and Fixed Asset Administration Division",
+   "em": "Fahem General Trading PLC (FGTP)",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 980,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Head, General Service and Fixed Asset Administration Division",
+   "em": "Fahem General Trading PLC (FGTP)",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 838,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Senior Marketing and Sales Officer",
+   "em": "Fahem General Trading PLC (FGTP)",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 981,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Senior Marketing and Sales Officer",
+   "em": "Fahem General Trading PLC (FGTP)",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 323,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Stressing Equipment Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 982,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Stressing Equipment Operator",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 839,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Customer service and sov",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 983,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Customer service and sov",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
