@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19195,
+  "ethiojobsofficial": 19208,
   "ethreporterjobs": 4096,
   "freelance_ethio": 110131,
   "geezjobs_ethiopia": 26825,
   "Ethiojob1Vacancy": 45710,
-  "Ethiojobs2000": 67144,
+  "Ethiojobs2000": 67146,
   "Ethiojobshubs": 34001,
   "ethio_job_vacancy1": 23097,
   "sera7": 28893,
@@ -19,67 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T07:00:30.250649+00:00",
-   "tn": "junior engineer minaye plc",
-   "bn": "junior engineer minaye plc location addis ababa qualification bachelor s degree in mechanical industrial or electrical engineering experience 0 years fresh graduates can apply quantity 5 key responsibilities assist in engineering design development and testing prepare technical drawings reports and specifications conduct research and technical data analysis support project planning scheduling and cost estimation perform inspections and quality checks ensure compliance with safety regulations and",
-   "ln": [
-    "assist in engineering design development and testing",
-    "conduct research and technical data analysis",
-    "ensure compliance with safety regulations and industry standards",
-    "junior engineer minaye plc",
-    "key responsibilities",
-    "perform inspections and quality checks",
-    "prepare technical drawings reports and specifications",
-    "quantity 5",
-    "support project planning scheduling and cost estimation"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-24T07:10:32.008694+00:00",
-   "tn": "executive secretary",
-   "bn": "executive secretary at young men s christian association of ethiopia ymca ethiopia categories admin secretarial clerical business administration location addis ababa deadline dec 31 2026 career level junior level 1 3 years number of people required 1 requirements qualifications and experienceeducation bachelor s degree in secretarial science office management business administration or a related field experience 2 3 years of progressively responsible experience in an executive secretarial or sim",
-   "ln": [
-    "career level junior level 1 3 years",
-    "categories admin secretarial clerical business administration",
-    "executive secretary",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T07:10:32.008694+00:00",
-   "tn": "electromechancial engineer",
-   "bn": "job title electromechancial engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description experience and knowhow on fire fighting pipe installation fire alarm cctv and data system installation are advantageous applicants who wish to send soft copies of their credential see the original post for full details fiscomm engineering verified company",
-   "ln": [
-    "fiscomm engineering",
-    "job title electromechancial engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-24T07:10:32.008694+00:00",
-   "tn": "receptionist",
-   "bn": "job title receptionist job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline january 7th 2027 description job summary we are looking for a welcoming organized and reliable junior receptionist to be the first point of contact at our dental clinic you will manage patient scheduling maintain a smooth fro see the original post for full details afriwork recruitment verified company",
-   "ln": [
-    "afriwork recruitment",
-    "applicants needed female",
-    "job summary",
-    "job title receptionist",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T07:20:41.847508+00:00",
    "tn": "junior finance specialist",
@@ -5815,26 +5754,87 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-28T09:20:23.484094+00:00",
+   "tn": "cp project coordinator",
+   "bn": "cp project coordinator at action for social development and environmental protection organization asdepo categories development projectmanagement socialsciences communityservice location benishangul gumuz region abirhamo woreda assosa zone mao komo special woreda and miziga and zayi woredas kamashi zone deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in social work psychology sociology or a related field a",
+   "ln": [
+    "career level senior 5 8 years",
+    "categories development projectmanagement socialsciences communityservice",
+    "cp project coordinator",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-28T09:20:23.484094+00:00",
+   "tn": "lead project manager",
+   "bn": "lead project manager at tibeb design build plc categories engineering location addis ababa deadline jan 03 2027 career level executive vp director number of people required 1 requirements bsc in civil engineering or construction technology management min total work experience in construction projects 12 years min specific experience in a similar position 4 years",
+   "ln": [
+    "at tibeb design build plc",
+    "bsc in civil engineering or construction technology management",
+    "career level executive vp director",
+    "categories engineering",
+    "lead project manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T09:20:23.484094+00:00",
+   "tn": "interior site engineer",
+   "bn": "interior site engineer at tibeb design build plc categories engineering location addis ababa deadline jan 03 2027 career level senior 5 8 years number of people required 3 requirements bsc in architecture or construction technology management min total work experience in construction projects 6 years min specific experience in a similar position 2 years",
+   "ln": [
+    "at tibeb design build plc",
+    "bsc in architecture or construction technology management",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "interior site engineer",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T09:20:23.484094+00:00",
+   "tn": "data collector",
+   "bn": "data collector at tibeb design build plc categories architecture construction engineering management location addis ababa deadline jan 03 2027 career level junior level 1 3 years number of people required 3 requirements diploma or bsc degree in civil engineering construction technology and management surveying or related fields minimum total work experience 2 years in construction projects minimum specific experience 1 year in construction data collection site reporting documentation or project ",
+   "ln": [
+    "at tibeb design build plc",
+    "career level junior level 1 3 years",
+    "categories architecture construction engineering management",
+    "data collector",
+    "number of people required 3"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T09:10:24.601022+00:00",
-  "ethiojobsofficial": "2026-12-28T09:10:24.601022+00:00",
-  "ethreporterjobs": "2026-12-28T09:10:24.601022+00:00",
-  "freelance_ethio": "2026-12-28T09:10:24.601022+00:00",
-  "geezjobs_ethiopia": "2026-12-28T09:10:24.601022+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T09:10:24.601022+00:00",
-  "Ethiojobs2000": "2026-12-28T09:10:24.601022+00:00",
-  "Ethiojobshubs": "2026-12-28T09:10:24.601022+00:00",
-  "ethio_job_vacancy1": "2026-12-28T09:10:24.601022+00:00",
-  "sera7": "2026-12-28T09:10:24.601022+00:00",
-  "vacancyforallethio": "2026-12-28T09:10:24.601022+00:00",
-  "josad_software": "2026-12-28T09:10:24.601022+00:00",
-  "michujobs": "2026-12-28T09:10:24.601022+00:00",
-  "ngojobethiopia": "2026-12-28T09:10:24.601022+00:00",
-  "ngovacancy": "2026-12-28T09:10:24.601022+00:00",
-  "vacancy3": "2026-12-28T09:10:24.601022+00:00",
-  "melat_nigussie_16": "2026-12-28T09:10:24.601022+00:00"
+  "etcareersjobs": "2026-12-28T09:20:23.484094+00:00",
+  "ethiojobsofficial": "2026-12-28T09:20:23.484094+00:00",
+  "ethreporterjobs": "2026-12-28T09:20:23.484094+00:00",
+  "freelance_ethio": "2026-12-28T09:20:23.484094+00:00",
+  "geezjobs_ethiopia": "2026-12-28T09:20:23.484094+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T09:20:23.484094+00:00",
+  "Ethiojobs2000": "2026-12-28T09:20:23.484094+00:00",
+  "Ethiojobshubs": "2026-12-28T09:20:23.484094+00:00",
+  "ethio_job_vacancy1": "2026-12-28T09:20:23.484094+00:00",
+  "sera7": "2026-12-28T09:20:23.484094+00:00",
+  "vacancyforallethio": "2026-12-28T09:20:23.484094+00:00",
+  "josad_software": "2026-12-28T09:20:23.484094+00:00",
+  "michujobs": "2026-12-28T09:20:23.484094+00:00",
+  "ngojobethiopia": "2026-12-28T09:20:23.484094+00:00",
+  "ngovacancy": "2026-12-28T09:20:23.484094+00:00",
+  "vacancy3": "2026-12-28T09:20:23.484094+00:00",
+  "melat_nigussie_16": "2026-12-28T09:20:23.484094+00:00"
  },
  "alerted": {},
  "live": [
@@ -25571,6 +25571,110 @@
    "sc": "ethiojobsofficial",
    "pd": "28 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 156,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "CP Project Coordinator",
+   "em": "Action for Social Development and Environmental Protection O",
+   "pl": "Assosa",
+   "tg": "#Program #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1019,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "CP Project Coordinator",
+   "em": "Action for Social Development and Environmental Protection O",
+   "pl": "Assosa",
+   "tg": "#Program #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 332,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Lead Project Manager",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1020,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Lead Project Manager",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 333,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Interior Site Engineer",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1021,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Interior Site Engineer",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 334,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Data Collector",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1022,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Data Collector",
+   "em": "Tibeb Design & Build PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
