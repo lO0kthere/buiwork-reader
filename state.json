@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3765,
-  "ethiojobsofficial": 19238,
+  "ethiojobsofficial": 19239,
   "ethreporterjobs": 4097,
   "freelance_ethio": 110182,
   "geezjobs_ethiopia": 26828,
@@ -9,7 +9,7 @@
   "Ethiojobs2000": 67146,
   "Ethiojobshubs": 34005,
   "ethio_job_vacancy1": 23101,
-  "sera7": 28893,
+  "sera7": 28901,
   "vacancyforallethio": 14700,
   "josad_software": 5949,
   "michujobs": 8325,
@@ -19,64 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T12:50:22.768574+00:00",
-   "tn": "sales manager automobile industry",
-   "bn": "sales manager automobile industry at addis power motor automobiles trading plc categories sales marketing location addis ababa deadline jan 24 2027 career level mid level 3 5 years number of people required 1 requirements qualifications experiencebachelor s degree in marketing sales management business administration or a related field minimum 3 years of proven experience in sales management preferably in the automobile or automotive trading industry demonstrated experience leading supervising a",
-   "ln": [
-    "at addis power motor automobiles trading plc",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "number of people required 1",
-    "sales manager automobile industry"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T12:50:22.768574+00:00",
-   "tn": "logistics officer",
-   "bn": "logistics officer at addis power motor automobiles trading plc categories logistics transport supplychain purchasing procurement location addis ababa deadline jan 24 2027 career level junior level 1 3 years number of people required 1 requirements qualifications experiencebachelor s degree in logistics and supply chain management international trade business administration or a related field minimum 2 years of relevant work experience in logistics freight forwarding supply chain or fleet operati",
-   "ln": [
-    "at addis power motor automobiles trading plc",
-    "career level junior level 1 3 years",
-    "categories logistics transport supplychain purchasing procurement",
-    "logistics officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T12:50:22.768574+00:00",
-   "tn": "ceo assistant office manager",
-   "bn": "job title ceo assistant office manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description the ceo assistant office manager serves as the primary operational and administrative link between the chief executive officer executive management project sites and external stakeholders the ro see the original post for full details addislife real estate plc verified company",
-   "ln": [
-    "addislife real estate plc",
-    "applicants needed female",
-    "job title ceo assistant office manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-24T12:50:22.768574+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 25th 2026 description 1 main role and responsibility managing the company s financial records accounting operations project costs cash flow payroll tax compliance and financial reporting 2 requaired skill see the original post for full details",
-   "ln": [
-    "job title accountant",
-    "job type on site permanent full time",
-    "main role and responsibility",
-    "requaired skill see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T13:00:33.167819+00:00",
    "tn": "regional cso cbo capacity strengthening trainers coaches",
@@ -5766,26 +5708,89 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T16:50:26.805931+00:00",
+   "tn": "sr accountant accountant",
+   "bn": "sr accountant accountant at national transport plc categories accounting finance admin secretarial clerical business administration economics logistics transport supplychain technology location addis ababa deadline jan 08 2027 career level mid level 3 5 years experience level 3 5 years number of people required 3 requirements requirements senior accountant bachelor s degree in accounting finance or a related fieldcpa qualificationminimum 4 years experience as a senior accountantsupervisory or ma",
+   "ln": [
+    "at national transport plc",
+    "career level mid level 3 5 years",
+    "number of people required 3",
+    "sr accountant accountant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T16:50:26.805931+00:00",
+   "tn": "chemical industry corporation job vacancy announcement",
+   "bn": "chemical industry corporation job vacancy announcement position 1 awash melkasa chemical factory general manager salary 72 105 birr position 2 audit team leader salary negotiable by agreement position 3 senior auditor salary negotiable by agreement position 4 procurement senior officer salary 27 800 birr position 5 auditor salary 26 317 birr position 6 executive secretary i salary 17 975 birr note with other additional attractive packages deadline december 31 2026",
+   "ln": [
+    "1 awash melkasa chemical factory general manager",
+    "2 audit team leader",
+    "3 senior auditor",
+    "4 procurement senior officer",
+    "5 auditor",
+    "6 executive secretary i",
+    "note with other additional attractive packages"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T16:50:26.805931+00:00",
+   "tn": "development bank of ethiopia job vacancy announcement",
+   "bn": "development bank of ethiopia job vacancy announcement position 1 trainee attorney legal trainee qualification 1st degree in law business and trade law commercial law and related fields work experience 1st degree with zero years of experience required number 4 position 2 trainee junior procurement officer qualification 1st degree in procurement and supply management logistics and supply chain management and related fields work experience 1st degree with zero years of experience required number 3 ",
+   "ln": [
+    "1 trainee attorney legal trainee",
+    "2 trainee junior procurement officer",
+    "3 trainee human resource management development officer",
+    "age not more than 30",
+    "contract type this is a permanent position",
+    "important application notice",
+    "in person or postal application is not accepted",
+    "place of work head office",
+    "required number 3",
+    "required number 4",
+    "required number 5"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T16:50:26.805931+00:00",
+   "tn": "external vacancy announcement",
+   "bn": "external vacancy announcement engineering corporation of oromia would like to invite qualified and competent professionals on the following positions 1 resident engineer re 01 deadline december 29 2026 positions detail and to apply visit eco corporate careers website https careers ecoet org",
+   "ln": [
+    "resident engineer re 01"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T16:40:24.294528+00:00",
-  "ethiojobsofficial": "2026-12-28T16:40:24.294528+00:00",
-  "ethreporterjobs": "2026-12-28T16:40:24.294528+00:00",
-  "freelance_ethio": "2026-12-28T16:40:24.294528+00:00",
-  "geezjobs_ethiopia": "2026-12-28T16:40:24.294528+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T16:40:24.294528+00:00",
-  "Ethiojobs2000": "2026-12-28T16:40:24.294528+00:00",
-  "Ethiojobshubs": "2026-12-28T16:40:24.294528+00:00",
-  "ethio_job_vacancy1": "2026-12-28T16:40:24.294528+00:00",
-  "sera7": "2026-12-28T16:40:24.294528+00:00",
-  "vacancyforallethio": "2026-12-28T16:40:24.294528+00:00",
-  "josad_software": "2026-12-28T16:40:24.294528+00:00",
-  "michujobs": "2026-12-28T16:40:24.294528+00:00",
-  "ngojobethiopia": "2026-12-28T16:40:24.294528+00:00",
-  "ngovacancy": "2026-12-28T16:40:24.294528+00:00",
-  "vacancy3": "2026-12-28T16:40:24.294528+00:00",
-  "melat_nigussie_16": "2026-12-28T16:40:24.294528+00:00"
+  "etcareersjobs": "2026-12-28T16:50:26.805931+00:00",
+  "ethiojobsofficial": "2026-12-28T16:50:26.805931+00:00",
+  "ethreporterjobs": "2026-12-28T16:50:26.805931+00:00",
+  "freelance_ethio": "2026-12-28T16:50:26.805931+00:00",
+  "geezjobs_ethiopia": "2026-12-28T16:50:26.805931+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T16:50:26.805931+00:00",
+  "Ethiojobs2000": "2026-12-28T16:50:26.805931+00:00",
+  "Ethiojobshubs": "2026-12-28T16:50:26.805931+00:00",
+  "ethio_job_vacancy1": "2026-12-28T16:50:26.805931+00:00",
+  "sera7": "2026-12-28T16:50:26.805931+00:00",
+  "vacancyforallethio": "2026-12-28T16:50:26.805931+00:00",
+  "josad_software": "2026-12-28T16:50:26.805931+00:00",
+  "michujobs": "2026-12-28T16:50:26.805931+00:00",
+  "ngojobethiopia": "2026-12-28T16:50:26.805931+00:00",
+  "ngovacancy": "2026-12-28T16:50:26.805931+00:00",
+  "vacancy3": "2026-12-28T16:50:26.805931+00:00",
+  "melat_nigussie_16": "2026-12-28T16:50:26.805931+00:00"
  },
  "alerted": {},
  "live": [
@@ -27498,6 +27503,110 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 902,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sr Accountant & Accountant",
+   "em": "National Transport PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1096,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Sr Accountant & Accountant",
+   "em": "National Transport PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 903,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Chemical Industry Corporation Job Vacancy Announcement.",
+   "em": "Chemical Industry Corporation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1097,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Chemical Industry Corporation Job Vacancy Announcement.",
+   "em": "Chemical Industry Corporation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 904,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Development Bank Of Ethiopia Job Vacancy Announcement.",
+   "em": "Development Bank Of Ethiopia",
+   "pl": "Head Office",
+   "tg": "#Legal #Other",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1098,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Development Bank Of Ethiopia Job Vacancy Announcement.",
+   "em": "Development Bank Of Ethiopia",
+   "pl": "Head Office",
+   "tg": "#Legal #Other",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 349,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "External Vacancy Announcement",
+   "em": "External",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1099,
+   "k": "text",
+   "dl": "2026-12-29",
+   "ti": "External Vacancy Announcement",
+   "em": "External",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "sera7",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
