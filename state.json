@@ -3,12 +3,12 @@
   "etcareersjobs": 3762,
   "ethiojobsofficial": 19186,
   "ethreporterjobs": 4096,
-  "freelance_ethio": 110121,
+  "freelance_ethio": 110122,
   "geezjobs_ethiopia": 26820,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67141,
   "Ethiojobshubs": 34001,
-  "ethio_job_vacancy1": 23095,
+  "ethio_job_vacancy1": 23096,
   "sera7": 28893,
   "vacancyforallethio": 14697,
   "josad_software": 5946,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T06:20:19.057796+00:00",
-   "tn": "sales onboarding agents",
-   "bn": "job title sales onboarding agents job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description ad general trading is looking for 10 active and motivated people to join its team requirements diploma or degree in marketing sales or related fields good communication skills sales experi see the original post for full details ad general trading verified company",
-   "ln": [
-    "ad general trading",
-    "good communication skills",
-    "job title sales onboarding agents",
-    "job type on site contractual",
-    "sales experi see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T06:20:19.057796+00:00",
    "tn": "sales invoicing officer",
@@ -5821,26 +5806,39 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T07:40:21.023723+00:00",
+   "tn": "",
+   "bn": "deadline january 1 2027 addis international bank s c invites qualified applicants for the following career positions position 1 talent acquisition and onboarding officer position 2 senior facilities management officer position 3 senior procurement officer education bachelor s degree in human resource management management business administration purchasing and supplies management logistics and supply chain management management economics or related fields location head office how to apply online",
+   "ln": [
+    "senior facilities management officer",
+    "senior procurement officer",
+    "talent acquisition and onboarding officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T07:30:25.176901+00:00",
-  "ethiojobsofficial": "2026-12-28T07:30:25.176901+00:00",
-  "ethreporterjobs": "2026-12-28T07:30:25.176901+00:00",
-  "freelance_ethio": "2026-12-28T07:30:25.176901+00:00",
-  "geezjobs_ethiopia": "2026-12-28T07:30:25.176901+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T07:30:25.176901+00:00",
-  "Ethiojobs2000": "2026-12-28T07:30:25.176901+00:00",
-  "Ethiojobshubs": "2026-12-28T07:30:25.176901+00:00",
-  "ethio_job_vacancy1": "2026-12-28T07:30:25.176901+00:00",
-  "sera7": "2026-12-28T07:30:25.176901+00:00",
-  "vacancyforallethio": "2026-12-28T07:30:25.176901+00:00",
-  "josad_software": "2026-12-28T07:30:25.176901+00:00",
-  "michujobs": "2026-12-28T07:30:25.176901+00:00",
-  "ngojobethiopia": "2026-12-28T07:30:25.176901+00:00",
-  "ngovacancy": "2026-12-28T07:30:25.176901+00:00",
-  "vacancy3": "2026-12-28T07:30:25.176901+00:00",
-  "melat_nigussie_16": "2026-12-28T07:30:25.176901+00:00"
+  "etcareersjobs": "2026-12-28T07:40:21.023723+00:00",
+  "ethiojobsofficial": "2026-12-28T07:40:21.023723+00:00",
+  "ethreporterjobs": "2026-12-28T07:40:21.023723+00:00",
+  "freelance_ethio": "2026-12-28T07:40:21.023723+00:00",
+  "geezjobs_ethiopia": "2026-12-28T07:40:21.023723+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T07:40:21.023723+00:00",
+  "Ethiojobs2000": "2026-12-28T07:40:21.023723+00:00",
+  "Ethiojobshubs": "2026-12-28T07:40:21.023723+00:00",
+  "ethio_job_vacancy1": "2026-12-28T07:40:21.023723+00:00",
+  "sera7": "2026-12-28T07:40:21.023723+00:00",
+  "vacancyforallethio": "2026-12-28T07:40:21.023723+00:00",
+  "josad_software": "2026-12-28T07:40:21.023723+00:00",
+  "michujobs": "2026-12-28T07:40:21.023723+00:00",
+  "ngojobethiopia": "2026-12-28T07:40:21.023723+00:00",
+  "ngovacancy": "2026-12-28T07:40:21.023723+00:00",
+  "vacancy3": "2026-12-28T07:40:21.023723+00:00",
+  "melat_nigussie_16": "2026-12-28T07:40:21.023723+00:00"
  },
  "alerted": {},
  "live": [
@@ -25185,6 +25183,32 @@
    "pl": "",
    "tg": "#HR",
    "sc": "vacancyforallethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 851,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "አዲስ ኢንተርናሽናል ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Addis International Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1004,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "አዲስ ኢንተርናሽናል ባንክ አዲስ የስራ ማስታወቂያ",
+   "em": "Addis International Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
