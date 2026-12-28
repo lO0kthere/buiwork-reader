@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3762,
-  "ethiojobsofficial": 19165,
+  "ethiojobsofficial": 19166,
   "ethreporterjobs": 4095,
-  "freelance_ethio": 110102,
+  "freelance_ethio": 110103,
   "geezjobs_ethiopia": 26815,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67140,
-  "Ethiojobshubs": 33996,
-  "ethio_job_vacancy1": 23094,
+  "Ethiojobshubs": 33998,
+  "ethio_job_vacancy1": 23095,
   "sera7": 28893,
   "vacancyforallethio": 14694,
   "josad_software": 5945,
@@ -19,42 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-23T15:10:22.096129+00:00",
-   "tn": "junior contract analyst",
-   "bn": "job title junior contract analyst job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description depth engineering contract solutions plc provides contract claims and dispute management services to the construction industry with a focus on road building and irrigation projects we re looking see the original post for full details depth engineering contract verified company",
-   "ln": [
-    "depth engineering contract",
-    "job title junior contract analyst",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-23T15:10:22.096129+00:00",
-   "tn": "receptionist",
-   "bn": "deadline december 28 2026 ahadu bank would like to invite qualified candidates for the following senior position position receptionist education ba in secretarial science and office management hotel and tourism marketing management or related fields of study 2 years of experience preferably as an administrative assistant or in an equivalent position how to apply online https ethiojobshub com ahadu bank new vacancy 10",
-   "ln": [],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-23T15:10:22.096129+00:00",
-   "tn": "sales invoicing officer maternity cover",
-   "bn": "bgi ethiopia job vacancy announcement position sales invoicing officer maternity cover job requirements the position requires a minimum of bachelor s degree in accounting and finance management marketing management business administration or related fields 0 to 1 years respective experience know how on microsoft word excel experience in cash register machines basic understanding of all relevant tax laws and regulations training and practical experience in accounting software erp preferably ax dy",
-   "ln": [
-    "basic understanding of all relevant tax laws and regulations",
-    "know how on microsoft word excel",
-    "place of work hawassa",
-    "sales invoicing officer maternity cover"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-23T16:00:37.846005+00:00",
    "tn": "junior legal officer",
@@ -5776,26 +5740,69 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T06:40:24.993259+00:00",
+   "tn": "system and cloud presales engineer",
+   "bn": "system and cloud presales engineer at synertech technology plc categories it computerscience softwareengineering location addis ababa deadline jan 12 2027 career level mid level 3 5 years experience level 3 5 years number of people required 5 requirements required qualifications and skillsbsc degree or higher in computer engineering information technology electrical engineering telecommunications cybersecurity or a related field more than two 2 years of relevant experience in enterprise servers ",
+   "ln": [
+    "at synertech technology plc",
+    "career level mid level 3 5 years",
+    "categories it computerscience softwareengineering",
+    "number of people required 5",
+    "system and cloud presales engineer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T06:40:24.993259+00:00",
+   "tn": "new jobs by standard insurance share company jobs opportunity dec 28 2026",
+   "bn": "new jobs by standard insurance share company jobs opportunity dec 28 2026 position 1 engineer ii position 2 claims officer ii position 3 senior legal officer how to apply https elelanjobs com job standard insurance share company jobs opportunity dec 28 2026 closing date january 05 2027",
+   "ln": [
+    "claims officer ii",
+    "closing date january 05 2027",
+    "engineer ii",
+    "senior legal officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-28T06:40:24.993259+00:00",
+   "tn": "new jobs by nib insurance company jobs opportunity dec 28 2026",
+   "bn": "new jobs by nib insurance company jobs opportunity dec 28 2026 1 corporate clients claims division head 2 senior ethics risk and compliance officer 3 senior senior auditor education bsc degree in banking insurance or management or accounting finance or economics or statistics business management or mathematics or related fields location addis ababa how to apply https elelanjobs com job nib insurance company jobs opportunity dec 28 2026 closing date january 01 2027",
+   "ln": [
+    "closing date january 01 2027",
+    "corporate clients claims division head",
+    "senior ethics risk and compliance officer",
+    "senior senior auditor"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T06:30:35.594055+00:00",
-  "ethiojobsofficial": "2026-12-28T06:30:35.594055+00:00",
-  "ethreporterjobs": "2026-12-28T06:30:35.594055+00:00",
-  "freelance_ethio": "2026-12-28T06:30:35.594055+00:00",
-  "geezjobs_ethiopia": "2026-12-28T06:30:35.594055+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T06:30:35.594055+00:00",
-  "Ethiojobs2000": "2026-12-28T06:30:35.594055+00:00",
-  "Ethiojobshubs": "2026-12-28T06:30:35.594055+00:00",
-  "ethio_job_vacancy1": "2026-12-28T06:30:35.594055+00:00",
-  "sera7": "2026-12-28T06:30:35.594055+00:00",
-  "vacancyforallethio": "2026-12-28T06:30:35.594055+00:00",
-  "josad_software": "2026-12-28T06:30:35.594055+00:00",
-  "michujobs": "2026-12-28T06:30:35.594055+00:00",
-  "ngojobethiopia": "2026-12-28T06:30:35.594055+00:00",
-  "ngovacancy": "2026-12-28T06:30:35.594055+00:00",
-  "vacancy3": "2026-12-28T06:30:35.594055+00:00",
-  "melat_nigussie_16": "2026-12-28T06:30:35.594055+00:00"
+  "etcareersjobs": "2026-12-28T06:40:24.993259+00:00",
+  "ethiojobsofficial": "2026-12-28T06:40:24.993259+00:00",
+  "ethreporterjobs": "2026-12-28T06:40:24.993259+00:00",
+  "freelance_ethio": "2026-12-28T06:40:24.993259+00:00",
+  "geezjobs_ethiopia": "2026-12-28T06:40:24.993259+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T06:40:24.993259+00:00",
+  "Ethiojobs2000": "2026-12-28T06:40:24.993259+00:00",
+  "Ethiojobshubs": "2026-12-28T06:40:24.993259+00:00",
+  "ethio_job_vacancy1": "2026-12-28T06:40:24.993259+00:00",
+  "sera7": "2026-12-28T06:40:24.993259+00:00",
+  "vacancyforallethio": "2026-12-28T06:40:24.993259+00:00",
+  "josad_software": "2026-12-28T06:40:24.993259+00:00",
+  "michujobs": "2026-12-28T06:40:24.993259+00:00",
+  "ngojobethiopia": "2026-12-28T06:40:24.993259+00:00",
+  "ngovacancy": "2026-12-28T06:40:24.993259+00:00",
+  "vacancy3": "2026-12-28T06:40:24.993259+00:00",
+  "melat_nigussie_16": "2026-12-28T06:40:24.993259+00:00"
  },
  "alerted": {},
  "live": [
@@ -24386,6 +24393,84 @@
    "pl": "Addis Ababa",
    "tg": "#Legal #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 320,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "System and Cloud Presales Engineer",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 973,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "System and Cloud Presales Engineer",
+   "em": "Synertech Technology PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 834,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "[ New ] Jobs by Standard Insurance Share Company | Jobs Opportunity Dec 28 | 2026",
+   "em": "Standard Insurance Share Company",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 974,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "[ New ] Jobs by Standard Insurance Share Company | Jobs Opportunity Dec 28 | 2026",
+   "em": "Standard Insurance Share Company",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 835,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Nib Insurance Company | Jobs Opportunity Dec 28 | 2026",
+   "em": "Nib Insurance Company",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "Ethiojobshubs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 975,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Nib Insurance Company | Jobs Opportunity Dec 28 | 2026",
+   "em": "Nib Insurance Company",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "Ethiojobshubs",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
