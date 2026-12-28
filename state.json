@@ -3,7 +3,7 @@
   "etcareersjobs": 3763,
   "ethiojobsofficial": 19212,
   "ethreporterjobs": 4096,
-  "freelance_ethio": 110135,
+  "freelance_ethio": 110136,
   "geezjobs_ethiopia": 26825,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T08:10:26.165140+00:00",
-   "tn": "telecom engineer on behalf of our client",
-   "bn": "telecom engineer on behalf of our client at talent search ethiojobs categories engineering location addis ababa ethiopia deadline jan 24 2027 career level mid level 3 5 years experience level 5 8 years number of people required 1 requirements educational qualificationbachelor s degree in electrical engineering telecommunications engineering or a closely related field from a recognized institution work experienceapproximately 5 years of relevant technical experience in telecommunications engineer",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level mid level 3 5 years",
-    "categories engineering",
-    "number of people required 1",
-    "telecom engineer on behalf of our client"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T08:10:26.165140+00:00",
    "tn": "graphics design",
@@ -5819,26 +5804,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T10:20:20.090044+00:00",
+   "tn": "juice bar burger kitchen chef associate all rounder",
+   "bn": "job title juice bar burger kitchen chef associate all rounder job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 25th 2027 description job vacancy position juice bar burger kitchen chef associate all rounder location figa noah real estate area addis ababa employment type full time working hours 9 00 am 8 00 pm number of see the original post for full details",
+   "ln": [
+    "employment type full time",
+    "job type on site permanent full time",
+    "juice bar burger kitchen chef associate all rounder",
+    "number of see the original post for full details",
+    "working hours 9 00 am 8 00 pm"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T10:10:29.191451+00:00",
-  "ethiojobsofficial": "2026-12-28T10:10:29.191451+00:00",
-  "ethreporterjobs": "2026-12-28T10:10:29.191451+00:00",
-  "freelance_ethio": "2026-12-28T10:10:29.191451+00:00",
-  "geezjobs_ethiopia": "2026-12-28T10:10:29.191451+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T10:10:29.191451+00:00",
-  "Ethiojobs2000": "2026-12-28T10:10:29.191451+00:00",
-  "Ethiojobshubs": "2026-12-28T10:10:29.191451+00:00",
-  "ethio_job_vacancy1": "2026-12-28T10:10:29.191451+00:00",
-  "sera7": "2026-12-28T10:10:29.191451+00:00",
-  "vacancyforallethio": "2026-12-28T10:10:29.191451+00:00",
-  "josad_software": "2026-12-28T10:10:29.191451+00:00",
-  "michujobs": "2026-12-28T10:10:29.191451+00:00",
-  "ngojobethiopia": "2026-12-28T10:10:29.191451+00:00",
-  "ngovacancy": "2026-12-28T10:10:29.191451+00:00",
-  "vacancy3": "2026-12-28T10:10:29.191451+00:00",
-  "melat_nigussie_16": "2026-12-28T10:10:29.191451+00:00"
+  "etcareersjobs": "2026-12-28T10:20:20.090044+00:00",
+  "ethiojobsofficial": "2026-12-28T10:20:20.090044+00:00",
+  "ethreporterjobs": "2026-12-28T10:20:20.090044+00:00",
+  "freelance_ethio": "2026-12-28T10:20:20.090044+00:00",
+  "geezjobs_ethiopia": "2026-12-28T10:20:20.090044+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T10:20:20.090044+00:00",
+  "Ethiojobs2000": "2026-12-28T10:20:20.090044+00:00",
+  "Ethiojobshubs": "2026-12-28T10:20:20.090044+00:00",
+  "ethio_job_vacancy1": "2026-12-28T10:20:20.090044+00:00",
+  "sera7": "2026-12-28T10:20:20.090044+00:00",
+  "vacancyforallethio": "2026-12-28T10:20:20.090044+00:00",
+  "josad_software": "2026-12-28T10:20:20.090044+00:00",
+  "michujobs": "2026-12-28T10:20:20.090044+00:00",
+  "ngojobethiopia": "2026-12-28T10:20:20.090044+00:00",
+  "ngovacancy": "2026-12-28T10:20:20.090044+00:00",
+  "vacancy3": "2026-12-28T10:20:20.090044+00:00",
+  "melat_nigussie_16": "2026-12-28T10:20:20.090044+00:00"
  },
  "alerted": {},
  "live": [
@@ -25835,6 +25835,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 122,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Juice Bar & Burger Kitchen chef (Associate) (All-Rounder)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1029,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Juice Bar & Burger Kitchen chef (Associate) (All-Rounder)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
