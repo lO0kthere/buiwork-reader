@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3765,
+  "etcareersjobs": 3767,
   "ethiojobsofficial": 19239,
   "ethreporterjobs": 4097,
   "freelance_ethio": 110182,
@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
   "Ethiojobshubs": 34005,
-  "ethio_job_vacancy1": 23101,
+  "ethio_job_vacancy1": 23102,
   "sera7": 28901,
   "vacancyforallethio": 14700,
   "josad_software": 5949,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T13:00:33.167819+00:00",
-   "tn": "regional cso cbo capacity strengthening trainers coaches",
-   "bn": "regional cso cbo capacity strengthening trainers coaches at nexus 4 empowerment and development categories automotive location addis ababa harar deadline jan 17 2027 career level senior 5 8 years number of people required 2 requirements required qualifications and experience4 1 development sector practical coaching experienceminimum 7 years of relevant professional experience in the development sector preferably working in rural and peri urban areas of ethiopia substantial practical experience i",
-   "ln": [
-    "at nexus 4 empowerment and development",
-    "career level senior 5 8 years",
-    "categories automotive",
-    "number of people required 2",
-    "regional cso cbo capacity strengthening trainers coaches"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-24T13:10:22.315247+00:00",
-   "tn": "marketing and operations manager",
-   "bn": "job title marketing and operations manager job type on site permanent full time work location addis ababa ethiopia salary compensation 45 000 etb monthly deadline december 30th 2026 description vacancy announcement position operations marketing manager salary etb 45 000 gross per month experience minimum 5 years location addis ababa educational qualification bachelor s degree in ma see the original post for full details",
-   "ln": [
-    "job title marketing and operations manager",
-    "job type on site permanent full time",
-    "operations marketing manager"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T13:10:22.315247+00:00",
    "tn": "mining engineer",
@@ -5771,26 +5743,50 @@
    "ct": [],
    "src": "sera7",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-28T17:10:25.948615+00:00",
+   "tn": "united nations uneca finance assistant g 6",
+   "bn": "united nations uneca finance assistant g 6 the united nations economic commission for africa is recruiting a finance assistant to support accounting financial management budgeting and loan administration location addis ababa experience 7 years 5 years with a first level university degree or higher education high school diploma or equivalent deadline january 26 2027 apply see details https etcareers com jobs finance assistant g 6 c705e1fe",
+   "ln": [
+    "united nations uneca finance assistant g 6"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-28T17:10:25.948615+00:00",
+   "tn": "",
+   "bn": "deadline 2027 01 04 coca cola excited to invite qualified candidates who are prepared to work with passion position 1 people and culture specialist position 2 packaging engineer position 3 cooler technician how to apply online https ethiojobshub com coca cola beverages africa vacancy 10",
+   "ln": [
+    "cooler technician",
+    "packaging engineer",
+    "people and culture specialist"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T16:50:26.805931+00:00",
-  "ethiojobsofficial": "2026-12-28T16:50:26.805931+00:00",
-  "ethreporterjobs": "2026-12-28T16:50:26.805931+00:00",
-  "freelance_ethio": "2026-12-28T16:50:26.805931+00:00",
-  "geezjobs_ethiopia": "2026-12-28T16:50:26.805931+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T16:50:26.805931+00:00",
-  "Ethiojobs2000": "2026-12-28T16:50:26.805931+00:00",
-  "Ethiojobshubs": "2026-12-28T16:50:26.805931+00:00",
-  "ethio_job_vacancy1": "2026-12-28T16:50:26.805931+00:00",
-  "sera7": "2026-12-28T16:50:26.805931+00:00",
-  "vacancyforallethio": "2026-12-28T16:50:26.805931+00:00",
-  "josad_software": "2026-12-28T16:50:26.805931+00:00",
-  "michujobs": "2026-12-28T16:50:26.805931+00:00",
-  "ngojobethiopia": "2026-12-28T16:50:26.805931+00:00",
-  "ngovacancy": "2026-12-28T16:50:26.805931+00:00",
-  "vacancy3": "2026-12-28T16:50:26.805931+00:00",
-  "melat_nigussie_16": "2026-12-28T16:50:26.805931+00:00"
+  "etcareersjobs": "2026-12-28T17:10:25.948615+00:00",
+  "ethiojobsofficial": "2026-12-28T17:10:25.948615+00:00",
+  "ethreporterjobs": "2026-12-28T17:10:25.948615+00:00",
+  "freelance_ethio": "2026-12-28T17:10:25.948615+00:00",
+  "geezjobs_ethiopia": "2026-12-28T17:10:25.948615+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T17:10:25.948615+00:00",
+  "Ethiojobs2000": "2026-12-28T17:10:25.948615+00:00",
+  "Ethiojobshubs": "2026-12-28T17:10:25.948615+00:00",
+  "ethio_job_vacancy1": "2026-12-28T17:10:25.948615+00:00",
+  "sera7": "2026-12-28T17:10:25.948615+00:00",
+  "vacancyforallethio": "2026-12-28T17:10:25.948615+00:00",
+  "josad_software": "2026-12-28T17:10:25.948615+00:00",
+  "michujobs": "2026-12-28T17:10:25.948615+00:00",
+  "ngojobethiopia": "2026-12-28T17:10:25.948615+00:00",
+  "ngovacancy": "2026-12-28T17:10:25.948615+00:00",
+  "vacancy3": "2026-12-28T17:10:25.948615+00:00",
+  "melat_nigussie_16": "2026-12-28T17:10:25.948615+00:00"
  },
  "alerted": {},
  "live": [
@@ -27607,6 +27603,32 @@
    "sc": "sera7",
    "pd": "28 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 162,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "United Nations (UNECA) – Finance Assistant, G-6",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#UN #Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1100,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "United Nations (UNECA) – Finance Assistant, G-6",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#UN #Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
