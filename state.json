@@ -1,6 +1,6 @@
 {
  "last_id": {
-  "etcareersjobs": 3762,
+  "etcareersjobs": 3763,
   "ethiojobsofficial": 19209,
   "ethreporterjobs": 4096,
   "freelance_ethio": 110135,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T07:30:25.419048+00:00",
-   "tn": "call center operator research assistant",
-   "bn": "job title call center operator research assistant job type remote permanent full time work location from anywhere remote in ethiopia salary compensation 20 000 etb monthly deadline january 21st 2027 description we are looking for a highly motivated professional and detail oriented individual to join our team as a call center operator research assistant fluent english is a must for this position candid see the original post for full details",
-   "ln": [
-    "candid see the original post for full details",
-    "fluent english is a must for this position",
-    "job title call center operator research assistant",
-    "job type remote permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T07:30:25.419048+00:00",
    "tn": "senior manager child protection ending violence against children",
@@ -5815,26 +5801,35 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-28T09:50:26.252550+00:00",
+   "tn": "gasha microfinance institution 7 job vacancies 2026",
+   "bn": "gasha microfinance institution 7 job vacancies 2026 gasha microfinance is recruiting for finance accounting customer service management and administrative positions location addis ababa adama bishoftu and weliso deadline january 1 2027 apply see details https etcareers com jobs gasha microfinance job vacancies multiple positions ab5eede8",
+   "ln": [],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-28T09:40:23.489877+00:00",
-  "ethiojobsofficial": "2026-12-28T09:40:23.489877+00:00",
-  "ethreporterjobs": "2026-12-28T09:40:23.489877+00:00",
-  "freelance_ethio": "2026-12-28T09:40:23.489877+00:00",
-  "geezjobs_ethiopia": "2026-12-28T09:40:23.489877+00:00",
-  "Ethiojob1Vacancy": "2026-12-28T09:40:23.489877+00:00",
-  "Ethiojobs2000": "2026-12-28T09:40:23.489877+00:00",
-  "Ethiojobshubs": "2026-12-28T09:40:23.489877+00:00",
-  "ethio_job_vacancy1": "2026-12-28T09:40:23.489877+00:00",
-  "sera7": "2026-12-28T09:40:23.489877+00:00",
-  "vacancyforallethio": "2026-12-28T09:40:23.489877+00:00",
-  "josad_software": "2026-12-28T09:40:23.489877+00:00",
-  "michujobs": "2026-12-28T09:40:23.489877+00:00",
-  "ngojobethiopia": "2026-12-28T09:40:23.489877+00:00",
-  "ngovacancy": "2026-12-28T09:40:23.489877+00:00",
-  "vacancy3": "2026-12-28T09:40:23.489877+00:00",
-  "melat_nigussie_16": "2026-12-28T09:40:23.489877+00:00"
+  "etcareersjobs": "2026-12-28T09:50:26.252550+00:00",
+  "ethiojobsofficial": "2026-12-28T09:50:26.252550+00:00",
+  "ethreporterjobs": "2026-12-28T09:50:26.252550+00:00",
+  "freelance_ethio": "2026-12-28T09:50:26.252550+00:00",
+  "geezjobs_ethiopia": "2026-12-28T09:50:26.252550+00:00",
+  "Ethiojob1Vacancy": "2026-12-28T09:50:26.252550+00:00",
+  "Ethiojobs2000": "2026-12-28T09:50:26.252550+00:00",
+  "Ethiojobshubs": "2026-12-28T09:50:26.252550+00:00",
+  "ethio_job_vacancy1": "2026-12-28T09:50:26.252550+00:00",
+  "sera7": "2026-12-28T09:50:26.252550+00:00",
+  "vacancyforallethio": "2026-12-28T09:50:26.252550+00:00",
+  "josad_software": "2026-12-28T09:50:26.252550+00:00",
+  "michujobs": "2026-12-28T09:50:26.252550+00:00",
+  "ngojobethiopia": "2026-12-28T09:50:26.252550+00:00",
+  "ngovacancy": "2026-12-28T09:50:26.252550+00:00",
+  "vacancy3": "2026-12-28T09:50:26.252550+00:00",
+  "melat_nigussie_16": "2026-12-28T09:50:26.252550+00:00"
  },
  "alerted": {},
  "live": [
@@ -25725,6 +25720,32 @@
    "pl": "Others, Ethiopia",
    "tg": "#Sales #Ethiopia",
    "sc": "freelance_ethio",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 860,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Gasha Microfinance Institution – 7 Job Vacancies | 2026",
+   "em": "Gasha Microfinance Institution",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "28 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1025,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Gasha Microfinance Institution – 7 Job Vacancies | 2026",
+   "em": "Gasha Microfinance Institution",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "etcareersjobs",
    "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   }
