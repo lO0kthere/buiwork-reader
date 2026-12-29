@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
-  "Ethiojobshubs": 34012,
+  "Ethiojobshubs": 34013,
   "ethio_job_vacancy1": 23116,
   "sera7": 28909,
   "vacancyforallethio": 14720,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2918
  },
  "posted": [
-  {
-   "t": "2026-12-26T07:40:27.072332+00:00",
-   "tn": "cctv camera control room operator",
-   "bn": "0 edomias international plc closing date dec 31 2027 position cctv camera control room operator qualification bsc in computer science it computer engineering ict and related fields of study experience 0 year not required how to apply online https ethiojobshub com edomias international vacancy 2",
-   "ln": [
-    "0 edomias international plc",
-    "cctv camera control room operator",
-    "closing date dec 31 2027"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-26T08:10:19.978526+00:00",
    "tn": "retail sales associate",
@@ -5775,26 +5762,37 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T18:40:22.256845+00:00",
+   "tn": "20 fresh graduates jobs by tigat sacco jobs opportunity dec 29 2026",
+   "bn": "20 fresh graduates jobs by tigat sacco jobs opportunity dec 29 2026 ba degree or diploma in marketing management business administration management economics accounting or other related fields number of people required 20 how to apply https elelanjobs com job jobs by tigat sacco 2 deadline january 3th 2027",
+   "ln": [
+    "number of people required 20"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T18:30:52.933587+00:00",
-  "ethiojobsofficial": "2026-12-29T18:30:52.933587+00:00",
-  "ethreporterjobs": "2026-12-29T18:30:52.933587+00:00",
-  "freelance_ethio": "2026-12-29T18:30:52.933587+00:00",
-  "geezjobs_ethiopia": "2026-12-29T18:30:52.933587+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T18:30:52.933587+00:00",
-  "Ethiojobs2000": "2026-12-29T18:30:52.933587+00:00",
-  "Ethiojobshubs": "2026-12-29T18:30:52.933587+00:00",
-  "ethio_job_vacancy1": "2026-12-29T18:30:52.933587+00:00",
-  "sera7": "2026-12-29T18:30:52.933587+00:00",
-  "vacancyforallethio": "2026-12-29T18:30:52.933587+00:00",
-  "josad_software": "2026-12-29T18:30:52.933587+00:00",
-  "michujobs": "2026-12-29T18:30:52.933587+00:00",
-  "ngojobethiopia": "2026-12-29T18:30:52.933587+00:00",
-  "ngovacancy": "2026-12-29T18:30:52.933587+00:00",
-  "vacancy3": "2026-12-29T18:30:52.933587+00:00",
-  "melat_nigussie_16": "2026-12-29T18:30:52.933587+00:00"
+  "etcareersjobs": "2026-12-29T18:40:22.256845+00:00",
+  "ethiojobsofficial": "2026-12-29T18:40:22.256845+00:00",
+  "ethreporterjobs": "2026-12-29T18:40:22.256845+00:00",
+  "freelance_ethio": "2026-12-29T18:40:22.256845+00:00",
+  "geezjobs_ethiopia": "2026-12-29T18:40:22.256845+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T18:40:22.256845+00:00",
+  "Ethiojobs2000": "2026-12-29T18:40:22.256845+00:00",
+  "Ethiojobshubs": "2026-12-29T18:40:22.256845+00:00",
+  "ethio_job_vacancy1": "2026-12-29T18:40:22.256845+00:00",
+  "sera7": "2026-12-29T18:40:22.256845+00:00",
+  "vacancyforallethio": "2026-12-29T18:40:22.256845+00:00",
+  "josad_software": "2026-12-29T18:40:22.256845+00:00",
+  "michujobs": "2026-12-29T18:40:22.256845+00:00",
+  "ngojobethiopia": "2026-12-29T18:40:22.256845+00:00",
+  "ngovacancy": "2026-12-29T18:40:22.256845+00:00",
+  "vacancy3": "2026-12-29T18:40:22.256845+00:00",
+  "melat_nigussie_16": "2026-12-29T18:40:22.256845+00:00"
  },
  "alerted": {},
  "live": [
@@ -30261,6 +30259,32 @@
    "pl": "Addis Ababa",
    "tg": "#Legal #AddisAbaba",
    "sc": "vacancy3",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 996,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ 20 Fresh Graduates ] Jobs by Tigat SACCO | Jobs Opportunity Dec 29 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1262,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ 20 Fresh Graduates ] Jobs by Tigat SACCO | Jobs Opportunity Dec 29 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
   }
