@@ -1,17 +1,17 @@
 {
  "last_id": {
   "etcareersjobs": 3767,
-  "ethiojobsofficial": 19276,
+  "ethiojobsofficial": 19277,
   "ethreporterjobs": 4098,
-  "freelance_ethio": 110222,
-  "geezjobs_ethiopia": 26837,
+  "freelance_ethio": 110226,
+  "geezjobs_ethiopia": 26838,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34011,
   "ethio_job_vacancy1": 23107,
-  "sera7": 28907,
+  "sera7": 28909,
   "vacancyforallethio": 14707,
-  "josad_software": 5949,
+  "josad_software": 5950,
   "michujobs": 8325,
   "ngojobethiopia": 1323,
   "ngovacancy": 28,
@@ -19,79 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-25T09:10:41.283845+00:00",
-   "tn": "group head of digital growth and commercialization",
-   "bn": "group head of digital growth and commercialization at adil corporate group categories business administration businessdevelopment customerservice development projectmanagement economics location addis ababa deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements 3 required qualificationsbachelor s or master s degree in one of the following fields marketing management business administration or management economics international business or international relati",
-   "ln": [
-    "at adil corporate group",
-    "career level senior 5 8 years",
-    "categories business administration businessdevelopment customerservice development projectmanagement economics",
-    "group head of digital growth and commercialization",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T09:20:22.821801+00:00",
-   "tn": "senior banking business officer",
-   "bn": "senior banking business officer at zamzam bank categories accounting finance business administration management location nekemet deadline dec 31 2026 career level mid level 3 5 years number of people required 1 requirements minimum qualification experienceeducational qualificationbachelor s degree in business administration management or related fields work experience3 years in banking with at least 2 years at officer level in a similar role required competencies transaction authorization regula",
-   "ln": [
-    "at zamzam bank",
-    "career level mid level 3 5 years",
-    "categories accounting finance business administration management",
-    "number of people required 1",
-    "regulatory compliance",
-    "senior banking business officer",
-    "transaction authorization"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T09:20:22.821801+00:00",
-   "tn": "chef",
-   "bn": "chef at hidar coffee mahlet melese categories hotel hospitality location addis ababa deadline jan 06 2027 career level junior level 1 3 years number of people required 6 requirements job requirements minimum of 2 years of relevant work experience as a chef diploma or certificate in culinary arts food preparation or a related field is an advantage",
-   "ln": [
-    "at hidar coffee mahlet melese",
-    "career level junior level 1 3 years",
-    "number of people required 6"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-25T09:20:22.821801+00:00",
-   "tn": "pattern maker fashion designer",
-   "bn": "job title pattern maker fashion designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description pattern making tailoring 5 pattern cutting fitting finishing see the original post for full details",
-   "ln": [
-    "job title pattern maker fashion designer",
-    "job type on site permanent full time",
-    "pattern making tailoring 5"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-25T09:40:25.759420+00:00",
-   "tn": "graphics designer and marketing officer",
-   "bn": "graphics designer and marketing officer at dana machinery equipment categories businessdevelopment location addis ababa deadline jan 25 2027 career level mid level 3 5 years number of people required 1 requirements bachelor s degree in marketing business or a related field proven experience in sales and marketing with a minimum of x years in a similar role strong interpersonal and communication skills creativity and the ability to think outside the box for marketing campaigns proficiency in digi",
-   "ln": [
-    "at dana machinery equipment",
-    "career level mid level 3 5 years",
-    "categories businessdevelopment",
-    "graphics designer and marketing officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T09:40:25.759420+00:00",
    "tn": "trainee banker",
@@ -5780,26 +5707,112 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T09:10:38.935540+00:00",
+   "tn": "marketing officer",
+   "bn": "marketing officer at yonathan bt plc categories fmcg manufacturing location addis ababa winget deadline jan 10 2027 career level entry level fresh graduate experience level 0 1 years number of people required 5 requirements required qualificationeducation experiencebachelor s degree in marketing business administration management or related fields minimum 0 3 years of relevant marketing experience preferably in furniture manufacturing gypsum or retail businesses",
+   "ln": [
+    "at yonathan bt plc",
+    "career level entry level fresh graduate",
+    "categories fmcg manufacturing",
+    "marketing officer",
+    "number of people required 5"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T09:10:38.935540+00:00",
+   "tn": "it officer",
+   "bn": "job title it officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description we are looking for a motivated and fast learning it officer to support the company s day to day it operations and data management the role involves maintaining computers networks and systems suppor see the original post for full details addislife real estate plc verified company",
+   "ln": [
+    "addislife real estate plc",
+    "job title it officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T09:10:38.935540+00:00",
+   "tn": "biomedical engineer laboratory equipment sales",
+   "bn": "job title biomedical engineer laboratory equipment sales job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 12th 2027 description main role and responsibilities promote and sell laboratory analyzers reagents identify potential customers and develop new business opportunities coordinate with technical tea see the original post for full details lab york trading plc verified company",
+   "ln": [
+    "identify potential customers and develop new business opportunities",
+    "job title biomedical engineer laboratory equipment sales",
+    "job type on site permanent full time",
+    "lab york trading plc",
+    "main role and responsibilities",
+    "promote and sell laboratory analyzers reagents"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T09:10:38.935540+00:00",
+   "tn": "salesperson beauty products",
+   "bn": "job title salesperson beauty products job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline january 5th 2027 description salesperson beauty products call 0911540494 requirements bachelor s in marketing management or related field beauty retail sales experience strong communication confident advising women call see the original post for full details haileab seifu retail shops verified company",
+   "ln": [
+    "applicants needed female",
+    "bachelor s in marketing management or related field",
+    "call 0911540494",
+    "call see the original post for full details",
+    "haileab seifu retail shops",
+    "job title salesperson beauty products",
+    "job type on site permanent full time",
+    "salesperson beauty products",
+    "strong communication confident advising women"
+   ],
+   "ct": [
+    "911540494"
+   ],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T09:10:38.935540+00:00",
+   "tn": "we re hiring heritage resort dire dawa",
+   "bn": "we re hiring heritage resort dire dawa east african holding eah 1 personal assistant to the managing director ethiojobs net job z7a2ltaxwz pa to md executive administrative assistant 2 resident manager director of operations ethiojobs net job hhrgsmdeas resident manager director of operations 3 human resource manager ethiojobs net job 0x2tcqjnay human resource manager 4 director of sales marketing and public relations ethiojobs net job md4zybesy9 director of sales marketing and public relations ",
+   "ln": [
+    "chief engineer",
+    "director of sales marketing and public relations",
+    "east african holding eah",
+    "ethiojobs net job 0x2tcqjnay human resource manager",
+    "ethiojobs net job hhrgsmdeas resident manager director of operations",
+    "ethiojobs net job v0sj5k08u5 financial controller",
+    "human resource manager",
+    "personal assistant to the managing director",
+    "place of work dire dawa ethiopia",
+    "resident manager director of operations",
+    "we re hiring heritage resort dire dawa"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T09:00:30.272373+00:00",
-  "ethiojobsofficial": "2026-12-29T09:00:30.272373+00:00",
-  "ethreporterjobs": "2026-12-29T09:00:30.272373+00:00",
-  "freelance_ethio": "2026-12-29T09:00:30.272373+00:00",
-  "geezjobs_ethiopia": "2026-12-29T09:00:30.272373+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T09:00:30.272373+00:00",
-  "Ethiojobs2000": "2026-12-29T09:00:30.272373+00:00",
-  "Ethiojobshubs": "2026-12-29T09:00:30.272373+00:00",
-  "ethio_job_vacancy1": "2026-12-29T09:00:30.272373+00:00",
-  "sera7": "2026-12-29T09:00:30.272373+00:00",
-  "vacancyforallethio": "2026-12-29T09:00:30.272373+00:00",
-  "josad_software": "2026-12-29T09:00:30.272373+00:00",
-  "michujobs": "2026-12-29T09:00:30.272373+00:00",
-  "ngojobethiopia": "2026-12-29T09:00:30.272373+00:00",
-  "ngovacancy": "2026-12-29T09:00:30.272373+00:00",
-  "vacancy3": "2026-12-29T09:00:30.272373+00:00",
-  "melat_nigussie_16": "2026-12-29T09:00:30.272373+00:00"
+  "etcareersjobs": "2026-12-29T09:10:38.935540+00:00",
+  "ethiojobsofficial": "2026-12-29T09:10:38.935540+00:00",
+  "ethreporterjobs": "2026-12-29T09:10:38.935540+00:00",
+  "freelance_ethio": "2026-12-29T09:10:38.935540+00:00",
+  "geezjobs_ethiopia": "2026-12-29T09:10:38.935540+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T09:10:38.935540+00:00",
+  "Ethiojobs2000": "2026-12-29T09:10:38.935540+00:00",
+  "Ethiojobshubs": "2026-12-29T09:10:38.935540+00:00",
+  "ethio_job_vacancy1": "2026-12-29T09:10:38.935540+00:00",
+  "sera7": "2026-12-29T09:10:38.935540+00:00",
+  "vacancyforallethio": "2026-12-29T09:10:38.935540+00:00",
+  "josad_software": "2026-12-29T09:10:38.935540+00:00",
+  "michujobs": "2026-12-29T09:10:38.935540+00:00",
+  "ngojobethiopia": "2026-12-29T09:10:38.935540+00:00",
+  "ngovacancy": "2026-12-29T09:10:38.935540+00:00",
+  "vacancy3": "2026-12-29T09:10:38.935540+00:00",
+  "melat_nigussie_16": "2026-12-29T09:10:38.935540+00:00"
  },
  "alerted": {},
  "live": [
@@ -28134,6 +28147,136 @@
    "pl": "Addis Ababa",
    "tg": "#CustomerService #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 953,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Marketing Officer",
+   "em": "Yonathan BT PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1173,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Marketing Officer",
+   "em": "Yonathan BT PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 365,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "IT Officer",
+   "em": "Addislife Real Estate PLC",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1174,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "IT Officer",
+   "em": "Addislife Real Estate PLC",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 366,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Biomedical Engineer/ Laboratory Equipment Sales",
+   "em": "LAB YORK TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1175,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Biomedical Engineer/ Laboratory Equipment Sales",
+   "em": "LAB YORK TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 954,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Salesperson (Beauty Products)",
+   "em": "Haileab seifu Retail shops",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1176,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Salesperson (Beauty Products)",
+   "em": "Haileab seifu Retail shops",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 955,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "#We're Hiring | Heritage Resort, Dire Dawa",
+   "em": "",
+   "pl": "Dire Dawa",
+   "tg": "#Marketing #DireDawa",
+   "sc": "sera7",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1177,
+   "k": "text",
+   "dl": "2027-01-21",
+   "ti": "#We're Hiring | Heritage Resort, Dire Dawa",
+   "em": "",
+   "pl": "Dire Dawa",
+   "tg": "#Marketing #DireDawa",
+   "sc": "sera7",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
   }
