@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3768,
-  "ethiojobsofficial": 19305,
+  "ethiojobsofficial": 19318,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110239,
-  "geezjobs_ethiopia": 26843,
+  "freelance_ethio": 110240,
+  "geezjobs_ethiopia": 26847,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34012,
@@ -19,67 +19,6 @@
   "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T13:10:25.486191+00:00",
-   "tn": "east african trading house plc vacancy",
-   "bn": "east african trading house plc vacancy deadline december 31 2026 east african trading house eath is ethiopia s foremost and wide spread distribution and wholesaler of fast moving consumer goods fmcg position 1 call center officer inside sales lead qualification position 2 senior sales marketing manager position 3 digital content marketing manager position 4 inventory record controller position 5 sales representative apartments commercial shops position 6 sales supervisor how to apply online http",
-   "ln": [
-    "digital content marketing manager",
-    "inventory record controller",
-    "sales representative apartments commercial shops",
-    "sales supervisor",
-    "senior sales marketing manager"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T13:30:39.198766+00:00",
-   "tn": "digital marketing officer",
-   "bn": "digital marketing officer at medanit it solution categories sales marketing location addis ababa deadline jan 25 2027 career level junior level 1 3 years number of people required 1 requirements",
-   "ln": [
-    "at medanit it solution",
-    "career level junior level 1 3 years",
-    "categories sales marketing",
-    "digital marketing officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T13:50:27.666798+00:00",
-   "tn": "secretary",
-   "bn": "job title secretary job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description we are hiring secretary full time organized confident and ready to grow we want to hear from you location aastu addis ababa candidates must live near aastu your role be the heart of our offi see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title secretary",
-    "job type on site permanent full time",
-    "secretary full time",
-    "we are hiring",
-    "your role"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T13:50:27.666798+00:00",
-   "tn": "emergency and critical care medicine specialist",
-   "bn": "emergency and critical care medicine specialist company lancet general hospital employment fulltime internship place of work addis ababa deadline date january 08 2027 14 days left job summary the emergency and critical care medicine specialist will provide advanced medical care to patients with life threatening emergencies and critical illnesses the specialist will lead emergency assessment resuscitation stabilization and intensive care management perform advanced medical procedures coordinate m",
-   "ln": [
-    "emergency and critical care medicine specialist",
-    "employment fulltime internship",
-    "job summary",
-    "place of work addis ababa",
-    "specialty certificate in emergency and critical care medicine"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
   {
    "t": "2026-12-25T14:00:28.714765+00:00",
    "tn": "invitation for consultancy service",
@@ -5789,26 +5728,84 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:20:26.758130+00:00",
+   "tn": "administrative assistant",
+   "bn": "administrative assistant at manufacturing import and export categories admin secretarial clerical socialsciences communityservice location addis ababa deadline jan 15 2027 career level junior level 1 3 years number of people required 1 requirements requirements qualifications experience 2 to 3 years of proven experience in an administrative assistant or office support role education bachelor degree secretarial science and office management in business administration and related filed tech savvy ",
+   "ln": [
+    "administrative assistant",
+    "at manufacturing import and export",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical socialsciences communityservice",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:20:26.758130+00:00",
+   "tn": "senior geologist",
+   "bn": "senior geologist at gsg mining plc categories environment naturalresource location addis ababa deadline dec 31 2026 career level executive vp director experience level 8 12 years number of people required 1 requirements candidate requirementseducational qualificationbachelor s degree in geology applied geology or a closely related discipline from a recognized institution master s degree in geology economic geology or mineral exploration is an advantage professional experienceat least 7 years of ",
+   "ln": [
+    "at gsg mining plc",
+    "career level executive vp director",
+    "categories environment naturalresource",
+    "number of people required 1",
+    "senior geologist"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:20:26.758130+00:00",
+   "tn": "junior architect interior design",
+   "bn": "job title junior architect interior design job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description junior architect interior design company inclusive design inclusive design is looking for a creative and motivated junior architect to join our team fresh graduates are encouraged to apply main r see the original post for full details",
+   "ln": [
+    "job title junior architect interior design",
+    "job type on site permanent full time",
+    "junior architect interior design",
+    "main r see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T12:20:26.758130+00:00",
+   "tn": "hr and admin division head",
+   "bn": "hr and admin division head company cobuilt solutions employment fulltime permanent place of work jimma deadline date january 13 2027 15 days left job summary the hr officer will be responsible for developing and implementing human resource policies and procedures overseeing recruitment and employee management processes and maintaining positive employee relations educational requirements bachelor s degree in human resources business administration or a related field work experience 3 5 years of r",
+   "ln": [
+    "employment fulltime permanent",
+    "hr and admin division head",
+    "job summary",
+    "place of work jimma"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T12:00:34.853173+00:00",
-  "ethiojobsofficial": "2026-12-29T12:00:34.853173+00:00",
-  "ethreporterjobs": "2026-12-29T12:00:34.853173+00:00",
-  "freelance_ethio": "2026-12-29T12:00:34.853173+00:00",
-  "geezjobs_ethiopia": "2026-12-29T12:00:34.853173+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T12:00:34.853173+00:00",
-  "Ethiojobs2000": "2026-12-29T12:00:34.853173+00:00",
-  "Ethiojobshubs": "2026-12-29T12:00:34.853173+00:00",
-  "ethio_job_vacancy1": "2026-12-29T12:00:34.853173+00:00",
-  "sera7": "2026-12-29T12:00:34.853173+00:00",
-  "vacancyforallethio": "2026-12-29T12:00:34.853173+00:00",
-  "josad_software": "2026-12-29T12:00:34.853173+00:00",
-  "michujobs": "2026-12-29T12:00:34.853173+00:00",
-  "ngojobethiopia": "2026-12-29T12:00:34.853173+00:00",
-  "ngovacancy": "2026-12-29T12:00:34.853173+00:00",
-  "vacancy3": "2026-12-29T12:00:34.853173+00:00",
-  "melat_nigussie_16": "2026-12-29T12:00:34.853173+00:00"
+  "etcareersjobs": "2026-12-29T12:20:26.758130+00:00",
+  "ethiojobsofficial": "2026-12-29T12:20:26.758130+00:00",
+  "ethreporterjobs": "2026-12-29T12:20:26.758130+00:00",
+  "freelance_ethio": "2026-12-29T12:20:26.758130+00:00",
+  "geezjobs_ethiopia": "2026-12-29T12:20:26.758130+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T12:20:26.758130+00:00",
+  "Ethiojobs2000": "2026-12-29T12:20:26.758130+00:00",
+  "Ethiojobshubs": "2026-12-29T12:20:26.758130+00:00",
+  "ethio_job_vacancy1": "2026-12-29T12:20:26.758130+00:00",
+  "sera7": "2026-12-29T12:20:26.758130+00:00",
+  "vacancyforallethio": "2026-12-29T12:20:26.758130+00:00",
+  "josad_software": "2026-12-29T12:20:26.758130+00:00",
+  "michujobs": "2026-12-29T12:20:26.758130+00:00",
+  "ngojobethiopia": "2026-12-29T12:20:26.758130+00:00",
+  "ngovacancy": "2026-12-29T12:20:26.758130+00:00",
+  "vacancy3": "2026-12-29T12:20:26.758130+00:00",
+  "melat_nigussie_16": "2026-12-29T12:20:26.758130+00:00"
  },
  "alerted": {},
  "live": [
@@ -29053,6 +29050,110 @@
    "pl": "Addis Ababa",
    "tg": "#HR #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 973,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Administrative Assistant",
+   "em": "Manufacturing Import and Export",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1215,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Administrative Assistant",
+   "em": "Manufacturing Import and Export",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 974,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "SENIOR GEOLOGIST",
+   "em": "GSG MINING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1216,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "SENIOR GEOLOGIST",
+   "em": "GSG MINING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 379,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "junior Architect /interior design",
+   "em": "Inclusive Design",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1217,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "junior Architect /interior design",
+   "em": "Inclusive Design",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 975,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "HR And Admin Division Head",
+   "em": "Cobuilt Solutions",
+   "pl": "Jimma",
+   "tg": "#HR #Jimma",
+   "sc": "geezjobs_ethiopia",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1218,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "HR And Admin Division Head",
+   "em": "Cobuilt Solutions",
+   "pl": "Jimma",
+   "tg": "#HR #Jimma",
+   "sc": "geezjobs_ethiopia",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
   }
