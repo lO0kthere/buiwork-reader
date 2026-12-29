@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3768,
-  "ethiojobsofficial": 19318,
+  "ethiojobsofficial": 19319,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110240,
+  "freelance_ethio": 110243,
   "geezjobs_ethiopia": 26847,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,53 +19,6 @@
   "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T14:00:28.714765+00:00",
-   "tn": "invitation for consultancy service",
-   "bn": "invitation for consultancy service at health poverty action t a health limited categories consultancy training development projectmanagement location addis ababa deadline jan 15 2027 career level senior 5 8 years number of people required 1 requirements interested consultants are encouraged to review the terms of reference tor carefully and ensure that their applications meet the specified requirements term of reference https docs google com document d 1jklaxbr5bnr1 lse pjr6xrqjh 6dnqz edit usp ",
-   "ln": [
-    "at health poverty action t a health limited",
-    "career level senior 5 8 years",
-    "categories consultancy training development projectmanagement",
-    "invitation for consultancy service",
-    "number of people required 1"
-   ],
-   "ct": [
-    "553400691"
-   ],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-25T14:00:28.714765+00:00",
-   "tn": "head of monitoring evaluation accountability and learning meal",
-   "bn": "head of monitoring evaluation accountability and learning meal at catholic caritas ethiopia harar categories naturalsciences socialsciences communityservice location dire dawa deadline dec 31 2026 career level senior executive c level number of people required 1 requirements required qualifications and experience education bachelor s or master s degree in monitoring and evaluation statistics development studies economics social sciences project management research methods or a related field addi",
-   "ln": [
-    "at catholic caritas ethiopia harar",
-    "career level senior executive c level",
-    "categories naturalsciences socialsciences communityservice",
-    "head of monitoring evaluation accountability and learning meal",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "junior customer service officer",
-   "bn": "junior customer service officer at awash capital s c categories accounting finance economics location addis ababa deadline jan 02 2027 career level mid level 3 5 years number of people required 1 requirements qualifications requirementsbachelor s degree in economics accounting business administration finance or a related field 3 years of experience in a customer service role preferably in the financial services brokerage or investment banking sector cisi introduction to securities and investment",
-   "ln": [
-    "at awash capital s c",
-    "career level mid level 3 5 years",
-    "categories accounting finance economics",
-    "junior customer service officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T14:20:40.877586+00:00",
    "tn": "at awash capital s c",
@@ -5786,26 +5739,71 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:30:42.541086+00:00",
+   "tn": "procurement officer",
+   "bn": "procurement officer at gsg mining plc categories logistics transport supplychain warehouse distribution location addis ababa deadline dec 31 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements candidate requirementseducational qualificationbachelor s degree in procurement and supply chain management logistics business administration management or a related field from a recognized institution relevant professional certification or postgraduate",
+   "ln": [
+    "at gsg mining plc",
+    "career level mid level 3 5 years",
+    "categories logistics transport supplychain warehouse distribution",
+    "number of people required 1",
+    "procurement officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:30:42.541086+00:00",
+   "tn": "it and office support",
+   "bn": "job title it and office support job type on site permanent full time work location addis ababa ethiopia salary compensation 8000 etb monthly deadline january 8th 2027 description it and office support good it skills working on adobe photoshop illustrator video editing word excel experience in customer support on sales and printing works working time 2 30 1 00 ex see the original post for full details forward trading plc verified company",
+   "ln": [
+    "ex see the original post for full details",
+    "forward trading plc",
+    "it and office support",
+    "job title it and office support",
+    "job type on site permanent full time",
+    "working time 2 30 1 00"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T12:30:42.541086+00:00",
+   "tn": "interior designer",
+   "bn": "job title interior designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description develop design concepts mood boards and thematic presentations that align with client vision deep understanding of design principles develop tailored space plans concept visuals technical d see the original post for full details wb interior verified company",
+   "ln": [
+    "deep understanding of design principles",
+    "job title interior designer",
+    "job type on site permanent full time",
+    "wb interior"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T12:20:26.758130+00:00",
-  "ethiojobsofficial": "2026-12-29T12:20:26.758130+00:00",
-  "ethreporterjobs": "2026-12-29T12:20:26.758130+00:00",
-  "freelance_ethio": "2026-12-29T12:20:26.758130+00:00",
-  "geezjobs_ethiopia": "2026-12-29T12:20:26.758130+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T12:20:26.758130+00:00",
-  "Ethiojobs2000": "2026-12-29T12:20:26.758130+00:00",
-  "Ethiojobshubs": "2026-12-29T12:20:26.758130+00:00",
-  "ethio_job_vacancy1": "2026-12-29T12:20:26.758130+00:00",
-  "sera7": "2026-12-29T12:20:26.758130+00:00",
-  "vacancyforallethio": "2026-12-29T12:20:26.758130+00:00",
-  "josad_software": "2026-12-29T12:20:26.758130+00:00",
-  "michujobs": "2026-12-29T12:20:26.758130+00:00",
-  "ngojobethiopia": "2026-12-29T12:20:26.758130+00:00",
-  "ngovacancy": "2026-12-29T12:20:26.758130+00:00",
-  "vacancy3": "2026-12-29T12:20:26.758130+00:00",
-  "melat_nigussie_16": "2026-12-29T12:20:26.758130+00:00"
+  "etcareersjobs": "2026-12-29T12:30:42.541086+00:00",
+  "ethiojobsofficial": "2026-12-29T12:30:42.541086+00:00",
+  "ethreporterjobs": "2026-12-29T12:30:42.541086+00:00",
+  "freelance_ethio": "2026-12-29T12:30:42.541086+00:00",
+  "geezjobs_ethiopia": "2026-12-29T12:30:42.541086+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T12:30:42.541086+00:00",
+  "Ethiojobs2000": "2026-12-29T12:30:42.541086+00:00",
+  "Ethiojobshubs": "2026-12-29T12:30:42.541086+00:00",
+  "ethio_job_vacancy1": "2026-12-29T12:30:42.541086+00:00",
+  "sera7": "2026-12-29T12:30:42.541086+00:00",
+  "vacancyforallethio": "2026-12-29T12:30:42.541086+00:00",
+  "josad_software": "2026-12-29T12:30:42.541086+00:00",
+  "michujobs": "2026-12-29T12:30:42.541086+00:00",
+  "ngojobethiopia": "2026-12-29T12:30:42.541086+00:00",
+  "ngovacancy": "2026-12-29T12:30:42.541086+00:00",
+  "vacancy3": "2026-12-29T12:30:42.541086+00:00",
+  "melat_nigussie_16": "2026-12-29T12:30:42.541086+00:00"
  },
  "alerted": {},
  "live": [
@@ -29156,6 +29154,84 @@
    "sc": "geezjobs_ethiopia",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 976,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "PROCUREMENT OFFICER",
+   "em": "GSG MINING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1219,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "PROCUREMENT OFFICER",
+   "em": "GSG MINING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 380,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "IT and Office Support",
+   "em": "Forward Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1220,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "IT and Office Support",
+   "em": "Forward Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 381,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Interior Designer",
+   "em": "wb interior",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1221,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Interior Designer",
+   "em": "wb interior",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
