@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3767,
-  "ethiojobsofficial": 19288,
+  "ethiojobsofficial": 19292,
   "ethreporterjobs": 4098,
   "freelance_ethio": 110229,
-  "geezjobs_ethiopia": 26839,
+  "geezjobs_ethiopia": 26840,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34012,
-  "ethio_job_vacancy1": 23107,
+  "ethio_job_vacancy1": 23108,
   "sera7": 28909,
   "vacancyforallethio": 14707,
   "josad_software": 5950,
@@ -16,69 +16,9 @@
   "ngojobethiopia": 1323,
   "ngovacancy": 28,
   "vacancy3": 23197,
-  "melat_nigussie_16": 2914
+  "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T11:40:27.698394+00:00",
-   "tn": "medical sales engineer",
-   "bn": "medical sales engineer at gms trading one member plc categories healthcare pharmaceutical location addis ababa deadline jan 25 2027 career level junior level 1 3 years number of people required 3 requirements 3 educational qualification experiencebsc degree in biomedical engineering biomedical technology or a related field minimum 2 years of relevant experience in medical equipment sales or technical sales experience in tender preparation and medical equipment procurement knowledge of import pro",
-   "ln": [
-    "at gms trading one member plc",
-    "career level junior level 1 3 years",
-    "categories healthcare pharmaceutical",
-    "medical sales engineer",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-25T11:40:27.698394+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description merchandise accounting transportation accounting import cost build up anage daily financial transactions and bookkeeping prepare payment vouchers receipts and financial records monitor income see the original post for full details merdian trading plc verified company",
-   "ln": [
-    "anage daily financial transactions and bookkeeping",
-    "import cost build up",
-    "job title accountant",
-    "job type on site permanent full time",
-    "merchandise accounting",
-    "merdian trading plc",
-    "monitor income see the original post for full details",
-    "prepare payment vouchers receipts and financial records",
-    "transportation accounting"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T11:40:27.698394+00:00",
-   "tn": "sales representative tele mart app",
-   "bn": "job title sales representative tele mart app job type remote contractual work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description about the role we are looking for a motivated sales representative to help grow the tele mart app your primary focus will be finding active merchants who currently sell on telegram introducing them see the original post for full details",
-   "ln": [
-    "about the role",
-    "job title sales representative tele mart app",
-    "job type remote contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T11:40:27.698394+00:00",
-   "tn": "it officer",
-   "bn": "job title it officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description job vacancy it officer company dil sacco work location addis ababa job summary dil sacco is looking for a motivated and responsible it officer to provide technical support maintain computer system see the original post for full details verified company",
-   "ln": [
-    "job summary",
-    "job title it officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-25T11:50:36.043629+00:00",
    "tn": "finance and investment manager",
@@ -5778,26 +5718,85 @@
    ],
    "src": "melat_nigussie_16",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-29T09:40:22.336427+00:00",
+   "tn": "civil construction supervisor",
+   "bn": "civil construction supervisor at ethal aluminum manufacturing categories engineering naturalsciences location tulefa and debre birhan deadline jan 04 2027 career level mid level 3 5 years number of people required 1 requirements qualification experience diploma or bachelor s degree in civil engineering minimum 3 years of relevant experience in civil construction proficiency in autocad is mandatory knowledge of civil drawings construction methods and quantity estimation working knowledge of micro",
+   "ln": [
+    "at ethal aluminum manufacturing",
+    "career level mid level 3 5 years",
+    "categories engineering naturalsciences",
+    "civil construction supervisor",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T09:40:22.336427+00:00",
+   "tn": "request for proposals rfp",
+   "bn": "request for proposals rfp at hanns r neumann stiftung hrns categories consultancy training location addis ababa deadline jan 08 2027 career level executive vp director number of people required 1 requirements 3 minimum eligibilityvalid renewed aabe professional practice certificate renewed trade business licence tin and vat certificates at least five years experience auditing international ngos in ethiopia including sida funded or comparable bilateral eu funded assignments qualified audit partne",
+   "ln": [
+    "at hanns r neumann stiftung hrns",
+    "career level executive vp director",
+    "categories consultancy training",
+    "number of people required 1",
+    "request for proposals rfp"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-29T09:40:22.336427+00:00",
+   "tn": "social media manager videographer video editor",
+   "bn": "social media manager videographer video editor at zg industrial automation categories communications media journalism location addis abeba deadline jan 29 2027 career level junior level 1 3 years number of people required 1 requirements requirementsexperience in videography and video editing good knowledge of social media platforms creativity and ability to work independently interest in engineering and manufacturing is an advantage location addis ababaemployment full time on sitesalary negotiab",
+   "ln": [
+    "at zg industrial automation",
+    "career level junior level 1 3 years",
+    "categories communications media journalism",
+    "number of people required 1",
+    "social media manager videographer video editor"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T09:40:22.336427+00:00",
+   "tn": "coordinator",
+   "bn": "ifh engineering plc job title coordinator job type on site permanent full time work location addis ababa ethiopia language english mandatory salary monthly carrer level any degree description we are looking for energetic passionate and good communication skill handles daily work plans how to apply online",
+   "ln": [
+    "ifh engineering plc",
+    "job title coordinator",
+    "job type on site permanent full",
+    "language english mandatory"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T09:30:30.193313+00:00",
-  "ethiojobsofficial": "2026-12-29T09:30:30.193313+00:00",
-  "ethreporterjobs": "2026-12-29T09:30:30.193313+00:00",
-  "freelance_ethio": "2026-12-29T09:30:30.193313+00:00",
-  "geezjobs_ethiopia": "2026-12-29T09:30:30.193313+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T09:30:30.193313+00:00",
-  "Ethiojobs2000": "2026-12-29T09:30:30.193313+00:00",
-  "Ethiojobshubs": "2026-12-29T09:30:30.193313+00:00",
-  "ethio_job_vacancy1": "2026-12-29T09:30:30.193313+00:00",
-  "sera7": "2026-12-29T09:30:30.193313+00:00",
-  "vacancyforallethio": "2026-12-29T09:30:30.193313+00:00",
-  "josad_software": "2026-12-29T09:30:30.193313+00:00",
-  "michujobs": "2026-12-29T09:30:30.193313+00:00",
-  "ngojobethiopia": "2026-12-29T09:30:30.193313+00:00",
-  "ngovacancy": "2026-12-29T09:30:30.193313+00:00",
-  "vacancy3": "2026-12-29T09:30:30.193313+00:00",
-  "melat_nigussie_16": "2026-12-29T09:30:30.193313+00:00"
+  "etcareersjobs": "2026-12-29T09:40:22.336427+00:00",
+  "ethiojobsofficial": "2026-12-29T09:40:22.336427+00:00",
+  "ethreporterjobs": "2026-12-29T09:40:22.336427+00:00",
+  "freelance_ethio": "2026-12-29T09:40:22.336427+00:00",
+  "geezjobs_ethiopia": "2026-12-29T09:40:22.336427+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T09:40:22.336427+00:00",
+  "Ethiojobs2000": "2026-12-29T09:40:22.336427+00:00",
+  "Ethiojobshubs": "2026-12-29T09:40:22.336427+00:00",
+  "ethio_job_vacancy1": "2026-12-29T09:40:22.336427+00:00",
+  "sera7": "2026-12-29T09:40:22.336427+00:00",
+  "vacancyforallethio": "2026-12-29T09:40:22.336427+00:00",
+  "josad_software": "2026-12-29T09:40:22.336427+00:00",
+  "michujobs": "2026-12-29T09:40:22.336427+00:00",
+  "ngojobethiopia": "2026-12-29T09:40:22.336427+00:00",
+  "ngovacancy": "2026-12-29T09:40:22.336427+00:00",
+  "vacancy3": "2026-12-29T09:40:22.336427+00:00",
+  "melat_nigussie_16": "2026-12-29T09:40:22.336427+00:00"
  },
  "alerted": {},
  "live": [
@@ -28573,6 +28572,84 @@
    "em": "SunShine Construction",
    "pl": "Addis Ababa",
    "tg": "#Engineering #Mechanic #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 372,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Civil Construction Supervisor",
+   "em": "Ethal Aluminum Manufacturing",
+   "pl": "Debre Birhan",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1193,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Civil Construction Supervisor",
+   "em": "Ethal Aluminum Manufacturing",
+   "pl": "Debre Birhan",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 167,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "REQUEST FOR PROPOSALS (RFP)",
+   "em": "Hanns R. Neumann Stiftung (HRNS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1194,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "REQUEST FOR PROPOSALS (RFP)",
+   "em": "Hanns R. Neumann Stiftung (HRNS)",
+   "pl": "Addis Ababa",
+   "tg": "#NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 373,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Social Media Manager, Videographer & Video Editor",
+   "em": "ZG Industrial Automation",
+   "pl": "Addis Ababa",
+   "tg": "#Media #Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1195,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Social Media Manager, Videographer & Video Editor",
+   "em": "ZG Industrial Automation",
+   "pl": "Addis Ababa",
+   "tg": "#Media #Marketing #AddisAbaba",
    "sc": "ethiojobsofficial",
    "pd": "29 Dec 2026",
    "f": "@buiwork_tech"
