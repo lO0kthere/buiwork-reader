@@ -13,27 +13,12 @@
   "vacancyforallethio": 14707,
   "josad_software": 5949,
   "michujobs": 8325,
-  "ngojobethiopia": 1322,
+  "ngojobethiopia": 1323,
   "ngovacancy": 28,
   "vacancy3": 23197,
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-25T09:00:27.449133+00:00",
-   "tn": "junior environmental health safety officer",
-   "bn": "junior environmental health safety officer at ethiopian construction works corporation ecwc categories environment naturalresource location addis ababa deadline dec 31 2026 career level entry level fresh graduate number of people required 1 requirements junior environmental health safety officer",
-   "ln": [
-    "at ethiopian construction works corporation ecwc",
-    "career level entry level fresh graduate",
-    "categories environment naturalresource",
-    "junior environmental health safety officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-25T09:00:27.449133+00:00",
    "tn": "operational effectiveness evaluation of community based tb",
@@ -5785,26 +5770,39 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T08:30:24.915883+00:00",
+   "tn": "job m e specialist giz",
+   "bn": "job m e specialist giz addis ababa travel to ethiopia somalia sudan deadline jan 1 2027 full time until apr 30 2030 senior 7 yrs m e meal in intl development lead m e systems for fgm prev program advise teams manage data coordinate evaluations master s preferred m e econ stats fluent english somali french arabic plus apply motivation letter cv",
+   "ln": [
+    "addis ababa travel to ethiopia somalia sudan",
+    "job m e specialist giz",
+    "senior 7 yrs m e meal in intl development"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T08:20:26.804323+00:00",
-  "ethiojobsofficial": "2026-12-29T08:20:26.804323+00:00",
-  "ethreporterjobs": "2026-12-29T08:20:26.804323+00:00",
-  "freelance_ethio": "2026-12-29T08:20:26.804323+00:00",
-  "geezjobs_ethiopia": "2026-12-29T08:20:26.804323+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T08:20:26.804323+00:00",
-  "Ethiojobs2000": "2026-12-29T08:20:26.804323+00:00",
-  "Ethiojobshubs": "2026-12-29T08:20:26.804323+00:00",
-  "ethio_job_vacancy1": "2026-12-29T08:20:26.804323+00:00",
-  "sera7": "2026-12-29T08:20:26.804323+00:00",
-  "vacancyforallethio": "2026-12-29T08:20:26.804323+00:00",
-  "josad_software": "2026-12-29T08:20:26.804323+00:00",
-  "michujobs": "2026-12-29T08:20:26.804323+00:00",
-  "ngojobethiopia": "2026-12-29T08:20:26.804323+00:00",
-  "ngovacancy": "2026-12-29T08:20:26.804323+00:00",
-  "vacancy3": "2026-12-29T08:20:26.804323+00:00",
-  "melat_nigussie_16": "2026-12-29T08:20:26.804323+00:00"
+  "etcareersjobs": "2026-12-29T08:30:24.915883+00:00",
+  "ethiojobsofficial": "2026-12-29T08:30:24.915883+00:00",
+  "ethreporterjobs": "2026-12-29T08:30:24.915883+00:00",
+  "freelance_ethio": "2026-12-29T08:30:24.915883+00:00",
+  "geezjobs_ethiopia": "2026-12-29T08:30:24.915883+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T08:30:24.915883+00:00",
+  "Ethiojobs2000": "2026-12-29T08:30:24.915883+00:00",
+  "Ethiojobshubs": "2026-12-29T08:30:24.915883+00:00",
+  "ethio_job_vacancy1": "2026-12-29T08:30:24.915883+00:00",
+  "sera7": "2026-12-29T08:30:24.915883+00:00",
+  "vacancyforallethio": "2026-12-29T08:30:24.915883+00:00",
+  "josad_software": "2026-12-29T08:30:24.915883+00:00",
+  "michujobs": "2026-12-29T08:30:24.915883+00:00",
+  "ngojobethiopia": "2026-12-29T08:30:24.915883+00:00",
+  "ngovacancy": "2026-12-29T08:30:24.915883+00:00",
+  "vacancy3": "2026-12-29T08:30:24.915883+00:00",
+  "melat_nigussie_16": "2026-12-29T08:30:24.915883+00:00"
  },
  "alerted": {},
  "live": [
@@ -28011,6 +28009,32 @@
    "sc": "vacancyforallethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 165,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Job: M&E Specialist (GIZ)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#MEAL #NGO #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1168,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Job: M&E Specialist (GIZ)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#MEAL #NGO #AddisAbaba",
+   "sc": "Ngojobethiopia",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
