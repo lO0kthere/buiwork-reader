@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
-  "Ethiojobshubs": 34013,
+  "Ethiojobshubs": 34014,
   "ethio_job_vacancy1": 23116,
   "sera7": 28909,
   "vacancyforallethio": 14720,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2918
  },
  "posted": [
-  {
-   "t": "2026-12-26T08:10:19.978526+00:00",
-   "tn": "retail sales associate",
-   "bn": "retail sales associate at kihan trading plc categories sales marketing location addis ababa deadline dec 31 2026 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements requirements and qualificationsgood english communication skills speaking and writing are required excellent communication and interpersonal skills friendly confident presentable and customer oriented personality strong interest in sales fashion and footwear responsible punctual org",
-   "ln": [
-    "at kihan trading plc",
-    "career level junior level 1 3 years",
-    "categories sales marketing",
-    "number of people required 2",
-    "retail sales associate"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T08:10:19.978526+00:00",
    "tn": "sales officer",
@@ -5773,26 +5758,35 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T18:50:23.936154+00:00",
+   "tn": "new jobs by zemen insurance jobs opportunity dec 29 2026",
+   "bn": "new jobs by zemen insurance jobs opportunity dec 29 2026 ba bsc in automotive mechanical engineering business administration or related fields llb degree in law or related fields how to apply https elelanjobs com job zemen insurance jobs opportunity dec 29 2026 deadline january 1th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T18:40:22.256845+00:00",
-  "ethiojobsofficial": "2026-12-29T18:40:22.256845+00:00",
-  "ethreporterjobs": "2026-12-29T18:40:22.256845+00:00",
-  "freelance_ethio": "2026-12-29T18:40:22.256845+00:00",
-  "geezjobs_ethiopia": "2026-12-29T18:40:22.256845+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T18:40:22.256845+00:00",
-  "Ethiojobs2000": "2026-12-29T18:40:22.256845+00:00",
-  "Ethiojobshubs": "2026-12-29T18:40:22.256845+00:00",
-  "ethio_job_vacancy1": "2026-12-29T18:40:22.256845+00:00",
-  "sera7": "2026-12-29T18:40:22.256845+00:00",
-  "vacancyforallethio": "2026-12-29T18:40:22.256845+00:00",
-  "josad_software": "2026-12-29T18:40:22.256845+00:00",
-  "michujobs": "2026-12-29T18:40:22.256845+00:00",
-  "ngojobethiopia": "2026-12-29T18:40:22.256845+00:00",
-  "ngovacancy": "2026-12-29T18:40:22.256845+00:00",
-  "vacancy3": "2026-12-29T18:40:22.256845+00:00",
-  "melat_nigussie_16": "2026-12-29T18:40:22.256845+00:00"
+  "etcareersjobs": "2026-12-29T18:50:23.936154+00:00",
+  "ethiojobsofficial": "2026-12-29T18:50:23.936154+00:00",
+  "ethreporterjobs": "2026-12-29T18:50:23.936154+00:00",
+  "freelance_ethio": "2026-12-29T18:50:23.936154+00:00",
+  "geezjobs_ethiopia": "2026-12-29T18:50:23.936154+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T18:50:23.936154+00:00",
+  "Ethiojobs2000": "2026-12-29T18:50:23.936154+00:00",
+  "Ethiojobshubs": "2026-12-29T18:50:23.936154+00:00",
+  "ethio_job_vacancy1": "2026-12-29T18:50:23.936154+00:00",
+  "sera7": "2026-12-29T18:50:23.936154+00:00",
+  "vacancyforallethio": "2026-12-29T18:50:23.936154+00:00",
+  "josad_software": "2026-12-29T18:50:23.936154+00:00",
+  "michujobs": "2026-12-29T18:50:23.936154+00:00",
+  "ngojobethiopia": "2026-12-29T18:50:23.936154+00:00",
+  "ngovacancy": "2026-12-29T18:50:23.936154+00:00",
+  "vacancy3": "2026-12-29T18:50:23.936154+00:00",
+  "melat_nigussie_16": "2026-12-29T18:50:23.936154+00:00"
  },
  "alerted": {},
  "live": [
@@ -30284,6 +30278,32 @@
    "em": "",
    "pl": "",
    "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 997,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Zemen Insurance | Jobs Opportunity Dec 29 | 2026",
+   "em": "Zemen Insurance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1263,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "[ New ] Jobs by Zemen Insurance | Jobs Opportunity Dec 29 | 2026",
+   "em": "Zemen Insurance",
+   "pl": "",
+   "tg": "#Finance",
    "sc": "Ethiojobshubs",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
