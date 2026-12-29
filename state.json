@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3768,
-  "ethiojobsofficial": 19319,
+  "ethiojobsofficial": 19320,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110243,
+  "freelance_ethio": 110244,
   "geezjobs_ethiopia": 26847,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34012,
   "ethio_job_vacancy1": 23111,
   "sera7": 28909,
-  "vacancyforallethio": 14709,
+  "vacancyforallethio": 14710,
   "josad_software": 5952,
   "michujobs": 8325,
   "ngojobethiopia": 1324,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "at awash capital s c",
-   "bn": "at awash capital s c categories sales marketing location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements qualificationsbachelor s degree in marketing business administration public relations digital marketing journalism graphic design or a related field professional certification in marketing digital marketing communications or business development is an advantage minimum 4 years of relevant experience in marketing digital marketing communi",
-   "ln": [
-    "at awash capital s c",
-    "career level senior 5 8 years",
-    "categories sales marketing",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "agriculture officer assistant",
-   "bn": "agriculture officer assistant at cesvi categories agriculture location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements requirementsessential requirementsdiploma or degree in agriculture agronomy crop production agricultural extension or a related field at least five years of relevant experience in agriculture extension or rural development field activities practical knowledge of crop production and community mobilization ability to facilita",
-   "ln": [
-    "agriculture officer assistant",
-    "at cesvi",
-    "career level senior 5 8 years",
-    "categories agriculture",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "field data collector data entry delivery platform",
-   "bn": "job title field data collector data entry delivery platform job type hybrid contractual work location others ethiopia salary compensation 5000 etb monthly deadline january 8th 2027 description what you ll do visit restaurants pharmacies and groceries in person and record details on paper capture opening closing hours all vendors plus item availability times restaurants record see the original post for full details gereb technologies plc verified company",
-   "ln": [
-    "gereb technologies plc",
-    "job title field data collector data entry delivery platform",
-    "job type hybrid contractual",
-    "record see the original post for full details",
-    "what you ll do"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-25T14:20:40.877586+00:00",
    "tn": "sales representative",
@@ -5784,26 +5740,69 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T12:40:26.235792+00:00",
+   "tn": "nutrition officer",
+   "bn": "nutrition officer at rural agency for community development and assistance categories environment naturalresource healthcare naturalsciences location bambasi refugee camp deadline jan 08 2027 career level senior 5 8 years number of people required 1 requirements any other duties as assigned by the line supervisor key requirements for the positiona degree in nutrition and health with solid experience background in nutrition at least five 5 years experience in preventive and curative nutrition ser",
+   "ln": [
+    "at rural agency for community development and assistance",
+    "career level senior 5 8 years",
+    "categories environment naturalresource healthcare naturalsciences",
+    "number of people required 1",
+    "nutrition officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-29T12:40:26.235792+00:00",
+   "tn": "operations manager for restaurant",
+   "bn": "job title operations manager for restaurant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description position summary the operations manager is the senior leader accountable for the overall performance of the restaurant as it opens to the public the role leads the public launch and then takes full r see the original post for full details modeth outsource p l c verified company",
+   "ln": [
+    "job title operations manager for restaurant",
+    "job type on site permanent full time",
+    "modeth outsource p l c"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-29T12:40:26.235792+00:00",
+   "tn": "senior macroeconomist macroeconomic modelling and forecasting",
+   "bn": "vacancy ethiopian economics association eea senior macroeconomist macroeconomic modelling and forecasting addis ababa ethiopia full time part time number required 1 salary as per the eea s pay scale attractive phd in economics or a master s degree in economics with equivalent professional experience at least 5 years of experience in macroeconomic analysis modelling and or forecasting deadline january 10 2027 read more here https eea et org vacancy senior macroeconomist macroeconomic modelling an",
+   "ln": [
+    "addis ababa ethiopia",
+    "full time part time",
+    "number required 1",
+    "read more here",
+    "senior macroeconomist macroeconomic modelling and forecasting"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T12:30:42.541086+00:00",
-  "ethiojobsofficial": "2026-12-29T12:30:42.541086+00:00",
-  "ethreporterjobs": "2026-12-29T12:30:42.541086+00:00",
-  "freelance_ethio": "2026-12-29T12:30:42.541086+00:00",
-  "geezjobs_ethiopia": "2026-12-29T12:30:42.541086+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T12:30:42.541086+00:00",
-  "Ethiojobs2000": "2026-12-29T12:30:42.541086+00:00",
-  "Ethiojobshubs": "2026-12-29T12:30:42.541086+00:00",
-  "ethio_job_vacancy1": "2026-12-29T12:30:42.541086+00:00",
-  "sera7": "2026-12-29T12:30:42.541086+00:00",
-  "vacancyforallethio": "2026-12-29T12:30:42.541086+00:00",
-  "josad_software": "2026-12-29T12:30:42.541086+00:00",
-  "michujobs": "2026-12-29T12:30:42.541086+00:00",
-  "ngojobethiopia": "2026-12-29T12:30:42.541086+00:00",
-  "ngovacancy": "2026-12-29T12:30:42.541086+00:00",
-  "vacancy3": "2026-12-29T12:30:42.541086+00:00",
-  "melat_nigussie_16": "2026-12-29T12:30:42.541086+00:00"
+  "etcareersjobs": "2026-12-29T12:40:26.235792+00:00",
+  "ethiojobsofficial": "2026-12-29T12:40:26.235792+00:00",
+  "ethreporterjobs": "2026-12-29T12:40:26.235792+00:00",
+  "freelance_ethio": "2026-12-29T12:40:26.235792+00:00",
+  "geezjobs_ethiopia": "2026-12-29T12:40:26.235792+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T12:40:26.235792+00:00",
+  "Ethiojobs2000": "2026-12-29T12:40:26.235792+00:00",
+  "Ethiojobshubs": "2026-12-29T12:40:26.235792+00:00",
+  "ethio_job_vacancy1": "2026-12-29T12:40:26.235792+00:00",
+  "sera7": "2026-12-29T12:40:26.235792+00:00",
+  "vacancyforallethio": "2026-12-29T12:40:26.235792+00:00",
+  "josad_software": "2026-12-29T12:40:26.235792+00:00",
+  "michujobs": "2026-12-29T12:40:26.235792+00:00",
+  "ngojobethiopia": "2026-12-29T12:40:26.235792+00:00",
+  "ngovacancy": "2026-12-29T12:40:26.235792+00:00",
+  "vacancy3": "2026-12-29T12:40:26.235792+00:00",
+  "melat_nigussie_16": "2026-12-29T12:40:26.235792+00:00"
  },
  "alerted": {},
  "live": [
@@ -29232,6 +29231,84 @@
    "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 169,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Nutrition Officer",
+   "em": "Rural Agency for Community Development and Assistance",
+   "pl": "Bambasi refugee camp",
+   "tg": "#PublicHealth #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1222,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Nutrition Officer",
+   "em": "Rural Agency for Community Development and Assistance",
+   "pl": "Bambasi refugee camp",
+   "tg": "#PublicHealth #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 141,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Operations Manager (for Restaurant)",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1223,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Operations Manager (for Restaurant)",
+   "em": "MODETH Outsource P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 977,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Macroeconomist (Macroeconomic Modelling and Forecasting)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1224,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Macroeconomist (Macroeconomic Modelling and Forecasting)",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
