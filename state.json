@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19331,
+  "ethiojobsofficial": 19333,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110249,
+  "freelance_ethio": 110250,
   "geezjobs_ethiopia": 26851,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,53 +19,6 @@
   "melat_nigussie_16": 2917
  },
  "posted": [
-  {
-   "t": "2026-12-25T16:00:31.977045+00:00",
-   "tn": "training development officer iii",
-   "bn": "training development officer iii at ethiopian engineering corporation categories humanresource recruitment location addis ababa deadline jan 08 2027 career level mid level 3 5 years number of people required 1 requirements ba in management business administration or related field of study 3 years of relevant experience",
-   "ln": [
-    "at ethiopian engineering corporation",
-    "career level mid level 3 5 years",
-    "categories humanresource recruitment",
-    "number of people required 1",
-    "training development officer iii"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T16:20:21.182729+00:00",
-   "tn": "awash capital s c 4 job vacancies",
-   "bn": "awash capital s c 4 job vacancies addis ababa full time positions 1 junior customer service officer 3 planning and research officer 4 risk management officer bachelor s master s degree position dependent deadline january 3 2027 apply see details https etcareers com jobs awash capital multiple job vacancies 2026 b54853db",
-   "ln": [
-    "addis ababa",
-    "full time positions",
-    "junior customer service officer",
-    "planning and research officer",
-    "risk management officer"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-25T17:00:28.319053+00:00",
-   "tn": "hello melat how are you",
-   "bn": "hello melat how are you we need 6 outdoor sales representatives 3 females and 3 males location piassa urael area including kazanchis 4 kilo 6 kilo urael aware kebena fel wuha every one want work around this area salary 13 500 etb net plus an attractive commission requirements and duties must achieve daily sales targets flexible working days no previous work experience required how to apply send your name and phone number via telegram henit24",
-   "ln": [
-    "4 kilo",
-    "6 kilo",
-    "every one want work around this area",
-    "fel wuha",
-    "flexible working days",
-    "hello melat how are you",
-    "must achieve daily sales targets"
-   ],
-   "ct": [],
-   "src": "melat_nigussie_16",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T17:30:26.114797+00:00",
    "tn": "digital marketer social media manager",
@@ -5773,26 +5726,69 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T13:40:27.537558+00:00",
+   "tn": "material laboratory technician level i",
+   "bn": "material laboratory technician level i at ethiopian construction works corporation ecwc categories qualityassurance location addis ababa deadline jan 05 2027 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements level 3 2 1 technical and vocational training in general mechanics auto mechanics or a related field with 0 2 4 years of work experience",
+   "ln": [
+    "at ethiopian construction works corporation ecwc",
+    "career level junior level 1 3 years",
+    "categories qualityassurance",
+    "material laboratory technician level i",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-29T13:40:27.537558+00:00",
+   "tn": "logistics intern",
+   "bn": "logistics intern at premi re urgence internationale categories logistics transport supplychain location addis ababa deadline jan 08 2027 career level junior level 1 3 years number of people required 1 requirements required qualifications and professional experienceeducationdiploma or bachelor s degree or final year student in logistics and supply chain management procurement business administration economics information technology or another relevant field language skills fluent in amharic and e",
+   "ln": [
+    "at premi re urgence internationale",
+    "career level junior level 1 3 years",
+    "categories logistics transport supplychain",
+    "logistics intern",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T13:40:27.537558+00:00",
+   "tn": "wood",
+   "bn": "job title wood job type hybrid contractual work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 24th 2027 description we are looking for 5 dedicated fast learning workers for our wood workshop we will train you in machine operation and production tasks candidates must have great attention to detail for accurate m see the original post for full details verified company",
+   "ln": [
+    "applicants needed male",
+    "job title wood",
+    "job type hybrid contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T13:30:30.120809+00:00",
-  "ethiojobsofficial": "2026-12-29T13:30:30.120809+00:00",
-  "ethreporterjobs": "2026-12-29T13:30:30.120809+00:00",
-  "freelance_ethio": "2026-12-29T13:30:30.120809+00:00",
-  "geezjobs_ethiopia": "2026-12-29T13:30:30.120809+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T13:30:30.120809+00:00",
-  "Ethiojobs2000": "2026-12-29T13:30:30.120809+00:00",
-  "Ethiojobshubs": "2026-12-29T13:30:30.120809+00:00",
-  "ethio_job_vacancy1": "2026-12-29T13:30:30.120809+00:00",
-  "sera7": "2026-12-29T13:30:30.120809+00:00",
-  "vacancyforallethio": "2026-12-29T13:30:30.120809+00:00",
-  "josad_software": "2026-12-29T13:30:30.120809+00:00",
-  "michujobs": "2026-12-29T13:30:30.120809+00:00",
-  "ngojobethiopia": "2026-12-29T13:30:30.120809+00:00",
-  "ngovacancy": "2026-12-29T13:30:30.120809+00:00",
-  "vacancy3": "2026-12-29T13:30:30.120809+00:00",
-  "melat_nigussie_16": "2026-12-29T13:30:30.120809+00:00"
+  "etcareersjobs": "2026-12-29T13:40:27.537558+00:00",
+  "ethiojobsofficial": "2026-12-29T13:40:27.537558+00:00",
+  "ethreporterjobs": "2026-12-29T13:40:27.537558+00:00",
+  "freelance_ethio": "2026-12-29T13:40:27.537558+00:00",
+  "geezjobs_ethiopia": "2026-12-29T13:40:27.537558+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T13:40:27.537558+00:00",
+  "Ethiojobs2000": "2026-12-29T13:40:27.537558+00:00",
+  "Ethiojobshubs": "2026-12-29T13:40:27.537558+00:00",
+  "ethio_job_vacancy1": "2026-12-29T13:40:27.537558+00:00",
+  "sera7": "2026-12-29T13:40:27.537558+00:00",
+  "vacancyforallethio": "2026-12-29T13:40:27.537558+00:00",
+  "josad_software": "2026-12-29T13:40:27.537558+00:00",
+  "michujobs": "2026-12-29T13:40:27.537558+00:00",
+  "ngojobethiopia": "2026-12-29T13:40:27.537558+00:00",
+  "ngovacancy": "2026-12-29T13:40:27.537558+00:00",
+  "vacancy3": "2026-12-29T13:40:27.537558+00:00",
+  "melat_nigussie_16": "2026-12-29T13:40:27.537558+00:00"
  },
  "alerted": {},
  "live": [
@@ -29611,6 +29607,84 @@
    "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 173,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Material Laboratory Technician Level I",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1237,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Material Laboratory Technician Level I",
+   "em": "Ethiopian Construction Works Corporation (ECWC)",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 984,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Logistics Intern",
+   "em": "Première Urgence Internationale",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1238,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Logistics Intern",
+   "em": "Première Urgence Internationale",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 143,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Wood",
+   "em": "በረከት ታደሰ የዕደጥበብ የስጦታ እቃዎች እና አርተፊሻል ጌጣጌጥ ማምረቻ",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1239,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Wood",
+   "em": "በረከት ታደሰ የዕደጥበብ የስጦታ እቃዎች እና አርተፊሻል ጌጣጌጥ ማምረቻ",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
