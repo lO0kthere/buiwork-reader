@@ -4,11 +4,11 @@
   "ethiojobsofficial": 19239,
   "ethreporterjobs": 4097,
   "freelance_ethio": 110188,
-  "geezjobs_ethiopia": 26828,
+  "geezjobs_ethiopia": 26830,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67146,
   "Ethiojobshubs": 34007,
-  "ethio_job_vacancy1": 23103,
+  "ethio_job_vacancy1": 23104,
   "sera7": 28901,
   "vacancyforallethio": 14704,
   "josad_software": 5949,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T14:10:22.200327+00:00",
-   "tn": "environmental and agro processing technology specialist",
-   "bn": "environmental and agro processing technology specialist at organization for women in self employment categories environment naturalresource naturalsciences location addis ababa deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements qualifications master s degree in environmental engineering environmental science agro processing engineering food science and technology agricultural engineering industrial engineering or a related field at least five years of rel",
-   "ln": [
-    "at organization for women in self employment",
-    "career level senior 5 8 years",
-    "categories environment naturalresource naturalsciences",
-    "environmental and agro processing technology specialist",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-24T14:40:21.356674+00:00",
    "tn": "",
@@ -5772,26 +5757,37 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T05:10:27.779923+00:00",
+   "tn": "junior sales engineer elevator and escalator",
+   "bn": "0 sintec ethiopia job vacancy deadline jan 8 2027 sintec ethiopia invites interested and competent applicants for the vacant positions position junior sales engineer elevator and escalator qualification bsc degree in mechanical engineering or related fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com sintec ethiopia vacancy",
+   "ln": [
+    "junior sales engineer elevator and escalator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T04:50:22.384421+00:00",
-  "ethiojobsofficial": "2026-12-29T04:50:22.384421+00:00",
-  "ethreporterjobs": "2026-12-29T04:50:22.384421+00:00",
-  "freelance_ethio": "2026-12-29T04:50:22.384421+00:00",
-  "geezjobs_ethiopia": "2026-12-29T04:50:22.384421+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T04:50:22.384421+00:00",
-  "Ethiojobs2000": "2026-12-29T04:50:22.384421+00:00",
-  "Ethiojobshubs": "2026-12-29T04:50:22.384421+00:00",
-  "ethio_job_vacancy1": "2026-12-29T04:50:22.384421+00:00",
-  "sera7": "2026-12-29T04:50:22.384421+00:00",
-  "vacancyforallethio": "2026-12-29T04:50:22.384421+00:00",
-  "josad_software": "2026-12-29T04:50:22.384421+00:00",
-  "michujobs": "2026-12-29T04:50:22.384421+00:00",
-  "ngojobethiopia": "2026-12-29T04:50:22.384421+00:00",
-  "ngovacancy": "2026-12-29T04:50:22.384421+00:00",
-  "vacancy3": "2026-12-29T04:50:22.384421+00:00",
-  "melat_nigussie_16": "2026-12-29T04:50:22.384421+00:00"
+  "etcareersjobs": "2026-12-29T05:10:27.779923+00:00",
+  "ethiojobsofficial": "2026-12-29T05:10:27.779923+00:00",
+  "ethreporterjobs": "2026-12-29T05:10:27.779923+00:00",
+  "freelance_ethio": "2026-12-29T05:10:27.779923+00:00",
+  "geezjobs_ethiopia": "2026-12-29T05:10:27.779923+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T05:10:27.779923+00:00",
+  "Ethiojobs2000": "2026-12-29T05:10:27.779923+00:00",
+  "Ethiojobshubs": "2026-12-29T05:10:27.779923+00:00",
+  "ethio_job_vacancy1": "2026-12-29T05:10:27.779923+00:00",
+  "sera7": "2026-12-29T05:10:27.779923+00:00",
+  "vacancyforallethio": "2026-12-29T05:10:27.779923+00:00",
+  "josad_software": "2026-12-29T05:10:27.779923+00:00",
+  "michujobs": "2026-12-29T05:10:27.779923+00:00",
+  "ngojobethiopia": "2026-12-29T05:10:27.779923+00:00",
+  "ngovacancy": "2026-12-29T05:10:27.779923+00:00",
+  "vacancy3": "2026-12-29T05:10:27.779923+00:00",
+  "melat_nigussie_16": "2026-12-29T05:10:27.779923+00:00"
  },
  "alerted": {},
  "live": [
@@ -26644,6 +26640,32 @@
    "pl": "Hawassa",
    "tg": "#Networking #Hawassa",
    "sc": "vacancyforallethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 353,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Junior Sales Engineer, Elevator and escalator",
+   "em": "Sintec Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1112,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Junior Sales Engineer, Elevator and escalator",
+   "em": "Sintec Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
    "pd": "29 Dec 2026",
    "f": "@buiwork_tech"
   }
