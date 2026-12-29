@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3767,
-  "ethiojobsofficial": 19245,
+  "ethiojobsofficial": 19246,
   "ethreporterjobs": 4098,
   "freelance_ethio": 110195,
   "geezjobs_ethiopia": 26830,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T16:10:48.006852+00:00",
-   "tn": "",
-   "bn": "deadline december 30 2026 ahadu bank would like to invite qualified candidates for the following position position 1 customer service officer ii position 2 receptionist position 3 sr treasury and fund management officer position 4 principal credit analysis appraisal officer position 5 manager partnership msme support division how to apply online https ethiojobshub com ahadu bank new vacancy 11",
-   "ln": [
-    "customer service officer ii",
-    "manager partnership msme support division",
-    "principal credit analysis appraisal officer",
-    "sr treasury and fund management officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-24T16:20:46.567455+00:00",
    "tn": "wagwago group 4 job vacancies 2026",
@@ -5790,26 +5776,41 @@
    ],
    "src": "Ethiojobs2000",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T06:30:30.570357+00:00",
+   "tn": "tax compliance accountant",
+   "bn": "tax compliance accountant at creeper categories accounting finance location kality around st gebriel church near ethio korean school addis ababa deadline jan 24 2027 career level mid level 3 5 years experience level 3 5 years number of people required 10 requirements bachelor s degree or higher in accounting finance auditing or a related field a successful candidate must be located at kality and its surroundingat least 3 years of full cycle external accounting experience in ethiopia including at",
+   "ln": [
+    "at creeper",
+    "career level mid level 3 5 years",
+    "categories accounting finance",
+    "number of people required 10",
+    "tax compliance accountant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T06:20:43.079788+00:00",
-  "ethiojobsofficial": "2026-12-29T06:20:43.079788+00:00",
-  "ethreporterjobs": "2026-12-29T06:20:43.079788+00:00",
-  "freelance_ethio": "2026-12-29T06:20:43.079788+00:00",
-  "geezjobs_ethiopia": "2026-12-29T06:20:43.079788+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T06:20:43.079788+00:00",
-  "Ethiojobs2000": "2026-12-29T06:20:43.079788+00:00",
-  "Ethiojobshubs": "2026-12-29T06:20:43.079788+00:00",
-  "ethio_job_vacancy1": "2026-12-29T06:20:43.079788+00:00",
-  "sera7": "2026-12-29T06:20:43.079788+00:00",
-  "vacancyforallethio": "2026-12-29T06:20:43.079788+00:00",
-  "josad_software": "2026-12-29T06:20:43.079788+00:00",
-  "michujobs": "2026-12-29T06:20:43.079788+00:00",
-  "ngojobethiopia": "2026-12-29T06:20:43.079788+00:00",
-  "ngovacancy": "2026-12-29T06:20:43.079788+00:00",
-  "vacancy3": "2026-12-29T06:20:43.079788+00:00",
-  "melat_nigussie_16": "2026-12-29T06:20:43.079788+00:00"
+  "etcareersjobs": "2026-12-29T06:30:30.570357+00:00",
+  "ethiojobsofficial": "2026-12-29T06:30:30.570357+00:00",
+  "ethreporterjobs": "2026-12-29T06:30:30.570357+00:00",
+  "freelance_ethio": "2026-12-29T06:30:30.570357+00:00",
+  "geezjobs_ethiopia": "2026-12-29T06:30:30.570357+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T06:30:30.570357+00:00",
+  "Ethiojobs2000": "2026-12-29T06:30:30.570357+00:00",
+  "Ethiojobshubs": "2026-12-29T06:30:30.570357+00:00",
+  "ethio_job_vacancy1": "2026-12-29T06:30:30.570357+00:00",
+  "sera7": "2026-12-29T06:30:30.570357+00:00",
+  "vacancyforallethio": "2026-12-29T06:30:30.570357+00:00",
+  "josad_software": "2026-12-29T06:30:30.570357+00:00",
+  "michujobs": "2026-12-29T06:30:30.570357+00:00",
+  "ngojobethiopia": "2026-12-29T06:30:30.570357+00:00",
+  "ngovacancy": "2026-12-29T06:30:30.570357+00:00",
+  "vacancy3": "2026-12-29T06:30:30.570357+00:00",
+  "melat_nigussie_16": "2026-12-29T06:30:30.570357+00:00"
  },
  "alerted": {},
  "live": [
@@ -26846,6 +26847,32 @@
    "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 916,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Tax compliance Accountant",
+   "em": "Creeper",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1122,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Tax compliance Accountant",
+   "em": "Creeper",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
