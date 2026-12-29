@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3767,
-  "ethiojobsofficial": 19265,
+  "ethiojobsofficial": 19270,
   "ethreporterjobs": 4098,
   "freelance_ethio": 110211,
-  "geezjobs_ethiopia": 26833,
+  "geezjobs_ethiopia": 26834,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34011,
@@ -19,65 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-25T07:40:21.219120+00:00",
-   "tn": "national aviation college job vacancy",
-   "bn": "national aviation college job vacancy deadline december 30 2026 currently the college is seeking to fill the different position with competent and energetic individual on permanent condition position 1 cashier qualifications and experience previous experience as a cashier position 2 it system administrator qualifications and experience bsc degree in computer science position 3 cooperative training finance department head qualifications accounting and finance how to apply online https ethiojobshu",
-   "ln": [
-    "accounting and finance",
-    "cooperative training finance department head",
-    "it system administrator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-25T07:50:42.075303+00:00",
-   "tn": "graphic designer print offset production",
-   "bn": "job title graphic designer print offset production job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline january 8th 2027 description we are looking for an experienced graphic designer with strong hands on skills in adobe photoshop indesign and illustrator plus practical offset printing knowledge you will take projects from init see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title graphic designer print offset production",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-25T08:00:48.039076+00:00",
-   "tn": "accountant purchaser",
-   "bn": "job title accountant purchaser job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 30th 2026 description job description accounting finance maintain accurate financial records accounting documents and transaction registers prepare verify and process payment requests invoices receipt see the original post for full details",
-   "ln": [
-    "accounting finance",
-    "applicants needed female",
-    "job description",
-    "job title accountant purchaser",
-    "job type on site permanent full time",
-    "maintain accurate financial records accounting documents and transaction registers"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T08:20:21.548398+00:00",
-   "tn": "project accountant",
-   "bn": "job title project accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description project accountant addis ababa full time with site travel ba bsc in accounting or finance 5 years accounting 2 on projects construction energy engineering or ngo ethio see the original post for full details green scene energy plc verified company",
-   "ln": [
-    "addis ababa full time with site travel",
-    "ba bsc in accounting or finance",
-    "ethio see the original post for full details",
-    "green scene energy plc",
-    "job title project accountant",
-    "job type on site permanent full time",
-    "project accountant"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T08:24:45.336416+00:00",
    "tn": "central store management",
@@ -5793,26 +5734,80 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-29T08:10:29.327969+00:00",
+   "tn": "mechanic",
+   "bn": "mechanic at ekos steel mill plc categories engineering it computerscience softwareengineering naturalsciences location dukem oromia deadline jan 02 2027 career level mid level 3 5 years requirements experience minimum 3 years of experience in the rebar steel industry qualification tvet diploma or bachelor s degree in mechanical engineering electrical engineering computer engineering industrial maintenance or a related field",
+   "ln": [
+    "at ekos steel mill plc",
+    "career level mid level 3 5 years",
+    "categories engineering it computerscience softwareengineering naturalsciences"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T08:10:29.327969+00:00",
+   "tn": "electrician",
+   "bn": "electrician at ekos steel mill plc categories engineering naturalsciences location dukem oromia deadline jan 02 2027 career level mid level 3 5 years requirements experience minimum 3 years of experience in the rebar steel industry qualification tvet diploma or bachelor s degree in electrical engineering industrial electricity or a related field",
+   "ln": [
+    "at ekos steel mill plc",
+    "career level mid level 3 5 years",
+    "categories engineering naturalsciences"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T08:10:29.327969+00:00",
+   "tn": "rolling mill adjuster",
+   "bn": "rolling mill adjuster at ekos steel mill plc categories engineering naturalsciences location dukem oromia deadline jan 02 2027 career level junior level 1 3 years requirements above 3 years experience on rolling mill fitterdiploma tvet or bachelor s degree in mechanical engineering or related field",
+   "ln": [
+    "at ekos steel mill plc",
+    "career level junior level 1 3 years",
+    "categories engineering naturalsciences",
+    "rolling mill adjuster"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T08:10:29.327969+00:00",
+   "tn": "branch business manager i for branches under addis ababa city",
+   "bn": "branch business manager i for branches under addis ababa city at dashen bank s c categories banking insurance business administration location addis ababa deadline jan 07 2027 career level senior 5 8 years number of people required 1 requirements academic and professional qualificationsbachelor degree in a business related field e g marketing management accounting management economics business administration information technology or any other equivalent fieldsexperience minimum of seven 7 years",
+   "ln": [
+    "at dashen bank s c",
+    "career level senior 5 8 years",
+    "categories banking insurance business administration",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T08:00:32.691417+00:00",
-  "ethiojobsofficial": "2026-12-29T08:00:32.691417+00:00",
-  "ethreporterjobs": "2026-12-29T08:00:32.691417+00:00",
-  "freelance_ethio": "2026-12-29T08:00:32.691417+00:00",
-  "geezjobs_ethiopia": "2026-12-29T08:00:32.691417+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T08:00:32.691417+00:00",
-  "Ethiojobs2000": "2026-12-29T08:00:32.691417+00:00",
-  "Ethiojobshubs": "2026-12-29T08:00:32.691417+00:00",
-  "ethio_job_vacancy1": "2026-12-29T08:00:32.691417+00:00",
-  "sera7": "2026-12-29T08:00:32.691417+00:00",
-  "vacancyforallethio": "2026-12-29T08:00:32.691417+00:00",
-  "josad_software": "2026-12-29T08:00:32.691417+00:00",
-  "michujobs": "2026-12-29T08:00:32.691417+00:00",
-  "ngojobethiopia": "2026-12-29T08:00:32.691417+00:00",
-  "ngovacancy": "2026-12-29T08:00:32.691417+00:00",
-  "vacancy3": "2026-12-29T08:00:32.691417+00:00",
-  "melat_nigussie_16": "2026-12-29T08:00:32.691417+00:00"
+  "etcareersjobs": "2026-12-29T08:10:29.327969+00:00",
+  "ethiojobsofficial": "2026-12-29T08:10:29.327969+00:00",
+  "ethreporterjobs": "2026-12-29T08:10:29.327969+00:00",
+  "freelance_ethio": "2026-12-29T08:10:29.327969+00:00",
+  "geezjobs_ethiopia": "2026-12-29T08:10:29.327969+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T08:10:29.327969+00:00",
+  "Ethiojobs2000": "2026-12-29T08:10:29.327969+00:00",
+  "Ethiojobshubs": "2026-12-29T08:10:29.327969+00:00",
+  "ethio_job_vacancy1": "2026-12-29T08:10:29.327969+00:00",
+  "sera7": "2026-12-29T08:10:29.327969+00:00",
+  "vacancyforallethio": "2026-12-29T08:10:29.327969+00:00",
+  "josad_software": "2026-12-29T08:10:29.327969+00:00",
+  "michujobs": "2026-12-29T08:10:29.327969+00:00",
+  "ngojobethiopia": "2026-12-29T08:10:29.327969+00:00",
+  "ngovacancy": "2026-12-29T08:10:29.327969+00:00",
+  "vacancy3": "2026-12-29T08:10:29.327969+00:00",
+  "melat_nigussie_16": "2026-12-29T08:10:29.327969+00:00"
  },
  "alerted": {},
  "live": [
@@ -27707,6 +27702,110 @@
    "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 361,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Mechanic",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1156,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Mechanic",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 362,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Electrician",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1157,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Electrician",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 363,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Rolling Mill Adjuster",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1158,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Rolling Mill Adjuster",
+   "em": "EKOS STEEL MILL Plc",
+   "pl": "Dukem",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 944,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Branch Business Manager I for Branches Under Addis Ababa City",
+   "em": "Dashen Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1159,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Branch Business Manager I for Branches Under Addis Ababa City",
+   "em": "Dashen Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
