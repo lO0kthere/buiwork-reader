@@ -10,7 +10,7 @@
   "Ethiojobshubs": 34007,
   "ethio_job_vacancy1": 23103,
   "sera7": 28901,
-  "vacancyforallethio": 14702,
+  "vacancyforallethio": 14704,
   "josad_software": 5949,
   "michujobs": 8325,
   "ngojobethiopia": 1322,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-24T14:00:33.083473+00:00",
-   "tn": "international clinical laboratories icl",
-   "bn": "international clinical laboratories icl talent development officer addis ababa qualification and work experience first degree in business administration and management and other related fields a minimum of 1 year of experience in hr area how to apply your cv and cover letter must be merged into a single pdf document any documents that are not in pdf format will be automatically rejected",
-   "ln": [
-    "addis ababa",
-    "international clinical laboratories icl",
-    "talent development officer"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-24T14:10:22.200327+00:00",
    "tn": "environmental and agro processing technology specialist",
@@ -5770,26 +5757,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-29T04:10:20.723180+00:00",
+   "tn": "ethio telecom job vacancy",
+   "bn": "ethio telecom job vacancy position 1 sales representative education ba degree or level v with coc in marketing management business administration business management management economics or accounting experience not required mandatory requirements level v coc graduated no earlier than 2022 g c age 25 or younger position 2 field operation technician fixed network division education bsc degree or level v with coc in electrical engineering computer engineering electronics and communications technol",
+   "ln": [
+    "1 sales representative",
+    "2 field operation technician fixed network division",
+    "3 field operation technician wireless network infrastructure",
+    "graduation year not before 2022 g c",
+    "level v coc mandatory"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T04:00:27.492394+00:00",
-  "ethiojobsofficial": "2026-12-29T04:00:27.492394+00:00",
-  "ethreporterjobs": "2026-12-29T04:00:27.492394+00:00",
-  "freelance_ethio": "2026-12-29T04:00:27.492394+00:00",
-  "geezjobs_ethiopia": "2026-12-29T04:00:27.492394+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T04:00:27.492394+00:00",
-  "Ethiojobs2000": "2026-12-29T04:00:27.492394+00:00",
-  "Ethiojobshubs": "2026-12-29T04:00:27.492394+00:00",
-  "ethio_job_vacancy1": "2026-12-29T04:00:27.492394+00:00",
-  "sera7": "2026-12-29T04:00:27.492394+00:00",
-  "vacancyforallethio": "2026-12-29T04:00:27.492394+00:00",
-  "josad_software": "2026-12-29T04:00:27.492394+00:00",
-  "michujobs": "2026-12-29T04:00:27.492394+00:00",
-  "ngojobethiopia": "2026-12-29T04:00:27.492394+00:00",
-  "ngovacancy": "2026-12-29T04:00:27.492394+00:00",
-  "vacancy3": "2026-12-29T04:00:27.492394+00:00",
-  "melat_nigussie_16": "2026-12-29T04:00:27.492394+00:00"
+  "etcareersjobs": "2026-12-29T04:10:20.723180+00:00",
+  "ethiojobsofficial": "2026-12-29T04:10:20.723180+00:00",
+  "ethreporterjobs": "2026-12-29T04:10:20.723180+00:00",
+  "freelance_ethio": "2026-12-29T04:10:20.723180+00:00",
+  "geezjobs_ethiopia": "2026-12-29T04:10:20.723180+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T04:10:20.723180+00:00",
+  "Ethiojobs2000": "2026-12-29T04:10:20.723180+00:00",
+  "Ethiojobshubs": "2026-12-29T04:10:20.723180+00:00",
+  "ethio_job_vacancy1": "2026-12-29T04:10:20.723180+00:00",
+  "sera7": "2026-12-29T04:10:20.723180+00:00",
+  "vacancyforallethio": "2026-12-29T04:10:20.723180+00:00",
+  "josad_software": "2026-12-29T04:10:20.723180+00:00",
+  "michujobs": "2026-12-29T04:10:20.723180+00:00",
+  "ngojobethiopia": "2026-12-29T04:10:20.723180+00:00",
+  "ngovacancy": "2026-12-29T04:10:20.723180+00:00",
+  "vacancy3": "2026-12-29T04:10:20.723180+00:00",
+  "melat_nigussie_16": "2026-12-29T04:10:20.723180+00:00"
  },
  "alerted": {},
  "live": [
@@ -26618,6 +26620,32 @@
    "sc": "freelance_ethio",
    "pd": "28 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 352,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Ethio telecom Job Vacancy",
+   "em": "Ethio telecom",
+   "pl": "Hawassa",
+   "tg": "#Networking #Hawassa",
+   "sc": "vacancyforallethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1111,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Ethio telecom Job Vacancy",
+   "em": "Ethio telecom",
+   "pl": "Hawassa",
+   "tg": "#Networking #Hawassa",
+   "sc": "vacancyforallethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
