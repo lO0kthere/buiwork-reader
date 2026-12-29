@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3768,
-  "ethiojobsofficial": 19320,
+  "ethiojobsofficial": 19321,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110244,
+  "freelance_ethio": 110246,
   "geezjobs_ethiopia": 26847,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,39 +19,6 @@
   "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "sales representative",
-   "bn": "job title sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description job description we re hiring position real estate sales representative location addis abeba ethiopia employment type full time deadline december 20 2026 about the role we are seeking ener see the original post for full details kabod property marketing verified company",
-   "ln": [
-    "about the role",
-    "employment type full time",
-    "job description",
-    "job title sales representative",
-    "job type on site permanent full time",
-    "kabod property marketing",
-    "real estate sales representative",
-    "we re hiring"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T14:20:40.877586+00:00",
-   "tn": "marketing manager",
-   "bn": "job title marketing manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description job vacancy announcement position marketing officer company bhm general trading and manufacturing plc location addis ababa ethiopia about the role we are a business engaged in garment manufacturin see the original post for full details bhm general trading plc verified company",
-   "ln": [
-    "about the role",
-    "bhm general trading plc",
-    "job title marketing manager",
-    "job type on site permanent full time",
-    "marketing officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T14:30:48.182612+00:00",
    "tn": "livestock officer",
@@ -5783,26 +5750,53 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T12:50:19.861100+00:00",
+   "tn": "senior workshop foreman",
+   "bn": "senior workshop foreman at speed meter trading plc categories engineering location addis ababa deadline jan 04 2027 career level senior 5 8 years number of people required 1 requirements required qualifications experienceeducation tvet diploma level iii iv v or bsc degree in automotive technology mechanical engineering or a related technical field experience minimum of 6 10 years of hands on automotive machinery maintenance experience including at least years in a workshop foreman or supervisory",
+   "ln": [
+    "at speed meter trading plc",
+    "career level senior 5 8 years",
+    "categories engineering",
+    "number of people required 1",
+    "senior workshop foreman"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T12:50:19.861100+00:00",
+   "tn": "pharmaceutical sales",
+   "bn": "job title pharmaceutical sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description job vacancy medroute ethiopia trading plc medroute ethiopia is hiring 2 sales representatives to join its growing team in addis ababa requirements relevant diploma or degree minimum 1 year of e see the original post for full details",
+   "ln": [
+    "job title pharmaceutical sales",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T12:40:26.235792+00:00",
-  "ethiojobsofficial": "2026-12-29T12:40:26.235792+00:00",
-  "ethreporterjobs": "2026-12-29T12:40:26.235792+00:00",
-  "freelance_ethio": "2026-12-29T12:40:26.235792+00:00",
-  "geezjobs_ethiopia": "2026-12-29T12:40:26.235792+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T12:40:26.235792+00:00",
-  "Ethiojobs2000": "2026-12-29T12:40:26.235792+00:00",
-  "Ethiojobshubs": "2026-12-29T12:40:26.235792+00:00",
-  "ethio_job_vacancy1": "2026-12-29T12:40:26.235792+00:00",
-  "sera7": "2026-12-29T12:40:26.235792+00:00",
-  "vacancyforallethio": "2026-12-29T12:40:26.235792+00:00",
-  "josad_software": "2026-12-29T12:40:26.235792+00:00",
-  "michujobs": "2026-12-29T12:40:26.235792+00:00",
-  "ngojobethiopia": "2026-12-29T12:40:26.235792+00:00",
-  "ngovacancy": "2026-12-29T12:40:26.235792+00:00",
-  "vacancy3": "2026-12-29T12:40:26.235792+00:00",
-  "melat_nigussie_16": "2026-12-29T12:40:26.235792+00:00"
+  "etcareersjobs": "2026-12-29T12:50:19.861100+00:00",
+  "ethiojobsofficial": "2026-12-29T12:50:19.861100+00:00",
+  "ethreporterjobs": "2026-12-29T12:50:19.861100+00:00",
+  "freelance_ethio": "2026-12-29T12:50:19.861100+00:00",
+  "geezjobs_ethiopia": "2026-12-29T12:50:19.861100+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T12:50:19.861100+00:00",
+  "Ethiojobs2000": "2026-12-29T12:50:19.861100+00:00",
+  "Ethiojobshubs": "2026-12-29T12:50:19.861100+00:00",
+  "ethio_job_vacancy1": "2026-12-29T12:50:19.861100+00:00",
+  "sera7": "2026-12-29T12:50:19.861100+00:00",
+  "vacancyforallethio": "2026-12-29T12:50:19.861100+00:00",
+  "josad_software": "2026-12-29T12:50:19.861100+00:00",
+  "michujobs": "2026-12-29T12:50:19.861100+00:00",
+  "ngojobethiopia": "2026-12-29T12:50:19.861100+00:00",
+  "ngovacancy": "2026-12-29T12:50:19.861100+00:00",
+  "vacancy3": "2026-12-29T12:50:19.861100+00:00",
+  "melat_nigussie_16": "2026-12-29T12:50:19.861100+00:00"
  },
  "alerted": {},
  "live": [
@@ -29309,6 +29303,58 @@
    "sc": "vacancyforallethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 382,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Workshop Foreman",
+   "em": "Speed Meter Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1225,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Workshop Foreman",
+   "em": "Speed Meter Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 170,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Pharmaceutical sales",
+   "em": "MedRoute Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1226,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Pharmaceutical sales",
+   "em": "MedRoute Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
