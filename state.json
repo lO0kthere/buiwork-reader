@@ -3,7 +3,7 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19350,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110260,
+  "freelance_ethio": 110261,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2918
  },
  "posted": [
-  {
-   "t": "2026-12-26T07:10:25.066019+00:00",
-   "tn": "deadline jan 5 2027",
-   "bn": "vacancy at elibat management and technology solution plc deadline jan 5 2027 position 1 e health project lead consultant position 2 digital projects lead consultant position 3 office manager position 4 program manager consultant education md degree business administration management business education development studies project management business administration management public health or related fields experience 0 year and above how to apply online https forms gle ve5thpfycdxd2bmh9",
-   "ln": [
-    "digital projects lead consultant",
-    "e health project lead consultant",
-    "office manager",
-    "program manager consultant"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T07:30:24.189131+00:00",
    "tn": "junior architect",
@@ -5781,26 +5767,39 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-29T16:30:27.682954+00:00",
+   "tn": "student enrollment sales officer front desk executive",
+   "bn": "job title student enrollment sales officer front desk executive job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description about the position english guru is a rapidly growing educational institution seeking a dynamic articulate technologically proficient and results oriented professional to manage front desk operations see the original post for full details",
+   "ln": [
+    "about the position",
+    "job title student enrollment sales officer front desk executive",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T16:20:28.245068+00:00",
-  "ethiojobsofficial": "2026-12-29T16:20:28.245068+00:00",
-  "ethreporterjobs": "2026-12-29T16:20:28.245068+00:00",
-  "freelance_ethio": "2026-12-29T16:20:28.245068+00:00",
-  "geezjobs_ethiopia": "2026-12-29T16:20:28.245068+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T16:20:28.245068+00:00",
-  "Ethiojobs2000": "2026-12-29T16:20:28.245068+00:00",
-  "Ethiojobshubs": "2026-12-29T16:20:28.245068+00:00",
-  "ethio_job_vacancy1": "2026-12-29T16:20:28.245068+00:00",
-  "sera7": "2026-12-29T16:20:28.245068+00:00",
-  "vacancyforallethio": "2026-12-29T16:20:28.245068+00:00",
-  "josad_software": "2026-12-29T16:20:28.245068+00:00",
-  "michujobs": "2026-12-29T16:20:28.245068+00:00",
-  "ngojobethiopia": "2026-12-29T16:20:28.245068+00:00",
-  "ngovacancy": "2026-12-29T16:20:28.245068+00:00",
-  "vacancy3": "2026-12-29T16:20:28.245068+00:00",
-  "melat_nigussie_16": "2026-12-29T16:20:28.245068+00:00"
+  "etcareersjobs": "2026-12-29T16:30:27.682954+00:00",
+  "ethiojobsofficial": "2026-12-29T16:30:27.682954+00:00",
+  "ethreporterjobs": "2026-12-29T16:30:27.682954+00:00",
+  "freelance_ethio": "2026-12-29T16:30:27.682954+00:00",
+  "geezjobs_ethiopia": "2026-12-29T16:30:27.682954+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T16:30:27.682954+00:00",
+  "Ethiojobs2000": "2026-12-29T16:30:27.682954+00:00",
+  "Ethiojobshubs": "2026-12-29T16:30:27.682954+00:00",
+  "ethio_job_vacancy1": "2026-12-29T16:30:27.682954+00:00",
+  "sera7": "2026-12-29T16:30:27.682954+00:00",
+  "vacancyforallethio": "2026-12-29T16:30:27.682954+00:00",
+  "josad_software": "2026-12-29T16:30:27.682954+00:00",
+  "michujobs": "2026-12-29T16:30:27.682954+00:00",
+  "ngojobethiopia": "2026-12-29T16:30:27.682954+00:00",
+  "ngovacancy": "2026-12-29T16:30:27.682954+00:00",
+  "vacancy3": "2026-12-29T16:30:27.682954+00:00",
+  "melat_nigussie_16": "2026-12-29T16:30:27.682954+00:00"
  },
  "alerted": {},
  "live": [
@@ -30191,6 +30190,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "29 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 994,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Student Enrollment & Sales Officer (Front Desk Executive)",
+   "em": "English Guru",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1259,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Student Enrollment & Sales Officer (Front Desk Executive)",
+   "em": "English Guru",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
