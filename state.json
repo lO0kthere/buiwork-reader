@@ -3,7 +3,7 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19350,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110261,
+  "freelance_ethio": 110262,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2918
  },
  "posted": [
-  {
-   "t": "2026-12-26T08:40:45.467369+00:00",
-   "tn": "junior customer service officer",
-   "bn": "0 breakthrough trading job vacancy deadline december 27 2026 breakthrough trading is a share company established by genuine team position junior customer service officer education ba degree in marketing management management or other related fields experience 0 year how to apply online https ethiojobshub com breakthrough trading vacancy 7",
-   "ln": [
-    "junior customer service officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T08:40:45.467369+00:00",
    "tn": "fairway school job vacancy announcement 50 positions",
@@ -5756,26 +5745,39 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-29T22:20:25.507975+00:00",
+   "tn": "social media content manager",
+   "bn": "job title social media content manager job type remote permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description about the role we are looking for a hands on social media video content producer to join italialifestyle and produce the full content engine for lcre interior design turning our 3d renders walkthro see the original post for full details",
+   "ln": [
+    "about the role",
+    "job title social media content manager",
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T22:10:20.440275+00:00",
-  "ethiojobsofficial": "2026-12-29T22:10:20.440275+00:00",
-  "ethreporterjobs": "2026-12-29T22:10:20.440275+00:00",
-  "freelance_ethio": "2026-12-29T22:10:20.440275+00:00",
-  "geezjobs_ethiopia": "2026-12-29T22:10:20.440275+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T22:10:20.440275+00:00",
-  "Ethiojobs2000": "2026-12-29T22:10:20.440275+00:00",
-  "Ethiojobshubs": "2026-12-29T22:10:20.440275+00:00",
-  "ethio_job_vacancy1": "2026-12-29T22:10:20.440275+00:00",
-  "sera7": "2026-12-29T22:10:20.440275+00:00",
-  "vacancyforallethio": "2026-12-29T22:10:20.440275+00:00",
-  "josad_software": "2026-12-29T22:10:20.440275+00:00",
-  "michujobs": "2026-12-29T22:10:20.440275+00:00",
-  "ngojobethiopia": "2026-12-29T22:10:20.440275+00:00",
-  "ngovacancy": "2026-12-29T22:10:20.440275+00:00",
-  "vacancy3": "2026-12-29T22:10:20.440275+00:00",
-  "melat_nigussie_16": "2026-12-29T22:10:20.440275+00:00"
+  "etcareersjobs": "2026-12-29T22:20:25.507975+00:00",
+  "ethiojobsofficial": "2026-12-29T22:20:25.507975+00:00",
+  "ethreporterjobs": "2026-12-29T22:20:25.507975+00:00",
+  "freelance_ethio": "2026-12-29T22:20:25.507975+00:00",
+  "geezjobs_ethiopia": "2026-12-29T22:20:25.507975+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T22:20:25.507975+00:00",
+  "Ethiojobs2000": "2026-12-29T22:20:25.507975+00:00",
+  "Ethiojobshubs": "2026-12-29T22:20:25.507975+00:00",
+  "ethio_job_vacancy1": "2026-12-29T22:20:25.507975+00:00",
+  "sera7": "2026-12-29T22:20:25.507975+00:00",
+  "vacancyforallethio": "2026-12-29T22:20:25.507975+00:00",
+  "josad_software": "2026-12-29T22:20:25.507975+00:00",
+  "michujobs": "2026-12-29T22:20:25.507975+00:00",
+  "ngojobethiopia": "2026-12-29T22:20:25.507975+00:00",
+  "ngovacancy": "2026-12-29T22:20:25.507975+00:00",
+  "vacancy3": "2026-12-29T22:20:25.507975+00:00",
+  "melat_nigussie_16": "2026-12-29T22:20:25.507975+00:00"
  },
  "alerted": {},
  "live": [
@@ -29126,6 +29128,32 @@
    "sc": "Ethiojobshubs",
    "pd": "29 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 998,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "SOCIAL MEDIA & CONTENT MANAGER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1266,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "SOCIAL MEDIA & CONTENT MANAGER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
