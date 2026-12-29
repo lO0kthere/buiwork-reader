@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
-  "Ethiojobshubs": 34015,
+  "Ethiojobshubs": 34016,
   "ethio_job_vacancy1": 23116,
   "sera7": 28909,
   "vacancyforallethio": 14720,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2918
  },
  "posted": [
-  {
-   "t": "2026-12-26T08:20:39.973841+00:00",
-   "tn": "local procurement and logistics intern",
-   "bn": "job title local procurement and logistics intern job type on site intern paid work location addis ababa ethiopia salary compensation monthly deadline january 1st 2027 description type of employment internship reports to procurement team lead location addis ababa ethiopia about dodai dodai manufacturing plc dodai is a recently incorporated organization launched in add see the original post for full details dodai manufacturing plc verified company",
-   "ln": [
-    "about dodai",
-    "dodai manufacturing plc",
-    "job title local procurement and logistics intern",
-    "job type on site intern paid",
-    "reports to procurement team lead",
-    "type of employment internship"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T08:40:45.467369+00:00",
    "tn": "junior customer service officer",
@@ -5761,26 +5745,37 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-29T19:10:26.045045+00:00",
+   "tn": "new jobs by world vision ethiopia jobs opportunity dec 29 2026",
+   "bn": "new jobs by world vision ethiopia jobs opportunity dec 29 2026 master s degree or equivalent and bachelor s degree in finance and accounting business administration or related field bachelor s degree in nursing bsc degree in mid wife or nurse and related health field of study preferred from accredited universities or health colleges health nurse medical doctor how to apply https elelanjobs com job world vision ethiopia jobs opportunity dec 29 2026 deadline january 3th 2027",
+   "ln": [
+    "health nurse medical doctor"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T19:00:29.154873+00:00",
-  "ethiojobsofficial": "2026-12-29T19:00:29.154873+00:00",
-  "ethreporterjobs": "2026-12-29T19:00:29.154873+00:00",
-  "freelance_ethio": "2026-12-29T19:00:29.154873+00:00",
-  "geezjobs_ethiopia": "2026-12-29T19:00:29.154873+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T19:00:29.154873+00:00",
-  "Ethiojobs2000": "2026-12-29T19:00:29.154873+00:00",
-  "Ethiojobshubs": "2026-12-29T19:00:29.154873+00:00",
-  "ethio_job_vacancy1": "2026-12-29T19:00:29.154873+00:00",
-  "sera7": "2026-12-29T19:00:29.154873+00:00",
-  "vacancyforallethio": "2026-12-29T19:00:29.154873+00:00",
-  "josad_software": "2026-12-29T19:00:29.154873+00:00",
-  "michujobs": "2026-12-29T19:00:29.154873+00:00",
-  "ngojobethiopia": "2026-12-29T19:00:29.154873+00:00",
-  "ngovacancy": "2026-12-29T19:00:29.154873+00:00",
-  "vacancy3": "2026-12-29T19:00:29.154873+00:00",
-  "melat_nigussie_16": "2026-12-29T19:00:29.154873+00:00"
+  "etcareersjobs": "2026-12-29T19:10:26.045045+00:00",
+  "ethiojobsofficial": "2026-12-29T19:10:26.045045+00:00",
+  "ethreporterjobs": "2026-12-29T19:10:26.045045+00:00",
+  "freelance_ethio": "2026-12-29T19:10:26.045045+00:00",
+  "geezjobs_ethiopia": "2026-12-29T19:10:26.045045+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T19:10:26.045045+00:00",
+  "Ethiojobs2000": "2026-12-29T19:10:26.045045+00:00",
+  "Ethiojobshubs": "2026-12-29T19:10:26.045045+00:00",
+  "ethio_job_vacancy1": "2026-12-29T19:10:26.045045+00:00",
+  "sera7": "2026-12-29T19:10:26.045045+00:00",
+  "vacancyforallethio": "2026-12-29T19:10:26.045045+00:00",
+  "josad_software": "2026-12-29T19:10:26.045045+00:00",
+  "michujobs": "2026-12-29T19:10:26.045045+00:00",
+  "ngojobethiopia": "2026-12-29T19:10:26.045045+00:00",
+  "ngovacancy": "2026-12-29T19:10:26.045045+00:00",
+  "vacancy3": "2026-12-29T19:10:26.045045+00:00",
+  "melat_nigussie_16": "2026-12-29T19:10:26.045045+00:00"
  },
  "alerted": {},
  "live": [
@@ -30324,6 +30319,32 @@
    "em": "",
    "pl": "",
    "tg": "#NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 177,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ New ] Jobs by World Vision Ethiopia | Jobs Opportunity Dec 29 | 2026",
+   "em": "World Vision Ethiopia",
+   "pl": "",
+   "tg": "#Doctor #NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1265,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ New ] Jobs by World Vision Ethiopia | Jobs Opportunity Dec 29 | 2026",
+   "em": "World Vision Ethiopia",
+   "pl": "",
+   "tg": "#Doctor #NGO",
    "sc": "Ethiojobshubs",
    "pd": "29 Dec 2026",
    "f": "@buiwork_health"
