@@ -1,123 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3768,
-  "ethiojobsofficial": 19294,
-  "ethreporterjobs": 4098,
-  "freelance_ethio": 110233,
-  "geezjobs_ethiopia": 26840,
+  "ethiojobsofficial": 19296,
+  "ethreporterjobs": 4099,
+  "freelance_ethio": 110237,
+  "geezjobs_ethiopia": 26842,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
   "Ethiojobshubs": 34012,
-  "ethio_job_vacancy1": 23109,
+  "ethio_job_vacancy1": 23110,
   "sera7": 28909,
-  "vacancyforallethio": 14708,
-  "josad_software": 5951,
+  "vacancyforallethio": 14709,
+  "josad_software": 5952,
   "michujobs": 8325,
-  "ngojobethiopia": 1323,
+  "ngojobethiopia": 1324,
   "ngovacancy": 28,
-  "vacancy3": 23197,
+  "vacancy3": 23198,
   "melat_nigussie_16": 2915
  },
  "posted": [
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "finished goods store keeper",
-   "bn": "finished goods store keeper at edomias international plc categories logistics transport supplychain location addis ababa deadline jan 25 2027 career level junior level 1 3 years number of people required 1 requirements job requirementcompetencies requiredattention to detail high accuracy when counting cartons rolls pallets matching sku batch codes and completing dispatch paperwork honesty integrity strong reliability in guarding high value finished inventory and preventing unauthorized removal o",
-   "ln": [
-    "at edomias international plc",
-    "career level junior level 1 3 years",
-    "categories logistics transport supplychain",
-    "finished goods store keeper",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "personnel officer",
-   "bn": "personnel officer at edomias international plc categories business administration management location addis ababa deadline jan 25 2027 career level mid level 3 5 years number of people required 1 requirements job requirementeducation and experienceoption 1 bachelor s degree in human resource management management business administration or a related field with at least four 4 years of relevant hr personnel administration experience option 2 diploma in human resource management management busines",
-   "ln": [
-    "at edomias international plc",
-    "career level mid level 3 5 years",
-    "categories business administration management",
-    "number of people required 1",
-    "personnel officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "general service officer",
-   "bn": "general service officer at edomias international plc categories business administration hotel hospitality logistics transport supplychain location addis ababa deadline dec 30 2026 career level senior 5 8 years number of people required 1 requirements job requirementeducation tvet certificate of related fields or diplomaadditional certification in office administration health and safety or facility management or logistics is a plus experience minimum 5 years experience in office support general s",
-   "ln": [
-    "at edomias international plc",
-    "career level senior 5 8 years",
-    "general service officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "junior accountant",
-   "bn": "junior accountant at dana machinery equipment categories accounting finance location addis ababa ethiopia deadline jan 25 2027 career level mid level 3 5 years number of people required 2 requirements bachelor s degree in accounting finance or a related field strong attention to detail and accuracy in data entry and record keeping proficiency in microsoft excel and accounting software e g quickbooks strong communication skills both written and verbal ability to work well in a team and meet deadl",
-   "ln": [
-    "at dana machinery equipment",
-    "career level mid level 3 5 years",
-    "categories accounting finance",
-    "junior accountant",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "project manager energizing humanitarian futures ehf technical assistance programme",
-   "bn": "project manager energizing humanitarian futures ehf technical assistance programme company prosper global employment fulltime contract place of work addis ababa deadline date january 08 2027 14 days left job summary the project manager will lead and coordinate the implementation of the energizing humanitarian futures ehf programme in ethiopia focusing on expanding access to sustainable and affordable energy in refugee hosting and humanitarian settings the role involves developing market based en",
-   "ln": [
-    "employment fulltime contract",
-    "job summary",
-    "place of work addis ababa",
-    "project manager energizing humanitarian futures ehf technical assistance programme"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-25T12:00:33.278518+00:00",
-   "tn": "msa trading plc vacancy",
-   "bn": "msa trading plc vacancy deadline december 30 2026 msa trading plc plc invites qualified applicants for the following job position position 1 accountant position 2 auditor position 3 audit selection head position 4 manager location addis ababa how to apply online https ethiojobshub com msa trading plc job vacancy",
-   "ln": [
-    "audit selection head"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T12:10:22.328401+00:00",
-   "tn": "accountant account receivable",
-   "bn": "accountant account receivable at edomias international plc categories accounting finance economics location addis ababa deadline dec 30 2026 career level junior level 1 3 years number of people required 3 requirements qualification and experienceba degree in accounting and finance with a minimum of 2 3 years of experience as an accountant specially on accounts receivable financial accounting or general accounts knowledge preferably in a manufacturing environment or fast moving consumer goods fmc",
-   "ln": [
-    "accountant account receivable",
-    "at edomias international plc",
-    "career level junior level 1 3 years",
-    "categories accounting finance economics",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T12:10:22.328401+00:00",
    "tn": "cctv camera operator control room operator",
@@ -5774,26 +5675,133 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "project coordinator",
+   "bn": "project coordinator at care for child and family organization ccfo categories development projectmanagement location addis ababa deadline jan 04 2027 career level senior 5 8 years requirements major roles and responsibilitiesproject planning and implementationlead the preparation of annual quarterly and monthly project implementation plans ensure timely and effective implementation of project activities in accordance with the approved project document and implementation schedule coordinate the e",
+   "ln": [
+    "at care for child and family organization ccfo",
+    "career level senior 5 8 years",
+    "categories development projectmanagement",
+    "project coordinator"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "now hiring aggar mfi",
+   "bn": "now hiring aggar mfi aggar micro finance s c has exciting career opportunities open for experienced professionals apply through reporter jobs categories economics marketing legal accounting location ethiopia available positions marketing expert senior strategic partnership developer senior accountant senior attorney and more your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert microfinance",
+   "ln": [
+    "and more",
+    "available positions",
+    "categories economics marketing legal accounting",
+    "find your perfect fit",
+    "marketing expert",
+    "now hiring aggar mfi",
+    "reporter jobs",
+    "reporterjobs jobsinethiopia jobalert microfinance",
+    "senior accountant",
+    "senior attorney",
+    "senior strategic partnership developer"
+   ],
+   "ct": [],
+   "src": "ethreporterjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "realestate sales consultant",
+   "bn": "job title realestate sales consultant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description requirements execellent communication and negotiation skills strong client handling and closing abilities what we offer salary commission 50 000 300 000etb birr career growth opportunities prof see the original post for full details cascad trading p l c verified company",
+   "ln": [
+    "career growth opportunities",
+    "cascad trading p l c",
+    "execellent communication and negotiation skills",
+    "job title realestate sales consultant",
+    "job type on site permanent full time",
+    "prof see the original post for full details",
+    "strong client handling and closing abilities",
+    "what we offer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "visa office administrative officer",
+   "bn": "job title visa office administrative officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 26th 2027 description job vacancy visa office administrative officer location addis ababa ethiopia main responsibilities handle visa applications and travel documents for professional marathon athletes co see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "co see the original post for full details",
+    "job title visa office administrative officer",
+    "job type on site permanent full time",
+    "main responsibilities",
+    "visa office administrative officer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "architect",
+   "bn": "job title architect job type hybrid contractual work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description etop artwork plc is seeking a highly creative architect with a passion for public art and monumental landmarks in this role you will bridge architecture and sculpture translating bold artistic conce see the original post for full details",
+   "ln": [
+    "job title architect",
+    "job type hybrid contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "ethiopia government relations and program support senior officer at oneacre fund",
+   "bn": "ethiopia government relations and program support senior officer at oneacre fund qualification university degree at least three years of relevant work experience at least one year of experience in government relations partnerships stakeholder engagement or communications at least two years of work experience in the oromia region demonstrated experience independently organizing and facilitating workshops and multi stakeholder meetings experience in public speaking presentations or delivering trai",
+   "ln": [
+    "join telegram channel",
+    "strong attention to detail",
+    "very good report writing communication and interpersonal skills"
+   ],
+   "ct": [
+    "globalhotline@oneacrefund.org"
+   ],
+   "src": "vacancyforallethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T11:30:24.804226+00:00",
+   "tn": "system development engineer i for addis ababa",
+   "bn": "system development engineer i for addis ababa company dashen bank system development engineer i is responsible for the design architecture and development of in house digital solutions platforms and provide high levels of system support the engineer must be able to interpret and articulate business needs and demonstrate competency in providing business solutions academic and professional qualifications linkedin system development engineer i for addis ababa josad tech jobs",
+   "ln": [
+    "system development engineer i for addis ababa"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T11:00:28.917431+00:00",
-  "ethiojobsofficial": "2026-12-29T11:00:28.917431+00:00",
-  "ethreporterjobs": "2026-12-29T11:00:28.917431+00:00",
-  "freelance_ethio": "2026-12-29T11:00:28.917431+00:00",
-  "geezjobs_ethiopia": "2026-12-29T11:00:28.917431+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T11:00:28.917431+00:00",
-  "Ethiojobs2000": "2026-12-29T11:00:28.917431+00:00",
-  "Ethiojobshubs": "2026-12-29T11:00:28.917431+00:00",
-  "ethio_job_vacancy1": "2026-12-29T11:00:28.917431+00:00",
-  "sera7": "2026-12-29T11:00:28.917431+00:00",
-  "vacancyforallethio": "2026-12-29T11:00:28.917431+00:00",
-  "josad_software": "2026-12-29T11:00:28.917431+00:00",
-  "michujobs": "2026-12-29T11:00:28.917431+00:00",
-  "ngojobethiopia": "2026-12-29T11:00:28.917431+00:00",
-  "ngovacancy": "2026-12-29T11:00:28.917431+00:00",
-  "vacancy3": "2026-12-29T11:00:28.917431+00:00",
-  "melat_nigussie_16": "2026-12-29T11:00:28.917431+00:00"
+  "etcareersjobs": "2026-12-29T11:30:24.804226+00:00",
+  "ethiojobsofficial": "2026-12-29T11:30:24.804226+00:00",
+  "ethreporterjobs": "2026-12-29T11:30:24.804226+00:00",
+  "freelance_ethio": "2026-12-29T11:30:24.804226+00:00",
+  "geezjobs_ethiopia": "2026-12-29T11:30:24.804226+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T11:30:24.804226+00:00",
+  "Ethiojobs2000": "2026-12-29T11:30:24.804226+00:00",
+  "Ethiojobshubs": "2026-12-29T11:30:24.804226+00:00",
+  "ethio_job_vacancy1": "2026-12-29T11:30:24.804226+00:00",
+  "sera7": "2026-12-29T11:30:24.804226+00:00",
+  "vacancyforallethio": "2026-12-29T11:30:24.804226+00:00",
+  "josad_software": "2026-12-29T11:30:24.804226+00:00",
+  "michujobs": "2026-12-29T11:30:24.804226+00:00",
+  "ngojobethiopia": "2026-12-29T11:30:24.804226+00:00",
+  "ngovacancy": "2026-12-29T11:30:24.804226+00:00",
+  "vacancy3": "2026-12-29T11:30:24.804226+00:00",
+  "melat_nigussie_16": "2026-12-29T11:30:24.804226+00:00"
  },
  "alerted": {},
  "live": [
@@ -28728,6 +28736,110 @@
    "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 168,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Project Coordinator",
+   "em": "Care for Child and Family Organization- CCFO",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1200,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Project Coordinator",
+   "em": "Care for Child and Family Organization- CCFO",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 965,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Realestate sales consultant",
+   "em": "Cascad Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1202,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Realestate sales consultant",
+   "em": "Cascad Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 966,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Visa & Office Administrative Officer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1203,
+   "k": "text",
+   "dl": "2027-01-26",
+   "ti": "Visa & Office Administrative Officer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 375,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Architect",
+   "em": "ETOP Artwork PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1204,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Architect",
+   "em": "ETOP Artwork PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
