@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3767,
-  "ethiojobsofficial": 19255,
+  "ethiojobsofficial": 19256,
   "ethreporterjobs": 4098,
-  "freelance_ethio": 110202,
+  "freelance_ethio": 110203,
   "geezjobs_ethiopia": 26832,
   "Ethiojob1Vacancy": 45710,
   "Ethiojobs2000": 67150,
   "Ethiojobshubs": 34011,
   "ethio_job_vacancy1": 23105,
-  "sera7": 28901,
+  "sera7": 28907,
   "vacancyforallethio": 14705,
   "josad_software": 5949,
   "michujobs": 8325,
@@ -19,52 +19,6 @@
   "melat_nigussie_16": 2912
  },
  "posted": [
-  {
-   "t": "2026-12-25T06:30:28.520639+00:00",
-   "tn": "junior sales person on behalf of yusra home",
-   "bn": "junior sales person on behalf of yusra home at talent search ethiojobs categories businessdevelopment customerservice sales marketing location addis ababa deadline jan 25 2027 career level junior level 1 3 years experience level 0 1 years number of people required 1 requirements requirementsdiploma or bachelor s degree in marketing business or related field0 2 years of experience in sales or customer service fresh graduates encouraged strong communication and interpersonal skillscustomer focused",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level junior level 1 3 years",
-    "categories businessdevelopment customerservice sales marketing",
-    "junior sales person on behalf of yusra home",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T06:30:28.520639+00:00",
-   "tn": "transitor import export",
-   "bn": "job vacancy announcement yemkab general import export plc location around saris addis ababa date issued december 25 2026 immediate hiring position transitor import export preferred applicants female candidates only employment type contract basis work location around saris addis ababa job summary yemkab general import export plc is looking for an experienced female transitor to handle both import and export customs clearance and documentation for the company s operations requirements proven pract",
-   "ln": [
-    "date issued december 25 2026",
-    "employment type contract basis",
-    "female candidates available to work on a contract basis",
-    "immediate hiring",
-    "job summary",
-    "preferred applicants female candidates only",
-    "transitor import export",
-    "yemkab general import export plc"
-   ],
-   "ct": [
-    "911056083"
-   ],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T06:40:40.787003+00:00",
-   "tn": "talent development officer",
-   "bn": "new jobs by international clinical laboratories jobs opportunity dec 25 2026 position talent development officer qualification and work experience first degree in business administration and management and other related fields how to apply https elelanjobs com job talent development officer deadline december 30 2026",
-   "ln": [
-    "talent development officer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T06:40:40.787003+00:00",
    "tn": "new jobs by gebeta savings and credit cooperative society jobs opportunity dec 25 2026",
@@ -5785,26 +5739,73 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T07:20:37.019922+00:00",
+   "tn": "senior macroeconomist macroeconomic modelling and forecasting",
+   "bn": "senior macroeconomist macroeconomic modelling and forecasting at ethiopian economics association eea categories economics location addis ababa deadline jan 10 2027 career level senior 5 8 years number of people required 1 requirements required qualifications and experienceeducationphd in economics or a master s degree in economics with equivalent professional experience in macroeconomic modelling and policy analysisspecialization in macroeconomics quantitative economics econometrics or a closely",
+   "ln": [
+    "at ethiopian economics association eea",
+    "career level senior 5 8 years",
+    "categories economics",
+    "number of people required 1",
+    "senior macroeconomist macroeconomic modelling and forecasting"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T07:20:37.019922+00:00",
+   "tn": "sales manager",
+   "bn": "job title sales manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are a fast growing tech enabled advisory startup in addis ababa building a transparent high trust platform for high value consumer investments we are looking for a hands on data driven sales ma see the original post for full details one hub trading plc verified company",
+   "ln": [
+    "job title sales manager",
+    "job type on site permanent full time",
+    "one hub trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T07:20:37.019922+00:00",
+   "tn": "ahadu bank job vacancy announcement",
+   "bn": "ahadu bank job vacancy announcement position 1 principal credit analysis appraisal officer education requirements ma ba accounting economics management business administration banking finance related experience requirement minimum of 7 years experience in relevant position in the banking industry of which a minimum of 2 years as senior credit analysis appraisal officer or equivalent place of work addis ababa how to apply interested and qualified applicants shall apply via the following link only",
+   "ln": [
+    "1 principal credit analysis appraisal officer",
+    "2 manager partnership msme support division",
+    "3 customer service officer ii modjo branch",
+    "4 manager digital lending partnership",
+    "economics management business administration banking finance",
+    "ma ba accounting",
+    "minimum of 7 years",
+    "place of work addis ababa",
+    "years as senior credit analysis appraisal officer or equivalent"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T07:10:21.786541+00:00",
-  "ethiojobsofficial": "2026-12-29T07:10:21.786541+00:00",
-  "ethreporterjobs": "2026-12-29T07:10:21.786541+00:00",
-  "freelance_ethio": "2026-12-29T07:10:21.786541+00:00",
-  "geezjobs_ethiopia": "2026-12-29T07:10:21.786541+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T07:10:21.786541+00:00",
-  "Ethiojobs2000": "2026-12-29T07:10:21.786541+00:00",
-  "Ethiojobshubs": "2026-12-29T07:10:21.786541+00:00",
-  "ethio_job_vacancy1": "2026-12-29T07:10:21.786541+00:00",
-  "sera7": "2026-12-29T07:10:21.786541+00:00",
-  "vacancyforallethio": "2026-12-29T07:10:21.786541+00:00",
-  "josad_software": "2026-12-29T07:10:21.786541+00:00",
-  "michujobs": "2026-12-29T07:10:21.786541+00:00",
-  "ngojobethiopia": "2026-12-29T07:10:21.786541+00:00",
-  "ngovacancy": "2026-12-29T07:10:21.786541+00:00",
-  "vacancy3": "2026-12-29T07:10:21.786541+00:00",
-  "melat_nigussie_16": "2026-12-29T07:10:21.786541+00:00"
+  "etcareersjobs": "2026-12-29T07:20:37.019922+00:00",
+  "ethiojobsofficial": "2026-12-29T07:20:37.019922+00:00",
+  "ethreporterjobs": "2026-12-29T07:20:37.019922+00:00",
+  "freelance_ethio": "2026-12-29T07:20:37.019922+00:00",
+  "geezjobs_ethiopia": "2026-12-29T07:20:37.019922+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T07:20:37.019922+00:00",
+  "Ethiojobs2000": "2026-12-29T07:20:37.019922+00:00",
+  "Ethiojobshubs": "2026-12-29T07:20:37.019922+00:00",
+  "ethio_job_vacancy1": "2026-12-29T07:20:37.019922+00:00",
+  "sera7": "2026-12-29T07:20:37.019922+00:00",
+  "vacancyforallethio": "2026-12-29T07:20:37.019922+00:00",
+  "josad_software": "2026-12-29T07:20:37.019922+00:00",
+  "michujobs": "2026-12-29T07:20:37.019922+00:00",
+  "ngojobethiopia": "2026-12-29T07:20:37.019922+00:00",
+  "ngovacancy": "2026-12-29T07:20:37.019922+00:00",
+  "vacancy3": "2026-12-29T07:20:37.019922+00:00",
+  "melat_nigussie_16": "2026-12-29T07:20:37.019922+00:00"
  },
  "alerted": {},
  "live": [
@@ -27307,6 +27308,84 @@
    "pl": "",
    "tg": "#CustomerService",
    "sc": "Ethiojobshubs",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 932,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Macroeconomist (Macroeconomic Modelling and Forecasting)",
+   "em": "Ethiopian Economics Association (EEA)",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1141,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Macroeconomist (Macroeconomic Modelling and Forecasting)",
+   "em": "Ethiopian Economics Association (EEA)",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 933,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales Manager",
+   "em": "One hub trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1142,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales Manager",
+   "em": "One hub trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 934,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancy Announcement.",
+   "em": "Ahadu Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1143,
+   "k": "text",
+   "dl": "2026-12-30",
+   "ti": "Ahadu Bank Job Vacancy Announcement.",
+   "em": "Ahadu Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
   }
