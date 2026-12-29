@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19328,
+  "ethiojobsofficial": 19331,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110248,
+  "freelance_ethio": 110249,
   "geezjobs_ethiopia": 26851,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,49 +19,6 @@
   "melat_nigussie_16": 2917
  },
  "posted": [
-  {
-   "t": "2026-12-25T15:10:24.984302+00:00",
-   "tn": "senior real estate sales",
-   "bn": "job title senior real estate sales job type on site permanent full time work location addis ababa ethiopia salary compensation 25 000 etb monthly deadline january 22nd 2027 description geray real estate is a developer of high end residential apartments and commercial spaces we are looking for a senior sales representative as a senior sales you ll help prospective buyers choose an see the original post for full details geray real estate verified company",
-   "ln": [
-    "geray real estate",
-    "job title senior real estate sales",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-25T15:10:24.984302+00:00",
-   "tn": "0",
-   "bn": "0 closing date december 31 2026 ethiopian construction works corporation invites qualified applicants for the following positions position 1 junior environmental health safety officer education bsc degree in environmental science environmental health occupational health safety related field of study experience 0 years fresh graduates quantity 10 position 2 junior environmental health safety junior environmental engineer education bsc degree in environmental engineering experience 0 years fresh g",
-   "ln": [
-    "closing date december 31 2026",
-    "junior environmental health safety junior environmental engineer",
-    "junior environmental health safety officer",
-    "quantity 10"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-25T15:30:31.373558+00:00",
-   "tn": "field sales promotion representatives",
-   "bn": "job title field sales promotion representatives job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 8th 2027 description key responsibilities visit local businesses and introduce business opportunities promote products and services to potential customers identify interested businesses and potentia see the original post for full details zare innovations llc verified company",
-   "ln": [
-    "job title field sales promotion representatives",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "promote products and services to potential customers",
-    "visit local businesses and introduce business opportunities",
-    "zare innovations llc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-25T16:00:31.977045+00:00",
    "tn": "training development officer iii",
@@ -5773,26 +5730,69 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-29T13:30:30.120809+00:00",
+   "tn": "laboratory technician laboratorist",
+   "bn": "laboratory technician laboratorist at cobuilt solutions categories naturalsciences location addis ababa deadline jan 14 2027 career level mid level 3 5 years number of people required 1 requirements bachelor s degree bsc or diploma in food science and technology food engineering chemistry biology microbiology or a related field additional training in food quality control laboratory testing or food safety is an advantage minimum of 3 years of relevant work experience in potato chips manufacturing",
+   "ln": [
+    "at cobuilt solutions",
+    "career level mid level 3 5 years",
+    "categories naturalsciences",
+    "laboratory technician laboratorist",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-29T13:30:30.120809+00:00",
+   "tn": "deputy chief executive officer deputy ceo",
+   "bn": "deputy chief executive officer deputy ceo at ashewa technology solution s c categories economics management location addis ababa deadline jan 05 2027 career level executive vp director number of people required 1 requirements required qualificationsmaster s degree in business administration management economics or related fields bachelor s degree in a relevant field may be considered with extensive experience minimum 8 10 years of relevant professional experience at least 5 years of management o",
+   "ln": [
+    "at ashewa technology solution s c",
+    "career level executive vp director",
+    "categories economics management",
+    "deputy chief executive officer deputy ceo",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-29T13:30:30.120809+00:00",
+   "tn": "sales and marketing officer",
+   "bn": "job title sales and marketing officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 14th 2027 description about us vertex technology systems plc is a technology company based in addis ababa that imports and distributes networking equipment and related ict solutions we supply switches firewalls wireless see the original post for full details",
+   "ln": [
+    "about us",
+    "job title sales and marketing officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-29T13:20:24.646649+00:00",
-  "ethiojobsofficial": "2026-12-29T13:20:24.646649+00:00",
-  "ethreporterjobs": "2026-12-29T13:20:24.646649+00:00",
-  "freelance_ethio": "2026-12-29T13:20:24.646649+00:00",
-  "geezjobs_ethiopia": "2026-12-29T13:20:24.646649+00:00",
-  "Ethiojob1Vacancy": "2026-12-29T13:20:24.646649+00:00",
-  "Ethiojobs2000": "2026-12-29T13:20:24.646649+00:00",
-  "Ethiojobshubs": "2026-12-29T13:20:24.646649+00:00",
-  "ethio_job_vacancy1": "2026-12-29T13:20:24.646649+00:00",
-  "sera7": "2026-12-29T13:20:24.646649+00:00",
-  "vacancyforallethio": "2026-12-29T13:20:24.646649+00:00",
-  "josad_software": "2026-12-29T13:20:24.646649+00:00",
-  "michujobs": "2026-12-29T13:20:24.646649+00:00",
-  "ngojobethiopia": "2026-12-29T13:20:24.646649+00:00",
-  "ngovacancy": "2026-12-29T13:20:24.646649+00:00",
-  "vacancy3": "2026-12-29T13:20:24.646649+00:00",
-  "melat_nigussie_16": "2026-12-29T13:20:24.646649+00:00"
+  "etcareersjobs": "2026-12-29T13:30:30.120809+00:00",
+  "ethiojobsofficial": "2026-12-29T13:30:30.120809+00:00",
+  "ethreporterjobs": "2026-12-29T13:30:30.120809+00:00",
+  "freelance_ethio": "2026-12-29T13:30:30.120809+00:00",
+  "geezjobs_ethiopia": "2026-12-29T13:30:30.120809+00:00",
+  "Ethiojob1Vacancy": "2026-12-29T13:30:30.120809+00:00",
+  "Ethiojobs2000": "2026-12-29T13:30:30.120809+00:00",
+  "Ethiojobshubs": "2026-12-29T13:30:30.120809+00:00",
+  "ethio_job_vacancy1": "2026-12-29T13:30:30.120809+00:00",
+  "sera7": "2026-12-29T13:30:30.120809+00:00",
+  "vacancyforallethio": "2026-12-29T13:30:30.120809+00:00",
+  "josad_software": "2026-12-29T13:30:30.120809+00:00",
+  "michujobs": "2026-12-29T13:30:30.120809+00:00",
+  "ngojobethiopia": "2026-12-29T13:30:30.120809+00:00",
+  "ngovacancy": "2026-12-29T13:30:30.120809+00:00",
+  "vacancy3": "2026-12-29T13:30:30.120809+00:00",
+  "melat_nigussie_16": "2026-12-29T13:30:30.120809+00:00"
  },
  "alerted": {},
  "live": [
@@ -29531,6 +29531,84 @@
    "pl": "Addis Ababa",
    "tg": "#Management #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 172,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Laboratory Technician (Laboratorist)",
+   "em": "Cobuilt Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1234,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Laboratory Technician (Laboratorist)",
+   "em": "Cobuilt Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 982,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Deputy Chief Executive Officer (Deputy CEO)",
+   "em": "Ashewa Technology Solution S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1235,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Deputy Chief Executive Officer (Deputy CEO)",
+   "em": "Ashewa Technology Solution S.C.",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 983,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales and Marketing Officer",
+   "em": "VERTEX Technology Systems PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "29 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1236,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales and Marketing Officer",
+   "em": "VERTEX Technology Systems PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "29 Dec 2026",
    "f": "@buiwork_business"
   }
