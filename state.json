@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
-  "ethio_job_vacancy1": 23129,
+  "ethio_job_vacancy1": 23130,
   "sera7": 28923,
   "vacancyforallethio": 14731,
   "josad_software": 5954,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T09:00:27.048302+00:00",
-   "tn": "coffee cupper",
-   "bn": "coffee cupper at al impex business plc categories agriculture location addis ababa deadline jan 03 2027 career level junior level 1 3 years number of people required 1 requirements required qualifications and experience educational qualification bachelor s degree in food science agriculture agribusiness or a related field professional coffee quality training or certification professional experience minimum 2 3 years of relevant experience in coffee cupping quality control coffee processing or ex",
-   "ln": [
-    "at al impex business plc",
-    "career level junior level 1 3 years",
-    "categories agriculture",
-    "coffee cupper",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-28T09:20:23.484094+00:00",
    "tn": "cp project coordinator",
@@ -5742,26 +5727,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T16:40:26.641786+00:00",
+   "tn": "",
+   "bn": "deadline january 5 2027 ethiopian human rights commission ehrc invites qualified applicants for the following job positions position 1 digital media officer position 2 human rights officer tj position 3 security escort guard how to apply online https ethiojobshub com ethiopian human rights commission vacancy 8",
+   "ln": [
+    "digital media officer",
+    "human rights officer tj",
+    "security escort guard"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T16:30:29.435241+00:00",
-  "ethiojobsofficial": "2026-12-30T16:30:29.435241+00:00",
-  "ethreporterjobs": "2026-12-30T16:30:29.435241+00:00",
-  "freelance_ethio": "2026-12-30T16:30:29.435241+00:00",
-  "geezjobs_ethiopia": "2026-12-30T16:30:29.435241+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T16:30:29.435241+00:00",
-  "Ethiojobs2000": "2026-12-30T16:30:29.435241+00:00",
-  "Ethiojobshubs": "2026-12-30T16:30:29.435241+00:00",
-  "ethio_job_vacancy1": "2026-12-30T16:30:29.435241+00:00",
-  "sera7": "2026-12-30T16:30:29.435241+00:00",
-  "vacancyforallethio": "2026-12-30T16:30:29.435241+00:00",
-  "josad_software": "2026-12-30T16:30:29.435241+00:00",
-  "michujobs": "2026-12-30T16:30:29.435241+00:00",
-  "ngojobethiopia": "2026-12-30T16:30:29.435241+00:00",
-  "ngovacancy": "2026-12-30T16:30:29.435241+00:00",
-  "vacancy3": "2026-12-30T16:30:29.435241+00:00",
-  "melat_nigussie_16": "2026-12-30T16:30:29.435241+00:00"
+  "etcareersjobs": "2026-12-30T16:40:26.641786+00:00",
+  "ethiojobsofficial": "2026-12-30T16:40:26.641786+00:00",
+  "ethreporterjobs": "2026-12-30T16:40:26.641786+00:00",
+  "freelance_ethio": "2026-12-30T16:40:26.641786+00:00",
+  "geezjobs_ethiopia": "2026-12-30T16:40:26.641786+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T16:40:26.641786+00:00",
+  "Ethiojobs2000": "2026-12-30T16:40:26.641786+00:00",
+  "Ethiojobshubs": "2026-12-30T16:40:26.641786+00:00",
+  "ethio_job_vacancy1": "2026-12-30T16:40:26.641786+00:00",
+  "sera7": "2026-12-30T16:40:26.641786+00:00",
+  "vacancyforallethio": "2026-12-30T16:40:26.641786+00:00",
+  "josad_software": "2026-12-30T16:40:26.641786+00:00",
+  "michujobs": "2026-12-30T16:40:26.641786+00:00",
+  "ngojobethiopia": "2026-12-30T16:40:26.641786+00:00",
+  "ngovacancy": "2026-12-30T16:40:26.641786+00:00",
+  "vacancy3": "2026-12-30T16:40:26.641786+00:00",
+  "melat_nigussie_16": "2026-12-30T16:40:26.641786+00:00"
  },
  "alerted": {},
  "live": [
@@ -32856,6 +32854,32 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 163,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "የኢትዮጵያ ሰብአዊ መብት ኮሚሽን የስራ ማስታወቂያ",
+   "em": "",
+   "pl": "",
+   "tg": "#Security",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1419,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "የኢትዮጵያ ሰብአዊ መብት ኮሚሽን የስራ ማስታወቂያ",
+   "em": "",
+   "pl": "",
+   "tg": "#Security",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
