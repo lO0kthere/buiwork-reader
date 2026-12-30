@@ -15,24 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1327,
   "ngovacancy": 28,
-  "vacancy3": 23204,
+  "vacancy3": 23205,
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T09:40:23.489877+00:00",
-   "tn": "sales",
-   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 25th 2027 description we are looking for a sales person who has good communication skills good attention to detail and customer needs hard working and good at managing customer if you think you qualify please apply here see the original post for full details e mover ev import trde plc verified company",
-   "ln": [
-    "e mover ev import trde plc",
-    "good at managing customer",
-    "job title sales",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T09:40:23.489877+00:00",
    "tn": "telemarketing sales representative cta",
@@ -5733,26 +5719,40 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T18:20:22.227518+00:00",
+   "tn": "senior customer service officer",
+   "bn": "job title senior customer service officer job type on site full time work location hawassa sidama nagelle arsi oromia deadline january 9 2027 description required qualification and experience education bachelor s degree in accounting management economics or related fields the candidate possesses three years of professional experience directly relevant to the banking sector ifb certification advantageous location hawasa and nagelle arsi hijra bank s c",
+   "ln": [
+    "hijra bank s c",
+    "ifb certification advantageous",
+    "job title senior customer service officer",
+    "job type on site full time"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T18:00:33.789501+00:00",
-  "ethiojobsofficial": "2026-12-30T18:00:33.789501+00:00",
-  "ethreporterjobs": "2026-12-30T18:00:33.789501+00:00",
-  "freelance_ethio": "2026-12-30T18:00:33.789501+00:00",
-  "geezjobs_ethiopia": "2026-12-30T18:00:33.789501+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T18:00:33.789501+00:00",
-  "Ethiojobs2000": "2026-12-30T18:00:33.789501+00:00",
-  "Ethiojobshubs": "2026-12-30T18:00:33.789501+00:00",
-  "ethio_job_vacancy1": "2026-12-30T18:00:33.789501+00:00",
-  "sera7": "2026-12-30T18:00:33.789501+00:00",
-  "vacancyforallethio": "2026-12-30T18:00:33.789501+00:00",
-  "josad_software": "2026-12-30T18:00:33.789501+00:00",
-  "michujobs": "2026-12-30T18:00:33.789501+00:00",
-  "ngojobethiopia": "2026-12-30T18:00:33.789501+00:00",
-  "ngovacancy": "2026-12-30T18:00:33.789501+00:00",
-  "vacancy3": "2026-12-30T18:00:33.789501+00:00",
-  "melat_nigussie_16": "2026-12-30T18:00:33.789501+00:00"
+  "etcareersjobs": "2026-12-30T18:20:22.227518+00:00",
+  "ethiojobsofficial": "2026-12-30T18:20:22.227518+00:00",
+  "ethreporterjobs": "2026-12-30T18:20:22.227518+00:00",
+  "freelance_ethio": "2026-12-30T18:20:22.227518+00:00",
+  "geezjobs_ethiopia": "2026-12-30T18:20:22.227518+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T18:20:22.227518+00:00",
+  "Ethiojobs2000": "2026-12-30T18:20:22.227518+00:00",
+  "Ethiojobshubs": "2026-12-30T18:20:22.227518+00:00",
+  "ethio_job_vacancy1": "2026-12-30T18:20:22.227518+00:00",
+  "sera7": "2026-12-30T18:20:22.227518+00:00",
+  "vacancyforallethio": "2026-12-30T18:20:22.227518+00:00",
+  "josad_software": "2026-12-30T18:20:22.227518+00:00",
+  "michujobs": "2026-12-30T18:20:22.227518+00:00",
+  "ngojobethiopia": "2026-12-30T18:20:22.227518+00:00",
+  "ngovacancy": "2026-12-30T18:20:22.227518+00:00",
+  "vacancy3": "2026-12-30T18:20:22.227518+00:00",
+  "melat_nigussie_16": "2026-12-30T18:20:22.227518+00:00"
  },
  "alerted": {},
  "live": [
@@ -32977,6 +32977,32 @@
    "sc": "vacancy3",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1081,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Senior Customer Service Officer",
+   "em": "",
+   "pl": "Hawassa",
+   "tg": "#CustomerService #Hawassa",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1424,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Senior Customer Service Officer",
+   "em": "",
+   "pl": "Hawassa",
+   "tg": "#CustomerService #Hawassa",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
