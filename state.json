@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19354,
+  "ethiojobsofficial": 19356,
   "ethreporterjobs": 4099,
   "freelance_ethio": 110271,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67152,
-  "Ethiojobshubs": 34016,
+  "Ethiojobshubs": 34017,
   "ethio_job_vacancy1": 23117,
   "sera7": 28918,
   "vacancyforallethio": 14723,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T09:40:35.332428+00:00",
-   "tn": "external vacancy announcement",
-   "bn": "external vacancy announcement build your career with awash bank at awash bank we grow together grounded in trust driven by purpose and united by pride our people are at the heart of everything we do learning leading and thriving in a culture that values respect growth and belonging all while shaping the financial future of ethiopia competent and qualified candidates are invited to apply for the following positions 1 branch manager class iv branch qualification experience ba degree in business ad",
-   "ln": [
-    "addis ababa",
-    "audio visual and documentation officer",
-    "awash bank",
-    "branch manager class iv branch",
-    "branch under dessie region",
-    "branch under south west region",
-    "build your career with awash bank",
-    "chief human capital management officer office",
-    "job summary",
-    "n b incomplete applications will not be considered",
-    "place of work",
-    "principal employee service and succession planning officer",
-    "professional course in hr added advantage",
-    "term of employment permanent",
-    "v n ho 00043 26",
-    "v no ho ext 00044 26"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T09:50:27.110230+00:00",
-   "tn": "talent acquisition officer",
-   "bn": "job title talent acquisition officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 18th 2027 description job overview saria consultancy a leading recruitment firm in ethiopia we are seeking a talent acquisition officer in this role you will lead full cycle recruitment to source attract and secure t see the original post for full details saria consultancy p l c verified company",
-   "ln": [
-    "job overview",
-    "job title talent acquisition officer",
-    "job type on site permanent full time",
-    "saria consultancy p l c"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T09:50:27.110230+00:00",
    "tn": "customer service officer accounting background",
@@ -5790,26 +5750,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T06:20:22.734734+00:00",
+   "tn": "sales person",
+   "bn": "sales person at east steel plc categories sales marketing location addis ababa deadline jan 30 2027 career level mid level 3 5 years number of people required 8 requirements required qualifications skillseducation diploma or bachelor s degree in marketing business administration civil engineering or a related field experience typically 2 to 5 years of b2b or construction related sales experience technical knowledge understanding of construction materials steel reinforcement types and blueprint p",
+   "ln": [
+    "at east steel plc",
+    "career level mid level 3 5 years",
+    "categories sales marketing",
+    "number of people required 8",
+    "sales person"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T06:20:22.734734+00:00",
+   "tn": "msh specialty center manager",
+   "bn": "msh specialty center manager at marie stopes international ethiopia categories business administration healthcare location bahir dar deadline jan 30 2027 career level senior 5 8 years number of people required 1 requirements person specificationsqualifications requirementeducation ma msc bsc in health related field or business related discipline b experienceat least six years of relevant experience with a bsc or four years with an ma msc including at least two years in a management role",
+   "ln": [
+    "at marie stopes international ethiopia",
+    "career level senior 5 8 years",
+    "categories business administration healthcare",
+    "msh specialty center manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T06:10:22.602796+00:00",
-  "ethiojobsofficial": "2026-12-30T06:10:22.602796+00:00",
-  "ethreporterjobs": "2026-12-30T06:10:22.602796+00:00",
-  "freelance_ethio": "2026-12-30T06:10:22.602796+00:00",
-  "geezjobs_ethiopia": "2026-12-30T06:10:22.602796+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T06:10:22.602796+00:00",
-  "Ethiojobs2000": "2026-12-30T06:10:22.602796+00:00",
-  "Ethiojobshubs": "2026-12-30T06:10:22.602796+00:00",
-  "ethio_job_vacancy1": "2026-12-30T06:10:22.602796+00:00",
-  "sera7": "2026-12-30T06:10:22.602796+00:00",
-  "vacancyforallethio": "2026-12-30T06:10:22.602796+00:00",
-  "josad_software": "2026-12-30T06:10:22.602796+00:00",
-  "michujobs": "2026-12-30T06:10:22.602796+00:00",
-  "ngojobethiopia": "2026-12-30T06:10:22.602796+00:00",
-  "ngovacancy": "2026-12-30T06:10:22.602796+00:00",
-  "vacancy3": "2026-12-30T06:10:22.602796+00:00",
-  "melat_nigussie_16": "2026-12-30T06:10:22.602796+00:00"
+  "etcareersjobs": "2026-12-30T06:20:22.734734+00:00",
+  "ethiojobsofficial": "2026-12-30T06:20:22.734734+00:00",
+  "ethreporterjobs": "2026-12-30T06:20:22.734734+00:00",
+  "freelance_ethio": "2026-12-30T06:20:22.734734+00:00",
+  "geezjobs_ethiopia": "2026-12-30T06:20:22.734734+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T06:20:22.734734+00:00",
+  "Ethiojobs2000": "2026-12-30T06:20:22.734734+00:00",
+  "Ethiojobshubs": "2026-12-30T06:20:22.734734+00:00",
+  "ethio_job_vacancy1": "2026-12-30T06:20:22.734734+00:00",
+  "sera7": "2026-12-30T06:20:22.734734+00:00",
+  "vacancyforallethio": "2026-12-30T06:20:22.734734+00:00",
+  "josad_software": "2026-12-30T06:20:22.734734+00:00",
+  "michujobs": "2026-12-30T06:20:22.734734+00:00",
+  "ngojobethiopia": "2026-12-30T06:20:22.734734+00:00",
+  "ngovacancy": "2026-12-30T06:20:22.734734+00:00",
+  "vacancy3": "2026-12-30T06:20:22.734734+00:00",
+  "melat_nigussie_16": "2026-12-30T06:20:22.734734+00:00"
  },
  "alerted": {},
  "live": [
@@ -29498,6 +29488,58 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1007,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Sales person",
+   "em": "East Steel PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1281,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Sales person",
+   "em": "East Steel PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1008,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "MSH specialty center manager",
+   "em": "Marie Stopes International Ethiopia",
+   "pl": "Bahir Dar",
+   "tg": "#Admin #BahirDar",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1282,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "MSH specialty center manager",
+   "em": "Marie Stopes International Ethiopia",
+   "pl": "Bahir Dar",
+   "tg": "#Admin #BahirDar",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
