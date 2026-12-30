@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19384,
+  "ethiojobsofficial": 19385,
   "ethreporterjobs": 4100,
   "freelance_ethio": 110293,
-  "geezjobs_ethiopia": 26857,
+  "geezjobs_ethiopia": 26858,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34024,
@@ -19,22 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T07:30:26.875866+00:00",
-   "tn": "real estate sales",
-   "bn": "job title real estate sales job type on site permanent full time work location addis ababa ethiopia salary compensation 24 300 etb monthly deadline january 10th 2027 description job vacancy real estate sales professional position real estate sales professional number of positions 3 company p3 real estate location addis ababa ethiopia employment type full time monthly see the original post for full details",
-   "ln": [
-    "employment type full time",
-    "job title real estate sales",
-    "job type on site permanent full time",
-    "monthly see the original post for full details",
-    "number of positions 3",
-    "real estate sales professional"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-27T08:00:28.050072+00:00",
    "tn": "marketing brand manager",
@@ -5761,26 +5745,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T09:00:36.405496+00:00",
+   "tn": "security escort guard",
+   "bn": "security escort guard at ethiopian human rights commission ehrc categories naturalsciences socialsciences communityservice location addis ababa deadline jan 03 2027 career level entry level fresh graduate number of people required 1 requirements qualification and experience education completion of grade 10 or grade 12 is required subject to ehrc recruitment requirements additional training or certification in security personal protection first aid or emergency response is an advantage experience",
+   "ln": [
+    "at ethiopian human rights commission ehrc",
+    "career level entry level fresh graduate",
+    "categories naturalsciences socialsciences communityservice",
+    "number of people required 1",
+    "security escort guard"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T08:50:28.477833+00:00",
-  "ethiojobsofficial": "2026-12-30T08:50:28.477833+00:00",
-  "ethreporterjobs": "2026-12-30T08:50:28.477833+00:00",
-  "freelance_ethio": "2026-12-30T08:50:28.477833+00:00",
-  "geezjobs_ethiopia": "2026-12-30T08:50:28.477833+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T08:50:28.477833+00:00",
-  "Ethiojobs2000": "2026-12-30T08:50:28.477833+00:00",
-  "Ethiojobshubs": "2026-12-30T08:50:28.477833+00:00",
-  "ethio_job_vacancy1": "2026-12-30T08:50:28.477833+00:00",
-  "sera7": "2026-12-30T08:50:28.477833+00:00",
-  "vacancyforallethio": "2026-12-30T08:50:28.477833+00:00",
-  "josad_software": "2026-12-30T08:50:28.477833+00:00",
-  "michujobs": "2026-12-30T08:50:28.477833+00:00",
-  "ngojobethiopia": "2026-12-30T08:50:28.477833+00:00",
-  "ngovacancy": "2026-12-30T08:50:28.477833+00:00",
-  "vacancy3": "2026-12-30T08:50:28.477833+00:00",
-  "melat_nigussie_16": "2026-12-30T08:50:28.477833+00:00"
+  "etcareersjobs": "2026-12-30T09:00:36.405496+00:00",
+  "ethiojobsofficial": "2026-12-30T09:00:36.405496+00:00",
+  "ethreporterjobs": "2026-12-30T09:00:36.405496+00:00",
+  "freelance_ethio": "2026-12-30T09:00:36.405496+00:00",
+  "geezjobs_ethiopia": "2026-12-30T09:00:36.405496+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T09:00:36.405496+00:00",
+  "Ethiojobs2000": "2026-12-30T09:00:36.405496+00:00",
+  "Ethiojobshubs": "2026-12-30T09:00:36.405496+00:00",
+  "ethio_job_vacancy1": "2026-12-30T09:00:36.405496+00:00",
+  "sera7": "2026-12-30T09:00:36.405496+00:00",
+  "vacancyforallethio": "2026-12-30T09:00:36.405496+00:00",
+  "josad_software": "2026-12-30T09:00:36.405496+00:00",
+  "michujobs": "2026-12-30T09:00:36.405496+00:00",
+  "ngojobethiopia": "2026-12-30T09:00:36.405496+00:00",
+  "ngovacancy": "2026-12-30T09:00:36.405496+00:00",
+  "vacancy3": "2026-12-30T09:00:36.405496+00:00",
+  "melat_nigussie_16": "2026-12-30T09:00:36.405496+00:00"
  },
  "alerted": {},
  "live": [
@@ -30717,6 +30716,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 153,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Security Escort Guard",
+   "em": "Ethiopian Human Rights Commission (EHRC)",
+   "pl": "Addis Ababa",
+   "tg": "#Security #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1333,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Security Escort Guard",
+   "em": "Ethiopian Human Rights Commission (EHRC)",
+   "pl": "Addis Ababa",
+   "tg": "#Security #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
