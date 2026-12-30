@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19443,
+  "ethiojobsofficial": 19449,
   "ethreporterjobs": 4102,
   "freelance_ethio": 110342,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
-  "ethio_job_vacancy1": 23127,
+  "ethio_job_vacancy1": 23128,
   "sera7": 28922,
-  "vacancyforallethio": 14730,
+  "vacancyforallethio": 14731,
   "josad_software": 5954,
   "michujobs": 8325,
   "ngojobethiopia": 1327,
@@ -19,48 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:40:21.023723+00:00",
-   "tn": "",
-   "bn": "deadline january 1 2027 addis international bank s c invites qualified applicants for the following career positions position 1 talent acquisition and onboarding officer position 2 senior facilities management officer position 3 senior procurement officer education bachelor s degree in human resource management management business administration purchasing and supplies management logistics and supply chain management management economics or related fields location head office how to apply online",
-   "ln": [
-    "senior facilities management officer",
-    "senior procurement officer",
-    "talent acquisition and onboarding officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T08:00:28.612791+00:00",
-   "tn": "sales team leader",
-   "bn": "job title sales team leader job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job description dorina engineering is a growing supplier of a wide range of water pumps renewable power backup system and related electromechanical products and services the company is based in ad see the original post for full details dorina engineering verified company",
-   "ln": [
-    "dorina engineering",
-    "job description",
-    "job title sales team leader",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T08:20:21.902179+00:00",
-   "tn": "junior production pharmacist",
-   "bn": "junior production pharmacist at ethiopian pharmaceuticals manufacturing s c epharm categories pharmaceutical location addis ababa deadline jan 07 2027 career level junior level 1 3 years number of people required 3 requirements minimum qualifications and experienceeducation bachelor of pharmacy b pharm degree from a recognized university experience zero years of work experience fresh graduates are encouraged to apply registration and professional licensing requirements applicable to pharmacy gra",
-   "ln": [
-    "at ethiopian pharmaceuticals manufacturing s c epharm",
-    "career level junior level 1 3 years",
-    "categories pharmaceutical",
-    "junior production pharmacist",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-28T08:20:21.902179+00:00",
    "tn": "machine operator ii",
@@ -5735,26 +5693,71 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T14:40:22.648609+00:00",
+   "tn": "senior planning performance and process improvement expert",
+   "bn": "senior planning performance and process improvement expert at lamme dairy p l c categories accounting finance business administration economics location addis ababa deadline jan 30 2027 career level mid level 3 5 years number of people required 1 requirements requirements bachelor s degree ba bsc in economics",
+   "ln": [
+    "at lamme dairy p l c",
+    "career level mid level 3 5 years",
+    "categories accounting finance business administration economics",
+    "number of people required 1",
+    "senior planning performance and process improvement expert"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:40:22.648609+00:00",
+   "tn": "part time banquet waiter pool",
+   "bn": "ethiopian skylight hotel vacancy deadline january 05 2027 ethiopian skylight hotel invites qualified applicants for the following positions position part time banquet waiter pool required qualification a minimum of 10 1 or level i certificate in food and beverage service hotel operation or any related field of study from accredited tvet college institute how to apply https ethiojobshub com ethiopian skylight job vacancy 2026 10",
+   "ln": [
+    "part time banquet waiter pool"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T14:40:22.648609+00:00",
+   "tn": "graduate intern internship contract",
+   "bn": "siinqee investment bank s c job position graduate intern internship contract minimum qualifications female graduate from a recognized university or higher education institution bachelor s degree ba bsc in marketing management or a related field recent graduate preferably within the last two years minimum cgpa of 2 75 good communication and interpersonal skills basic computer knowledge and proficiency in microsoft office willingness to learn commitment integrity and responsibility relevant intern",
+   "ln": [
+    "basic computer knowledge and proficiency in microsoft office",
+    "duty station addis ababa",
+    "good communication and interpersonal skills",
+    "graduate intern internship contract",
+    "minimum cgpa of 2 75",
+    "recent graduate preferably within the last two years",
+    "required number 2",
+    "siinqee investment bank s c job",
+    "willingness to learn commitment integrity and responsibility"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T14:30:31.506318+00:00",
-  "ethiojobsofficial": "2026-12-30T14:30:31.506318+00:00",
-  "ethreporterjobs": "2026-12-30T14:30:31.506318+00:00",
-  "freelance_ethio": "2026-12-30T14:30:31.506318+00:00",
-  "geezjobs_ethiopia": "2026-12-30T14:30:31.506318+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T14:30:31.506318+00:00",
-  "Ethiojobs2000": "2026-12-30T14:30:31.506318+00:00",
-  "Ethiojobshubs": "2026-12-30T14:30:31.506318+00:00",
-  "ethio_job_vacancy1": "2026-12-30T14:30:31.506318+00:00",
-  "sera7": "2026-12-30T14:30:31.506318+00:00",
-  "vacancyforallethio": "2026-12-30T14:30:31.506318+00:00",
-  "josad_software": "2026-12-30T14:30:31.506318+00:00",
-  "michujobs": "2026-12-30T14:30:31.506318+00:00",
-  "ngojobethiopia": "2026-12-30T14:30:31.506318+00:00",
-  "ngovacancy": "2026-12-30T14:30:31.506318+00:00",
-  "vacancy3": "2026-12-30T14:30:31.506318+00:00",
-  "melat_nigussie_16": "2026-12-30T14:30:31.506318+00:00"
+  "etcareersjobs": "2026-12-30T14:40:22.648609+00:00",
+  "ethiojobsofficial": "2026-12-30T14:40:22.648609+00:00",
+  "ethreporterjobs": "2026-12-30T14:40:22.648609+00:00",
+  "freelance_ethio": "2026-12-30T14:40:22.648609+00:00",
+  "geezjobs_ethiopia": "2026-12-30T14:40:22.648609+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T14:40:22.648609+00:00",
+  "Ethiojobs2000": "2026-12-30T14:40:22.648609+00:00",
+  "Ethiojobshubs": "2026-12-30T14:40:22.648609+00:00",
+  "ethio_job_vacancy1": "2026-12-30T14:40:22.648609+00:00",
+  "sera7": "2026-12-30T14:40:22.648609+00:00",
+  "vacancyforallethio": "2026-12-30T14:40:22.648609+00:00",
+  "josad_software": "2026-12-30T14:40:22.648609+00:00",
+  "michujobs": "2026-12-30T14:40:22.648609+00:00",
+  "ngojobethiopia": "2026-12-30T14:40:22.648609+00:00",
+  "ngovacancy": "2026-12-30T14:40:22.648609+00:00",
+  "vacancy3": "2026-12-30T14:40:22.648609+00:00",
+  "melat_nigussie_16": "2026-12-30T14:40:22.648609+00:00"
  },
  "alerted": {},
  "live": [
@@ -32511,6 +32514,84 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1075,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Senior Planning, Performance and Process Improvement Expert",
+   "em": "Lamme Dairy P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1405,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Senior Planning, Performance and Process Improvement Expert",
+   "em": "Lamme Dairy P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 158,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Part Time Banquet Waiter (Pool)",
+   "em": "Ethiopian Skylight Hotel",
+   "pl": "",
+   "tg": "#Hospitality",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1406,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Part Time Banquet Waiter (Pool)",
+   "em": "Ethiopian Skylight Hotel",
+   "pl": "",
+   "tg": "#Hospitality",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1076,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Graduate Intern (Internship Contract)",
+   "em": "Relevant internship or volunteer experience",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1407,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Graduate Intern (Internship Contract)",
+   "em": "Relevant internship or volunteer experience",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
