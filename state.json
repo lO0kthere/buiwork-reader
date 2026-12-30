@@ -5734,23 +5734,23 @@
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T20:50:25.133121+00:00",
-  "ethiojobsofficial": "2026-12-30T20:50:25.133121+00:00",
-  "ethreporterjobs": "2026-12-30T20:50:25.133121+00:00",
-  "freelance_ethio": "2026-12-30T20:50:25.133121+00:00",
-  "geezjobs_ethiopia": "2026-12-30T20:50:25.133121+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T20:50:25.133121+00:00",
-  "Ethiojobs2000": "2026-12-30T20:50:25.133121+00:00",
-  "Ethiojobshubs": "2026-12-30T20:50:25.133121+00:00",
-  "ethio_job_vacancy1": "2026-12-30T20:50:25.133121+00:00",
-  "sera7": "2026-12-30T20:50:25.133121+00:00",
-  "vacancyforallethio": "2026-12-30T20:50:25.133121+00:00",
-  "josad_software": "2026-12-30T20:50:25.133121+00:00",
-  "michujobs": "2026-12-30T20:50:25.133121+00:00",
-  "ngojobethiopia": "2026-12-30T20:50:25.133121+00:00",
-  "ngovacancy": "2026-12-30T20:50:25.133121+00:00",
-  "vacancy3": "2026-12-30T20:50:25.133121+00:00",
-  "melat_nigussie_16": "2026-12-30T20:50:25.133121+00:00"
+  "etcareersjobs": "2026-12-30T21:00:33.398998+00:00",
+  "ethiojobsofficial": "2026-12-30T21:00:33.398998+00:00",
+  "ethreporterjobs": "2026-12-30T21:00:33.398998+00:00",
+  "freelance_ethio": "2026-12-30T21:00:33.398998+00:00",
+  "geezjobs_ethiopia": "2026-12-30T21:00:33.398998+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T21:00:33.398998+00:00",
+  "Ethiojobs2000": "2026-12-30T21:00:33.398998+00:00",
+  "Ethiojobshubs": "2026-12-30T21:00:33.398998+00:00",
+  "ethio_job_vacancy1": "2026-12-30T21:00:33.398998+00:00",
+  "sera7": "2026-12-30T21:00:33.398998+00:00",
+  "vacancyforallethio": "2026-12-30T21:00:33.398998+00:00",
+  "josad_software": "2026-12-30T21:00:33.398998+00:00",
+  "michujobs": "2026-12-30T21:00:33.398998+00:00",
+  "ngojobethiopia": "2026-12-30T21:00:33.398998+00:00",
+  "ngovacancy": "2026-12-30T21:00:33.398998+00:00",
+  "vacancy3": "2026-12-30T21:00:33.398998+00:00",
+  "melat_nigussie_16": "2026-12-30T21:00:33.398998+00:00"
  },
  "alerted": {},
  "live": [
@@ -6406,32 +6406,6 @@
   },
   {
    "c": "@buiwork_health",
-   "m": 67,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital Job Vacancy",
-   "em": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital",
-   "pl": "",
-   "tg": "#PublicHealth #Marketing",
-   "sc": "ethio_job_vacancy1",
-   "pd": "18 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 54,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital Job Vacancy",
-   "em": "[በ0 አመት እና በልምድ] Teklehaimanot Hospital",
-   "pl": "",
-   "tg": "#PublicHealth #Marketing",
-   "sc": "ethio_job_vacancy1",
-   "pd": "18 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_health",
    "m": 68,
    "k": "text",
    "dl": "2027-01-17",
@@ -6478,32 +6452,6 @@
    "em": "Huawei Technologies Ethiopia PLC",
    "pl": "",
    "tg": "#Engineering",
-   "sc": "josad_software",
-   "pd": "18 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_tech",
-   "m": 109,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Full-Stack Developer (Web, ERP and CRM) - 2 Positions",
-   "em": "Kefeta Training and Consulting PLC",
-   "pl": "",
-   "tg": "#Software",
-   "sc": "josad_software",
-   "pd": "18 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 61,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Full-Stack Developer (Web, ERP and CRM) - 2 Positions",
-   "em": "Kefeta Training and Consulting PLC",
-   "pl": "",
-   "tg": "#Software",
    "sc": "josad_software",
    "pd": "18 Dec 2026",
    "f": "@buiwork_tech"
@@ -6691,32 +6639,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_skilled",
-   "m": 43,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Restaurant Manager",
-   "em": "KAI Modern Japanese Dining by Sushi Vibe",
-   "pl": "Addis Ababa",
-   "tg": "#Hospitality #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "19 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 80,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Restaurant Manager",
-   "em": "KAI Modern Japanese Dining by Sushi Vibe",
-   "pl": "Addis Ababa",
-   "tg": "#Hospitality #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "19 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
    "c": "@buiwork_business",
    "m": 295,
    "k": "text",
@@ -6873,32 +6795,6 @@
    "f": "@buiwork_tech"
   },
   {
-   "c": "@buiwork_health",
-   "m": 71,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "[ NGO ] Jobs by CARE Ethiopia | Jobs Opportunity Dec 19 | 2026",
-   "em": "",
-   "pl": "",
-   "tg": "#PublicHealth #NGO",
-   "sc": "Ethiojobshubs",
-   "pd": "19 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 96,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "[ NGO ] Jobs by CARE Ethiopia | Jobs Opportunity Dec 19 | 2026",
-   "em": "",
-   "pl": "",
-   "tg": "#PublicHealth #NGO",
-   "sc": "Ethiojobshubs",
-   "pd": "19 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
    "c": "@buiwork_business",
    "m": 312,
    "k": "text",
@@ -7003,32 +6899,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_business",
-   "m": 318,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Junior Accountant",
-   "em": "Yonathan BT PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 124,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Junior Accountant",
-   "em": "Yonathan BT PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_health",
    "m": 78,
    "k": "text",
@@ -7053,32 +6923,6 @@
    "sc": "ethiojobsofficial",
    "pd": "20 Dec 2026",
    "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_skilled",
-   "m": 47,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Sushi Chef",
-   "em": "Line plus trading plc",
-   "pl": "Addis Ababa",
-   "tg": "#Hospitality #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 126,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Sushi Chef",
-   "em": "Line plus trading plc",
-   "pl": "Addis Ababa",
-   "tg": "#Hospitality #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_skilled"
   },
   {
    "c": "@buiwork_business",
@@ -7133,32 +6977,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_tech",
-   "m": 122,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Civil Engineer",
-   "em": "irack IT Solution",
-   "pl": "Addis Ababa",
-   "tg": "#Civil #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 129,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Civil Engineer",
-   "em": "irack IT Solution",
-   "pl": "Addis Ababa",
-   "tg": "#Civil #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
    "c": "@buiwork_skilled",
    "m": 48,
    "k": "text",
@@ -7209,32 +7027,6 @@
    "sc": "freelance_ethio",
    "pd": "20 Dec 2026",
    "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 322,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Accountant",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 133,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Accountant",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_business"
   },
   {
    "c": "@buiwork_health",
@@ -7289,32 +7081,6 @@
    "f": "@buiwork_health"
   },
   {
-   "c": "@buiwork_tech",
-   "m": 128,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Sales and content creator",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 145,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Sales and content creator",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "20 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
    "c": "@buiwork_business",
    "m": 330,
    "k": "text",
@@ -7363,58 +7129,6 @@
    "pl": "Addis Ababa",
    "tg": "#HR #AddisAbaba",
    "sc": "geezjobs_ethiopia",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 338,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "አካውንታንት",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 165,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "አካውንታንት",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 339,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "REAL ESTATE SALES",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 166,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "REAL ESTATE SALES",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
   },
@@ -7523,58 +7237,6 @@
    "f": "@buiwork_tech"
   },
   {
-   "c": "@buiwork_business",
-   "m": 342,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: REAL ESTATE SALES Job Type: On-site...",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 172,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: REAL ESTATE SALES Job Type: On-site...",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 346,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "sales and marketing",
-   "em": "Zenon mining survey & design plc",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 176,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "sales and marketing",
-   "em": "Zenon mining survey & design plc",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 136,
    "k": "text",
@@ -7651,32 +7313,6 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 350,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Tender Specialist",
-   "em": "International Stationery and Computer Accessories",
-   "pl": "Addis Ababa",
-   "tg": "#Procurement #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 185,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Tender Specialist",
-   "em": "International Stationery and Computer Accessories",
-   "pl": "Addis Ababa",
-   "tg": "#Procurement #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
   },
   {
    "c": "@buiwork_skilled",
@@ -7913,32 +7549,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_business",
-   "m": 367,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Accountant",
-   "em": "Brighton Trading",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 206,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Accountant",
-   "em": "Brighton Trading",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 141,
    "k": "text",
@@ -8093,32 +7703,6 @@
    "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 371,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Female English Voiceover Artist",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#HR #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 217,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Female English Voiceover Artist",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#HR #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
   },
   {
    "c": "@buiwork_business",
@@ -8277,32 +7861,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_business",
-   "m": 381,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Public relation",
-   "em": "AMSHAJ MANUFACTURING PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Legal #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 233,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Public relation",
-   "em": "AMSHAJ MANUFACTURING PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Legal #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 149,
    "k": "text",
@@ -8353,32 +7911,6 @@
    "sc": "ethiojobsofficial",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_tech",
-   "m": 151,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Educational Content Writers and Editors",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 237,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Educational Content Writers and Editors",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_tech"
   },
   {
    "c": "@buiwork_business",
@@ -8615,32 +8147,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_tech",
-   "m": 155,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Video editor",
-   "em": "KABOD PROPERTIES",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 252,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Video editor",
-   "em": "KABOD PROPERTIES",
-   "pl": "Addis Ababa",
-   "tg": "#Media #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
    "c": "@buiwork_business",
    "m": 393,
    "k": "text",
@@ -8665,32 +8171,6 @@
    "sc": "freelance_ethio",
    "pd": "21 Dec 2026",
    "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_health",
-   "m": 86,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Team Leader- Project Zero",
-   "em": "Hamlin Fistula Ethiopia",
-   "pl": "DEBRE BERHAN",
-   "tg": "#PublicHealth #Management #Other",
-   "sc": "ethiojobsofficial",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 255,
-   "k": "text",
-   "dl": "2026-12-30",
-   "ti": "Team Leader- Project Zero",
-   "em": "Hamlin Fistula Ethiopia",
-   "pl": "DEBRE BERHAN",
-   "tg": "#PublicHealth #Management #Other",
-   "sc": "ethiojobsofficial",
-   "pd": "21 Dec 2026",
-   "f": "@buiwork_health"
   },
   {
    "c": "@buiwork_business",
