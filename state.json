@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19377,
+  "ethiojobsofficial": 19378,
   "ethreporterjobs": 4100,
-  "freelance_ethio": 110283,
+  "freelance_ethio": 110285,
   "geezjobs_ethiopia": 26856,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
-  "Ethiojobshubs": 34022,
-  "ethio_job_vacancy1": 23119,
+  "Ethiojobshubs": 34023,
+  "ethio_job_vacancy1": 23120,
   "sera7": 28920,
   "vacancyforallethio": 14726,
   "josad_software": 5953,
@@ -19,64 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T16:30:29.804342+00:00",
-   "tn": "ethiopian engineering corporation job vacancy",
-   "bn": "ethiopian engineering corporation job vacancy deadline december 31 2026 ethiopian engineering corporation invites interested and qualified candidates for the following positions position 1 talent acquisition officer ii position 2 performance management officer ii position 3 performance management officer iii position 4 training development officer iii position 5 senior reward and performance management officer position 6 senior attorney position 7 senior mechanical engineer position 8 senior lea",
-   "ln": [
-    "lead performance reward management expert",
-    "performance management officer ii",
-    "performance management officer iii",
-    "senior attorney",
-    "senior learning and development officer",
-    "senior mechanical engineer",
-    "senior reward and performance management officer",
-    "talent acquisition officer ii",
-    "training development officer iii"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T17:40:36.791570+00:00",
-   "tn": "u s embassy addis ababa 2 job vacancies 2026",
-   "bn": "u s embassy addis ababa 2 job vacancies 2026 1 dhapp program specialist usd 22 239 year 2 program specialist dhapp program manager usd 27 171 year location addis ababa qualification master s degree in public health or epidemiology experience 5 7 years depending on the position languages fluent english and amharic deadline january 4 2027 apply see details https etcareers com jobs u s embassy addis ababa public health program specialist vacancies in ethiopia 235a9b4b share these opportunities with",
-   "ln": [
-    "dhapp program specialist usd 22 239 year",
-    "languages fluent english and amharic",
-    "program specialist dhapp program manager usd 27 171 year"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-26T17:50:22.263078+00:00",
-   "tn": "sales executive",
-   "bn": "sales executive at tewos technologies categories businessdevelopment it computerscience softwareengineering sales marketing location addis ababa deadline jan 25 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements bachelor s degree in marketing business administration management it or a related field minimum of 2 years of relevant sales experience strong communication negotiation and presentation skills knowledge of erp or technology produc",
-   "ln": [
-    "at tewos technologies",
-    "career level junior level 1 3 years",
-    "categories businessdevelopment it computerscience softwareengineering sales marketing",
-    "number of people required 1",
-    "sales executive"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T17:50:22.263078+00:00",
-   "tn": "sales officer",
-   "bn": "0 aga holding job vacancy deadline january 26 2027 aga holding is looking for motivated energetic and results oriented sales officers to join its team position sales officer required qualifications diploma or above in marketing sales management business administration or a related field zero years of experience and above fresh graduates are welcome how to apply online https ethiojobshub com aga holding job vacancy",
-   "ln": [
-    "sales officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T18:20:20.804817+00:00",
    "tn": "sales representative",
@@ -5782,26 +5724,79 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T08:20:21.113158+00:00",
+   "tn": "project officer",
+   "bn": "project officer at ilanga categories socialsciences communityservice location adigrat deadline jan 30 2027 career level mid level 3 5 years number of people required 1 requirements requirements ba ma in social work sociology psychology or related field with 4 years for bachelor holder or 2 years for masters holder professional experience in social work or related fields must speak the tigrigna amharic and english language fluently must be a person with effective communication skills integrity et",
+   "ln": [
+    "at ilanga",
+    "career level mid level 3 5 years",
+    "categories socialsciences communityservice",
+    "number of people required 1",
+    "project officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-30T08:20:21.113158+00:00",
+   "tn": "senior hr officer",
+   "bn": "job title senior hr officer job type on site permanent full time work location others ethiopia applicants needed female salary compensation monthly deadline january 15th 2027 description good knowledge of human resource management principles policies and procedures strong knowledge of recruitment selection onboarding and employee placement processes ability see the original post for full details emawa shopping plc verified company",
+   "ln": [
+    "ability see the original post for full details",
+    "applicants needed female",
+    "emawa shopping plc",
+    "job title senior hr officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T08:20:21.113158+00:00",
+   "tn": "customer service",
+   "bn": "job title customer service job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 22nd 2027 description excellent customer service and client relationship management skills ability to respond to employee inquiries and provide timely and professional assistance strong verbal and wri see the original post for full details emawa shopping plc verified company",
+   "ln": [
+    "emawa shopping plc",
+    "excellent customer service and client relationship management skills",
+    "job title customer service",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T08:20:21.113158+00:00",
+   "tn": "new jobs by east steel plc jobs opportunity dec 30 2026",
+   "bn": "new jobs by east steel plc jobs opportunity dec 30 2026 education diploma or bachelor s degree in marketing business administration civil engineering or a related field how to apply https elelanjobs com job sales person deadline january 30th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T08:10:23.388723+00:00",
-  "ethiojobsofficial": "2026-12-30T08:10:23.388723+00:00",
-  "ethreporterjobs": "2026-12-30T08:10:23.388723+00:00",
-  "freelance_ethio": "2026-12-30T08:10:23.388723+00:00",
-  "geezjobs_ethiopia": "2026-12-30T08:10:23.388723+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T08:10:23.388723+00:00",
-  "Ethiojobs2000": "2026-12-30T08:10:23.388723+00:00",
-  "Ethiojobshubs": "2026-12-30T08:10:23.388723+00:00",
-  "ethio_job_vacancy1": "2026-12-30T08:10:23.388723+00:00",
-  "sera7": "2026-12-30T08:10:23.388723+00:00",
-  "vacancyforallethio": "2026-12-30T08:10:23.388723+00:00",
-  "josad_software": "2026-12-30T08:10:23.388723+00:00",
-  "michujobs": "2026-12-30T08:10:23.388723+00:00",
-  "ngojobethiopia": "2026-12-30T08:10:23.388723+00:00",
-  "ngovacancy": "2026-12-30T08:10:23.388723+00:00",
-  "vacancy3": "2026-12-30T08:10:23.388723+00:00",
-  "melat_nigussie_16": "2026-12-30T08:10:23.388723+00:00"
+  "etcareersjobs": "2026-12-30T08:20:21.113158+00:00",
+  "ethiojobsofficial": "2026-12-30T08:20:21.113158+00:00",
+  "ethreporterjobs": "2026-12-30T08:20:21.113158+00:00",
+  "freelance_ethio": "2026-12-30T08:20:21.113158+00:00",
+  "geezjobs_ethiopia": "2026-12-30T08:20:21.113158+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T08:20:21.113158+00:00",
+  "Ethiojobs2000": "2026-12-30T08:20:21.113158+00:00",
+  "Ethiojobshubs": "2026-12-30T08:20:21.113158+00:00",
+  "ethio_job_vacancy1": "2026-12-30T08:20:21.113158+00:00",
+  "sera7": "2026-12-30T08:20:21.113158+00:00",
+  "vacancyforallethio": "2026-12-30T08:20:21.113158+00:00",
+  "josad_software": "2026-12-30T08:20:21.113158+00:00",
+  "michujobs": "2026-12-30T08:20:21.113158+00:00",
+  "ngojobethiopia": "2026-12-30T08:20:21.113158+00:00",
+  "ngovacancy": "2026-12-30T08:20:21.113158+00:00",
+  "vacancy3": "2026-12-30T08:20:21.113158+00:00",
+  "melat_nigussie_16": "2026-12-30T08:20:21.113158+00:00"
  },
  "alerted": {},
  "live": [
@@ -30163,6 +30158,110 @@
    "em": "Wagwago Business Group",
    "pl": "",
    "tg": "#Design",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 185,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Project Officer",
+   "em": "ilanga",
+   "pl": "Adigrat",
+   "tg": "#Program #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1311,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Project Officer",
+   "em": "ilanga",
+   "pl": "Adigrat",
+   "tg": "#Program #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1022,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Hr Officer",
+   "em": "EMAWA SHOPPING PLC",
+   "pl": "Others, Ethiopia",
+   "tg": "#HR #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1312,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Senior Hr Officer",
+   "em": "EMAWA SHOPPING PLC",
+   "pl": "Others, Ethiopia",
+   "tg": "#HR #Ethiopia",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1023,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Customer Service",
+   "em": "EMAWA SHOPPING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1313,
+   "k": "text",
+   "dl": "2027-01-22",
+   "ti": "Customer Service",
+   "em": "EMAWA SHOPPING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 399,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by East Steel PLC | Jobs Opportunity Dec 30 | 2026",
+   "em": "East Steel PLC",
+   "pl": "",
+   "tg": "#Civil",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1314,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by East Steel PLC | Jobs Opportunity Dec 30 | 2026",
+   "em": "East Steel PLC",
+   "pl": "",
+   "tg": "#Civil",
    "sc": "Ethiojobshubs",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
