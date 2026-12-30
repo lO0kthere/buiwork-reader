@@ -4,32 +4,21 @@
   "ethiojobsofficial": 19388,
   "ethreporterjobs": 4100,
   "freelance_ethio": 110293,
-  "geezjobs_ethiopia": 26859,
+  "geezjobs_ethiopia": 26860,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34024,
   "ethio_job_vacancy1": 23123,
-  "sera7": 28920,
+  "sera7": 28921,
   "vacancyforallethio": 14729,
   "josad_software": 5954,
   "michujobs": 8325,
   "ngojobethiopia": 1326,
   "ngovacancy": 28,
-  "vacancy3": 23199,
+  "vacancy3": 23200,
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T08:10:40.300203+00:00",
-   "tn": "junior construction site supervisor",
-   "bn": "0 dema hope real estate vacancy deadline jan 26 2027 dema hope real estate is a dynamic and innovative real estate development company based in ethiopia position junior construction site supervisor requirements bachelor s degree in civil engineering construction technology and management experience 0 year location addis ababa how to apply online https ethiojobshub com dema hope real estate vacancy 6",
-   "ln": [
-    "junior construction site supervisor"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-27T08:30:23.569595+00:00",
    "tn": "senior accountant",
@@ -5762,26 +5751,40 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T09:20:22.318803+00:00",
+   "tn": "building construction admin engineer i",
+   "bn": "job title building construction admin engineer i job type on site full time work location injibara amhara debre birhan amhara finoteselam amhara deadline january 2 2027 description required qualification a bachelor s degree in civil engineering construction management building engineering or an allied discipline experience three years of experience directly relevant to the role place of work injibara 1 debre birhan 1 finoteselam 1 required number 3 tsedey bank s c",
+   "ln": [
+    "job title building construction admin engineer i",
+    "job type on site full time",
+    "required number 3",
+    "tsedey bank s c"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T09:10:31.023672+00:00",
-  "ethiojobsofficial": "2026-12-30T09:10:31.023672+00:00",
-  "ethreporterjobs": "2026-12-30T09:10:31.023672+00:00",
-  "freelance_ethio": "2026-12-30T09:10:31.023672+00:00",
-  "geezjobs_ethiopia": "2026-12-30T09:10:31.023672+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T09:10:31.023672+00:00",
-  "Ethiojobs2000": "2026-12-30T09:10:31.023672+00:00",
-  "Ethiojobshubs": "2026-12-30T09:10:31.023672+00:00",
-  "ethio_job_vacancy1": "2026-12-30T09:10:31.023672+00:00",
-  "sera7": "2026-12-30T09:10:31.023672+00:00",
-  "vacancyforallethio": "2026-12-30T09:10:31.023672+00:00",
-  "josad_software": "2026-12-30T09:10:31.023672+00:00",
-  "michujobs": "2026-12-30T09:10:31.023672+00:00",
-  "ngojobethiopia": "2026-12-30T09:10:31.023672+00:00",
-  "ngovacancy": "2026-12-30T09:10:31.023672+00:00",
-  "vacancy3": "2026-12-30T09:10:31.023672+00:00",
-  "melat_nigussie_16": "2026-12-30T09:10:31.023672+00:00"
+  "etcareersjobs": "2026-12-30T09:20:22.318803+00:00",
+  "ethiojobsofficial": "2026-12-30T09:20:22.318803+00:00",
+  "ethreporterjobs": "2026-12-30T09:20:22.318803+00:00",
+  "freelance_ethio": "2026-12-30T09:20:22.318803+00:00",
+  "geezjobs_ethiopia": "2026-12-30T09:20:22.318803+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T09:20:22.318803+00:00",
+  "Ethiojobs2000": "2026-12-30T09:20:22.318803+00:00",
+  "Ethiojobshubs": "2026-12-30T09:20:22.318803+00:00",
+  "ethio_job_vacancy1": "2026-12-30T09:20:22.318803+00:00",
+  "sera7": "2026-12-30T09:20:22.318803+00:00",
+  "vacancyforallethio": "2026-12-30T09:20:22.318803+00:00",
+  "josad_software": "2026-12-30T09:20:22.318803+00:00",
+  "michujobs": "2026-12-30T09:20:22.318803+00:00",
+  "ngojobethiopia": "2026-12-30T09:20:22.318803+00:00",
+  "ngovacancy": "2026-12-30T09:20:22.318803+00:00",
+  "vacancy3": "2026-12-30T09:20:22.318803+00:00",
+  "melat_nigussie_16": "2026-12-30T09:20:22.318803+00:00"
  },
  "alerted": {},
  "live": [
@@ -30796,6 +30799,32 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 409,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Building Construction & Admin Engineer I",
+   "em": "",
+   "pl": "Debre Birhan",
+   "tg": "#Engineering #Other",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1337,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Building Construction & Admin Engineer I",
+   "em": "",
+   "pl": "Debre Birhan",
+   "tg": "#Engineering #Other",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
