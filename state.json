@@ -1,9 +1,9 @@
 {
  "last_id": {
-  "etcareersjobs": 3769,
+  "etcareersjobs": 3770,
   "ethiojobsofficial": 19451,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110349,
+  "freelance_ethio": 110351,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T08:40:30.855058+00:00",
-   "tn": "b2b sales representative",
-   "bn": "job title b2b sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation 16 000 etb monthly deadline january 11th 2027 description about the job uplift solution builds restaurant management software that helps restaurants caf s and juice bars manage their operations we are looking for a sales representative to visit restauran see the original post for full details uplift solution verified company",
-   "ln": [
-    "about the job",
-    "job title b2b sales representative",
-    "job type on site permanent full time",
-    "uplift solution"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T08:50:22.690577+00:00",
-   "tn": "architect",
-   "bn": "architect at tibeb design build plc categories architecture construction engineering location addis ababa deadline jan 03 2027 career level junior level 1 3 years number of people required 2 requirements bsc degree in architecture or interior design min total work experience in construction projects 3 years min specific experience in similar position 1 years consideration proven experience in hospital interior design material selection and approval interior finishing works shop drawing review an",
-   "ln": [
-    "at tibeb design build plc",
-    "career level junior level 1 3 years",
-    "categories architecture construction engineering",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T08:50:22.690577+00:00",
-   "tn": "site engineer office engineer",
-   "bn": "job title site engineer office engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description we are inviting applications from qualified and experienced civil engineering professionals for two separate positions site engineer and office engineer depending on their strengths and experience see the original post for full details elmi olindo contractors plc verified company",
-   "ln": [
-    "elmi olindo contractors plc",
-    "job title site engineer office engineer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-28T09:00:27.048302+00:00",
    "tn": "coffee cupper",
@@ -5738,26 +5697,71 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T16:20:30.744382+00:00",
+   "tn": "national election board of ethiopia nebe 5 job vacancies",
+   "bn": "national election board of ethiopia nebe 5 job vacancies location addis ababa qualifications ba ma bsc in relevant fields deadline january 7 2027 available positions 1 call center help desk officer 16 vacancies 2 distribution and documentation expert 3 packing and dispatching expert 4 political parties documentation and analysis expert 5 senior training expert apply see details https etcareers com jobs nebe multiple job vacancies in ethiopia a755ee09",
+   "ln": [
+    "available positions",
+    "distribution and documentation expert",
+    "packing and dispatching expert",
+    "political parties documentation and analysis expert",
+    "senior training expert"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T16:20:30.744382+00:00",
+   "tn": "graphic designer with printing experience",
+   "bn": "job title graphic designer with printing experience job type on site permanent full time work location addis ababa ethiopia salary compensation 17 000 etb monthly deadline december 31st 2026 description job vacancy graphic designer position graphic designer department design production employment type full time location addis ababa job summary we are looking for an experienced graphic designe see the original post for full details zembil software and promotions plc verified company",
+   "ln": [
+    "department design production",
+    "employment type full time",
+    "graphic designer",
+    "job summary",
+    "job type on site permanent full time",
+    "zembil software and promotions plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T16:20:30.744382+00:00",
+   "tn": "digital sales",
+   "bn": "job title digital sales job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 3rd 2027 description it bases on high quality interior design commercial finishing works and the wholesale and retail supply of imported finishing materials including porcelain tiles spc flooring wpc wall panels uv b see the original post for full details famsity buisness plc verified company",
+   "ln": [
+    "applicants needed female",
+    "famsity buisness plc",
+    "job title digital sales",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T16:10:22.332581+00:00",
-  "ethiojobsofficial": "2026-12-30T16:10:22.332581+00:00",
-  "ethreporterjobs": "2026-12-30T16:10:22.332581+00:00",
-  "freelance_ethio": "2026-12-30T16:10:22.332581+00:00",
-  "geezjobs_ethiopia": "2026-12-30T16:10:22.332581+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T16:10:22.332581+00:00",
-  "Ethiojobs2000": "2026-12-30T16:10:22.332581+00:00",
-  "Ethiojobshubs": "2026-12-30T16:10:22.332581+00:00",
-  "ethio_job_vacancy1": "2026-12-30T16:10:22.332581+00:00",
-  "sera7": "2026-12-30T16:10:22.332581+00:00",
-  "vacancyforallethio": "2026-12-30T16:10:22.332581+00:00",
-  "josad_software": "2026-12-30T16:10:22.332581+00:00",
-  "michujobs": "2026-12-30T16:10:22.332581+00:00",
-  "ngojobethiopia": "2026-12-30T16:10:22.332581+00:00",
-  "ngovacancy": "2026-12-30T16:10:22.332581+00:00",
-  "vacancy3": "2026-12-30T16:10:22.332581+00:00",
-  "melat_nigussie_16": "2026-12-30T16:10:22.332581+00:00"
+  "etcareersjobs": "2026-12-30T16:20:30.744382+00:00",
+  "ethiojobsofficial": "2026-12-30T16:20:30.744382+00:00",
+  "ethreporterjobs": "2026-12-30T16:20:30.744382+00:00",
+  "freelance_ethio": "2026-12-30T16:20:30.744382+00:00",
+  "geezjobs_ethiopia": "2026-12-30T16:20:30.744382+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T16:20:30.744382+00:00",
+  "Ethiojobs2000": "2026-12-30T16:20:30.744382+00:00",
+  "Ethiojobshubs": "2026-12-30T16:20:30.744382+00:00",
+  "ethio_job_vacancy1": "2026-12-30T16:20:30.744382+00:00",
+  "sera7": "2026-12-30T16:20:30.744382+00:00",
+  "vacancyforallethio": "2026-12-30T16:20:30.744382+00:00",
+  "josad_software": "2026-12-30T16:20:30.744382+00:00",
+  "michujobs": "2026-12-30T16:20:30.744382+00:00",
+  "ngojobethiopia": "2026-12-30T16:20:30.744382+00:00",
+  "ngovacancy": "2026-12-30T16:20:30.744382+00:00",
+  "vacancy3": "2026-12-30T16:20:30.744382+00:00",
+  "melat_nigussie_16": "2026-12-30T16:20:30.744382+00:00"
  },
  "alerted": {},
  "live": [
@@ -32774,6 +32778,84 @@
    "sc": "vacancy3",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 162,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "National Election Board of Ethiopia (NEBE) – 5 Job Vacancies",
+   "em": "National Election Board of Ethiopia (NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1416,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "National Election Board of Ethiopia (NEBE) – 5 Job Vacancies",
+   "em": "National Election Board of Ethiopia (NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 431,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Graphic designer with Printing experience",
+   "em": "Zembil Software and promotions PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1417,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Graphic designer with Printing experience",
+   "em": "Zembil Software and promotions PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Design #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1079,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Digital sales",
+   "em": "Famsity buisness plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1418,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Digital sales",
+   "em": "Famsity buisness plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
