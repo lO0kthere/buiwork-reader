@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19424,
+  "ethiojobsofficial": 19441,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110339,
+  "freelance_ethio": 110342,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
@@ -19,81 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "senior accountant and junior accountant",
-   "bn": "job title senior accountant and junior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 15th 2027 description job summary for senior accountant we are looking for a senior accountant that qualified responsible and detail oriented accountant to manage the company s financial records monitor financial transa see the original post for full details mobica aliminium and furniture industry verified ",
-   "ln": [
-    "applicants needed female",
-    "job summary for senior accountant",
-    "job title senior accountant and junior accountant",
-    "job type on site permanent full time",
-    "mobica aliminium and furniture industry"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "intern sales representative",
-   "bn": "job title intern sales representative job type remote intern unpaid work location addis ababa ethiopia deadline january 25th 2027 description intern sales representative company yt technologies plc position type internship work arrangement fully remote about the role yt technologies plc is looking for motivated and enthusiastic sales int see the original post for full details yt technologies plc verified company",
-   "ln": [
-    "about the role",
-    "intern sales representative",
-    "job title intern sales representative",
-    "job type remote intern unpaid",
-    "type internship",
-    "work arrangement fully remote",
-    "yt technologies plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "sales representative",
-   "bn": "sales representative company patchee food manufacturing plc employment fulltime permanent place of work addis ababa deadline date january 25 2027 28 days left job summary the sales representative will be responsible for promoting and selling the company s products developing customer relationships and expanding market coverage within the assigned area educational requirements completed grade 12 or holds a relevant certificate or diploma in sales marketing business or a related field work experie",
-   "ln": [
-    "employment fulltime permanent",
-    "job summary",
-    "place of work addis ababa",
-    "sales representative"
-   ],
-   "ct": [],
-   "src": "geezjobs_ethiopia",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "full stack developer",
-   "bn": "full stack developer company modern key ict solutions deadline jan 03 2027 salary monthly job type full time full stack developer software engineering development addis ababa ethiopia job type full time deadline january 3 2027 vacancies 1 experience level intermediate salary negotiable monthly skills and expertise flutter react js node js express prisma orm mobile app development rest api git tailwind css postgresql mysql freelance ethio full stack developer josad tech jobs",
-   "ln": [
-    "freelance ethio full stack developer josad tech jobs",
-    "full stack developer",
-    "full stack developer software engineering development addis ababa ethiopia",
-    "job type full time",
-    "skills and expertise"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T07:30:25.176901+00:00",
-   "tn": "junior human resource general service officer",
-   "bn": "job title junior human resource general service officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description job summary the junior hr general service officer provides administrative support across areas like human resources and general services the role supports the employee lifecycle including recruitme see the original post for full details minaye plc verified company",
-   "ln": [
-    "job summary",
-    "job title junior human resource general service officer",
-    "job type on site permanent full time",
-    "minaye plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T07:30:25.176901+00:00",
    "tn": "secretary",
@@ -5742,26 +5667,92 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:20:22.137910+00:00",
+   "tn": "property consultant",
+   "bn": "property consultant at reportage real estate categories sales marketing location addis ababa deadline jan 30 2027 career level junior level 1 3 years experience level 1 3 years number of people required 5 requirements educational qualificationsbsc ba degree in marketing business administration sales management or another relevant field work experienceat least eighteen 18 months of work experience in real estate preferably in property sales or a related customer facing role required knowledge and",
+   "ln": [
+    "at reportage real estate",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "number of people required 5",
+    "property consultant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:20:22.137910+00:00",
+   "tn": "secretary",
+   "bn": "secretary at hh consulting architects engineering plc categories accounting finance business administration management location addis ababa ethiopia deadline jan 30 2027 career level junior level 1 3 years number of people required 2 requirements job requirementsminimum of 1 year of relevant work experience",
+   "ln": [
+    "at hh consulting architects engineering plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance business administration management",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:20:22.137910+00:00",
+   "tn": "site engineer",
+   "bn": "job title site engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description site engineer experience building reading and understanding drawing upervise and monitor daily construction activities at the project site ensure construction work is carried out according to a see the original post for full details tnela construction plc verified company",
+   "ln": [
+    "job title site engineer",
+    "job type on site permanent full time",
+    "reading and understanding drawing",
+    "tnela construction plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T14:20:22.137910+00:00",
+   "tn": "digital sales marketing officer",
+   "bn": "job title digital sales marketing officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 13th 2027 description gotrans link is looking for a creative confident and results driven digital content marketing officer to join our team on a full time basis key responsibilities promote gotrans link through social see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title digital sales marketing officer",
+    "job type on site permanent full time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:20:22.137910+00:00",
+   "tn": "afriwork freelance ethiopia pinned job title digital sales marketing officer job",
+   "bn": "afriwork freelance ethiopia pinned job title digital sales marketing officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 13th 2027 description gotrans link is looking for a",
+   "ln": [],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T14:00:34.393684+00:00",
-  "ethiojobsofficial": "2026-12-30T14:00:34.393684+00:00",
-  "ethreporterjobs": "2026-12-30T14:00:34.393684+00:00",
-  "freelance_ethio": "2026-12-30T14:00:34.393684+00:00",
-  "geezjobs_ethiopia": "2026-12-30T14:00:34.393684+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T14:00:34.393684+00:00",
-  "Ethiojobs2000": "2026-12-30T14:00:34.393684+00:00",
-  "Ethiojobshubs": "2026-12-30T14:00:34.393684+00:00",
-  "ethio_job_vacancy1": "2026-12-30T14:00:34.393684+00:00",
-  "sera7": "2026-12-30T14:00:34.393684+00:00",
-  "vacancyforallethio": "2026-12-30T14:00:34.393684+00:00",
-  "josad_software": "2026-12-30T14:00:34.393684+00:00",
-  "michujobs": "2026-12-30T14:00:34.393684+00:00",
-  "ngojobethiopia": "2026-12-30T14:00:34.393684+00:00",
-  "ngovacancy": "2026-12-30T14:00:34.393684+00:00",
-  "vacancy3": "2026-12-30T14:00:34.393684+00:00",
-  "melat_nigussie_16": "2026-12-30T14:00:34.393684+00:00"
+  "etcareersjobs": "2026-12-30T14:20:22.137910+00:00",
+  "ethiojobsofficial": "2026-12-30T14:20:22.137910+00:00",
+  "ethreporterjobs": "2026-12-30T14:20:22.137910+00:00",
+  "freelance_ethio": "2026-12-30T14:20:22.137910+00:00",
+  "geezjobs_ethiopia": "2026-12-30T14:20:22.137910+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T14:20:22.137910+00:00",
+  "Ethiojobs2000": "2026-12-30T14:20:22.137910+00:00",
+  "Ethiojobshubs": "2026-12-30T14:20:22.137910+00:00",
+  "ethio_job_vacancy1": "2026-12-30T14:20:22.137910+00:00",
+  "sera7": "2026-12-30T14:20:22.137910+00:00",
+  "vacancyforallethio": "2026-12-30T14:20:22.137910+00:00",
+  "josad_software": "2026-12-30T14:20:22.137910+00:00",
+  "michujobs": "2026-12-30T14:20:22.137910+00:00",
+  "ngojobethiopia": "2026-12-30T14:20:22.137910+00:00",
+  "ngovacancy": "2026-12-30T14:20:22.137910+00:00",
+  "vacancy3": "2026-12-30T14:20:22.137910+00:00",
+  "melat_nigussie_16": "2026-12-30T14:20:22.137910+00:00"
  },
  "alerted": {},
  "live": [
@@ -32333,6 +32324,136 @@
    "em": "",
    "pl": "Addis Ababa",
    "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1070,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Property Consultant",
+   "em": "Reportage Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1398,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Property Consultant",
+   "em": "Reportage Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1071,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Secretary",
+   "em": "HH Consulting Architects Engineering PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1399,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Secretary",
+   "em": "HH Consulting Architects Engineering PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 428,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Site engineer",
+   "em": "TNELA CONSTRUCTION PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1400,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Site engineer",
+   "em": "TNELA CONSTRUCTION PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1072,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Digital Sales & Marketing Officer",
+   "em": "GoTrans Link",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1401,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Digital Sales & Marketing Officer",
+   "em": "GoTrans Link",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1073,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: Digital Sales & Marketing Officer Job...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1402,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Afriwork (Freelance Ethiopia) pinned «Job Title: Digital Sales & Marketing Officer Job...",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
