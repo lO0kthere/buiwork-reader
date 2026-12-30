@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19361,
+  "ethiojobsofficial": 19363,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110271,
-  "geezjobs_ethiopia": 26852,
+  "freelance_ethio": 110273,
+  "geezjobs_ethiopia": 26853,
   "Ethiojob1Vacancy": 45726,
-  "Ethiojobs2000": 67152,
-  "Ethiojobshubs": 34018,
+  "Ethiojobs2000": 67153,
+  "Ethiojobshubs": 34019,
   "ethio_job_vacancy1": 23118,
   "sera7": 28918,
-  "vacancyforallethio": 14723,
+  "vacancyforallethio": 14724,
   "josad_software": 5952,
   "michujobs": 8325,
   "ngojobethiopia": 1324,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T11:20:24.865210+00:00",
-   "tn": "senior digital marketing expert",
-   "bn": "job title senior digital marketing expert job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities 1 develop and implement digital marketing strategies aligned with business and sales objectives 2 manage google ads meta ads facebook and instagram tiktok ads and oth see the original post for full details new tech trading plc verified company",
-   "ln": [
-    "job title senior digital marketing expert",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "new tech trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T11:20:24.865210+00:00",
-   "tn": "ai engineer",
-   "bn": "ai engineer company new tech trading plc deadline jan 10 2027 salary monthly job type contractual key responsibilities company fine tune and train open source llms using domain specific datasets place of work develop locally hosted ai models tailored to specific fields and applications optimize models for performance memory consumption and inference speed benchmark models on cpu environments before evaluating gpu acceleration apply m freelance ethio ai engineer josad tech jobs",
-   "ln": [
-    "ai engineer",
-    "benchmark models on cpu environments before evaluating gpu acceleration",
-    "freelance ethio ai engineer josad tech jobs",
-    "job type contractual",
-    "key responsibilities",
-    "optimize models for performance memory consumption and inference speed"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-26T11:40:22.741007+00:00",
    "tn": "awash bank 6 job vacancies 2026",
@@ -5779,26 +5749,46 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T06:50:21.821383+00:00",
+   "tn": "experienced sales representative",
+   "bn": "job title experienced sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 13th 2027 description yehulu enat trading plc is hiring 10 experienced sales representatives to expand our cosmetics and wholesale distribution network across addis ababa this role combines active field visits with office see the original post for full details",
+   "ln": [
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T06:50:21.821383+00:00",
+   "tn": "new jobs by walia forex trading plc jobs opportunity dec 29 2026",
+   "bn": "new jobs by walia forex trading plc jobs opportunity dec 29 2026 bachelor s degree in accounting finance economics banking and finance business administration management or related fields how to apply https elelanjobs com job forex bureau manager deadline january 8th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T06:40:22.833848+00:00",
-  "ethiojobsofficial": "2026-12-30T06:40:22.833848+00:00",
-  "ethreporterjobs": "2026-12-30T06:40:22.833848+00:00",
-  "freelance_ethio": "2026-12-30T06:40:22.833848+00:00",
-  "geezjobs_ethiopia": "2026-12-30T06:40:22.833848+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T06:40:22.833848+00:00",
-  "Ethiojobs2000": "2026-12-30T06:40:22.833848+00:00",
-  "Ethiojobshubs": "2026-12-30T06:40:22.833848+00:00",
-  "ethio_job_vacancy1": "2026-12-30T06:40:22.833848+00:00",
-  "sera7": "2026-12-30T06:40:22.833848+00:00",
-  "vacancyforallethio": "2026-12-30T06:40:22.833848+00:00",
-  "josad_software": "2026-12-30T06:40:22.833848+00:00",
-  "michujobs": "2026-12-30T06:40:22.833848+00:00",
-  "ngojobethiopia": "2026-12-30T06:40:22.833848+00:00",
-  "ngovacancy": "2026-12-30T06:40:22.833848+00:00",
-  "vacancy3": "2026-12-30T06:40:22.833848+00:00",
-  "melat_nigussie_16": "2026-12-30T06:40:22.833848+00:00"
+  "etcareersjobs": "2026-12-30T06:50:21.821383+00:00",
+  "ethiojobsofficial": "2026-12-30T06:50:21.821383+00:00",
+  "ethreporterjobs": "2026-12-30T06:50:21.821383+00:00",
+  "freelance_ethio": "2026-12-30T06:50:21.821383+00:00",
+  "geezjobs_ethiopia": "2026-12-30T06:50:21.821383+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T06:50:21.821383+00:00",
+  "Ethiojobs2000": "2026-12-30T06:50:21.821383+00:00",
+  "Ethiojobshubs": "2026-12-30T06:50:21.821383+00:00",
+  "ethio_job_vacancy1": "2026-12-30T06:50:21.821383+00:00",
+  "sera7": "2026-12-30T06:50:21.821383+00:00",
+  "vacancyforallethio": "2026-12-30T06:50:21.821383+00:00",
+  "josad_software": "2026-12-30T06:50:21.821383+00:00",
+  "michujobs": "2026-12-30T06:50:21.821383+00:00",
+  "ngojobethiopia": "2026-12-30T06:50:21.821383+00:00",
+  "ngovacancy": "2026-12-30T06:50:21.821383+00:00",
+  "vacancy3": "2026-12-30T06:50:21.821383+00:00",
+  "melat_nigussie_16": "2026-12-30T06:50:21.821383+00:00"
  },
  "alerted": {},
  "live": [
@@ -29666,6 +29656,58 @@
    "em": "Help Generation",
    "pl": "",
    "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1011,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Experienced Sales Representative",
+   "em": "Yehulu Enat Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1288,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Experienced Sales Representative",
+   "em": "Yehulu Enat Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1012,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by WALIA FOREX TRADING PLC | Jobs Opportunity Dec 29 | 2026",
+   "em": "WALIA FOREX TRADING PLC",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1289,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by WALIA FOREX TRADING PLC | Jobs Opportunity Dec 29 | 2026",
+   "em": "WALIA FOREX TRADING PLC",
+   "pl": "",
+   "tg": "#Banking",
    "sc": "Ethiojobshubs",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
