@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19385,
+  "ethiojobsofficial": 19388,
   "ethreporterjobs": 4100,
   "freelance_ethio": 110293,
-  "geezjobs_ethiopia": 26858,
+  "geezjobs_ethiopia": 26859,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34024,
   "ethio_job_vacancy1": 23123,
   "sera7": 28920,
-  "vacancyforallethio": 14727,
+  "vacancyforallethio": 14729,
   "josad_software": 5954,
   "michujobs": 8325,
   "ngojobethiopia": 1326,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T08:00:28.050072+00:00",
-   "tn": "marketing brand manager",
-   "bn": "job title marketing brand manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description kasinasweets trading plc invites qualified and motivated candidates to apply for the position of marketing brand manager the successful candidate will lead the company s integrated marketing activ see the original post for full details kasina sweets trading verified company",
-   "ln": [
-    "job title marketing brand manager",
-    "job type on site permanent full time",
-    "kasina sweets trading"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-27T08:10:40.300203+00:00",
-   "tn": "accounting",
-   "bn": "job title accounting job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 19th 2027 description we are looking for a detail oriented accountant to manage our day to day financial records ensure accurate tax reporting and support our monthly and year end closing processes you will play a key r see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title accounting",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-27T08:10:40.300203+00:00",
-   "tn": "female content creator",
-   "bn": "job title female content creator job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 10th 2027 description one africa group job vacancy female content creator we are looking for a confident creative open minded and energetic female content creator to join our team requirements excellent see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "excellent see the original post for full details",
-    "job title female content creator",
-    "job type on site permanent full time",
-    "one africa group"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-27T08:10:40.300203+00:00",
    "tn": "junior construction site supervisor",
@@ -5760,26 +5719,69 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T09:10:31.023672+00:00",
+   "tn": "roller operator",
+   "bn": "roller operator at moged engineering and construction plc categories architecture construction location addis ababa deadline jan 08 2027 career level mid level 3 5 years number of people required 1 requirements requirements educational qualification completion of at least grade 8 or grade 10 or possession of a certificate of competency coc in heavy machinery operation from a technical and vocational education and training tvet institution driving license must possess a valid heavy machinery oper",
+   "ln": [
+    "at moged engineering and construction plc",
+    "career level mid level 3 5 years",
+    "categories architecture construction",
+    "number of people required 1",
+    "roller operator"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T09:10:31.023672+00:00",
+   "tn": "senior secretary",
+   "bn": "senior secretary at moged engineering and construction plc categories management location addis ababa deadline jan 08 2027 career level senior 5 8 years number of people required 1 requirements requirements educational qualification ba degree or diploma in office management or management work experience 4 6 years of relevant experience in office administration secretarial services records management communication or related functions",
+   "ln": [
+    "at moged engineering and construction plc",
+    "career level senior 5 8 years",
+    "categories management",
+    "number of people required 1",
+    "senior secretary"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T09:10:31.023672+00:00",
+   "tn": "commercial bank ethiopia",
+   "bn": "commercial bank ethiopia application period december 31 2026 january 6 2027 vacancy announcement from the commercial bank of ethiopia position 1 neurologist education medical doctor md who has completed specialty training in neurology holds a specialty certificate in neurology and is licensed by the regulatory authority to practice as a neurologist with relevant work experience as a neurologist position 2 data centre administrator education m sc or b sc degree in computer science information sci",
+   "ln": [
+    "application period december 31 2026 january 6 2027",
+    "commercial bank ethiopia",
+    "data centre administrator"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T09:00:36.405496+00:00",
-  "ethiojobsofficial": "2026-12-30T09:00:36.405496+00:00",
-  "ethreporterjobs": "2026-12-30T09:00:36.405496+00:00",
-  "freelance_ethio": "2026-12-30T09:00:36.405496+00:00",
-  "geezjobs_ethiopia": "2026-12-30T09:00:36.405496+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T09:00:36.405496+00:00",
-  "Ethiojobs2000": "2026-12-30T09:00:36.405496+00:00",
-  "Ethiojobshubs": "2026-12-30T09:00:36.405496+00:00",
-  "ethio_job_vacancy1": "2026-12-30T09:00:36.405496+00:00",
-  "sera7": "2026-12-30T09:00:36.405496+00:00",
-  "vacancyforallethio": "2026-12-30T09:00:36.405496+00:00",
-  "josad_software": "2026-12-30T09:00:36.405496+00:00",
-  "michujobs": "2026-12-30T09:00:36.405496+00:00",
-  "ngojobethiopia": "2026-12-30T09:00:36.405496+00:00",
-  "ngovacancy": "2026-12-30T09:00:36.405496+00:00",
-  "vacancy3": "2026-12-30T09:00:36.405496+00:00",
-  "melat_nigussie_16": "2026-12-30T09:00:36.405496+00:00"
+  "etcareersjobs": "2026-12-30T09:10:31.023672+00:00",
+  "ethiojobsofficial": "2026-12-30T09:10:31.023672+00:00",
+  "ethreporterjobs": "2026-12-30T09:10:31.023672+00:00",
+  "freelance_ethio": "2026-12-30T09:10:31.023672+00:00",
+  "geezjobs_ethiopia": "2026-12-30T09:10:31.023672+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T09:10:31.023672+00:00",
+  "Ethiojobs2000": "2026-12-30T09:10:31.023672+00:00",
+  "Ethiojobshubs": "2026-12-30T09:10:31.023672+00:00",
+  "ethio_job_vacancy1": "2026-12-30T09:10:31.023672+00:00",
+  "sera7": "2026-12-30T09:10:31.023672+00:00",
+  "vacancyforallethio": "2026-12-30T09:10:31.023672+00:00",
+  "josad_software": "2026-12-30T09:10:31.023672+00:00",
+  "michujobs": "2026-12-30T09:10:31.023672+00:00",
+  "ngojobethiopia": "2026-12-30T09:10:31.023672+00:00",
+  "ngovacancy": "2026-12-30T09:10:31.023672+00:00",
+  "vacancy3": "2026-12-30T09:10:31.023672+00:00",
+  "melat_nigussie_16": "2026-12-30T09:10:31.023672+00:00"
  },
  "alerted": {},
  "live": [
@@ -30742,6 +30744,58 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 408,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Roller Operator",
+   "em": "Moged Engineering and Construction PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1334,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Roller Operator",
+   "em": "Moged Engineering and Construction PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #Construction #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1033,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Senior Secretary",
+   "em": "Moged Engineering and Construction PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1335,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Senior Secretary",
+   "em": "Moged Engineering and Construction PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
