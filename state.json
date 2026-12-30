@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19413,
+  "ethiojobsofficial": 19414,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110330,
+  "freelance_ethio": 110334,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
@@ -19,67 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:10:23.940906+00:00",
-   "tn": "now hiring yonab construction",
-   "bn": "now hiring yonab construction yonab construction is hiring view open roles for fresh graduate and experienced professionals on reporter jobs categories engineering supplychain management location ethiopia available positions messenger record officer junior store keeper office engineer and more your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert construction freshgraduate",
-   "ln": [
-    "and more",
-    "available positions",
-    "categories engineering supplychain management",
-    "find your perfect fit",
-    "junior store keeper",
-    "now hiring yonab construction",
-    "office engineer",
-    "record officer",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert construction freshgraduate"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T07:10:23.940906+00:00",
-   "tn": "injera production operations manager",
-   "bn": "job title injera production operations manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description mash injera is an injera manufacturing company we are tproducing clean consistent good quality injera at scale for supermarkets hotels restaurants and institutions and later for export we are l see the original post for full details blue pixel trading plc verified company",
-   "ln": [
-    "blue pixel trading plc",
-    "job title injera production operations manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-28T07:10:23.940906+00:00",
-   "tn": "new jobs by gasha mfi jobs opportunity dec 28 2026",
-   "bn": "new jobs by gasha mfi jobs opportunity dec 28 2026 position 1 branch manager i position 2 cashier i position 3 account clerk i position 4 chief internal audit and risk management position 5 senior secretary cashier position 6 saving credit officer i saco position 7 accountant how to apply https elelanjobs com job gasha mfi jobs opportunity dec 28 2026 closing date january 01 2027",
-   "ln": [
-    "account clerk i",
-    "branch manager i",
-    "cashier i",
-    "chief internal audit and risk management",
-    "closing date january 01 2027",
-    "saving credit officer i saco",
-    "senior secretary cashier"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:10:23.940906+00:00",
-   "tn": "new jobs by addis bank jobs opportunity dec 28 2026",
-   "bn": "new jobs by addis bank jobs opportunity dec 28 2026 bachelor s degree in human resource management management business administration or other closely related fields how to apply https elelanjobs com job addis bank jobs opportunity dec 28 2026 closing date january 01 2027",
-   "ln": [
-    "closing date january 01 2027"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T07:10:23.940906+00:00",
    "tn": "external vacancy announcement",
@@ -5755,26 +5694,83 @@
    "ct": [],
    "src": "Ethiojob1Vacancy",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T13:30:45.149536+00:00",
+   "tn": "sports researcher data analyst",
+   "bn": "job title sports researcher data analyst job type remote part time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 27th 2027 description we are looking for a detail oriented sports researcher data analyst to own match research and statistical analysis for assigned football leagues for betting tips website what you ll do track an see the original post for full details",
+   "ln": [
+    "applicants needed male",
+    "job title sports researcher data analyst",
+    "job type remote part time",
+    "track an see the original post for full details",
+    "what you ll do"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T13:30:45.149536+00:00",
+   "tn": "sales executive",
+   "bn": "job title sales executive job type remote part time work location addis ababa ethiopia salary compensation monthly deadline january 10th 2027 description we are looking for a motivated sales executive to identify potential clients generate leads promote our services and establish business partnerships key responsibilities find and approach po see the original post for full details",
+   "ln": [
+    "job title sales executive",
+    "job type remote part time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:30:45.149536+00:00",
+   "tn": "digital marketing intern",
+   "bn": "job title digital marketing intern job type remote part time work location from anywhere remote salary compensation monthly deadline january 14th 2027 description cmpany meson technologies plc employment type internship 3 months work arrangement fully remote compensation unpaid internship about the role meson technologies is looking for a creative and mot see the original post for full details",
+   "ln": [
+    "about the role",
+    "cmpany meson technologies plc",
+    "compensation unpaid internship",
+    "employment type internship 3 months",
+    "job title digital marketing intern",
+    "job type remote part time",
+    "work arrangement fully remote"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:30:45.149536+00:00",
+   "tn": "editor",
+   "bn": "job title editor job type remote permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 27th 2027 description i m looking for a reliable editor to help create tiktok content on an ongoing salary based basis you ll edit short videos into clear engaging posts that fit tiktok s vertical format and keep viewer see the original post for full details",
+   "ln": [
+    "job title editor",
+    "job type remote permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T13:20:23.595173+00:00",
-  "ethiojobsofficial": "2026-12-30T13:20:23.595173+00:00",
-  "ethreporterjobs": "2026-12-30T13:20:23.595173+00:00",
-  "freelance_ethio": "2026-12-30T13:20:23.595173+00:00",
-  "geezjobs_ethiopia": "2026-12-30T13:20:23.595173+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T13:20:23.595173+00:00",
-  "Ethiojobs2000": "2026-12-30T13:20:23.595173+00:00",
-  "Ethiojobshubs": "2026-12-30T13:20:23.595173+00:00",
-  "ethio_job_vacancy1": "2026-12-30T13:20:23.595173+00:00",
-  "sera7": "2026-12-30T13:20:23.595173+00:00",
-  "vacancyforallethio": "2026-12-30T13:20:23.595173+00:00",
-  "josad_software": "2026-12-30T13:20:23.595173+00:00",
-  "michujobs": "2026-12-30T13:20:23.595173+00:00",
-  "ngojobethiopia": "2026-12-30T13:20:23.595173+00:00",
-  "ngovacancy": "2026-12-30T13:20:23.595173+00:00",
-  "vacancy3": "2026-12-30T13:20:23.595173+00:00",
-  "melat_nigussie_16": "2026-12-30T13:20:23.595173+00:00"
+  "etcareersjobs": "2026-12-30T13:30:45.149536+00:00",
+  "ethiojobsofficial": "2026-12-30T13:30:45.149536+00:00",
+  "ethreporterjobs": "2026-12-30T13:30:45.149536+00:00",
+  "freelance_ethio": "2026-12-30T13:30:45.149536+00:00",
+  "geezjobs_ethiopia": "2026-12-30T13:30:45.149536+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T13:30:45.149536+00:00",
+  "Ethiojobs2000": "2026-12-30T13:30:45.149536+00:00",
+  "Ethiojobshubs": "2026-12-30T13:30:45.149536+00:00",
+  "ethio_job_vacancy1": "2026-12-30T13:30:45.149536+00:00",
+  "sera7": "2026-12-30T13:30:45.149536+00:00",
+  "vacancyforallethio": "2026-12-30T13:30:45.149536+00:00",
+  "josad_software": "2026-12-30T13:30:45.149536+00:00",
+  "michujobs": "2026-12-30T13:30:45.149536+00:00",
+  "ngojobethiopia": "2026-12-30T13:30:45.149536+00:00",
+  "ngovacancy": "2026-12-30T13:30:45.149536+00:00",
+  "vacancy3": "2026-12-30T13:30:45.149536+00:00",
+  "melat_nigussie_16": "2026-12-30T13:30:45.149536+00:00"
  },
  "alerted": {},
  "live": [
@@ -32061,6 +32057,110 @@
    "pl": "",
    "tg": "#Technical",
    "sc": "Ethiojob1Vacancy",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 425,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Sports Researcher & Data Analyst",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Research #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1387,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Sports Researcher & Data Analyst",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Research #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1063,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Sales Executive",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1388,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Sales Executive",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1064,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Digital Marketing Intern",
+   "em": "Meson Technologies",
+   "pl": "from Anywhere/remote",
+   "tg": "#Marketing #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1389,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Digital Marketing Intern",
+   "em": "Meson Technologies",
+   "pl": "from Anywhere/remote",
+   "tg": "#Marketing #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 426,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Editor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1390,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Editor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
   }
