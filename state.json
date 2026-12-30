@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19388,
+  "ethiojobsofficial": 19389,
   "ethreporterjobs": 4101,
-  "freelance_ethio": 110300,
+  "freelance_ethio": 110303,
   "geezjobs_ethiopia": 26861,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34024,
   "ethio_job_vacancy1": 23124,
   "sera7": 28921,
-  "vacancyforallethio": 14729,
+  "vacancyforallethio": 14730,
   "josad_software": 5954,
   "michujobs": 8325,
   "ngojobethiopia": 1326,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T13:20:22.300736+00:00",
-   "tn": "yasu express 2 job vacancies 2027",
-   "bn": "yasu express 2 job vacancies 2027 location addis ababa available positions 1 junior seller acquisition officer 4 positions 2 junior driver acquisition officer 4 positions career level entry level employment type full time deadline january 27 2027 apply see details https etcareers com jobs yasu express fresh graduate job vacancies in ethiopia a6672f93",
-   "ln": [
-    "available positions",
-    "career level entry level",
-    "employment type full time",
-    "junior driver acquisition officer 4 positions",
-    "junior seller acquisition officer 4 positions"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-27T13:40:19.059771+00:00",
    "tn": "new job alert",
@@ -5773,26 +5758,42 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T11:00:34.126083+00:00",
+   "tn": "cost accountant",
+   "bn": "job title cost accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 15th 2027 description cost control finance officer accountant job summary see the original post for full details ruhama general glass and framework verified company",
+   "ln": [
+    "cost control finance officer accountant",
+    "job summary",
+    "job title cost accountant",
+    "job type on site permanent full time",
+    "ruhama general glass and framework",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T10:50:26.011636+00:00",
-  "ethiojobsofficial": "2026-12-30T10:50:26.011636+00:00",
-  "ethreporterjobs": "2026-12-30T10:50:26.011636+00:00",
-  "freelance_ethio": "2026-12-30T10:50:26.011636+00:00",
-  "geezjobs_ethiopia": "2026-12-30T10:50:26.011636+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T10:50:26.011636+00:00",
-  "Ethiojobs2000": "2026-12-30T10:50:26.011636+00:00",
-  "Ethiojobshubs": "2026-12-30T10:50:26.011636+00:00",
-  "ethio_job_vacancy1": "2026-12-30T10:50:26.011636+00:00",
-  "sera7": "2026-12-30T10:50:26.011636+00:00",
-  "vacancyforallethio": "2026-12-30T10:50:26.011636+00:00",
-  "josad_software": "2026-12-30T10:50:26.011636+00:00",
-  "michujobs": "2026-12-30T10:50:26.011636+00:00",
-  "ngojobethiopia": "2026-12-30T10:50:26.011636+00:00",
-  "ngovacancy": "2026-12-30T10:50:26.011636+00:00",
-  "vacancy3": "2026-12-30T10:50:26.011636+00:00",
-  "melat_nigussie_16": "2026-12-30T10:50:26.011636+00:00"
+  "etcareersjobs": "2026-12-30T11:00:34.126083+00:00",
+  "ethiojobsofficial": "2026-12-30T11:00:34.126083+00:00",
+  "ethreporterjobs": "2026-12-30T11:00:34.126083+00:00",
+  "freelance_ethio": "2026-12-30T11:00:34.126083+00:00",
+  "geezjobs_ethiopia": "2026-12-30T11:00:34.126083+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T11:00:34.126083+00:00",
+  "Ethiojobs2000": "2026-12-30T11:00:34.126083+00:00",
+  "Ethiojobshubs": "2026-12-30T11:00:34.126083+00:00",
+  "ethio_job_vacancy1": "2026-12-30T11:00:34.126083+00:00",
+  "sera7": "2026-12-30T11:00:34.126083+00:00",
+  "vacancyforallethio": "2026-12-30T11:00:34.126083+00:00",
+  "josad_software": "2026-12-30T11:00:34.126083+00:00",
+  "michujobs": "2026-12-30T11:00:34.126083+00:00",
+  "ngojobethiopia": "2026-12-30T11:00:34.126083+00:00",
+  "ngovacancy": "2026-12-30T11:00:34.126083+00:00",
+  "vacancy3": "2026-12-30T11:00:34.126083+00:00",
+  "melat_nigussie_16": "2026-12-30T11:00:34.126083+00:00"
  },
  "alerted": {},
  "live": [
@@ -31015,6 +31016,32 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1041,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Cost accountant",
+   "em": "Ruhama General Glass and Framework",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1346,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Cost accountant",
+   "em": "Ruhama General Glass and Framework",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
