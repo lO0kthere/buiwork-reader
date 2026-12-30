@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34024,
-  "ethio_job_vacancy1": 23123,
+  "ethio_job_vacancy1": 23124,
   "sera7": 28921,
   "vacancyforallethio": 14729,
   "josad_software": 5954,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T09:20:28.545917+00:00",
-   "tn": "senior sales officer",
-   "bn": "job title senior sales officer job type on site full time work location addis ababa deadline january 1 2027 description educational qualifications should include a bachelor of arts degree in procurement and supply chain management logistics and supply chain management business management accounting and finance or an equivalent discipline experience 2 years or more employment type full time salary attractive and negotiable work location addis ababa ziad mohammed import and export",
-   "ln": [
-    "employment type full time",
-    "job title senior sales officer",
-    "job type on site full time",
-    "ziad mohammed import and export"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "business"
-  },
   {
    "t": "2026-12-27T09:40:20.250536+00:00",
    "tn": "local procurement logistics intern",
@@ -5771,26 +5757,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T10:10:41.488071+00:00",
+   "tn": "logistics intern",
+   "bn": "ngo 0 premi re urgence internationale deadline january 7 2027 position logistics intern education diploma or bachelor s degree or final year student in logistics and supply chain management procurement business administration economics information technology or another relevant field work experience 0 year of experience location addis ababa how to apply online https ethiojobshub com premiere urgence internationale vacancy",
+   "ln": [
+    "logistics intern",
+    "ngo 0 premi re urgence internationale"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T10:00:34.544299+00:00",
-  "ethiojobsofficial": "2026-12-30T10:00:34.544299+00:00",
-  "ethreporterjobs": "2026-12-30T10:00:34.544299+00:00",
-  "freelance_ethio": "2026-12-30T10:00:34.544299+00:00",
-  "geezjobs_ethiopia": "2026-12-30T10:00:34.544299+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T10:00:34.544299+00:00",
-  "Ethiojobs2000": "2026-12-30T10:00:34.544299+00:00",
-  "Ethiojobshubs": "2026-12-30T10:00:34.544299+00:00",
-  "ethio_job_vacancy1": "2026-12-30T10:00:34.544299+00:00",
-  "sera7": "2026-12-30T10:00:34.544299+00:00",
-  "vacancyforallethio": "2026-12-30T10:00:34.544299+00:00",
-  "josad_software": "2026-12-30T10:00:34.544299+00:00",
-  "michujobs": "2026-12-30T10:00:34.544299+00:00",
-  "ngojobethiopia": "2026-12-30T10:00:34.544299+00:00",
-  "ngovacancy": "2026-12-30T10:00:34.544299+00:00",
-  "vacancy3": "2026-12-30T10:00:34.544299+00:00",
-  "melat_nigussie_16": "2026-12-30T10:00:34.544299+00:00"
+  "etcareersjobs": "2026-12-30T10:10:41.488071+00:00",
+  "ethiojobsofficial": "2026-12-30T10:10:41.488071+00:00",
+  "ethreporterjobs": "2026-12-30T10:10:41.488071+00:00",
+  "freelance_ethio": "2026-12-30T10:10:41.488071+00:00",
+  "geezjobs_ethiopia": "2026-12-30T10:10:41.488071+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T10:10:41.488071+00:00",
+  "Ethiojobs2000": "2026-12-30T10:10:41.488071+00:00",
+  "Ethiojobshubs": "2026-12-30T10:10:41.488071+00:00",
+  "ethio_job_vacancy1": "2026-12-30T10:10:41.488071+00:00",
+  "sera7": "2026-12-30T10:10:41.488071+00:00",
+  "vacancyforallethio": "2026-12-30T10:10:41.488071+00:00",
+  "josad_software": "2026-12-30T10:10:41.488071+00:00",
+  "michujobs": "2026-12-30T10:10:41.488071+00:00",
+  "ngojobethiopia": "2026-12-30T10:10:41.488071+00:00",
+  "ngovacancy": "2026-12-30T10:10:41.488071+00:00",
+  "vacancy3": "2026-12-30T10:10:41.488071+00:00",
+  "melat_nigussie_16": "2026-12-30T10:10:41.488071+00:00"
  },
  "alerted": {},
  "live": [
@@ -30855,6 +30853,32 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #Engineering #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1036,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Logistics Intern",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1339,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Logistics Intern",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
   }
