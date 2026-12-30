@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19368,
+  "ethiojobsofficial": 19376,
   "ethreporterjobs": 4100,
   "freelance_ethio": 110275,
   "geezjobs_ethiopia": 26854,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T13:20:19.692557+00:00",
-   "tn": "food beverage f b manager",
-   "bn": "job title food beverage f b manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description leads all park restaurants caf s kiosks and event catering operations to maximize revenue deliver fast and friendly guest service and maintain strict food safety and cost controls key responsibi see the original post for full details noora resort verified company",
-   "ln": [
-    "job title food beverage f b manager",
-    "job type on site permanent full time",
-    "key responsibi see the original post for full details",
-    "noora resort"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T13:20:19.692557+00:00",
    "tn": "content creator",
@@ -5788,26 +5774,40 @@
    "ct": [],
    "src": "josad_software",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T07:30:31.550956+00:00",
+   "tn": "srh officer",
+   "bn": "srh officer at premi re urgence internationale categories development projectmanagement healthcare location lalibela deadline jan 07 2027 career level mid level 3 5 years requirements required qualifications and professional experience degree in midwifery medical doctor or bsc nurse expreince in humanitarian sector 3 years required knowledge skills good computer skills including microsoft word excel and outlook background in sexual and reproductive health 3 years minimum good understanding of th",
+   "ln": [
+    "at premi re urgence internationale",
+    "career level mid level 3 5 years",
+    "categories development projectmanagement healthcare",
+    "srh officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T07:26:37.330726+00:00",
-  "ethiojobsofficial": "2026-12-30T07:26:37.330726+00:00",
-  "ethreporterjobs": "2026-12-30T07:26:37.330726+00:00",
-  "freelance_ethio": "2026-12-30T07:26:37.330726+00:00",
-  "geezjobs_ethiopia": "2026-12-30T07:26:37.330726+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T07:26:37.330726+00:00",
-  "Ethiojobs2000": "2026-12-30T07:26:37.330726+00:00",
-  "Ethiojobshubs": "2026-12-30T07:26:37.330726+00:00",
-  "ethio_job_vacancy1": "2026-12-30T07:26:37.330726+00:00",
-  "sera7": "2026-12-30T07:26:37.330726+00:00",
-  "vacancyforallethio": "2026-12-30T07:26:37.330726+00:00",
-  "josad_software": "2026-12-30T07:26:37.330726+00:00",
-  "michujobs": "2026-12-30T07:26:37.330726+00:00",
-  "ngojobethiopia": "2026-12-30T07:26:37.330726+00:00",
-  "ngovacancy": "2026-12-30T07:26:37.330726+00:00",
-  "vacancy3": "2026-12-30T07:26:37.330726+00:00",
-  "melat_nigussie_16": "2026-12-30T07:26:37.330726+00:00"
+  "etcareersjobs": "2026-12-30T07:30:31.550956+00:00",
+  "ethiojobsofficial": "2026-12-30T07:30:31.550956+00:00",
+  "ethreporterjobs": "2026-12-30T07:30:31.550956+00:00",
+  "freelance_ethio": "2026-12-30T07:30:31.550956+00:00",
+  "geezjobs_ethiopia": "2026-12-30T07:30:31.550956+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T07:30:31.550956+00:00",
+  "Ethiojobs2000": "2026-12-30T07:30:31.550956+00:00",
+  "Ethiojobshubs": "2026-12-30T07:30:31.550956+00:00",
+  "ethio_job_vacancy1": "2026-12-30T07:30:31.550956+00:00",
+  "sera7": "2026-12-30T07:30:31.550956+00:00",
+  "vacancyforallethio": "2026-12-30T07:30:31.550956+00:00",
+  "josad_software": "2026-12-30T07:30:31.550956+00:00",
+  "michujobs": "2026-12-30T07:30:31.550956+00:00",
+  "ngojobethiopia": "2026-12-30T07:30:31.550956+00:00",
+  "ngovacancy": "2026-12-30T07:30:31.550956+00:00",
+  "vacancy3": "2026-12-30T07:30:31.550956+00:00",
+  "melat_nigussie_16": "2026-12-30T07:30:31.550956+00:00"
  },
  "alerted": {},
  "live": [
@@ -29886,6 +29886,32 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 184,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "SRH officer",
+   "em": "Première Urgence Internationale",
+   "pl": "Lalibela",
+   "tg": "#Doctor #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1300,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "SRH officer",
+   "em": "Première Urgence Internationale",
+   "pl": "Lalibela",
+   "tg": "#Doctor #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
