@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19414,
+  "ethiojobsofficial": 19419,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110334,
+  "freelance_ethio": 110336,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
-  "ethio_job_vacancy1": 23126,
+  "ethio_job_vacancy1": 23127,
   "sera7": 28922,
   "vacancyforallethio": 14730,
   "josad_software": 5954,
@@ -19,86 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:10:23.940906+00:00",
-   "tn": "external vacancy announcement",
-   "bn": "external vacancy announcement tsedey bank s c would like to hire experienced and qualified candidates with the following vacant positions 3 senior researcher 4 recruitment and selection officer ii 9 building construction admin engineer i 10 collateral valuation officer i 14 junior office equipment maintenance officer interested applicants who only fulfil the minimum requirement invited to apply online as per the format provided with this link https forms gle dajrxnsxtm6dcrl57 in 5 consecutive da",
-   "ln": [
-    "building construction admin engineer i",
-    "collateral valuation officer i",
-    "hard copy or physical applicants will not be accepted",
-    "junior office equipment maintenance officer",
-    "only short listed applicants will be communicated",
-    "recruitment and selection officer ii",
-    "senior researcher"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "construction departement head",
-   "bn": "job title construction departement head job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 6th 2027 description job vacancy construction department head position construction department head experience minimum 12 years employment type full time location addis ababa ethiopia about the role we are looking f see the original post for full details emarosh real state verified company",
-   "ln": [
-    "about the role",
-    "construction department head",
-    "emarosh real state",
-    "employment type full time",
-    "job title construction departement head",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "marketer social media client accounts",
-   "bn": "job title marketer social media client accounts job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description blue ocean creatives is a full scale digital solutions agency in addis ababa we run social media content video and digital marketing for brands in real estate healthcare manufacturing retail and see the original post for full details blue pixel trading plc verified company",
-   "ln": [
-    "blue pixel trading plc",
-    "job title marketer social media client accounts",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "full stack developer",
-   "bn": "job title full stack developer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description full stack developer software engineering development addis ababa ethiopia job type full time deadline january 3 2027 vacancies 1 experience level intermediate salary negotiable monthly ski see the original post for full details modern key ict solutions verified company",
-   "ln": [
-    "addis ababa ethiopia",
-    "full stack developer",
-    "job title full stack developer",
-    "job type full time",
-    "job type on site permanent full time",
-    "modern key ict solutions",
-    "ski see the original post for full details",
-    "software engineering development"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "junior hr admin or coordinator",
-   "bn": "job title junior hr admin or coordinator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description bachelor s in hr management business administration or related fields 0 years and above hr administration coordination and related duties location sheger city sebeta salary negotiable deadl see the original post for full details blue pixel trading plc verified company",
-   "ln": [
-    "0 years and above",
-    "blue pixel trading plc",
-    "deadl see the original post for full details",
-    "hr administration coordination and related duties",
-    "job title junior hr admin or coordinator",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T07:20:25.613462+00:00",
    "tn": "senior plastic injection machine electro mechanic plastic factory production manager",
@@ -5751,26 +5671,96 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T13:40:38.471765+00:00",
+   "tn": "deputy general manager",
+   "bn": "deputy general manager at thermofam trading plc categories accounting finance business administration economics management location addis ababa deadline jan 15 2027 career level executive vp director number of people required 1 requirements job requirementsbachelor s or master s degree in business administration management economics finance or a related field minimum of eight years of relevant professional experience including at least three years in a managerial position demonstrated experience",
+   "ln": [
+    "at thermofam trading plc",
+    "career level executive vp director",
+    "categories accounting finance business administration economics management",
+    "deputy general manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:40:38.471765+00:00",
+   "tn": "junior sales representative showroom",
+   "bn": "junior sales representative showroom at new paradigm consulting plc categories sales marketing location addis ababa deadline jan 30 2027 career level junior level 1 3 years number of people required 1 requirements required qualifications skills education bachelor s degree in marketing management sales business administration economics or a related field experience 6 months up to 1 year in sales customer service or showroom environments automotive or high ticket goods experience is a plus basic a",
+   "ln": [
+    "at new paradigm consulting plc",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "junior sales representative showroom",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:40:38.471765+00:00",
+   "tn": "cashier",
+   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description we are seeking an honest responsible and detail oriented junior cashier to handle daily cash transactions issue receipts maintain accurate payment records and provide friendly customer service t see the original post for full details sante medical center verified company",
+   "ln": [
+    "job title cashier",
+    "job type on site permanent full time",
+    "sante medical center",
+    "t see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:40:38.471765+00:00",
+   "tn": "call operator",
+   "bn": "job title call operator job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description we are looking for a polite confident and customer focused junior call operator to handle incoming and outgoing telephone calls respond to customer inquiries provide information and direct caller see the original post for full details sante medical center verified company",
+   "ln": [
+    "job title call operator",
+    "job type on site permanent full time",
+    "sante medical center"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T13:40:38.471765+00:00",
+   "tn": "0 addis pharmaceutical factory",
+   "bn": "0 addis pharmaceutical factory deadline jan 4 2027 position 1 general accountant i position 2 legal service officer iv qualification ba degree in accounting accounting and finance llb law or related fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com addis pharmaceutical factory vacancy 4",
+   "ln": [
+    "0 addis pharmaceutical factory",
+    "general accountant i",
+    "legal service officer iv"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T13:30:45.149536+00:00",
-  "ethiojobsofficial": "2026-12-30T13:30:45.149536+00:00",
-  "ethreporterjobs": "2026-12-30T13:30:45.149536+00:00",
-  "freelance_ethio": "2026-12-30T13:30:45.149536+00:00",
-  "geezjobs_ethiopia": "2026-12-30T13:30:45.149536+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T13:30:45.149536+00:00",
-  "Ethiojobs2000": "2026-12-30T13:30:45.149536+00:00",
-  "Ethiojobshubs": "2026-12-30T13:30:45.149536+00:00",
-  "ethio_job_vacancy1": "2026-12-30T13:30:45.149536+00:00",
-  "sera7": "2026-12-30T13:30:45.149536+00:00",
-  "vacancyforallethio": "2026-12-30T13:30:45.149536+00:00",
-  "josad_software": "2026-12-30T13:30:45.149536+00:00",
-  "michujobs": "2026-12-30T13:30:45.149536+00:00",
-  "ngojobethiopia": "2026-12-30T13:30:45.149536+00:00",
-  "ngovacancy": "2026-12-30T13:30:45.149536+00:00",
-  "vacancy3": "2026-12-30T13:30:45.149536+00:00",
-  "melat_nigussie_16": "2026-12-30T13:30:45.149536+00:00"
+  "etcareersjobs": "2026-12-30T13:40:38.471765+00:00",
+  "ethiojobsofficial": "2026-12-30T13:40:38.471765+00:00",
+  "ethreporterjobs": "2026-12-30T13:40:38.471765+00:00",
+  "freelance_ethio": "2026-12-30T13:40:38.471765+00:00",
+  "geezjobs_ethiopia": "2026-12-30T13:40:38.471765+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T13:40:38.471765+00:00",
+  "Ethiojobs2000": "2026-12-30T13:40:38.471765+00:00",
+  "Ethiojobshubs": "2026-12-30T13:40:38.471765+00:00",
+  "ethio_job_vacancy1": "2026-12-30T13:40:38.471765+00:00",
+  "sera7": "2026-12-30T13:40:38.471765+00:00",
+  "vacancyforallethio": "2026-12-30T13:40:38.471765+00:00",
+  "josad_software": "2026-12-30T13:40:38.471765+00:00",
+  "michujobs": "2026-12-30T13:40:38.471765+00:00",
+  "ngojobethiopia": "2026-12-30T13:40:38.471765+00:00",
+  "ngovacancy": "2026-12-30T13:40:38.471765+00:00",
+  "vacancy3": "2026-12-30T13:40:38.471765+00:00",
+  "melat_nigussie_16": "2026-12-30T13:40:38.471765+00:00"
  },
  "alerted": {},
  "live": [
@@ -32163,6 +32153,136 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1065,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Deputy General Manager",
+   "em": "Thermofam Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1391,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Deputy General Manager",
+   "em": "Thermofam Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1066,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Junior Sales Representative (Showroom)",
+   "em": "New paradigm consulting PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1392,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Junior Sales Representative (Showroom)",
+   "em": "New paradigm consulting PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1067,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Cashier",
+   "em": "SANTE MEDICAL CENTER",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1393,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Cashier",
+   "em": "SANTE MEDICAL CENTER",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 156,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Call Operator",
+   "em": "SANTE MEDICAL CENTER",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1394,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Call Operator",
+   "em": "SANTE MEDICAL CENTER",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 191,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "[በ 0 አመት እና በ ልምድ] Addis Pharmaceutical Factory",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1395,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "[በ 0 አመት እና በ ልምድ] Addis Pharmaceutical Factory",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Pharmacy #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
