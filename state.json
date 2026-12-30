@@ -1,10 +1,10 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19391,
+  "ethiojobsofficial": 19392,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110309,
-  "geezjobs_ethiopia": 26862,
+  "freelance_ethio": 110316,
+  "geezjobs_ethiopia": 26863,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
@@ -19,65 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T05:00:27.409945+00:00",
-   "tn": "trainee junior procurement officer",
-   "bn": "job title trainee junior procurement officer job type on site full time work location addis ababa applicants needed 3 deadline december 31 2026 description qualification 1st degree in procurement and supply management logistics and supply chain management and related fields professional experience first degree qualification and no work experience offering a permanent position in strict accordance with the bank s established salary scale complemented by a suite of highly competitive benefits plac",
-   "ln": [
-    "applicants needed 3",
-    "development bank of ethiopia",
-    "head office 3",
-    "job title trainee junior procurement officer",
-    "job type on site full time",
-    "place of work"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T05:10:21.150216+00:00",
-   "tn": "0",
-   "bn": "0 deadline january 1 2027 the development bank of ethiopia dbe wants to recruit fresh employees in the following vacant positions position 1 trainee attorney qualification 1st degree in law business and trade law commercial law and related fields position 2 trainee junior procurement officer qualification 1st degree in procurement and supply management logistics and supply chain management and related fields position 3 trainee human resource mgt officer qualification 1st degree in human resource",
-   "ln": [
-    "trainee attorney",
-    "trainee human resource mgt officer",
-    "trainee junior procurement officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T05:30:25.686817+00:00",
-   "tn": "development bank of ethiopia 12 fresh graduate job vacancies 2027",
-   "bn": "development bank of ethiopia 12 fresh graduate job vacancies 2027 the development bank of ethiopia is recruiting 2026 fresh graduates for the following permanent positions 1 trainee attorney legal trainee 4 positions 2 trainee junior procurement officer 3 positions 3 trainee human resource management development officer 5 positions qualification relevant bachelor s degree minimum cgpa 3 0 experience no experience required location addis ababa total vacancies 12 deadline january 1 2027 eligibilit",
-   "ln": [
-    "eligibility 2026 graduates who passed the university exit exam",
-    "minimum cgpa 3 0",
-    "trainee attorney legal trainee 4 positions",
-    "trainee human resource management development officer 5 positions",
-    "trainee junior procurement officer 3 positions"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T05:30:25.686817+00:00",
-   "tn": "external vacancy announcement no 10 2026",
-   "bn": "external vacancy announcement no 10 2026 bunna insurance s c invites qualified and competent candidates for the following posts salary benefits as per the salary scale benefit packages of the company terms of employment permanent interested and qualified applicants who fulfilling the above requirements can submit non returnable application letter cv and copies of supporting credentials along with the original document in person to human capital management department located at sarbet behind afri",
-   "ln": [
-    "bunna insurance s c",
-    "human capital management department",
-    "terms of employment permanent"
-   ],
-   "ct": [
-    "114706302"
-   ],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T05:30:25.686817+00:00",
    "tn": "addis ababa city administration general auditor office job vacancy announcement",
@@ -5776,26 +5717,89 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T11:50:20.846680+00:00",
+   "tn": "sales officer",
+   "bn": "job title sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 18 800 etb monthly deadline january 13th 2027 description vacancy sales officer alpha steel factory tafo sales office alpha steel factory manufactures roofing sheets and accessories we are looking for a motivated sales officer for our tafo office posit see the original post for full details alpha steel factory verified company",
+   "ln": [
+    "alpha steel factory",
+    "alpha steel factory tafo sales office",
+    "applicants needed female",
+    "job title sales officer",
+    "job type on site permanent full time",
+    "posit see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T11:50:20.846680+00:00",
+   "tn": "site human resource manager",
+   "bn": "job title site human resource manager job type on site permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline january 7th 2027 description job title project sites human resource officer company reports to hr property administration head location bale robe goba job summary the human resource officer manages day see the original post for full details safecon construction verified company",
+   "ln": [
+    "applicants needed male",
+    "job summary",
+    "job title project sites human resource officer",
+    "job title site human resource manager",
+    "job type on site permanent full time",
+    "reports to hr property administration head",
+    "safecon construction"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T11:50:20.846680+00:00",
+   "tn": "junior purchaser construction materials procurement",
+   "bn": "job title junior purchaser construction materials procurement job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 9th 2027 description nigat fanawi trading is looking for potential candidates who are responsible for 1 review and verify approved purchase requisitions prs against bills of quantities boq and drawings 2 fast tra see the original post for full details new paradigm consulting plc verified company",
+   "ln": [
+    "applicants needed male",
+    "fast tra see the original post for full details",
+    "job title junior purchaser construction materials procurement",
+    "job type on site permanent full time",
+    "new paradigm consulting plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T11:50:20.846680+00:00",
+   "tn": "senior sales and marketing department head",
+   "bn": "job title senior sales and marketing department head job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description external vacancy announcement simbatech trading plc we are looking for a highly experienced and results driven professional to join our team as position sales and marketing department head duty sta see the original post for full details",
+   "ln": [
+    "duty sta see the original post for full details",
+    "job title senior sales and marketing department head",
+    "job type on site permanent full time",
+    "sales and marketing department head",
+    "simbatech trading plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T11:40:25.150321+00:00",
-  "ethiojobsofficial": "2026-12-30T11:40:25.150321+00:00",
-  "ethreporterjobs": "2026-12-30T11:40:25.150321+00:00",
-  "freelance_ethio": "2026-12-30T11:40:25.150321+00:00",
-  "geezjobs_ethiopia": "2026-12-30T11:40:25.150321+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T11:40:25.150321+00:00",
-  "Ethiojobs2000": "2026-12-30T11:40:25.150321+00:00",
-  "Ethiojobshubs": "2026-12-30T11:40:25.150321+00:00",
-  "ethio_job_vacancy1": "2026-12-30T11:40:25.150321+00:00",
-  "sera7": "2026-12-30T11:40:25.150321+00:00",
-  "vacancyforallethio": "2026-12-30T11:40:25.150321+00:00",
-  "josad_software": "2026-12-30T11:40:25.150321+00:00",
-  "michujobs": "2026-12-30T11:40:25.150321+00:00",
-  "ngojobethiopia": "2026-12-30T11:40:25.150321+00:00",
-  "ngovacancy": "2026-12-30T11:40:25.150321+00:00",
-  "vacancy3": "2026-12-30T11:40:25.150321+00:00",
-  "melat_nigussie_16": "2026-12-30T11:40:25.150321+00:00"
+  "etcareersjobs": "2026-12-30T11:50:20.846680+00:00",
+  "ethiojobsofficial": "2026-12-30T11:50:20.846680+00:00",
+  "ethreporterjobs": "2026-12-30T11:50:20.846680+00:00",
+  "freelance_ethio": "2026-12-30T11:50:20.846680+00:00",
+  "geezjobs_ethiopia": "2026-12-30T11:50:20.846680+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T11:50:20.846680+00:00",
+  "Ethiojobs2000": "2026-12-30T11:50:20.846680+00:00",
+  "Ethiojobshubs": "2026-12-30T11:50:20.846680+00:00",
+  "ethio_job_vacancy1": "2026-12-30T11:50:20.846680+00:00",
+  "sera7": "2026-12-30T11:50:20.846680+00:00",
+  "vacancyforallethio": "2026-12-30T11:50:20.846680+00:00",
+  "josad_software": "2026-12-30T11:50:20.846680+00:00",
+  "michujobs": "2026-12-30T11:50:20.846680+00:00",
+  "ngojobethiopia": "2026-12-30T11:50:20.846680+00:00",
+  "ngovacancy": "2026-12-30T11:50:20.846680+00:00",
+  "vacancy3": "2026-12-30T11:50:20.846680+00:00",
+  "melat_nigussie_16": "2026-12-30T11:50:20.846680+00:00"
  },
  "alerted": {},
  "live": [
@@ -31226,6 +31230,110 @@
    "sc": "Ngojobethiopia",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1044,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Officer",
+   "em": "Alpha Steel Factory",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1354,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Officer",
+   "em": "Alpha Steel Factory",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1045,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Site Human Resource manager",
+   "em": "ሴፍኮን ኮንስትራክሽን",
+   "pl": "Bale",
+   "tg": "#HR #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1355,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Site Human Resource manager",
+   "em": "ሴፍኮን ኮንስትራክሽን",
+   "pl": "Bale",
+   "tg": "#HR #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1046,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Junior Purchaser (Construction & Materials Procurement)",
+   "em": "New Paradigm Consulting PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1356,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Junior Purchaser (Construction & Materials Procurement)",
+   "em": "New Paradigm Consulting PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1047,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Sales and Marketing Department Head",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1357,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Sales and Marketing Department Head",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
