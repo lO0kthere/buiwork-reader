@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19353,
+  "ethiojobsofficial": 19354,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110270,
+  "freelance_ethio": 110271,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67152,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T09:40:35.332428+00:00",
-   "tn": "new jobs by awash bank jobs opportunity dec 26 2026",
-   "bn": "new jobs by awash bank jobs opportunity dec 26 2026 ba degree in business administration management accounting banking finance and economics ba degree in hr management public administration or a related field diploma level iv and above in electronics photography video or related fields how to apply https elelanjobs com job awash bank jobs opportunity dec 26 2026 closing date january 02 2027",
-   "ln": [
-    "closing date january 02 2027"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T09:40:35.332428+00:00",
    "tn": "external vacancy announcement",
@@ -5789,26 +5778,38 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T06:10:22.602796+00:00",
+   "tn": "architect",
+   "bn": "job title architect job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 7th 2027 description active listening and professionalism in their resume cover letter and interview responses willingness to learn new tools processes and openness to feedback",
+   "ln": [
+    "job title architect",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T06:00:28.313359+00:00",
-  "ethiojobsofficial": "2026-12-30T06:00:28.313359+00:00",
-  "ethreporterjobs": "2026-12-30T06:00:28.313359+00:00",
-  "freelance_ethio": "2026-12-30T06:00:28.313359+00:00",
-  "geezjobs_ethiopia": "2026-12-30T06:00:28.313359+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T06:00:28.313359+00:00",
-  "Ethiojobs2000": "2026-12-30T06:00:28.313359+00:00",
-  "Ethiojobshubs": "2026-12-30T06:00:28.313359+00:00",
-  "ethio_job_vacancy1": "2026-12-30T06:00:28.313359+00:00",
-  "sera7": "2026-12-30T06:00:28.313359+00:00",
-  "vacancyforallethio": "2026-12-30T06:00:28.313359+00:00",
-  "josad_software": "2026-12-30T06:00:28.313359+00:00",
-  "michujobs": "2026-12-30T06:00:28.313359+00:00",
-  "ngojobethiopia": "2026-12-30T06:00:28.313359+00:00",
-  "ngovacancy": "2026-12-30T06:00:28.313359+00:00",
-  "vacancy3": "2026-12-30T06:00:28.313359+00:00",
-  "melat_nigussie_16": "2026-12-30T06:00:28.313359+00:00"
+  "etcareersjobs": "2026-12-30T06:10:22.602796+00:00",
+  "ethiojobsofficial": "2026-12-30T06:10:22.602796+00:00",
+  "ethreporterjobs": "2026-12-30T06:10:22.602796+00:00",
+  "freelance_ethio": "2026-12-30T06:10:22.602796+00:00",
+  "geezjobs_ethiopia": "2026-12-30T06:10:22.602796+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T06:10:22.602796+00:00",
+  "Ethiojobs2000": "2026-12-30T06:10:22.602796+00:00",
+  "Ethiojobshubs": "2026-12-30T06:10:22.602796+00:00",
+  "ethio_job_vacancy1": "2026-12-30T06:10:22.602796+00:00",
+  "sera7": "2026-12-30T06:10:22.602796+00:00",
+  "vacancyforallethio": "2026-12-30T06:10:22.602796+00:00",
+  "josad_software": "2026-12-30T06:10:22.602796+00:00",
+  "michujobs": "2026-12-30T06:10:22.602796+00:00",
+  "ngojobethiopia": "2026-12-30T06:10:22.602796+00:00",
+  "ngovacancy": "2026-12-30T06:10:22.602796+00:00",
+  "vacancy3": "2026-12-30T06:10:22.602796+00:00",
+  "melat_nigussie_16": "2026-12-30T06:10:22.602796+00:00"
  },
  "alerted": {},
  "live": [
@@ -29471,6 +29472,32 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 391,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Architect",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1280,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Architect",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
