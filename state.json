@@ -1,15 +1,15 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19363,
+  "ethiojobsofficial": 19364,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110273,
+  "freelance_ethio": 110275,
   "geezjobs_ethiopia": 26853,
   "Ethiojob1Vacancy": 45726,
-  "Ethiojobs2000": 67153,
+  "Ethiojobs2000": 67155,
   "Ethiojobshubs": 34019,
   "ethio_job_vacancy1": 23118,
-  "sera7": 28918,
+  "sera7": 28920,
   "vacancyforallethio": 14724,
   "josad_software": 5952,
   "michujobs": 8325,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T11:40:22.741007+00:00",
-   "tn": "awash bank 6 job vacancies 2026",
-   "bn": "awash bank 6 job vacancies 2026 awash bank s c is inviting qualified applicants for the following positions 1 branch manager class iv branch 4 vacancies 2 principal employee service and succession planning officer 3 audio visual and documentation officer locations addis ababa senbete wogdi afidera jimma deadline december 31 2026 apply see details https etcareers com jobs awash bank job vacancy 2026 multiple positions 7e0c90bc",
-   "ln": [
-    "audio visual and documentation officer",
-    "principal employee service and succession planning officer"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T11:40:22.741007+00:00",
-   "tn": "fairway school multiple job vacancies 2027",
-   "bn": "fairway school multiple job vacancies 2027 fairway school is recruiting qualified applicants for teaching and non teaching positions primary secondary school teachers various subjects kindergarten staff finance department librarian laboratory technician human resource officer secretary academic principal vice principal location abado gedera addis ababa diploma and bachelor s degree holders are encouraged to apply fresh graduates are welcome deadline january 20 2027 apply see details https etcare",
-   "ln": [
-    "academic principal vice principal",
-    "finance department",
-    "human resource officer secretary",
-    "kindergarten staff",
-    "librarian laboratory technician",
-    "primary secondary school teachers various subjects"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T11:40:22.741007+00:00",
-   "tn": "",
-   "bn": "closing date dec 29 2026 visionfund fund mfi is currently looking for candidates for the following vacant job positions position 1 branch manager d position 2 financial control reporting officer professions university degree diploma in economics accounting business administration management banking marketing cooperative agricultural economics accounting finance accounting and finance or related social sciences and business fields location addis ababa how to apply online https ethiojobshub com vi",
-   "ln": [
-    "branch manager d",
-    "closing date dec 29 2026",
-    "financial control reporting officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T11:50:21.832410+00:00",
    "tn": "sales officer aga holding 2026",
@@ -5769,26 +5728,69 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T07:00:43.753060+00:00",
+   "tn": "deputy general manager",
+   "bn": "deputy general manager at luminous trading plc categories business administration economics logistics transport supplychain fmcg manufacturing location addis ababa deadline jan 30 2027 career level senior 5 8 years number of people required 1 requirements educational qualifications master s or bachelor s degree in supply chain management economics business administration industrial management manufacturing management or related fields required experience minimum 5 8 years of relevant professiona",
+   "ln": [
+    "at luminous trading plc",
+    "career level senior 5 8 years",
+    "categories business administration economics logistics transport supplychain fmcg manufacturing",
+    "deputy general manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T07:00:43.753060+00:00",
+   "tn": "marketing and sales officer",
+   "bn": "job title marketing and sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline january 9th 2027 description the marketing sales officer will be responsible for promoting the company s target digital ekub platform acquiring new customers establishing new ekub members and groups and increasing the company see the original post for full details afriwork recruitment verified company",
+   "ln": [
+    "afriwork recruitment",
+    "applicants needed female",
+    "job title marketing and sales officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T07:00:43.753060+00:00",
+   "tn": "",
+   "bn": "job title job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description driver contract addis ababa negotiable requirements 1 see the original post for full details",
+   "ln": [
+    "addis ababa",
+    "job title",
+    "job type on site permanent full time",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T06:50:21.821383+00:00",
-  "ethiojobsofficial": "2026-12-30T06:50:21.821383+00:00",
-  "ethreporterjobs": "2026-12-30T06:50:21.821383+00:00",
-  "freelance_ethio": "2026-12-30T06:50:21.821383+00:00",
-  "geezjobs_ethiopia": "2026-12-30T06:50:21.821383+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T06:50:21.821383+00:00",
-  "Ethiojobs2000": "2026-12-30T06:50:21.821383+00:00",
-  "Ethiojobshubs": "2026-12-30T06:50:21.821383+00:00",
-  "ethio_job_vacancy1": "2026-12-30T06:50:21.821383+00:00",
-  "sera7": "2026-12-30T06:50:21.821383+00:00",
-  "vacancyforallethio": "2026-12-30T06:50:21.821383+00:00",
-  "josad_software": "2026-12-30T06:50:21.821383+00:00",
-  "michujobs": "2026-12-30T06:50:21.821383+00:00",
-  "ngojobethiopia": "2026-12-30T06:50:21.821383+00:00",
-  "ngovacancy": "2026-12-30T06:50:21.821383+00:00",
-  "vacancy3": "2026-12-30T06:50:21.821383+00:00",
-  "melat_nigussie_16": "2026-12-30T06:50:21.821383+00:00"
+  "etcareersjobs": "2026-12-30T07:00:43.753060+00:00",
+  "ethiojobsofficial": "2026-12-30T07:00:43.753060+00:00",
+  "ethreporterjobs": "2026-12-30T07:00:43.753060+00:00",
+  "freelance_ethio": "2026-12-30T07:00:43.753060+00:00",
+  "geezjobs_ethiopia": "2026-12-30T07:00:43.753060+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T07:00:43.753060+00:00",
+  "Ethiojobs2000": "2026-12-30T07:00:43.753060+00:00",
+  "Ethiojobshubs": "2026-12-30T07:00:43.753060+00:00",
+  "ethio_job_vacancy1": "2026-12-30T07:00:43.753060+00:00",
+  "sera7": "2026-12-30T07:00:43.753060+00:00",
+  "vacancyforallethio": "2026-12-30T07:00:43.753060+00:00",
+  "josad_software": "2026-12-30T07:00:43.753060+00:00",
+  "michujobs": "2026-12-30T07:00:43.753060+00:00",
+  "ngojobethiopia": "2026-12-30T07:00:43.753060+00:00",
+  "ngovacancy": "2026-12-30T07:00:43.753060+00:00",
+  "vacancy3": "2026-12-30T07:00:43.753060+00:00",
+  "melat_nigussie_16": "2026-12-30T07:00:43.753060+00:00"
  },
  "alerted": {},
  "live": [
@@ -29711,6 +29713,84 @@
    "sc": "Ethiojobshubs",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1013,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Deputy General Manager",
+   "em": "Luminous Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1290,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Deputy General Manager",
+   "em": "Luminous Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1014,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "marketing and sales officer",
+   "em": "Afriwork Recruitment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1291,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "marketing and sales officer",
+   "em": "Afriwork Recruitment",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 150,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "ሹፌር",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1292,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "ሹፌር",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
