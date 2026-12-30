@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19390,
+  "ethiojobsofficial": 19391,
   "ethreporterjobs": 4101,
   "freelance_ethio": 110305,
   "geezjobs_ethiopia": 26861,
@@ -19,18 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T14:54:26.532579+00:00",
-   "tn": "junior graduate architect",
-   "bn": "job title junior graduate architect job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are looking for a motivated junior graduate architect to join our team in bole ideal for recent graduates or early career professionals who want to gain hands on experience in design documentat see the original post for full details",
-   "ln": [
-    "job title junior graduate architect",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-27T16:50:19.531778+00:00",
    "tn": "restaurant accountant",
@@ -5771,26 +5759,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T11:20:22.566785+00:00",
+   "tn": "executive mechanical or electrical",
+   "bn": "executive mechanical or electrical at cadila pharmaceuticals ethiopia plc categories engineering naturalsciences location gelan sub city deadline jan 06 2027 career level executive vp director number of people required 2 requirements qualification degree in mechanical or electrical engineering and a minimum of 10 years direct or related experience preferred",
+   "ln": [
+    "at cadila pharmaceuticals ethiopia plc",
+    "career level executive vp director",
+    "categories engineering naturalsciences",
+    "executive mechanical or electrical",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T11:10:43.343559+00:00",
-  "ethiojobsofficial": "2026-12-30T11:10:43.343559+00:00",
-  "ethreporterjobs": "2026-12-30T11:10:43.343559+00:00",
-  "freelance_ethio": "2026-12-30T11:10:43.343559+00:00",
-  "geezjobs_ethiopia": "2026-12-30T11:10:43.343559+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T11:10:43.343559+00:00",
-  "Ethiojobs2000": "2026-12-30T11:10:43.343559+00:00",
-  "Ethiojobshubs": "2026-12-30T11:10:43.343559+00:00",
-  "ethio_job_vacancy1": "2026-12-30T11:10:43.343559+00:00",
-  "sera7": "2026-12-30T11:10:43.343559+00:00",
-  "vacancyforallethio": "2026-12-30T11:10:43.343559+00:00",
-  "josad_software": "2026-12-30T11:10:43.343559+00:00",
-  "michujobs": "2026-12-30T11:10:43.343559+00:00",
-  "ngojobethiopia": "2026-12-30T11:10:43.343559+00:00",
-  "ngovacancy": "2026-12-30T11:10:43.343559+00:00",
-  "vacancy3": "2026-12-30T11:10:43.343559+00:00",
-  "melat_nigussie_16": "2026-12-30T11:10:43.343559+00:00"
+  "etcareersjobs": "2026-12-30T11:20:22.566785+00:00",
+  "ethiojobsofficial": "2026-12-30T11:20:22.566785+00:00",
+  "ethreporterjobs": "2026-12-30T11:20:22.566785+00:00",
+  "freelance_ethio": "2026-12-30T11:20:22.566785+00:00",
+  "geezjobs_ethiopia": "2026-12-30T11:20:22.566785+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T11:20:22.566785+00:00",
+  "Ethiojobs2000": "2026-12-30T11:20:22.566785+00:00",
+  "Ethiojobshubs": "2026-12-30T11:20:22.566785+00:00",
+  "ethio_job_vacancy1": "2026-12-30T11:20:22.566785+00:00",
+  "sera7": "2026-12-30T11:20:22.566785+00:00",
+  "vacancyforallethio": "2026-12-30T11:20:22.566785+00:00",
+  "josad_software": "2026-12-30T11:20:22.566785+00:00",
+  "michujobs": "2026-12-30T11:20:22.566785+00:00",
+  "ngojobethiopia": "2026-12-30T11:20:22.566785+00:00",
+  "ngovacancy": "2026-12-30T11:20:22.566785+00:00",
+  "vacancy3": "2026-12-30T11:20:22.566785+00:00",
+  "melat_nigussie_16": "2026-12-30T11:20:22.566785+00:00"
  },
  "alerted": {},
  "live": [
@@ -31091,6 +31094,32 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 411,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Executive Mechanical or Electrical",
+   "em": "Cadila Pharmaceuticals (Ethiopia) PLC",
+   "pl": "Gelan",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1349,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Executive Mechanical or Electrical",
+   "em": "Cadila Pharmaceuticals (Ethiopia) PLC",
+   "pl": "Gelan",
+   "tg": "#Engineering #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
