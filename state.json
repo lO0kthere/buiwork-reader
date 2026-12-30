@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19402,
+  "ethiojobsofficial": 19413,
   "ethreporterjobs": 4102,
   "freelance_ethio": 110328,
   "geezjobs_ethiopia": 26865,
@@ -19,66 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T06:50:22.065911+00:00",
-   "tn": "reception",
-   "bn": "job title reception job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 7th 2027 description the receptionist is responsible for welcoming students visitors and prospective customers while managing daily reception and administrative activities key responsibilities welcome and assist see the original post for full details mesob studios plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title reception",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "mesob studios plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:00:27.329362+00:00",
-   "tn": "head general service and fixed asset administration division",
-   "bn": "head general service and fixed asset administration division at fahem general trading plc fgtp categories business administration logistics transport supplychain management location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements job requirementseducation ba degree in business administration management public administration supplies management or a related field experience 7 years of progressive experience in general services facility manag",
-   "ln": [
-    "at fahem general trading plc fgtp",
-    "career level senior 5 8 years",
-    "categories business administration logistics transport supplychain management",
-    "head general service and fixed asset administration division",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:00:27.329362+00:00",
-   "tn": "senior marketing and sales officer",
-   "bn": "senior marketing and sales officer at fahem general trading plc fgtp categories business administration businessdevelopment sales marketing location addis ababa deadline jan 02 2027 career level mid level 3 5 years number of people required 1 requirements job requirementseducation ba degree in marketing management business management or a related field experience 4 to 5 years of proven experience in sales and marketing experience in agricultural inputs veterinary products or import export sector",
-   "ln": [
-    "at fahem general trading plc fgtp",
-    "career level mid level 3 5 years",
-    "categories business administration businessdevelopment sales marketing",
-    "number of people required 1",
-    "senior marketing and sales officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:00:27.329362+00:00",
-   "tn": "stressing equipment operator",
-   "bn": "stressing equipment operator at jenboro real estate categories automotive engineering technology location addis ababa deadline jan 05 2027 career level junior level 1 3 years number of people required 1 requirements number of positions 02education level ii iii certificate in automotive technology mechanical technology or related technical fields experience 3 years of experience in prestressing operations hydraulic stressing equipment prestressed concrete production and post tensioning operations",
-   "ln": [
-    "at jenboro real estate",
-    "career level junior level 1 3 years",
-    "categories automotive engineering technology",
-    "number of people required 1",
-    "stressing equipment operator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-28T07:00:27.329362+00:00",
    "tn": "customer service and sov",
@@ -5756,26 +5696,85 @@
    "ct": [],
    "src": "Ethiojob1Vacancy",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:00:31.960492+00:00",
+   "tn": "senior warehouse officer",
+   "bn": "senior warehouse officer at zelaki manufacturing plc categories accounting finance business administration economics logistics transport supplychain location addis ababa deadline jan 04 2027 career level mid level 3 5 years number of people required 1 requirements educational backgroundbachelor s degree in international trade logistics and supply chain management economics business administration finance or a related field work experience4 years of experience in related field and minimum 2 years",
+   "ln": [
+    "at zelaki manufacturing plc",
+    "career level mid level 3 5 years",
+    "categories accounting finance business administration economics logistics transport supplychain",
+    "number of people required 1",
+    "senior warehouse officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:00:31.960492+00:00",
+   "tn": "import manager",
+   "bn": "import manager at ambaye general trading plc categories management location addis ababa deadline jan 05 2027 career level senior 5 8 years requirements ba in business management management economics or other related field of study at least seven 7 years of relevant work experience",
+   "ln": [
+    "at ambaye general trading plc",
+    "career level senior 5 8 years",
+    "categories management",
+    "import manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:00:31.960492+00:00",
+   "tn": "warehouse team leader",
+   "bn": "warehouse team leader at zelaki manufacturing plc categories logistics transport supplychain location addis ababa deadline jan 04 2027 career level senior 5 8 years number of people required 1 requirements educational backgroundbachelor s degree in mechanical industrial or metallurgical engineering or a related technical field work experience6 years of experience in related field and minimum 2 years of experience in supervisory role",
+   "ln": [
+    "at zelaki manufacturing plc",
+    "career level senior 5 8 years",
+    "categories logistics transport supplychain",
+    "number of people required 1",
+    "warehouse team leader"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T13:00:31.960492+00:00",
+   "tn": "senior sales engineer",
+   "bn": "senior sales engineer at zelaki manufacturing plc categories engineering location addis ababa deadline jan 04 2027 career level mid level 3 5 years number of people required 2 requirements educational backgroundbachelor s degree in mechanical industrial or metallurgical engineering or a related technical field work experience3 years of experience in technical sales within a manufacturing or industrial environment",
+   "ln": [
+    "at zelaki manufacturing plc",
+    "career level mid level 3 5 years",
+    "categories engineering",
+    "number of people required 2",
+    "senior sales engineer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T12:50:24.816722+00:00",
-  "ethiojobsofficial": "2026-12-30T12:50:24.816722+00:00",
-  "ethreporterjobs": "2026-12-30T12:50:24.816722+00:00",
-  "freelance_ethio": "2026-12-30T12:50:24.816722+00:00",
-  "geezjobs_ethiopia": "2026-12-30T12:50:24.816722+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T12:50:24.816722+00:00",
-  "Ethiojobs2000": "2026-12-30T12:50:24.816722+00:00",
-  "Ethiojobshubs": "2026-12-30T12:50:24.816722+00:00",
-  "ethio_job_vacancy1": "2026-12-30T12:50:24.816722+00:00",
-  "sera7": "2026-12-30T12:50:24.816722+00:00",
-  "vacancyforallethio": "2026-12-30T12:50:24.816722+00:00",
-  "josad_software": "2026-12-30T12:50:24.816722+00:00",
-  "michujobs": "2026-12-30T12:50:24.816722+00:00",
-  "ngojobethiopia": "2026-12-30T12:50:24.816722+00:00",
-  "ngovacancy": "2026-12-30T12:50:24.816722+00:00",
-  "vacancy3": "2026-12-30T12:50:24.816722+00:00",
-  "melat_nigussie_16": "2026-12-30T12:50:24.816722+00:00"
+  "etcareersjobs": "2026-12-30T13:00:31.960492+00:00",
+  "ethiojobsofficial": "2026-12-30T13:00:31.960492+00:00",
+  "ethreporterjobs": "2026-12-30T13:00:31.960492+00:00",
+  "freelance_ethio": "2026-12-30T13:00:31.960492+00:00",
+  "geezjobs_ethiopia": "2026-12-30T13:00:31.960492+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T13:00:31.960492+00:00",
+  "Ethiojobs2000": "2026-12-30T13:00:31.960492+00:00",
+  "Ethiojobshubs": "2026-12-30T13:00:31.960492+00:00",
+  "ethio_job_vacancy1": "2026-12-30T13:00:31.960492+00:00",
+  "sera7": "2026-12-30T13:00:31.960492+00:00",
+  "vacancyforallethio": "2026-12-30T13:00:31.960492+00:00",
+  "josad_software": "2026-12-30T13:00:31.960492+00:00",
+  "michujobs": "2026-12-30T13:00:31.960492+00:00",
+  "ngojobethiopia": "2026-12-30T13:00:31.960492+00:00",
+  "ngovacancy": "2026-12-30T13:00:31.960492+00:00",
+  "vacancy3": "2026-12-30T13:00:31.960492+00:00",
+  "melat_nigussie_16": "2026-12-30T13:00:31.960492+00:00"
  },
  "alerted": {},
  "live": [
@@ -31882,6 +31881,110 @@
    "sc": "Ethiojob1Vacancy",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1058,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Warehouse Officer",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1380,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Warehouse Officer",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1059,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Import Manager",
+   "em": "Ambaye General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1381,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Import Manager",
+   "em": "Ambaye General Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1060,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Warehouse Team Leader",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1382,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Warehouse Team Leader",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 423,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Sales Engineer",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1383,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Senior Sales Engineer",
+   "em": "ZELAKI Manufacturing PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
