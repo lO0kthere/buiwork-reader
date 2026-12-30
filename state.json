@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67152,
-  "Ethiojobshubs": 34017,
+  "Ethiojobshubs": 34018,
   "ethio_job_vacancy1": 23118,
   "sera7": 28918,
   "vacancyforallethio": 14723,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T11:20:24.865210+00:00",
-   "tn": "ai engineer",
-   "bn": "job title ai engineer job type remote contractual work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description key responsibilities fine tune and train open source llms using domain specific datasets develop locally hosted ai models tailored to specific fields and applications optimize models for performanc see the original post for full details new tech trading plc verified company",
-   "ln": [
-    "job title ai engineer",
-    "job type remote contractual",
-    "key responsibilities",
-    "new tech trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-26T11:20:24.865210+00:00",
    "tn": "senior digital marketing expert",
@@ -5784,26 +5770,35 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T06:40:22.833848+00:00",
+   "tn": "new jobs by help generation jobs opportunity dec 29 2026",
+   "bn": "new jobs by help generation jobs opportunity dec 29 2026 bachelor s degree in accounting finance business administration management or a related field how to apply https elelanjobs com job jobs by help generation deadline january 30th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T06:30:45.983695+00:00",
-  "ethiojobsofficial": "2026-12-30T06:30:45.983695+00:00",
-  "ethreporterjobs": "2026-12-30T06:30:45.983695+00:00",
-  "freelance_ethio": "2026-12-30T06:30:45.983695+00:00",
-  "geezjobs_ethiopia": "2026-12-30T06:30:45.983695+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T06:30:45.983695+00:00",
-  "Ethiojobs2000": "2026-12-30T06:30:45.983695+00:00",
-  "Ethiojobshubs": "2026-12-30T06:30:45.983695+00:00",
-  "ethio_job_vacancy1": "2026-12-30T06:30:45.983695+00:00",
-  "sera7": "2026-12-30T06:30:45.983695+00:00",
-  "vacancyforallethio": "2026-12-30T06:30:45.983695+00:00",
-  "josad_software": "2026-12-30T06:30:45.983695+00:00",
-  "michujobs": "2026-12-30T06:30:45.983695+00:00",
-  "ngojobethiopia": "2026-12-30T06:30:45.983695+00:00",
-  "ngovacancy": "2026-12-30T06:30:45.983695+00:00",
-  "vacancy3": "2026-12-30T06:30:45.983695+00:00",
-  "melat_nigussie_16": "2026-12-30T06:30:45.983695+00:00"
+  "etcareersjobs": "2026-12-30T06:40:22.833848+00:00",
+  "ethiojobsofficial": "2026-12-30T06:40:22.833848+00:00",
+  "ethreporterjobs": "2026-12-30T06:40:22.833848+00:00",
+  "freelance_ethio": "2026-12-30T06:40:22.833848+00:00",
+  "geezjobs_ethiopia": "2026-12-30T06:40:22.833848+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T06:40:22.833848+00:00",
+  "Ethiojobs2000": "2026-12-30T06:40:22.833848+00:00",
+  "Ethiojobshubs": "2026-12-30T06:40:22.833848+00:00",
+  "ethio_job_vacancy1": "2026-12-30T06:40:22.833848+00:00",
+  "sera7": "2026-12-30T06:40:22.833848+00:00",
+  "vacancyforallethio": "2026-12-30T06:40:22.833848+00:00",
+  "josad_software": "2026-12-30T06:40:22.833848+00:00",
+  "michujobs": "2026-12-30T06:40:22.833848+00:00",
+  "ngojobethiopia": "2026-12-30T06:40:22.833848+00:00",
+  "ngovacancy": "2026-12-30T06:40:22.833848+00:00",
+  "vacancy3": "2026-12-30T06:40:22.833848+00:00",
+  "melat_nigussie_16": "2026-12-30T06:40:22.833848+00:00"
  },
  "alerted": {},
  "live": [
@@ -29648,6 +29643,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1010,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by Help Generation | Jobs Opportunity Dec 29 | 2026",
+   "em": "Help Generation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1287,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by Help Generation | Jobs Opportunity Dec 29 | 2026",
+   "em": "Help Generation",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
