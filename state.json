@@ -3,7 +3,7 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19350,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110263,
+  "freelance_ethio": 110265,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67151,
@@ -19,32 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T09:00:31.369451+00:00",
-   "tn": "software sales executive",
-   "bn": "job title software sales executive job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 7th 2027 description software sales executive company alta computec plc location addis ababa employment type full time about us alta computec plc is an ict solutions provider delivering custom software development er see the original post for full details alta computec plc verified company",
-   "ln": [
-    "about us",
-    "alta computec plc",
-    "applicants needed female",
-    "employment type full time",
-    "job title software sales executive",
-    "job type on site permanent full time",
-    "software sales executive"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T09:00:31.369451+00:00",
-   "tn": "new jobs by edomias international plc jobs opportunity dec 26 2026",
-   "bn": "new jobs by edomias international plc jobs opportunity dec 26 2026 minimum qualification diploma and above in computer science it computer engineering ict and related fields experience 0 1 year how to apply https elelanjobs com job edomias international plc jobs opportunity dec 26 2026 deadline december 31st 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-26T09:00:31.369451+00:00",
    "tn": "new jobs by medcare trading plc jobs opportunity dec 26 2026",
@@ -5743,26 +5717,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T05:00:34.073077+00:00",
+   "tn": "online english teacher",
+   "bn": "job title online english teacher job type remote part time work location from anywhere remote salary compensation monthly deadline january 3rd 2027 description online english teacher job description we are looking for a qualified competent and dedicated english teacher to deliver engaging online english lessons requirements strong english communi see the original post for full details enjoy english language school verified company",
+   "ln": [
+    "enjoy english language school",
+    "job title online english teacher",
+    "job type remote part time",
+    "online english teacher job description"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T05:00:34.073077+00:00",
+   "tn": "finance manager",
+   "bn": "job title finance manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description a finance manager oversees an organization s day to day financial operations budgeting reporting and risk controls while advising leadership on long term strategy role summary we re looking for a see the original post for full details dagem kennedy general trading plc verified company",
+   "ln": [
+    "dagem kennedy general trading plc",
+    "job title finance manager",
+    "job type on site permanent full time",
+    "role summary"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T04:50:23.330640+00:00",
-  "ethiojobsofficial": "2026-12-30T04:50:23.330640+00:00",
-  "ethreporterjobs": "2026-12-30T04:50:23.330640+00:00",
-  "freelance_ethio": "2026-12-30T04:50:23.330640+00:00",
-  "geezjobs_ethiopia": "2026-12-30T04:50:23.330640+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T04:50:23.330640+00:00",
-  "Ethiojobs2000": "2026-12-30T04:50:23.330640+00:00",
-  "Ethiojobshubs": "2026-12-30T04:50:23.330640+00:00",
-  "ethio_job_vacancy1": "2026-12-30T04:50:23.330640+00:00",
-  "sera7": "2026-12-30T04:50:23.330640+00:00",
-  "vacancyforallethio": "2026-12-30T04:50:23.330640+00:00",
-  "josad_software": "2026-12-30T04:50:23.330640+00:00",
-  "michujobs": "2026-12-30T04:50:23.330640+00:00",
-  "ngojobethiopia": "2026-12-30T04:50:23.330640+00:00",
-  "ngovacancy": "2026-12-30T04:50:23.330640+00:00",
-  "vacancy3": "2026-12-30T04:50:23.330640+00:00",
-  "melat_nigussie_16": "2026-12-30T04:50:23.330640+00:00"
+  "etcareersjobs": "2026-12-30T05:00:34.073077+00:00",
+  "ethiojobsofficial": "2026-12-30T05:00:34.073077+00:00",
+  "ethreporterjobs": "2026-12-30T05:00:34.073077+00:00",
+  "freelance_ethio": "2026-12-30T05:00:34.073077+00:00",
+  "geezjobs_ethiopia": "2026-12-30T05:00:34.073077+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T05:00:34.073077+00:00",
+  "Ethiojobs2000": "2026-12-30T05:00:34.073077+00:00",
+  "Ethiojobshubs": "2026-12-30T05:00:34.073077+00:00",
+  "ethio_job_vacancy1": "2026-12-30T05:00:34.073077+00:00",
+  "sera7": "2026-12-30T05:00:34.073077+00:00",
+  "vacancyforallethio": "2026-12-30T05:00:34.073077+00:00",
+  "josad_software": "2026-12-30T05:00:34.073077+00:00",
+  "michujobs": "2026-12-30T05:00:34.073077+00:00",
+  "ngojobethiopia": "2026-12-30T05:00:34.073077+00:00",
+  "ngovacancy": "2026-12-30T05:00:34.073077+00:00",
+  "vacancy3": "2026-12-30T05:00:34.073077+00:00",
+  "melat_nigussie_16": "2026-12-30T05:00:34.073077+00:00"
  },
  "alerted": {},
  "live": [
@@ -29162,6 +29164,58 @@
    "em": "BETON TRADING PLC",
    "pl": "Addis Ababa",
    "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 389,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Online English Teacher",
+   "em": "ENJOY ENGLISH LANGUAGE SCHOOL",
+   "pl": "from Anywhere/remote",
+   "tg": "#Teaching #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1268,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "Online English Teacher",
+   "em": "ENJOY ENGLISH LANGUAGE SCHOOL",
+   "pl": "from Anywhere/remote",
+   "tg": "#Teaching #Other",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1000,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Finance Manager",
+   "em": "Dagem Kennedy General Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1269,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Finance Manager",
+   "em": "Dagem Kennedy General Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
