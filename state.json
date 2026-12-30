@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19376,
+  "ethiojobsofficial": 19377,
   "ethreporterjobs": 4100,
-  "freelance_ethio": 110275,
-  "geezjobs_ethiopia": 26854,
+  "freelance_ethio": 110278,
+  "geezjobs_ethiopia": 26855,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
-  "Ethiojobshubs": 34020,
-  "ethio_job_vacancy1": 23118,
+  "Ethiojobshubs": 34021,
+  "ethio_job_vacancy1": 23119,
   "sera7": 28920,
   "vacancyforallethio": 14726,
   "josad_software": 5953,
@@ -19,72 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T13:20:19.692557+00:00",
-   "tn": "content creator",
-   "bn": "job title content creator job type remote part time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline december 30th 2026 description we are looking for a creative trend savvy content creator to join our team requirements own an iphone 13 pro or newer work remotely from home can come once a week when needed be able to see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title content creator",
-    "job type remote part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T13:20:19.692557+00:00",
-   "tn": "lancet health service vacancy",
-   "bn": "lancet health service vacancy deadline jan 25 2027 lancet health service invites interested and qualified applicants for the following professions position 1 clinical dietician nutritionist position 2 anesthetist position 3 emergency critical care specialist physician how to apply https ethiojobshub com lancet health service",
-   "ln": [
-    "clinical dietician nutritionist",
-    "emergency critical care specialist physician"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-26T14:10:23.202501+00:00",
-   "tn": "0 pagumen tour travel job vacancy",
-   "bn": "0 pagumen tour travel job vacancy deadline january 1 2027 pagumen tour travel would like to invite highly competent motivated and qualified candidates position 1 junior fleet management officer qualification ba degree in marketing marketing management accounting accounting and finance or related fields position 2 senior car rental transportation officer qualification bsc degree in mechanical engineering or automotive engineering or b a in business related fields position 3 finance investment man",
-   "ln": [
-    "finance investment manager",
-    "junior fleet management officer",
-    "senior car rental transportation officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T14:20:23.919484+00:00",
-   "tn": "led screen wall operator",
-   "bn": "job title led screen wall operator job type on site freelance work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 24th 2027 description led screen wall operator requirements education degree in electrical engineering cs skills electrical circuits video editing and graphic design software willing to master resolume and led sc see the original post for full details sheger wedding store verified company",
-   "ln": [
-    "applicants needed male",
-    "job title led screen wall operator",
-    "job type on site freelance",
-    "led screen wall operator",
-    "sheger wedding store",
-    "skills electrical circuits video editing and graphic design"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T14:50:22.010495+00:00",
-   "tn": "administrative executive assistant",
-   "bn": "job title administrative executive assistant job type hybrid part time work location addis ababa ethiopia salary compensation 10 000 etb fixed one time deadline january 14th 2027 description we re looking for a fast dependable assistant to support our managing director this is an active on your feet role for someone who takes a task follows it through and gets it done without being c see the original post for full details",
-   "ln": [
-    "job title administrative executive assistant",
-    "job type hybrid part time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T14:50:22.010495+00:00",
    "tn": "junior architect in interior finishing",
@@ -5788,26 +5722,94 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T07:40:25.492422+00:00",
+   "tn": "forex bureau manager",
+   "bn": "forex bureau manager at walia forex trading plc categories accounting finance economics management location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in accounting finance economics banking and finance business administration management or related fields master s degree is an added advantage minimum of 5 7 years of relevant work experience including at least 2 years in a supervisory or ma",
+   "ln": [
+    "at walia forex trading plc",
+    "career level senior 5 8 years",
+    "categories accounting finance economics management",
+    "forex bureau manager",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T07:40:25.492422+00:00",
+   "tn": "senior engineer",
+   "bn": "job title senior engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description project management team leadership supervision time management 6 year experience matts real estate p l c verified company",
+   "ln": [
+    "job title senior engineer",
+    "job type on site permanent full time",
+    "matts real estate p l c",
+    "project management",
+    "team leadership supervision",
+    "time management"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T07:40:25.492422+00:00",
+   "tn": "assistant teachers",
+   "bn": "job title assistant teachers job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 27th 2027 description support children s academic social emotional and physical development maintain a safe clean caring and stimulating classroom environment supervise children during classroo see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title assistant teachers",
+    "job type on site contractual",
+    "maintain a safe clean caring and stimulating classroom environment",
+    "support children s academic social emotional and physical development"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T07:40:25.492422+00:00",
+   "tn": "new jobs by bedrock engineering and construction jobs opportunity dec 29 2026",
+   "bn": "new jobs by bedrock engineering and construction jobs opportunity dec 29 2026 bsc in civil engineering or cotm how to apply https elelanjobs com job office engineer deadline january 8th 2027",
+   "ln": [
+    "bsc in civil engineering or cotm"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T07:40:25.492422+00:00",
+   "tn": "junior supervisor",
+   "bn": "0 bmk textile garment manufacturing vacancy deadline jan 18 2027 bmk investment group is a private investment group with different sister companies position junior supervisor bachelor s degree or diploma in textile engineering garment apparel technology industrial engineering management or a related field experience 0 years fresh graduates are encouraged to apply how to apply online https ethiojobshub com bmk textile garment manufacturing vacancy 2",
+   "ln": [
+    "junior supervisor"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T07:30:31.550956+00:00",
-  "ethiojobsofficial": "2026-12-30T07:30:31.550956+00:00",
-  "ethreporterjobs": "2026-12-30T07:30:31.550956+00:00",
-  "freelance_ethio": "2026-12-30T07:30:31.550956+00:00",
-  "geezjobs_ethiopia": "2026-12-30T07:30:31.550956+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T07:30:31.550956+00:00",
-  "Ethiojobs2000": "2026-12-30T07:30:31.550956+00:00",
-  "Ethiojobshubs": "2026-12-30T07:30:31.550956+00:00",
-  "ethio_job_vacancy1": "2026-12-30T07:30:31.550956+00:00",
-  "sera7": "2026-12-30T07:30:31.550956+00:00",
-  "vacancyforallethio": "2026-12-30T07:30:31.550956+00:00",
-  "josad_software": "2026-12-30T07:30:31.550956+00:00",
-  "michujobs": "2026-12-30T07:30:31.550956+00:00",
-  "ngojobethiopia": "2026-12-30T07:30:31.550956+00:00",
-  "ngovacancy": "2026-12-30T07:30:31.550956+00:00",
-  "vacancy3": "2026-12-30T07:30:31.550956+00:00",
-  "melat_nigussie_16": "2026-12-30T07:30:31.550956+00:00"
+  "etcareersjobs": "2026-12-30T07:40:25.492422+00:00",
+  "ethiojobsofficial": "2026-12-30T07:40:25.492422+00:00",
+  "ethreporterjobs": "2026-12-30T07:40:25.492422+00:00",
+  "freelance_ethio": "2026-12-30T07:40:25.492422+00:00",
+  "geezjobs_ethiopia": "2026-12-30T07:40:25.492422+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T07:40:25.492422+00:00",
+  "Ethiojobs2000": "2026-12-30T07:40:25.492422+00:00",
+  "Ethiojobshubs": "2026-12-30T07:40:25.492422+00:00",
+  "ethio_job_vacancy1": "2026-12-30T07:40:25.492422+00:00",
+  "sera7": "2026-12-30T07:40:25.492422+00:00",
+  "vacancyforallethio": "2026-12-30T07:40:25.492422+00:00",
+  "josad_software": "2026-12-30T07:40:25.492422+00:00",
+  "michujobs": "2026-12-30T07:40:25.492422+00:00",
+  "ngojobethiopia": "2026-12-30T07:40:25.492422+00:00",
+  "ngovacancy": "2026-12-30T07:40:25.492422+00:00",
+  "vacancy3": "2026-12-30T07:40:25.492422+00:00",
+  "melat_nigussie_16": "2026-12-30T07:40:25.492422+00:00"
  },
  "alerted": {},
  "live": [
@@ -29912,6 +29914,136 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1019,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Forex Bureau Manager",
+   "em": "WALIA FOREX TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1301,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Forex Bureau Manager",
+   "em": "WALIA FOREX TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 393,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "senior engineer",
+   "em": "team leadership & supervision time management 6 year experie",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1302,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "senior engineer",
+   "em": "team leadership & supervision time management 6 year experie",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 394,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Assistant Teachers",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1303,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "Assistant Teachers",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 395,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by BedRock Engineering and Construction | Jobs Opportunity Dec 29 | 2026",
+   "em": "BedRock Engineering and Construction",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1304,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by BedRock Engineering and Construction | Jobs Opportunity Dec 29 | 2026",
+   "em": "BedRock Engineering and Construction",
+   "pl": "",
+   "tg": "#Engineering",
+   "sc": "Ethiojobshubs",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1020,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Junior Supervisor",
+   "em": "BMK Investment Group",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1305,
+   "k": "text",
+   "dl": "2027-01-18",
+   "ti": "Junior Supervisor",
+   "em": "BMK Investment Group",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
