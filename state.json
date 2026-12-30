@@ -3,7 +3,7 @@
   "etcareersjobs": 3770,
   "ethiojobsofficial": 19451,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110351,
+  "freelance_ethio": 110352,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23130,
   "sera7": 28923,
   "vacancyforallethio": 14731,
-  "josad_software": 5954,
+  "josad_software": 5955,
   "michujobs": 8325,
   "ngojobethiopia": 1327,
   "ngovacancy": 28,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T09:20:23.484094+00:00",
-   "tn": "cp project coordinator",
-   "bn": "cp project coordinator at action for social development and environmental protection organization asdepo categories development projectmanagement socialsciences communityservice location benishangul gumuz region abirhamo woreda assosa zone mao komo special woreda and miziga and zayi woredas kamashi zone deadline dec 31 2026 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in social work psychology sociology or a related field a",
-   "ln": [
-    "career level senior 5 8 years",
-    "categories development projectmanagement socialsciences communityservice",
-    "cp project coordinator",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-28T09:20:23.484094+00:00",
-   "tn": "lead project manager",
-   "bn": "lead project manager at tibeb design build plc categories engineering location addis ababa deadline jan 03 2027 career level executive vp director number of people required 1 requirements bsc in civil engineering or construction technology management min total work experience in construction projects 12 years min specific experience in a similar position 4 years",
-   "ln": [
-    "at tibeb design build plc",
-    "bsc in civil engineering or construction technology management",
-    "career level executive vp director",
-    "categories engineering",
-    "lead project manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-28T09:20:23.484094+00:00",
    "tn": "interior site engineer",
@@ -5740,26 +5710,53 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T17:20:21.922754+00:00",
+   "tn": "data engineer",
+   "bn": "job title data engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description salary compensation 25 000 30 000 etb monthly description data dash is looking for a data engineer to build and maintain the data pipelines and databases behind our reporting and analysis you w see the original post for full details",
+   "ln": [
+    "job title data engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T17:20:21.922754+00:00",
+   "tn": "data engineer",
+   "bn": "data engineer deadline jan 08 2027 salary monthly job type full time salary compensation 25 000 30 000 etb monthly data dash is looking for a data engineer to build and maintain the data pipelines and databases behind our reporting and analysis you will work on site with our technical and business teams responsibilities design build and maintain etl elt pipelines using python write and optimize sql quer freelance ethio data engineer josad tech jobs",
+   "ln": [
+    "data engineer",
+    "design build and maintain etl elt pipelines using python",
+    "freelance ethio data engineer josad tech jobs",
+    "job type full time",
+    "write and optimize sql quer"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T17:10:34.643037+00:00",
-  "ethiojobsofficial": "2026-12-30T17:10:34.643037+00:00",
-  "ethreporterjobs": "2026-12-30T17:10:34.643037+00:00",
-  "freelance_ethio": "2026-12-30T17:10:34.643037+00:00",
-  "geezjobs_ethiopia": "2026-12-30T17:10:34.643037+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T17:10:34.643037+00:00",
-  "Ethiojobs2000": "2026-12-30T17:10:34.643037+00:00",
-  "Ethiojobshubs": "2026-12-30T17:10:34.643037+00:00",
-  "ethio_job_vacancy1": "2026-12-30T17:10:34.643037+00:00",
-  "sera7": "2026-12-30T17:10:34.643037+00:00",
-  "vacancyforallethio": "2026-12-30T17:10:34.643037+00:00",
-  "josad_software": "2026-12-30T17:10:34.643037+00:00",
-  "michujobs": "2026-12-30T17:10:34.643037+00:00",
-  "ngojobethiopia": "2026-12-30T17:10:34.643037+00:00",
-  "ngovacancy": "2026-12-30T17:10:34.643037+00:00",
-  "vacancy3": "2026-12-30T17:10:34.643037+00:00",
-  "melat_nigussie_16": "2026-12-30T17:10:34.643037+00:00"
+  "etcareersjobs": "2026-12-30T17:20:21.922754+00:00",
+  "ethiojobsofficial": "2026-12-30T17:20:21.922754+00:00",
+  "ethreporterjobs": "2026-12-30T17:20:21.922754+00:00",
+  "freelance_ethio": "2026-12-30T17:20:21.922754+00:00",
+  "geezjobs_ethiopia": "2026-12-30T17:20:21.922754+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T17:20:21.922754+00:00",
+  "Ethiojobs2000": "2026-12-30T17:20:21.922754+00:00",
+  "Ethiojobshubs": "2026-12-30T17:20:21.922754+00:00",
+  "ethio_job_vacancy1": "2026-12-30T17:20:21.922754+00:00",
+  "sera7": "2026-12-30T17:20:21.922754+00:00",
+  "vacancyforallethio": "2026-12-30T17:20:21.922754+00:00",
+  "josad_software": "2026-12-30T17:20:21.922754+00:00",
+  "michujobs": "2026-12-30T17:20:21.922754+00:00",
+  "ngojobethiopia": "2026-12-30T17:20:21.922754+00:00",
+  "ngovacancy": "2026-12-30T17:20:21.922754+00:00",
+  "vacancy3": "2026-12-30T17:20:21.922754+00:00",
+  "melat_nigussie_16": "2026-12-30T17:20:21.922754+00:00"
  },
  "alerted": {},
  "live": [
@@ -32880,6 +32877,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "30 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 432,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Data Engineer",
+   "em": "Data Dash",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1420,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Data Engineer",
+   "em": "Data Dash",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 433,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Data Engineer",
+   "em": "Data Dash",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1421,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Data Engineer",
+   "em": "Data Dash",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
