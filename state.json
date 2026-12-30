@@ -3,13 +3,13 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19449,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110346,
+  "freelance_ethio": 110347,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
   "ethio_job_vacancy1": 23128,
-  "sera7": 28922,
+  "sera7": 28923,
   "vacancyforallethio": 14731,
   "josad_software": 5954,
   "michujobs": 8325,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T08:20:21.902179+00:00",
-   "tn": "social media manager content creator",
-   "bn": "job title social media manager content creator job type hybrid contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 2nd 2027 description about us our company capital design studio plc is an innovative interior design company dedicated to delivering impactful experiences through our designs role and responsibilities as a social media see the original post for full details",
-   "ln": [
-    "about us",
-    "applicants needed female",
-    "job title social media manager content creator",
-    "job type hybrid contractual",
-    "role and responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T08:30:45.930744+00:00",
-   "tn": "bio medical equimpmnt officer",
-   "bn": "job title bio medical equimpmnt officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description 1 install calibrate and test new medical equipment and devices 2 perform regular preventive maintenance and troubleshoot technical faults 3 train medical and clinical staff on the safe see the original post for full details besufikad solomon gc verified company",
-   "ln": [
-    "besufikad solomon gc",
-    "install calibrate and test new medical equipment and devices",
-    "job title bio medical equimpmnt officer",
-    "job type hybrid permanent full time",
-    "perform regular preventive maintenance and troubleshoot technical faults"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
   {
    "t": "2026-12-28T08:40:30.855058+00:00",
    "tn": "electrical designer",
@@ -5736,26 +5706,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T15:22:53.094760+00:00",
+   "tn": "assistant cook",
+   "bn": "job title assistant cook job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 2nd 2027 description line cook 9 00 4 00 17 155 17 12 000 see the original post for full details",
+   "ln": [
+    "17 155 17 12 000",
+    "9 00 4 00",
+    "applicants needed male",
+    "job title assistant cook",
+    "job type on site permanent full time",
+    "line cook",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-30T15:22:53.094760+00:00",
+   "tn": "commercial bank of ethiopia would like to invite qualified and interested candidates for",
+   "bn": "vacancy commercial bank of ethiopia would like to invite qualified and interested candidates for the following positions 1 data centre administrator 2 neurologist interested and qualified job seekers should apply through cbe career website https vacancy cbe com et from december 31 2026 january 06 2027 for requirements and other detail information please use the following link https combanketh et uploads external vacancy ec18fab9ff pdf cbe hiring hiringnow nowhiring wearehiring vacancy jobvacancy",
+   "ln": [
+    "data centre administrator"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T15:20:24.602624+00:00",
-  "ethiojobsofficial": "2026-12-30T15:20:24.602624+00:00",
-  "ethreporterjobs": "2026-12-30T15:20:24.602624+00:00",
-  "freelance_ethio": "2026-12-30T15:20:24.602624+00:00",
-  "geezjobs_ethiopia": "2026-12-30T15:20:24.602624+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T15:20:24.602624+00:00",
-  "Ethiojobs2000": "2026-12-30T15:20:24.602624+00:00",
-  "Ethiojobshubs": "2026-12-30T15:20:24.602624+00:00",
-  "ethio_job_vacancy1": "2026-12-30T15:20:24.602624+00:00",
-  "sera7": "2026-12-30T15:20:24.602624+00:00",
-  "vacancyforallethio": "2026-12-30T15:20:24.602624+00:00",
-  "josad_software": "2026-12-30T15:20:24.602624+00:00",
-  "michujobs": "2026-12-30T15:20:24.602624+00:00",
-  "ngojobethiopia": "2026-12-30T15:20:24.602624+00:00",
-  "ngovacancy": "2026-12-30T15:20:24.602624+00:00",
-  "vacancy3": "2026-12-30T15:20:24.602624+00:00",
-  "melat_nigussie_16": "2026-12-30T15:20:24.602624+00:00"
+  "etcareersjobs": "2026-12-30T15:22:53.094760+00:00",
+  "ethiojobsofficial": "2026-12-30T15:22:53.094760+00:00",
+  "ethreporterjobs": "2026-12-30T15:22:53.094760+00:00",
+  "freelance_ethio": "2026-12-30T15:22:53.094760+00:00",
+  "geezjobs_ethiopia": "2026-12-30T15:22:53.094760+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T15:22:53.094760+00:00",
+  "Ethiojobs2000": "2026-12-30T15:22:53.094760+00:00",
+  "Ethiojobshubs": "2026-12-30T15:22:53.094760+00:00",
+  "ethio_job_vacancy1": "2026-12-30T15:22:53.094760+00:00",
+  "sera7": "2026-12-30T15:22:53.094760+00:00",
+  "vacancyforallethio": "2026-12-30T15:22:53.094760+00:00",
+  "josad_software": "2026-12-30T15:22:53.094760+00:00",
+  "michujobs": "2026-12-30T15:22:53.094760+00:00",
+  "ngojobethiopia": "2026-12-30T15:22:53.094760+00:00",
+  "ngovacancy": "2026-12-30T15:22:53.094760+00:00",
+  "vacancy3": "2026-12-30T15:22:53.094760+00:00",
+  "melat_nigussie_16": "2026-12-30T15:22:53.094760+00:00"
  },
  "alerted": {},
  "live": [
@@ -32639,6 +32637,32 @@
    "em": "Akoya Properties",
    "pl": "Addis Ababa",
    "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 160,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Assistant cook",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1410,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Assistant cook",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_skilled"
