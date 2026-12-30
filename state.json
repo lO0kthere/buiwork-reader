@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19421,
+  "ethiojobsofficial": 19424,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110336,
+  "freelance_ethio": 110339,
   "geezjobs_ethiopia": 26866,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67156,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:20:25.613462+00:00",
-   "tn": "junior quality manager assistant",
-   "bn": "job title junior quality manager assistant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job summary the junior quality manager assistant supports the quality manager in implementing monitoring and maintaining quality management systems qms standard operating procedures sops and c see the original post for full details blue pixel trading plc verified company",
-   "ln": [
-    "blue pixel trading plc",
-    "job summary",
-    "job title junior quality manager assistant",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T07:20:25.613462+00:00",
    "tn": "senior accountant and junior accountant",
@@ -5741,26 +5727,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T14:00:34.393684+00:00",
+   "tn": "finance manager",
+   "bn": "job title finance manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description job vacancy announcement position finance manager required number 1 one employment type full time work location addis ababa ethiopia about the company our company chen engoneering plc is engag see the original post for full details",
+   "ln": [
+    "employment type full time",
+    "finance manager",
+    "job title finance manager",
+    "job type on site permanent full time",
+    "required number 1 one"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T13:50:22.570085+00:00",
-  "ethiojobsofficial": "2026-12-30T13:50:22.570085+00:00",
-  "ethreporterjobs": "2026-12-30T13:50:22.570085+00:00",
-  "freelance_ethio": "2026-12-30T13:50:22.570085+00:00",
-  "geezjobs_ethiopia": "2026-12-30T13:50:22.570085+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T13:50:22.570085+00:00",
-  "Ethiojobs2000": "2026-12-30T13:50:22.570085+00:00",
-  "Ethiojobshubs": "2026-12-30T13:50:22.570085+00:00",
-  "ethio_job_vacancy1": "2026-12-30T13:50:22.570085+00:00",
-  "sera7": "2026-12-30T13:50:22.570085+00:00",
-  "vacancyforallethio": "2026-12-30T13:50:22.570085+00:00",
-  "josad_software": "2026-12-30T13:50:22.570085+00:00",
-  "michujobs": "2026-12-30T13:50:22.570085+00:00",
-  "ngojobethiopia": "2026-12-30T13:50:22.570085+00:00",
-  "ngovacancy": "2026-12-30T13:50:22.570085+00:00",
-  "vacancy3": "2026-12-30T13:50:22.570085+00:00",
-  "melat_nigussie_16": "2026-12-30T13:50:22.570085+00:00"
+  "etcareersjobs": "2026-12-30T14:00:34.393684+00:00",
+  "ethiojobsofficial": "2026-12-30T14:00:34.393684+00:00",
+  "ethreporterjobs": "2026-12-30T14:00:34.393684+00:00",
+  "freelance_ethio": "2026-12-30T14:00:34.393684+00:00",
+  "geezjobs_ethiopia": "2026-12-30T14:00:34.393684+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T14:00:34.393684+00:00",
+  "Ethiojobs2000": "2026-12-30T14:00:34.393684+00:00",
+  "Ethiojobshubs": "2026-12-30T14:00:34.393684+00:00",
+  "ethio_job_vacancy1": "2026-12-30T14:00:34.393684+00:00",
+  "sera7": "2026-12-30T14:00:34.393684+00:00",
+  "vacancyforallethio": "2026-12-30T14:00:34.393684+00:00",
+  "josad_software": "2026-12-30T14:00:34.393684+00:00",
+  "michujobs": "2026-12-30T14:00:34.393684+00:00",
+  "ngojobethiopia": "2026-12-30T14:00:34.393684+00:00",
+  "ngovacancy": "2026-12-30T14:00:34.393684+00:00",
+  "vacancy3": "2026-12-30T14:00:34.393684+00:00",
+  "melat_nigussie_16": "2026-12-30T14:00:34.393684+00:00"
  },
  "alerted": {},
  "live": [
@@ -32309,6 +32310,32 @@
    "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1068,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Finance Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1397,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Finance Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
