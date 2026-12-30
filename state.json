@@ -3,14 +3,14 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19351,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110268,
+  "freelance_ethio": 110269,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67152,
   "Ethiojobshubs": 34016,
   "ethio_job_vacancy1": 23117,
-  "sera7": 28909,
-  "vacancyforallethio": 14720,
+  "sera7": 28918,
+  "vacancyforallethio": 14722,
   "josad_software": 5952,
   "michujobs": 8325,
   "ngojobethiopia": 1324,
@@ -19,70 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T09:10:19.841485+00:00",
-   "tn": "new jobs by lancet health service jobs opportunity dec 26 2026",
-   "bn": "new jobs by lancet health service jobs opportunity dec 26 2026 bachelor s degree bsc in human nutrition dietetics food science nutrition or applied human nutrition or equivalent from a recognized university an msc in clinical nutrition is an added advantage bsc degree in anesthesia doctor of medicine md how to apply https elelanjobs com job lancet health service jobs opportunity dec 26 2026 deadline january 25th 2027",
-   "ln": [
-    "doctor of medicine md"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-26T09:20:21.202192+00:00",
-   "tn": "account manager",
-   "bn": "account manager at pitron tech solutions categories it computerscience softwareengineering location adiss ababa deadline jan 09 2027 career level mid level 3 5 years experience level 1 3 years number of people required 1 requirements requirementsbachelor s degree in business administration marketing management information technology computer science or a related fieldat least 2 years of experience in account management key account management or b2b client relationship rolesexperience managing in",
-   "ln": [
-    "account manager",
-    "at pitron tech solutions",
-    "career level mid level 3 5 years",
-    "categories it computerscience softwareengineering",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-26T09:20:21.202192+00:00",
-   "tn": "sales and marketing",
-   "bn": "job title sales and marketing job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description job vacancy announcement position sales and marketing officer mjey trading plc is inviting motivated energetic and hardworking applicants to join our team gender male and female education see the original post for full details",
-   "ln": [
-    "job title sales and marketing",
-    "job type on site permanent full time",
-    "sales and marketing officer"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T09:20:21.202192+00:00",
-   "tn": "new jobs by pagumen tour and travel share company jobs opportunity dec 26 2026",
-   "bn": "new jobs by pagumen tour and travel share company jobs opportunity dec 26 2026 position 1 junior fleet management officer job requirements experience and qualification ba degree in marketing marketing management accounting accounting and finance or related fields position 2 senior car rental transportation officer position 3 finance and investment manager how to apply https elelanjobs com job pagumen tour and travel share company jobs opportunity dec 26 2026 deadline january 1 2027",
-   "ln": [
-    "finance and investment manager",
-    "junior fleet management officer",
-    "senior car rental transportation officer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-26T09:20:21.202192+00:00",
-   "tn": "new jobs by centre for justice jobs opportunity dec 26 2026",
-   "bn": "new jobs by centre for justice jobs opportunity dec 26 2026 position 1 legal aid service provider intern required qualification bachelor of laws llb in law position 2 projects intern how to apply https elelanjobs com job centre for justice jobs opportunity dec 26 2026 application deadline 31 december 2026",
-   "ln": [
-    "legal aid service provider intern",
-    "projects intern"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T09:30:23.601843+00:00",
    "tn": "new jobs by visionfund micro finance institution jobs opportunity dec 26 2026",
@@ -5751,26 +5687,117 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T05:50:27.496151+00:00",
+   "tn": "cafe supervisor",
+   "bn": "job title cafe supervisor job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 27th 2027 description oversee and follow up on the daily operations of cafe supervise cafe staff monitor attendance discipline and performance monitor daily sales stock levels inventory usage and wastage addre see the original post for full details ficom business plc verified company",
+   "ln": [
+    "addre see the original post for full details",
+    "applicants needed female",
+    "ficom business plc",
+    "job title cafe supervisor",
+    "job type on site permanent full time",
+    "monitor daily sales stock levels inventory usage and wastage",
+    "supervise cafe staff monitor attendance discipline and performance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T05:50:27.496151+00:00",
+   "tn": "east africa bottling share company ethiopia job vacancy announcement",
+   "bn": "east africa bottling share company ethiopia job vacancy announcement job title 1 packaging engineer key purpose statement to lead and drive the plant asset care plan and the maintenance and support mas team ensuring plant reliability minimal downtime and optimal plant performance through effective maintenance planning and execution root cause analysis continuous improvement budget control and full compliance with safety and housekeeping standards education bachelor s degree in engineering or a r",
+   "ln": [
+    "3 cooler technician",
+    "deep understanding of packaging operations processes and systems",
+    "job title 1 packaging engineer",
+    "job title 2 people and culture specialist",
+    "key purpose statement",
+    "place of work dire dawa",
+    "place of work mekelle",
+    "place of work sebeta"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T05:50:27.496151+00:00",
+   "tn": "sansheng pharmaceutical plc",
+   "bn": "sansheng pharmaceutical plc o box 7457 eastern industry zone dukem oromia region ethiopia job posting sansheng pharmaceutical plc ssp we are hiring operator at preparation in dukem qualifications bsc degree in chemical engineering chemistry pharmacy or related filed fluent in english amharic and afan oromo proficient in machine operation and handling experience minimum 0 years of experience location dukem eastern industrial park employment type permanent gender only male salary as per company st",
+   "ln": [
+    "dukem oromia region ethiopia",
+    "employment type permanent",
+    "job posting sansheng pharmaceutical plc ssp",
+    "o box 7457 eastern industry zone",
+    "proficient in machine operation and handling",
+    "sansheng pharmaceutical plc",
+    "we are hiring operator at preparation in dukem"
+   ],
+   "ct": [
+    "kokobechifra46@gmail.com"
+   ],
+   "src": "sera7",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-30T05:50:27.496151+00:00",
+   "tn": "zemen bank job vacancy announcement",
+   "bn": "zemen bank job vacancy announcement position 1 administrative assistant job summary the administrative assistant provides day to day administrative support to the assigned department or work unit including managing office supplies handling correspondence and documents attending to phone calls and maintaining organized records qualifications education level iv tvet diploma in secretarial science and office management or other relevant field experience at least 2 years of relevant experience in a ",
+   "ln": [
+    "1 administrative assistant",
+    "2 customer service officer i",
+    "3 officer help desk",
+    "job purpose",
+    "job summary",
+    "place of work addis ababa",
+    "place of work for batu banking center",
+    "required competencies"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T05:50:27.496151+00:00",
+   "tn": "national election board of ethiopia nebe job vacancy announcement",
+   "bn": "national election board of ethiopia nebe job vacancy announcement position 1 distribution and documentation expert job summary distribution and documentation expert is responsible to ensure efficient and effective documentation and distribution of election materials pack and dispatch election materials to all polling stations within predefined timetable educationandwork experience ba or ma degree in supply chain management business management transport management or any other related field 5 yea",
+   "ln": [
+    "1 distribution and documentation expert",
+    "2 packing and dispatching expert",
+    "3 senior training expert",
+    "4 political parties documentation and analysis expert",
+    "duration permanent",
+    "duty station nebe head quarter addis ababa",
+    "interested applicants are invited to send non returnable",
+    "job summary",
+    "training and certification"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T05:40:27.876013+00:00",
-  "ethiojobsofficial": "2026-12-30T05:40:27.876013+00:00",
-  "ethreporterjobs": "2026-12-30T05:40:27.876013+00:00",
-  "freelance_ethio": "2026-12-30T05:40:27.876013+00:00",
-  "geezjobs_ethiopia": "2026-12-30T05:40:27.876013+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T05:40:27.876013+00:00",
-  "Ethiojobs2000": "2026-12-30T05:40:27.876013+00:00",
-  "Ethiojobshubs": "2026-12-30T05:40:27.876013+00:00",
-  "ethio_job_vacancy1": "2026-12-30T05:40:27.876013+00:00",
-  "sera7": "2026-12-30T05:40:27.876013+00:00",
-  "vacancyforallethio": "2026-12-30T05:40:27.876013+00:00",
-  "josad_software": "2026-12-30T05:40:27.876013+00:00",
-  "michujobs": "2026-12-30T05:40:27.876013+00:00",
-  "ngojobethiopia": "2026-12-30T05:40:27.876013+00:00",
-  "ngovacancy": "2026-12-30T05:40:27.876013+00:00",
-  "vacancy3": "2026-12-30T05:40:27.876013+00:00",
-  "melat_nigussie_16": "2026-12-30T05:40:27.876013+00:00"
+  "etcareersjobs": "2026-12-30T05:50:27.496151+00:00",
+  "ethiojobsofficial": "2026-12-30T05:50:27.496151+00:00",
+  "ethreporterjobs": "2026-12-30T05:50:27.496151+00:00",
+  "freelance_ethio": "2026-12-30T05:50:27.496151+00:00",
+  "geezjobs_ethiopia": "2026-12-30T05:50:27.496151+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T05:50:27.496151+00:00",
+  "Ethiojobs2000": "2026-12-30T05:50:27.496151+00:00",
+  "Ethiojobshubs": "2026-12-30T05:50:27.496151+00:00",
+  "ethio_job_vacancy1": "2026-12-30T05:50:27.496151+00:00",
+  "sera7": "2026-12-30T05:50:27.496151+00:00",
+  "vacancyforallethio": "2026-12-30T05:50:27.496151+00:00",
+  "josad_software": "2026-12-30T05:50:27.496151+00:00",
+  "michujobs": "2026-12-30T05:50:27.496151+00:00",
+  "ngojobethiopia": "2026-12-30T05:50:27.496151+00:00",
+  "ngovacancy": "2026-12-30T05:50:27.496151+00:00",
+  "vacancy3": "2026-12-30T05:50:27.496151+00:00",
+  "melat_nigussie_16": "2026-12-30T05:50:27.496151+00:00"
  },
  "alerted": {},
  "live": [
@@ -29249,6 +29276,110 @@
    "pl": "Addis Ababa",
    "tg": "#Accounting #AddisAbaba",
    "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1002,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "cafe supervisor",
+   "em": "FICOM BUSINESS PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1272,
+   "k": "text",
+   "dl": "2027-01-27",
+   "ti": "cafe supervisor",
+   "em": "FICOM BUSINESS PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 390,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "East Africa Bottling Share Company (Ethiopia) Job Vacancy Announcement.",
+   "em": "East Africa Bottling Share Company (Ethiopia)",
+   "pl": "Sebeta",
+   "tg": "#Engineering #Other",
+   "sc": "sera7",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1273,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "East Africa Bottling Share Company (Ethiopia) Job Vacancy Announcement.",
+   "em": "East Africa Bottling Share Company (Ethiopia)",
+   "pl": "Sebeta",
+   "tg": "#Engineering #Other",
+   "sc": "sera7",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1003,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Zemen Bank Job Vacancy Announcement.",
+   "em": "Zemen Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1275,
+   "k": "text",
+   "dl": "2026-12-31",
+   "ti": "Zemen Bank Job Vacancy Announcement.",
+   "em": "Zemen Bank",
+   "pl": "Addis Ababa",
+   "tg": "#Banking #AddisAbaba",
+   "sc": "sera7",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1004,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "National Election Board of Ethiopia(NEBE) Job Vacancy Announcement.",
+   "em": "National Election Board of Ethiopia(NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1276,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "National Election Board of Ethiopia(NEBE) Job Vacancy Announcement.",
+   "em": "National Election Board of Ethiopia(NEBE)",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "vacancyforallethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
   }
