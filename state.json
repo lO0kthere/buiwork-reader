@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19441,
+  "ethiojobsofficial": 19443,
   "ethreporterjobs": 4102,
   "freelance_ethio": 110342,
   "geezjobs_ethiopia": 26866,
@@ -19,33 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T07:30:25.176901+00:00",
-   "tn": "secretary",
-   "bn": "job title secretary job type on site permanent full time work location addis ababa ethiopia salary compensation 8000 etb monthly deadline january 2nd 2027 description printing copying binding fast writing skills in word excel who can feel internet online forms see the original post for full details forward trading plc verified company",
-   "ln": [
-    "forward trading plc",
-    "job title secretary",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T07:30:25.176901+00:00",
-   "tn": "development bank if ethiopia new vacancy",
-   "bn": "development bank if ethiopia new vacancy deadline january 1 2027 the development bank of ethiopia dbe wants to recruit fresh employees in the following vacant positions position 1 trainee attorney legal trainee required qualification first degree in law business and trade law commercial law or related fields experience zero years of experience fresh graduates position 2 trainee junior procurement officer required qualification first degree in procurement and supply management logistics and suppl",
-   "ln": [
-    "trainee attorney legal trainee",
-    "trainee human resource management development officer",
-    "trainee junior procurement officer"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T07:40:21.023723+00:00",
    "tn": "",
@@ -5733,26 +5706,55 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:30:31.506318+00:00",
+   "tn": "sales consultant",
+   "bn": "sales consultant at jenboro real estate categories engineering sales marketing location addis ababa deadline jan 07 2027 career level junior level 1 3 years number of people required 60 requirements required qualification ba marketing sales management engineering and related fields 1 year work experience as real estate sales excellent communication skillstrong working culture",
+   "ln": [
+    "at jenboro real estate",
+    "career level junior level 1 3 years",
+    "categories engineering sales marketing",
+    "number of people required 60",
+    "sales consultant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T14:30:31.506318+00:00",
+   "tn": "industrial electrician",
+   "bn": "industrial electrician at ifoj factory share company categories technology location addis ababa deadline jan 30 2027 career level junior level 1 3 years number of people required 1 requirements requirements relevant tvet qualification or diploma in electrical technology at least 2 years of hands on experience with injection molding machines experience troubleshooting motors heaters sensors control panels and three phase electrical systems ability to read electrical drawings and follow factory sa",
+   "ln": [
+    "career level junior level 1 3 years",
+    "categories technology",
+    "industrial electrician",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T14:20:22.137910+00:00",
-  "ethiojobsofficial": "2026-12-30T14:20:22.137910+00:00",
-  "ethreporterjobs": "2026-12-30T14:20:22.137910+00:00",
-  "freelance_ethio": "2026-12-30T14:20:22.137910+00:00",
-  "geezjobs_ethiopia": "2026-12-30T14:20:22.137910+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T14:20:22.137910+00:00",
-  "Ethiojobs2000": "2026-12-30T14:20:22.137910+00:00",
-  "Ethiojobshubs": "2026-12-30T14:20:22.137910+00:00",
-  "ethio_job_vacancy1": "2026-12-30T14:20:22.137910+00:00",
-  "sera7": "2026-12-30T14:20:22.137910+00:00",
-  "vacancyforallethio": "2026-12-30T14:20:22.137910+00:00",
-  "josad_software": "2026-12-30T14:20:22.137910+00:00",
-  "michujobs": "2026-12-30T14:20:22.137910+00:00",
-  "ngojobethiopia": "2026-12-30T14:20:22.137910+00:00",
-  "ngovacancy": "2026-12-30T14:20:22.137910+00:00",
-  "vacancy3": "2026-12-30T14:20:22.137910+00:00",
-  "melat_nigussie_16": "2026-12-30T14:20:22.137910+00:00"
+  "etcareersjobs": "2026-12-30T14:30:31.506318+00:00",
+  "ethiojobsofficial": "2026-12-30T14:30:31.506318+00:00",
+  "ethreporterjobs": "2026-12-30T14:30:31.506318+00:00",
+  "freelance_ethio": "2026-12-30T14:30:31.506318+00:00",
+  "geezjobs_ethiopia": "2026-12-30T14:30:31.506318+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T14:30:31.506318+00:00",
+  "Ethiojobs2000": "2026-12-30T14:30:31.506318+00:00",
+  "Ethiojobshubs": "2026-12-30T14:30:31.506318+00:00",
+  "ethio_job_vacancy1": "2026-12-30T14:30:31.506318+00:00",
+  "sera7": "2026-12-30T14:30:31.506318+00:00",
+  "vacancyforallethio": "2026-12-30T14:30:31.506318+00:00",
+  "josad_software": "2026-12-30T14:30:31.506318+00:00",
+  "michujobs": "2026-12-30T14:30:31.506318+00:00",
+  "ngojobethiopia": "2026-12-30T14:30:31.506318+00:00",
+  "ngovacancy": "2026-12-30T14:30:31.506318+00:00",
+  "vacancy3": "2026-12-30T14:30:31.506318+00:00",
+  "melat_nigussie_16": "2026-12-30T14:30:31.506318+00:00"
  },
  "alerted": {},
  "live": [
@@ -32457,6 +32459,58 @@
    "sc": "freelance_ethio",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1074,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales consultant",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1403,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Sales consultant",
+   "em": "Jenboro Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 157,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Industrial Electrician",
+   "em": "Ifoj Factory share Company",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1404,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Industrial Electrician",
+   "em": "Ifoj Factory share Company",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
