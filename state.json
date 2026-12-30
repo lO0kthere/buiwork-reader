@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19449,
+  "ethiojobsofficial": 19450,
   "ethreporterjobs": 4102,
   "freelance_ethio": 110347,
   "geezjobs_ethiopia": 26866,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T08:40:30.855058+00:00",
-   "tn": "accountant officer",
-   "bn": "job title accountant officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description 1 record daily financial transactions invoices payments and receipts 2 perform monthly bank reconciliations and manage accounts payable receivable 3 prepare monthly quarterly and ann see the original post for full details besufikad solomon gc verified company",
-   "ln": [
-    "besufikad solomon gc",
-    "job title accountant officer",
-    "job type hybrid permanent full time",
-    "perform monthly bank reconciliations and manage accounts payable receivable",
-    "record daily financial transactions invoices payments and receipts"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T08:40:30.855058+00:00",
    "tn": "human resources administration",
@@ -5732,11 +5717,26 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T15:50:25.121206+00:00",
+   "tn": "electrical technician",
+   "bn": "electrical technician at droga group categories fmcg manufacturing location debre birhan deadline jan 06 2027 career level mid level 3 5 years number of people required 1 requirements minimum qualifications requirements education tvet diploma level iv in electrical engineering industrial electricity electromechanical technology or a related field experience 2 4 years of relevant experience in industrial electrical installation maintenance or troubleshooting prior experience in pharmaceutical man",
+   "ln": [
+    "at droga group",
+    "career level mid level 3 5 years",
+    "categories fmcg manufacturing",
+    "electrical technician",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T15:40:27.165264+00:00",
-  "ethiojobsofficial": "2026-12-30T15:40:27.165264+00:00",
+  "etcareersjobs": "2026-12-30T15:50:25.121206+00:00",
+  "ethiojobsofficial": "2026-12-30T15:50:25.121206+00:00",
   "ethreporterjobs": "2026-12-30T15:40:27.165264+00:00",
   "freelance_ethio": "2026-12-30T15:40:27.165264+00:00",
   "geezjobs_ethiopia": "2026-12-30T15:40:27.165264+00:00",
@@ -32690,6 +32690,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 161,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Electrical Technician",
+   "em": "Droga Group",
+   "pl": "Debre Birhan",
+   "tg": "#Technician #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1413,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Electrical Technician",
+   "em": "Droga Group",
+   "pl": "Debre Birhan",
+   "tg": "#Technician #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
