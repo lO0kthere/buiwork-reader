@@ -3,8 +3,8 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19397,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110326,
-  "geezjobs_ethiopia": 26864,
+  "freelance_ethio": 110327,
+  "geezjobs_ethiopia": 26865,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
@@ -15,55 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1327,
   "ngovacancy": 28,
-  "vacancy3": 23200,
+  "vacancy3": 23201,
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T06:10:24.753151+00:00",
-   "tn": "junior accountant",
-   "bn": "junior accountant at pana dm trading plc categories accounting finance location bulga tulefa deadline jan 28 2027 career level entry level fresh graduate number of people required 1 requirements qualifications and experienceba degree or diploma in accounting finance or a related field 0 2 years of accounting experience manufacturing or trading experience is an advantage working knowledge of excel and accounting software such as peachtree basic understanding of ethiopian tax requirements and ifrs",
-   "ln": [
-    "at pana dm trading plc",
-    "career level entry level fresh graduate",
-    "categories accounting finance",
-    "junior accountant",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T06:10:24.753151+00:00",
-   "tn": "senior accountant",
-   "bn": "senior accountant at vital global trading plc categories accounting finance economics location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements requirementsbachelor s degree in accounting accounting and finance or a related field minimum of 5 years of relevant accounting experience strong knowledge of financial reporting taxation and accounting principles experience with accounting software and advanced microsoft excel strong analytical lead",
-   "ln": [
-    "at vital global trading plc",
-    "career level senior 5 8 years",
-    "categories accounting finance economics",
-    "number of people required 1",
-    "senior accountant"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T06:10:24.753151+00:00",
-   "tn": "head cook cleaner",
-   "bn": "head cook cleaner at medicins sans frontiers holland categories admin secretarial clerical location addis ababa deadline dec 31 2026 career level mid level 3 5 years experience level 3 5 years number of people required 1 requirements educationessential diploma degree in tvet certificate or vocational training in catering food preparation hospitality or housekeeping experienceessential minimum 3 years of experience in cooking cleaning housekeeping or hospitality services at least 1 year of formal",
-   "ln": [
-    "at medicins sans frontiers holland",
-    "career level mid level 3 5 years",
-    "categories admin secretarial clerical",
-    "head cook cleaner",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-28T06:10:24.753151+00:00",
    "tn": "human resources officer",
@@ -5780,26 +5735,67 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T12:30:42.174157+00:00",
+   "tn": "architecture",
+   "bn": "job title architecture job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description requirements qualities bachelor s degree in architecture must own a pc or laptop capable of running architectural design software passionate about architecture and interior des see the original post for full details empire general trading verified company",
+   "ln": [
+    "empire general trading",
+    "job title architecture",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T12:30:42.174157+00:00",
+   "tn": "site engineer",
+   "bn": "site engineer company geezjobs recruitment department employment fulltime permanent place of work around bole brass addis ababa salary etb 25 000 net deadline date january 30 2027 31 days left job summary on behalf of our client a construction sector organization we are seeking a hands on site engineer to supervise daily field execution interpret engineering drawings enforce quality and safety standards and coordinate site operations from mobilization through handover required qualifications ski",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "place of work around bole brass addis ababa",
+    "site engineer"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-30T12:30:42.174157+00:00",
+   "tn": "collateral valuation officer i",
+   "bn": "job title collateral valuation officer i job type on site full time work location debre markos amhara dessie amhara deadline january 2 2027 description required qualification bachelor s degree in construction management civil engineering or related fields experience possession of three years of pertinent professional experience locations of employment debre markos 1 and dessie 1 required number 2 tsedey bank s c",
+   "ln": [
+    "job title collateral valuation officer i",
+    "job type on site full time",
+    "required number 2",
+    "tsedey bank s c"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T12:20:27.496738+00:00",
-  "ethiojobsofficial": "2026-12-30T12:20:27.496738+00:00",
-  "ethreporterjobs": "2026-12-30T12:20:27.496738+00:00",
-  "freelance_ethio": "2026-12-30T12:20:27.496738+00:00",
-  "geezjobs_ethiopia": "2026-12-30T12:20:27.496738+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T12:20:27.496738+00:00",
-  "Ethiojobs2000": "2026-12-30T12:20:27.496738+00:00",
-  "Ethiojobshubs": "2026-12-30T12:20:27.496738+00:00",
-  "ethio_job_vacancy1": "2026-12-30T12:20:27.496738+00:00",
-  "sera7": "2026-12-30T12:20:27.496738+00:00",
-  "vacancyforallethio": "2026-12-30T12:20:27.496738+00:00",
-  "josad_software": "2026-12-30T12:20:27.496738+00:00",
-  "michujobs": "2026-12-30T12:20:27.496738+00:00",
-  "ngojobethiopia": "2026-12-30T12:20:27.496738+00:00",
-  "ngovacancy": "2026-12-30T12:20:27.496738+00:00",
-  "vacancy3": "2026-12-30T12:20:27.496738+00:00",
-  "melat_nigussie_16": "2026-12-30T12:20:27.496738+00:00"
+  "etcareersjobs": "2026-12-30T12:30:42.174157+00:00",
+  "ethiojobsofficial": "2026-12-30T12:30:42.174157+00:00",
+  "ethreporterjobs": "2026-12-30T12:30:42.174157+00:00",
+  "freelance_ethio": "2026-12-30T12:30:42.174157+00:00",
+  "geezjobs_ethiopia": "2026-12-30T12:30:42.174157+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T12:30:42.174157+00:00",
+  "Ethiojobs2000": "2026-12-30T12:30:42.174157+00:00",
+  "Ethiojobshubs": "2026-12-30T12:30:42.174157+00:00",
+  "ethio_job_vacancy1": "2026-12-30T12:30:42.174157+00:00",
+  "sera7": "2026-12-30T12:30:42.174157+00:00",
+  "vacancyforallethio": "2026-12-30T12:30:42.174157+00:00",
+  "josad_software": "2026-12-30T12:30:42.174157+00:00",
+  "michujobs": "2026-12-30T12:30:42.174157+00:00",
+  "ngojobethiopia": "2026-12-30T12:30:42.174157+00:00",
+  "ngovacancy": "2026-12-30T12:30:42.174157+00:00",
+  "vacancy3": "2026-12-30T12:30:42.174157+00:00",
+  "melat_nigussie_16": "2026-12-30T12:30:42.174157+00:00"
  },
  "alerted": {},
  "live": [
@@ -31620,6 +31616,84 @@
    "sc": "geezjobs_ethiopia",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 418,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Architecture",
+   "em": "Empire general trading",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1369,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Architecture",
+   "em": "Empire general trading",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 419,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Site Engineer",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1370,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Site Engineer",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 420,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Collateral Valuation Officer I",
+   "em": "",
+   "pl": "Dessie",
+   "tg": "#Civil #Other",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1371,
+   "k": "text",
+   "dl": "2027-01-02",
+   "ti": "Collateral Valuation Officer I",
+   "em": "",
+   "pl": "Dessie",
+   "tg": "#Civil #Other",
+   "sc": "vacancy3",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
