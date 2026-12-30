@@ -1,12 +1,12 @@
 {
  "last_id": {
   "etcareersjobs": 3769,
-  "ethiojobsofficial": 19350,
+  "ethiojobsofficial": 19351,
   "ethreporterjobs": 4099,
-  "freelance_ethio": 110267,
+  "freelance_ethio": 110268,
   "geezjobs_ethiopia": 26852,
   "Ethiojob1Vacancy": 45726,
-  "Ethiojobs2000": 67151,
+  "Ethiojobs2000": 67152,
   "Ethiojobshubs": 34016,
   "ethio_job_vacancy1": 23117,
   "sera7": 28909,
@@ -19,15 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-26T09:00:31.369451+00:00",
-   "tn": "new jobs by breakthrough trading jobs opportunity dec 26 2026",
-   "bn": "new jobs by breakthrough trading jobs opportunity dec 26 2026 ba in marketing management business management or other related fields work experience 0 years experience how to apply https elelanjobs com job breakthrough trading jobs opportunity dec 26 2026 deadline december 31st 2026",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-26T09:10:19.841485+00:00",
    "tn": "new jobs by lancet health service jobs opportunity dec 26 2026",
@@ -5746,26 +5737,40 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-30T05:40:27.876013+00:00",
+   "tn": "recruitment of an independent external audit firm for three consecutive financial years 2026 2028",
+   "bn": "recruitment of an independent external audit firm for three consecutive financial years 2026 2028 at integrated service on health and development organization ishdo categories accounting finance location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements qualification and eligibility requirementsinterested audit firms must be legally registered and hold a valid public auditor license from aabe authorizing firm to conduct the relevant audit eng",
+   "ln": [
+    "at integrated service on health and development organization ishdo",
+    "career level senior 5 8 years",
+    "categories accounting finance",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T05:30:23.012952+00:00",
-  "ethiojobsofficial": "2026-12-30T05:30:23.012952+00:00",
-  "ethreporterjobs": "2026-12-30T05:30:23.012952+00:00",
-  "freelance_ethio": "2026-12-30T05:30:23.012952+00:00",
-  "geezjobs_ethiopia": "2026-12-30T05:30:23.012952+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T05:30:23.012952+00:00",
-  "Ethiojobs2000": "2026-12-30T05:30:23.012952+00:00",
-  "Ethiojobshubs": "2026-12-30T05:30:23.012952+00:00",
-  "ethio_job_vacancy1": "2026-12-30T05:30:23.012952+00:00",
-  "sera7": "2026-12-30T05:30:23.012952+00:00",
-  "vacancyforallethio": "2026-12-30T05:30:23.012952+00:00",
-  "josad_software": "2026-12-30T05:30:23.012952+00:00",
-  "michujobs": "2026-12-30T05:30:23.012952+00:00",
-  "ngojobethiopia": "2026-12-30T05:30:23.012952+00:00",
-  "ngovacancy": "2026-12-30T05:30:23.012952+00:00",
-  "vacancy3": "2026-12-30T05:30:23.012952+00:00",
-  "melat_nigussie_16": "2026-12-30T05:30:23.012952+00:00"
+  "etcareersjobs": "2026-12-30T05:40:27.876013+00:00",
+  "ethiojobsofficial": "2026-12-30T05:40:27.876013+00:00",
+  "ethreporterjobs": "2026-12-30T05:40:27.876013+00:00",
+  "freelance_ethio": "2026-12-30T05:40:27.876013+00:00",
+  "geezjobs_ethiopia": "2026-12-30T05:40:27.876013+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T05:40:27.876013+00:00",
+  "Ethiojobs2000": "2026-12-30T05:40:27.876013+00:00",
+  "Ethiojobshubs": "2026-12-30T05:40:27.876013+00:00",
+  "ethio_job_vacancy1": "2026-12-30T05:40:27.876013+00:00",
+  "sera7": "2026-12-30T05:40:27.876013+00:00",
+  "vacancyforallethio": "2026-12-30T05:40:27.876013+00:00",
+  "josad_software": "2026-12-30T05:40:27.876013+00:00",
+  "michujobs": "2026-12-30T05:40:27.876013+00:00",
+  "ngojobethiopia": "2026-12-30T05:40:27.876013+00:00",
+  "ngovacancy": "2026-12-30T05:40:27.876013+00:00",
+  "vacancy3": "2026-12-30T05:40:27.876013+00:00",
+  "melat_nigussie_16": "2026-12-30T05:40:27.876013+00:00"
  },
  "alerted": {},
  "live": [
@@ -29218,6 +29223,32 @@
    "pl": "Addis Ababa",
    "tg": "#Finance #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1001,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Recruitment of an Independent External Audit Firm for Three Consecutive Financial Years (2026–2028)",
+   "em": "Integrated Service on Health and Development Organization /I",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1271,
+   "k": "text",
+   "dl": "2027-01-01",
+   "ti": "Recruitment of an Independent External Audit Firm for Three Consecutive Financial Years (2026–2028)",
+   "em": "Integrated Service on Health and Development Organization /I",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
   }
