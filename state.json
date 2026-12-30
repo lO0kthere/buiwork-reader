@@ -3,51 +3,22 @@
   "etcareersjobs": 3769,
   "ethiojobsofficial": 19391,
   "ethreporterjobs": 4102,
-  "freelance_ethio": 110307,
-  "geezjobs_ethiopia": 26861,
+  "freelance_ethio": 110309,
+  "geezjobs_ethiopia": 26862,
   "Ethiojob1Vacancy": 45726,
   "Ethiojobs2000": 67156,
   "Ethiojobshubs": 34025,
-  "ethio_job_vacancy1": 23124,
+  "ethio_job_vacancy1": 23125,
   "sera7": 28921,
   "vacancyforallethio": 14730,
   "josad_software": 5954,
   "michujobs": 8325,
-  "ngojobethiopia": 1326,
+  "ngojobethiopia": 1327,
   "ngovacancy": 28,
   "vacancy3": 23200,
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-27T18:20:25.805123+00:00",
-   "tn": "auditor",
-   "bn": "job title auditor job type on site full time work location addis ababa deadline december 30 2026 description qualification first degree in accounting or accounting and finance experience 1 year or more of relevant experience in internal audit within manufacturing transport import export or external audit work location addis ababa employment type full time msa trading",
-   "ln": [
-    "employment type full time",
-    "job title auditor",
-    "job type on site full time",
-    "msa trading"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-27T19:10:29.320946+00:00",
-   "tn": "office assistant",
-   "bn": "job title office assistant job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 23rd 2027 description job vacancy office assistant about tera energy plc tera energy plc is a clean energy company accelerating the adoption of electric mobility across ethiopia we assemble distribute and service high see the original post for full details tera energy plc verified company",
-   "ln": [
-    "about tera energy plc",
-    "applicants needed female",
-    "job title office assistant",
-    "job type on site contractual",
-    "tera energy plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T05:00:27.409945+00:00",
    "tn": "trainee junior procurement officer",
@@ -5768,26 +5739,63 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-30T11:40:25.150321+00:00",
+   "tn": "sales representative",
+   "bn": "job title sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description sales representative ceramic aluminium products responsibilities find new customers and keep existing ones promote products and close sales follow up on orders and payments requirements see the original post for full details emarosh real state verified company",
+   "ln": [
+    "emarosh real state",
+    "find new customers and keep existing ones",
+    "follow up on orders and payments",
+    "job title sales representative",
+    "job type on site permanent full time",
+    "promote products and close sales",
+    "sales representative ceramic aluminium products",
+    "see the original post for full details"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-30T11:40:25.150321+00:00",
+   "tn": "people culture intern",
+   "bn": "zero year east africa bottling share company ethiopia job vacancy announcement position people culture intern key responsibilities support the maintenance and updating of employee personal files records and hr databases assist with recruitment administration pre employment documentation and employee onboarding support the monitoring and administration of employee attendance absenteeism and leave records assist in updating employee information in hr systems and maintaining accurate records suppor",
+   "ln": [
+    "ability to handle confidential information professionally",
+    "ability to work collaboratively in a team environment",
+    "attention to detail and willingness to learn",
+    "basic understanding of hr functions and administrative processes",
+    "good organizational and time management skills",
+    "key responsibilities",
+    "people culture intern",
+    "place of work bahir dar",
+    "strong communication and interpersonal skills"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-30T11:30:25.311541+00:00",
-  "ethiojobsofficial": "2026-12-30T11:30:25.311541+00:00",
-  "ethreporterjobs": "2026-12-30T11:30:25.311541+00:00",
-  "freelance_ethio": "2026-12-30T11:30:25.311541+00:00",
-  "geezjobs_ethiopia": "2026-12-30T11:30:25.311541+00:00",
-  "Ethiojob1Vacancy": "2026-12-30T11:30:25.311541+00:00",
-  "Ethiojobs2000": "2026-12-30T11:30:25.311541+00:00",
-  "Ethiojobshubs": "2026-12-30T11:30:25.311541+00:00",
-  "ethio_job_vacancy1": "2026-12-30T11:30:25.311541+00:00",
-  "sera7": "2026-12-30T11:30:25.311541+00:00",
-  "vacancyforallethio": "2026-12-30T11:30:25.311541+00:00",
-  "josad_software": "2026-12-30T11:30:25.311541+00:00",
-  "michujobs": "2026-12-30T11:30:25.311541+00:00",
-  "ngojobethiopia": "2026-12-30T11:30:25.311541+00:00",
-  "ngovacancy": "2026-12-30T11:30:25.311541+00:00",
-  "vacancy3": "2026-12-30T11:30:25.311541+00:00",
-  "melat_nigussie_16": "2026-12-30T11:30:25.311541+00:00"
+  "etcareersjobs": "2026-12-30T11:40:25.150321+00:00",
+  "ethiojobsofficial": "2026-12-30T11:40:25.150321+00:00",
+  "ethreporterjobs": "2026-12-30T11:40:25.150321+00:00",
+  "freelance_ethio": "2026-12-30T11:40:25.150321+00:00",
+  "geezjobs_ethiopia": "2026-12-30T11:40:25.150321+00:00",
+  "Ethiojob1Vacancy": "2026-12-30T11:40:25.150321+00:00",
+  "Ethiojobs2000": "2026-12-30T11:40:25.150321+00:00",
+  "Ethiojobshubs": "2026-12-30T11:40:25.150321+00:00",
+  "ethio_job_vacancy1": "2026-12-30T11:40:25.150321+00:00",
+  "sera7": "2026-12-30T11:40:25.150321+00:00",
+  "vacancyforallethio": "2026-12-30T11:40:25.150321+00:00",
+  "josad_software": "2026-12-30T11:40:25.150321+00:00",
+  "michujobs": "2026-12-30T11:40:25.150321+00:00",
+  "ngojobethiopia": "2026-12-30T11:40:25.150321+00:00",
+  "ngovacancy": "2026-12-30T11:40:25.150321+00:00",
+  "vacancy3": "2026-12-30T11:40:25.150321+00:00",
+  "melat_nigussie_16": "2026-12-30T11:40:25.150321+00:00"
  },
  "alerted": {},
  "live": [
@@ -31166,6 +31174,58 @@
    "sc": "Ethiojobshubs",
    "pd": "30 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1043,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "sales representative",
+   "em": "Emarosh Real state",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1352,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "sales representative",
+   "em": "Emarosh Real state",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 189,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "People & Culture Intern",
+   "em": "",
+   "pl": "Bahir Dar",
+   "tg": "#NGO #HR #BahirDar",
+   "sc": "Ngojobethiopia",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1353,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "People & Culture Intern",
+   "em": "",
+   "pl": "Bahir Dar",
+   "tg": "#NGO #HR #BahirDar",
+   "sc": "Ngojobethiopia",
+   "pd": "30 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
