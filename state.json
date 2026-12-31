@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3774,
-  "ethiojobsofficial": 19572,
+  "ethiojobsofficial": 19577,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110422,
   "geezjobs_ethiopia": 26885,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34044,
-  "ethio_job_vacancy1": 23139,
+  "ethio_job_vacancy1": 23140,
   "sera7": 28931,
   "vacancyforallethio": 14742,
   "josad_software": 5957,
@@ -19,52 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:20:37.019922+00:00",
-   "tn": "sales manager",
-   "bn": "job title sales manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 7th 2027 description we are a fast growing tech enabled advisory startup in addis ababa building a transparent high trust platform for high value consumer investments we are looking for a hands on data driven sales ma see the original post for full details one hub trading plc verified company",
-   "ln": [
-    "job title sales manager",
-    "job type on site permanent full time",
-    "one hub trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:20:37.019922+00:00",
-   "tn": "ahadu bank job vacancy announcement",
-   "bn": "ahadu bank job vacancy announcement position 1 principal credit analysis appraisal officer education requirements ma ba accounting economics management business administration banking finance related experience requirement minimum of 7 years experience in relevant position in the banking industry of which a minimum of 2 years as senior credit analysis appraisal officer or equivalent place of work addis ababa how to apply interested and qualified applicants shall apply via the following link only",
-   "ln": [
-    "1 principal credit analysis appraisal officer",
-    "2 manager partnership msme support division",
-    "3 customer service officer ii modjo branch",
-    "4 manager digital lending partnership",
-    "economics management business administration banking finance",
-    "ma ba accounting",
-    "minimum of 7 years",
-    "place of work addis ababa",
-    "years as senior credit analysis appraisal officer or equivalent"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:30:27.671676+00:00",
-   "tn": "junior sales person on behalf of yusra home female candidates only",
-   "bn": "junior sales person on behalf of yusra home female candidates only at talent search ethiojobs categories businessdevelopment customerservice sales marketing location addis ababa deadline jan 29 2027 career level junior level 1 3 years experience level 0 1 years number of people required 1 requirements requirementsdiploma or bachelor s degree in marketing business or related field0 2 years of experience in sales or customer service fresh graduates encouraged strong communication and interpersonal",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level junior level 1 3 years",
-    "categories businessdevelopment customerservice sales marketing",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:30:27.671676+00:00",
    "tn": "marketing events coordinator",
@@ -5751,26 +5705,65 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T14:20:21.288272+00:00",
+   "tn": "member service officer",
+   "bn": "member service officer at gulit sacco categories customerservice location addis ababa deadline jan 06 2027 career level entry level fresh graduate number of people required 1 requirements requirements degree in accounting finance cooperative accounting management business management marketing or a related field applicants graduating in or after 2015 e c must have passed the national exit exam where applicable",
+   "ln": [
+    "at gulit sacco",
+    "career level entry level fresh graduate",
+    "categories customerservice",
+    "member service officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:20:21.288272+00:00",
+   "tn": "branch manager",
+   "bn": "branch manager at gulit sacco categories accounting finance location addis ababa deadline jan 06 2027 career level junior level 1 3 years number of people required 1 requirements requirements degree in accounting finance cooperative accounting management business management marketing or a related field applicants graduating in or after 2015 e c must have passed the national exit exam where applicable",
+   "ln": [
+    "at gulit sacco",
+    "branch manager",
+    "career level junior level 1 3 years",
+    "categories accounting finance",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:20:21.288272+00:00",
+   "tn": "",
+   "bn": "deadline 2027 jan 7 enat bank s c invites qualified applicants for the senior vacant job positions professions ba degree in banking finance accounting business administration economics management and any other related fields salary benefits as per the bank s salary scale benefits package how to apply online https ethiojobshub com enat bank sc job vacancy 5",
+   "ln": [],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T14:00:26.394142+00:00",
-  "ethiojobsofficial": "2026-12-31T14:00:26.394142+00:00",
-  "ethreporterjobs": "2026-12-31T14:00:26.394142+00:00",
-  "freelance_ethio": "2026-12-31T14:00:26.394142+00:00",
-  "geezjobs_ethiopia": "2026-12-31T14:00:26.394142+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T14:00:26.394142+00:00",
-  "Ethiojobs2000": "2026-12-31T14:00:26.394142+00:00",
-  "Ethiojobshubs": "2026-12-31T14:00:26.394142+00:00",
-  "ethio_job_vacancy1": "2026-12-31T14:00:26.394142+00:00",
-  "sera7": "2026-12-31T14:00:26.394142+00:00",
-  "vacancyforallethio": "2026-12-31T14:00:26.394142+00:00",
-  "josad_software": "2026-12-31T14:00:26.394142+00:00",
-  "michujobs": "2026-12-31T14:00:26.394142+00:00",
-  "ngojobethiopia": "2026-12-31T14:00:26.394142+00:00",
-  "ngovacancy": "2026-12-31T14:00:26.394142+00:00",
-  "vacancy3": "2026-12-31T14:00:26.394142+00:00",
-  "melat_nigussie_16": "2026-12-31T14:00:26.394142+00:00"
+  "etcareersjobs": "2026-12-31T14:20:21.288272+00:00",
+  "ethiojobsofficial": "2026-12-31T14:20:21.288272+00:00",
+  "ethreporterjobs": "2026-12-31T14:20:21.288272+00:00",
+  "freelance_ethio": "2026-12-31T14:20:21.288272+00:00",
+  "geezjobs_ethiopia": "2026-12-31T14:20:21.288272+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T14:20:21.288272+00:00",
+  "Ethiojobs2000": "2026-12-31T14:20:21.288272+00:00",
+  "Ethiojobshubs": "2026-12-31T14:20:21.288272+00:00",
+  "ethio_job_vacancy1": "2026-12-31T14:20:21.288272+00:00",
+  "sera7": "2026-12-31T14:20:21.288272+00:00",
+  "vacancyforallethio": "2026-12-31T14:20:21.288272+00:00",
+  "josad_software": "2026-12-31T14:20:21.288272+00:00",
+  "michujobs": "2026-12-31T14:20:21.288272+00:00",
+  "ngojobethiopia": "2026-12-31T14:20:21.288272+00:00",
+  "ngovacancy": "2026-12-31T14:20:21.288272+00:00",
+  "vacancy3": "2026-12-31T14:20:21.288272+00:00",
+  "melat_nigussie_16": "2026-12-31T14:20:21.288272+00:00"
  },
  "alerted": {},
  "live": [
@@ -32681,6 +32674,58 @@
    "pl": "Addis Ababa",
    "tg": "#CustomerService #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1142,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Member Service Officer",
+   "em": "Gulit SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1542,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Member Service Officer",
+   "em": "Gulit SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1143,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Branch Manager",
+   "em": "Gulit SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1543,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Branch Manager",
+   "em": "Gulit SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
   }
