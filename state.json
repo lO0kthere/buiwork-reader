@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
-  "Ethiojobshubs": 34033,
+  "Ethiojobshubs": 34034,
   "ethio_job_vacancy1": 23137,
   "sera7": 28931,
   "vacancyforallethio": 14741,
@@ -16,35 +16,9 @@
   "ngojobethiopia": 1329,
   "ngovacancy": 28,
   "vacancy3": 23207,
-  "melat_nigussie_16": 2927
+  "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:10:27.008257+00:00",
-   "tn": "supervisor for a supermarket",
-   "bn": "job title supervisor for a supermarket job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 11th 2027 description oversee daily store operations lead and schedule staff maintain customer service and stock requires previous experience in a supervisory or managing role new look group plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title supervisor for a supermarket",
-    "job type on site permanent full time",
-    "new look group plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:20:22.118119+00:00",
-   "tn": "yantu icar ev trading plc sales and marketing officer",
-   "bn": "yantu icar ev trading plc sales and marketing officer 4 vacancies for candidates with sales marketing and customer relationship management skills location bole addis ababa experience 1 3 years deadline january 28 2027 application in person apply see details https etcareers com jobs sales and marketing officer a5e37743",
-   "ln": [
-    "application in person",
-    "yantu icar ev trading plc sales and marketing officer"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T16:20:22.118119+00:00",
    "tn": "senior sales supervisor automotive",
@@ -5778,26 +5752,55 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T10:40:27.111694+00:00",
+   "tn": "new jobs by hijra bank jobs opportunity dec 31 2026",
+   "bn": "new jobs by hijra bank jobs opportunity dec 31 2026 bachelor s degree in accounting management economics or related fields how to apply https elelanjobs com job hijra bank jobs opportunity dec 31 2026 deadline january 4th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T10:40:27.111694+00:00",
+   "tn": "we re hiring",
+   "bn": "we re hiring join our team at droga physiotherapy plc droga physiotherapy specialty clinic is the biggest physiotherapy clinic in ethiopia with experienced and expert physiotherapists which mainly focuses on latest technique and technologies to improve customer s health and well being 1 junior nurse employment condition full time job responsibilities take instruction from the physical therapist and head nurse to record and monitor vital signs and all basic nursing assessment to provide quality a",
+   "ln": [
+    "collaborative work environment",
+    "employment condition full time",
+    "high attention to detail and strong time management",
+    "job responsibilities",
+    "join our team at droga physiotherapy plc",
+    "junior nurse",
+    "take instruction from the physical therapist and head nurse",
+    "we re hiring"
+   ],
+   "ct": [
+    "freshk@drogapharma.com"
+   ],
+   "src": "melat_nigussie_16",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T10:20:23.802828+00:00",
-  "ethiojobsofficial": "2026-12-31T10:20:23.802828+00:00",
-  "ethreporterjobs": "2026-12-31T10:20:23.802828+00:00",
-  "freelance_ethio": "2026-12-31T10:20:23.802828+00:00",
-  "geezjobs_ethiopia": "2026-12-31T10:20:23.802828+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T10:20:23.802828+00:00",
-  "Ethiojobs2000": "2026-12-31T10:20:23.802828+00:00",
-  "Ethiojobshubs": "2026-12-31T10:20:23.802828+00:00",
-  "ethio_job_vacancy1": "2026-12-31T10:20:23.802828+00:00",
-  "sera7": "2026-12-31T10:20:23.802828+00:00",
-  "vacancyforallethio": "2026-12-31T10:20:23.802828+00:00",
-  "josad_software": "2026-12-31T10:20:23.802828+00:00",
-  "michujobs": "2026-12-31T10:20:23.802828+00:00",
-  "ngojobethiopia": "2026-12-31T10:20:23.802828+00:00",
-  "ngovacancy": "2026-12-31T10:20:23.802828+00:00",
-  "vacancy3": "2026-12-31T10:20:23.802828+00:00",
-  "melat_nigussie_16": "2026-12-31T10:20:23.802828+00:00"
+  "etcareersjobs": "2026-12-31T10:40:27.111694+00:00",
+  "ethiojobsofficial": "2026-12-31T10:40:27.111694+00:00",
+  "ethreporterjobs": "2026-12-31T10:40:27.111694+00:00",
+  "freelance_ethio": "2026-12-31T10:40:27.111694+00:00",
+  "geezjobs_ethiopia": "2026-12-31T10:40:27.111694+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T10:40:27.111694+00:00",
+  "Ethiojobs2000": "2026-12-31T10:40:27.111694+00:00",
+  "Ethiojobshubs": "2026-12-31T10:40:27.111694+00:00",
+  "ethio_job_vacancy1": "2026-12-31T10:40:27.111694+00:00",
+  "sera7": "2026-12-31T10:40:27.111694+00:00",
+  "vacancyforallethio": "2026-12-31T10:40:27.111694+00:00",
+  "josad_software": "2026-12-31T10:40:27.111694+00:00",
+  "michujobs": "2026-12-31T10:40:27.111694+00:00",
+  "ngojobethiopia": "2026-12-31T10:40:27.111694+00:00",
+  "ngovacancy": "2026-12-31T10:40:27.111694+00:00",
+  "vacancy3": "2026-12-31T10:40:27.111694+00:00",
+  "melat_nigussie_16": "2026-12-31T10:40:27.111694+00:00"
  },
  "alerted": {},
  "live": [
@@ -31592,6 +31595,32 @@
    "sc": "freelance_ethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1116,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "[ New ] Jobs by Hijra Bank | Jobs Opportunity Dec 31 | 2026",
+   "em": "Hijra Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1494,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "[ New ] Jobs by Hijra Bank | Jobs Opportunity Dec 31 | 2026",
+   "em": "Hijra Bank",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
