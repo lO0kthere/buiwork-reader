@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
-  "Ethiojobshubs": 34035,
+  "Ethiojobshubs": 34039,
   "ethio_job_vacancy1": 23137,
   "sera7": 28931,
   "vacancyforallethio": 14741,
@@ -19,52 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:20:22.118119+00:00",
-   "tn": "senior sales supervisor automotive",
-   "bn": "job title senior sales supervisor automotive job type on site permanent full time work location addis ababa ethiopia salary compensation 60 000 etb monthly deadline january 11th 2027 description job level senior supervisory experience required 10 years in automotive sales location selam park bole salary net etb 60 000 80 000 per month plus commission role summary we are seeking an e see the original post for full details afriwork recruitment verified company",
-   "ln": [
-    "afriwork recruitment",
-    "job level senior supervisory",
-    "job title senior sales supervisor automotive",
-    "job type on site permanent full time",
-    "role summary"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:50:26.805931+00:00",
-   "tn": "sr accountant accountant",
-   "bn": "sr accountant accountant at national transport plc categories accounting finance admin secretarial clerical business administration economics logistics transport supplychain technology location addis ababa deadline jan 08 2027 career level mid level 3 5 years experience level 3 5 years number of people required 3 requirements requirements senior accountant bachelor s degree in accounting finance or a related fieldcpa qualificationminimum 4 years experience as a senior accountantsupervisory or ma",
-   "ln": [
-    "at national transport plc",
-    "career level mid level 3 5 years",
-    "number of people required 3",
-    "sr accountant accountant"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:50:26.805931+00:00",
-   "tn": "chemical industry corporation job vacancy announcement",
-   "bn": "chemical industry corporation job vacancy announcement position 1 awash melkasa chemical factory general manager salary 72 105 birr position 2 audit team leader salary negotiable by agreement position 3 senior auditor salary negotiable by agreement position 4 procurement senior officer salary 27 800 birr position 5 auditor salary 26 317 birr position 6 executive secretary i salary 17 975 birr note with other additional attractive packages deadline december 31 2026",
-   "ln": [
-    "1 awash melkasa chemical factory general manager",
-    "2 audit team leader",
-    "3 senior auditor",
-    "4 procurement senior officer",
-    "5 auditor",
-    "6 executive secretary i",
-    "note with other additional attractive packages"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T16:50:26.805931+00:00",
    "tn": "development bank of ethiopia job vacancy announcement",
@@ -5781,26 +5735,57 @@
    ],
    "src": "melat_nigussie_16",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T11:00:31.483920+00:00",
+   "tn": "new jobs by new paradigm consulting plc jobs opportunity dec 31 2026",
+   "bn": "new jobs by new paradigm consulting plc jobs opportunity dec 31 2026 position 1 administration human resources education tvet level iv college diploma or bachelor s degree in secretarial science business administration management accounting or a related field position 2 junior sales representative showroom education bachelor s degree in marketing management sales business administration economics or a related field position 3 procurement supply chain logistics education diploma tvet level iv col",
+   "ln": [
+    "administration human resources",
+    "junior sales representative showroom",
+    "procurement supply chain logistics"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:00:31.483920+00:00",
+   "tn": "new jobs by plan international jobs opportunity dec 31 2026",
+   "bn": "new jobs by plan international jobs opportunity dec 31 2026 diploma or degree in nursing midwifery nutrition public health or a related health discipline minimum required qualification bachelor degree in logistics and supply chain management or management or other related fields how to apply https elelanjobs com job plan international jobs opportunity dec 31 2026 deadline january 3th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2026-12-31T11:00:31.483920+00:00",
+   "tn": "new jobs by boston partners plc jobs opportunity dec 31 2026",
+   "bn": "new jobs by boston partners plc jobs opportunity dec 31 2026 ba degree in accounting and finance how to apply https elelanjobs com job internal auditor deadline january 10 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T10:50:22.618780+00:00",
-  "ethiojobsofficial": "2026-12-31T10:50:22.618780+00:00",
-  "ethreporterjobs": "2026-12-31T10:50:22.618780+00:00",
-  "freelance_ethio": "2026-12-31T10:50:22.618780+00:00",
-  "geezjobs_ethiopia": "2026-12-31T10:50:22.618780+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T10:50:22.618780+00:00",
-  "Ethiojobs2000": "2026-12-31T10:50:22.618780+00:00",
-  "Ethiojobshubs": "2026-12-31T10:50:22.618780+00:00",
-  "ethio_job_vacancy1": "2026-12-31T10:50:22.618780+00:00",
-  "sera7": "2026-12-31T10:50:22.618780+00:00",
-  "vacancyforallethio": "2026-12-31T10:50:22.618780+00:00",
-  "josad_software": "2026-12-31T10:50:22.618780+00:00",
-  "michujobs": "2026-12-31T10:50:22.618780+00:00",
-  "ngojobethiopia": "2026-12-31T10:50:22.618780+00:00",
-  "ngovacancy": "2026-12-31T10:50:22.618780+00:00",
-  "vacancy3": "2026-12-31T10:50:22.618780+00:00",
-  "melat_nigussie_16": "2026-12-31T10:50:22.618780+00:00"
+  "etcareersjobs": "2026-12-31T11:00:31.483920+00:00",
+  "ethiojobsofficial": "2026-12-31T11:00:31.483920+00:00",
+  "ethreporterjobs": "2026-12-31T11:00:31.483920+00:00",
+  "freelance_ethio": "2026-12-31T11:00:31.483920+00:00",
+  "geezjobs_ethiopia": "2026-12-31T11:00:31.483920+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T11:00:31.483920+00:00",
+  "Ethiojobs2000": "2026-12-31T11:00:31.483920+00:00",
+  "Ethiojobshubs": "2026-12-31T11:00:31.483920+00:00",
+  "ethio_job_vacancy1": "2026-12-31T11:00:31.483920+00:00",
+  "sera7": "2026-12-31T11:00:31.483920+00:00",
+  "vacancyforallethio": "2026-12-31T11:00:31.483920+00:00",
+  "josad_software": "2026-12-31T11:00:31.483920+00:00",
+  "michujobs": "2026-12-31T11:00:31.483920+00:00",
+  "ngojobethiopia": "2026-12-31T11:00:31.483920+00:00",
+  "ngovacancy": "2026-12-31T11:00:31.483920+00:00",
+  "vacancy3": "2026-12-31T11:00:31.483920+00:00",
+  "melat_nigussie_16": "2026-12-31T11:00:31.483920+00:00"
  },
  "alerted": {},
  "live": [
@@ -31621,6 +31606,58 @@
    "sc": "Ethiojobshubs",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1117,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by New Paradigm Consulting PLC | Jobs Opportunity Dec 31 | 2026",
+   "em": "New Paradigm Consulting PLC",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1496,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[ New ] Jobs by New Paradigm Consulting PLC | Jobs Opportunity Dec 31 | 2026",
+   "em": "New Paradigm Consulting PLC",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 203,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ New ] Jobs by Plan International | Jobs Opportunity Dec 31 | 2026",
+   "em": "Plan International",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1497,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[ New ] Jobs by Plan International | Jobs Opportunity Dec 31 | 2026",
+   "em": "Plan International",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
