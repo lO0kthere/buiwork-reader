@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3773,
-  "ethiojobsofficial": 19533,
+  "ethiojobsofficial": 19534,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110402,
   "geezjobs_ethiopia": 26880,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T18:50:25.608396+00:00",
-   "tn": "entry level sales",
-   "bn": "job title entry level sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description entry level sales representative we re a growing digital services company looking for motivated people to join our sales team no long track record needed if you communicate well and like working tow see the original post for full details seri skill center trading plc verified company",
-   "ln": [
-    "entry level sales representative",
-    "job title entry level sales",
-    "job type on site permanent full time",
-    "seri skill center trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T19:40:26.869212+00:00",
    "tn": "finance operations manager",
@@ -5767,26 +5753,41 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:50:19.056516+00:00",
+   "tn": "operations manager",
+   "bn": "operations manager at ethio empretecos sacco categories accounting finance economics location addis ababa deadline jan 11 2027 career level executive vp director number of people required 1 requirements required qualifications and experienceeducational qualificationsbachelor s degree in accounting finance banking economics management business administration or a closely related field from a recognized institution a master s degree in finance accounting business administration economics managemen",
+   "ln": [
+    "at ethio empretecos sacco",
+    "career level executive vp director",
+    "categories accounting finance economics",
+    "number of people required 1",
+    "operations manager"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T11:40:21.539481+00:00",
-  "ethiojobsofficial": "2026-12-31T11:40:21.539481+00:00",
-  "ethreporterjobs": "2026-12-31T11:40:21.539481+00:00",
-  "freelance_ethio": "2026-12-31T11:40:21.539481+00:00",
-  "geezjobs_ethiopia": "2026-12-31T11:40:21.539481+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T11:40:21.539481+00:00",
-  "Ethiojobs2000": "2026-12-31T11:40:21.539481+00:00",
-  "Ethiojobshubs": "2026-12-31T11:40:21.539481+00:00",
-  "ethio_job_vacancy1": "2026-12-31T11:40:21.539481+00:00",
-  "sera7": "2026-12-31T11:40:21.539481+00:00",
-  "vacancyforallethio": "2026-12-31T11:40:21.539481+00:00",
-  "josad_software": "2026-12-31T11:40:21.539481+00:00",
-  "michujobs": "2026-12-31T11:40:21.539481+00:00",
-  "ngojobethiopia": "2026-12-31T11:40:21.539481+00:00",
-  "ngovacancy": "2026-12-31T11:40:21.539481+00:00",
-  "vacancy3": "2026-12-31T11:40:21.539481+00:00",
-  "melat_nigussie_16": "2026-12-31T11:40:21.539481+00:00"
+  "etcareersjobs": "2026-12-31T11:50:19.056516+00:00",
+  "ethiojobsofficial": "2026-12-31T11:50:19.056516+00:00",
+  "ethreporterjobs": "2026-12-31T11:50:19.056516+00:00",
+  "freelance_ethio": "2026-12-31T11:50:19.056516+00:00",
+  "geezjobs_ethiopia": "2026-12-31T11:50:19.056516+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T11:50:19.056516+00:00",
+  "Ethiojobs2000": "2026-12-31T11:50:19.056516+00:00",
+  "Ethiojobshubs": "2026-12-31T11:50:19.056516+00:00",
+  "ethio_job_vacancy1": "2026-12-31T11:50:19.056516+00:00",
+  "sera7": "2026-12-31T11:50:19.056516+00:00",
+  "vacancyforallethio": "2026-12-31T11:50:19.056516+00:00",
+  "josad_software": "2026-12-31T11:50:19.056516+00:00",
+  "michujobs": "2026-12-31T11:50:19.056516+00:00",
+  "ngojobethiopia": "2026-12-31T11:50:19.056516+00:00",
+  "ngovacancy": "2026-12-31T11:50:19.056516+00:00",
+  "vacancy3": "2026-12-31T11:50:19.056516+00:00",
+  "melat_nigussie_16": "2026-12-31T11:50:19.056516+00:00"
  },
  "alerted": {},
  "live": [
@@ -31865,6 +31866,32 @@
    "pl": "",
    "tg": "#Procurement",
    "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1124,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Operations Manager",
+   "em": "Ethio-Empretecos SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1509,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Operations Manager",
+   "em": "Ethio-Empretecos SACCO",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
   }
