@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3774,
-  "ethiojobsofficial": 19579,
+  "ethiojobsofficial": 19582,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110422,
   "geezjobs_ethiopia": 26885,
@@ -10,7 +10,7 @@
   "Ethiojobshubs": 34044,
   "ethio_job_vacancy1": 23140,
   "sera7": 28931,
-  "vacancyforallethio": 14742,
+  "vacancyforallethio": 14743,
   "josad_software": 5957,
   "michujobs": 8325,
   "ngojobethiopia": 1330,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:50:40.378979+00:00",
-   "tn": "hr generalist manager supply chain ethiopia on behalf of our client",
-   "bn": "hr generalist manager supply chain ethiopia on behalf of our client at talent search ethiojobs categories business administration humanresource recruitment management fmcg manufacturing location addis ababa deadline jan 07 2027 career level senior 5 8 years number of people required 1 requirements knowledge skilluniversity graduate post graduate qualification will be an added advantage should be a certified hr professional strong knowledge of ethiopian labour law and industrial relations practic",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level senior 5 8 years",
-    "categories business administration humanresource recruitment management fmcg manufacturing",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:50:40.378979+00:00",
-   "tn": "sales and marketing director",
-   "bn": "sales and marketing director at champion trading and properties plc categories business administration sales marketing location addis ababa deadline jan 15 2027 career level executive vp director number of people required 1 requirements requirements qualifications bachelor s or master s degree in marketing business administration or a related field preferred 10 years of progressive real estate sales and marketing experience including at least 3 5 years in a senior commercial leadership role prov",
-   "ln": [
-    "at champion trading and properties plc",
-    "career level executive vp director",
-    "categories business administration sales marketing",
-    "number of people required 1",
-    "sales and marketing director"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:50:40.378979+00:00",
-   "tn": "marketing manager",
-   "bn": "marketing manager at champion trading and properties plc categories businessdevelopment economics location addis ababa deadline jan 21 2027 career level senior 5 8 years number of people required 1 requirements qualifications requirements education bachelor s or master s degree in marketing management business administration economics real estate management or a related field experience 7 years of relevant experience 2 3 years in a managerial role in real estate marketing market research or busi",
-   "ln": [
-    "at champion trading and properties plc",
-    "career level senior 5 8 years",
-    "categories businessdevelopment economics",
-    "marketing manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:50:40.378979+00:00",
    "tn": "sales person",
@@ -5744,26 +5700,79 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T14:40:23.404765+00:00",
+   "tn": "volunteer accounting assistant",
+   "bn": "volunteer accounting assistant at let me be a child categories accounting finance location addis ababa deadline jan 31 2027 career level entry level fresh graduate number of people required 1 requirements required qualifications bachelor s degree in accounting or finance fresh graduates are encouraged to apply basic knowledge of accounting and financial documentation computer skills particularly microsoft excel and word honesty accuracy and willingness to learn",
+   "ln": [
+    "at let me be a child",
+    "career level entry level fresh graduate",
+    "categories accounting finance",
+    "number of people required 1",
+    "volunteer accounting assistant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:40:23.404765+00:00",
+   "tn": "business controller ethiojobs",
+   "bn": "business controller ethiojobs at talent search ethiojobs categories accounting finance management qualityassurance location addis ababa deadline jan 31 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in accounting finance or a related field four to five years of relevant experience in accounting financial reporting audit or financial control acca or cpa qualification completed or at an advanced ",
+   "ln": [
+    "at talent search ethiojobs",
+    "business controller ethiojobs",
+    "career level senior 5 8 years",
+    "categories accounting finance management qualityassurance",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:40:23.404765+00:00",
+   "tn": "world vision ethiopia new job vacancies 12 positions",
+   "bn": "world vision ethiopia new job vacancies 12 positions world vision ethiopia is hiring qualified professionals across national regional and field level programs available positions program strategy quality and impact director 2 finance manager gambella 3 midwife officer midwife officer 1 4 iycf officer dig filtu 5 health officer health officer 2 6 clinical nurse clinical nurse 1 7 meal coordinator 8 technical coordinator 9 meal specialist rise 10 district multi sectoral 11 program coordinator 12 e",
+   "ln": [
+    "available positions",
+    "clinical nurse clinical nurse 1",
+    "district multi sectoral 11 program coordinator",
+    "emergency wash officer engineer",
+    "finance manager gambella",
+    "health and nutrition coordinator",
+    "health officer health officer 2",
+    "iycf officer dig filtu",
+    "meal coordinator",
+    "meal specialist rise",
+    "midwife officer midwife officer 1",
+    "program strategy quality and impact director",
+    "technical coordinator"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T14:30:22.208159+00:00",
-  "ethiojobsofficial": "2026-12-31T14:30:22.208159+00:00",
-  "ethreporterjobs": "2026-12-31T14:30:22.208159+00:00",
-  "freelance_ethio": "2026-12-31T14:30:22.208159+00:00",
-  "geezjobs_ethiopia": "2026-12-31T14:30:22.208159+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T14:30:22.208159+00:00",
-  "Ethiojobs2000": "2026-12-31T14:30:22.208159+00:00",
-  "Ethiojobshubs": "2026-12-31T14:30:22.208159+00:00",
-  "ethio_job_vacancy1": "2026-12-31T14:30:22.208159+00:00",
-  "sera7": "2026-12-31T14:30:22.208159+00:00",
-  "vacancyforallethio": "2026-12-31T14:30:22.208159+00:00",
-  "josad_software": "2026-12-31T14:30:22.208159+00:00",
-  "michujobs": "2026-12-31T14:30:22.208159+00:00",
-  "ngojobethiopia": "2026-12-31T14:30:22.208159+00:00",
-  "ngovacancy": "2026-12-31T14:30:22.208159+00:00",
-  "vacancy3": "2026-12-31T14:30:22.208159+00:00",
-  "melat_nigussie_16": "2026-12-31T14:30:22.208159+00:00"
+  "etcareersjobs": "2026-12-31T14:40:23.404765+00:00",
+  "ethiojobsofficial": "2026-12-31T14:40:23.404765+00:00",
+  "ethreporterjobs": "2026-12-31T14:40:23.404765+00:00",
+  "freelance_ethio": "2026-12-31T14:40:23.404765+00:00",
+  "geezjobs_ethiopia": "2026-12-31T14:40:23.404765+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T14:40:23.404765+00:00",
+  "Ethiojobs2000": "2026-12-31T14:40:23.404765+00:00",
+  "Ethiojobshubs": "2026-12-31T14:40:23.404765+00:00",
+  "ethio_job_vacancy1": "2026-12-31T14:40:23.404765+00:00",
+  "sera7": "2026-12-31T14:40:23.404765+00:00",
+  "vacancyforallethio": "2026-12-31T14:40:23.404765+00:00",
+  "josad_software": "2026-12-31T14:40:23.404765+00:00",
+  "michujobs": "2026-12-31T14:40:23.404765+00:00",
+  "ngojobethiopia": "2026-12-31T14:40:23.404765+00:00",
+  "ngovacancy": "2026-12-31T14:40:23.404765+00:00",
+  "vacancy3": "2026-12-31T14:40:23.404765+00:00",
+  "melat_nigussie_16": "2026-12-31T14:40:23.404765+00:00"
  },
  "alerted": {},
  "live": [
@@ -32754,6 +32763,58 @@
    "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1145,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Volunteer Accounting Assistant",
+   "em": "Let Me Be A Child",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1546,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Volunteer Accounting Assistant",
+   "em": "Let Me Be A Child",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1146,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Business Controller - EthioJobs",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1547,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Business Controller - EthioJobs",
+   "em": "Talent Search - Ethiojobs",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
