@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3772,
-  "ethiojobsofficial": 19483,
+  "ethiojobsofficial": 19485,
   "ethreporterjobs": 4103,
   "freelance_ethio": 110381,
-  "geezjobs_ethiopia": 26873,
+  "geezjobs_ethiopia": 26874,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67160,
-  "Ethiojobshubs": 34031,
+  "Ethiojobshubs": 34032,
   "ethio_job_vacancy1": 23134,
   "sera7": 28923,
   "vacancyforallethio": 14738,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2927
  },
  "posted": [
-  {
-   "t": "2026-12-28T13:10:44.043033+00:00",
-   "tn": "quality manager qa qc",
-   "bn": "quality manager qa qc at novel industrial group categories engineering pharmaceutical location legetafo sheger city deadline jan 07 2027 career level senior 5 8 years number of people required 1 requirements required qualifications experienceeducationbsc in chemistry applied chemistry industrial chemistry chemical engineering pharmacy microbiology pharmaceutical sciences or a related field professional certification or training in gmp qms or iso auditing is advantageous experienceminimum of five",
-   "ln": [
-    "at novel industrial group",
-    "career level senior 5 8 years",
-    "categories engineering pharmaceutical",
-    "number of people required 1",
-    "quality manager qa qc"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-28T13:10:44.043033+00:00",
    "tn": "refugee program officer protection",
@@ -5767,26 +5752,46 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T08:00:30.393882+00:00",
+   "tn": "new jobs by rc construction plc jobs opportunity dec 31 2026",
+   "bn": "new jobs by rc construction plc jobs opportunity dec 31 2026 1 project coordinator 2 project manager 3 office engineer 4 follow up engineer 5 site engineer 6 receptionist 7 general foreman 8 senior accountant 9 office coordinator 10 stock controller 11 store keeper how to apply https elelanjobs com job rc construction plc vacancy announcement deadline january 7th 2027",
+   "ln": [
+    "follow up engineer",
+    "general foreman",
+    "office coordinator",
+    "office engineer",
+    "project coordinator",
+    "project manager",
+    "senior accountant",
+    "site engineer",
+    "stock controller",
+    "store keeper"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T07:50:20.662577+00:00",
-  "ethiojobsofficial": "2026-12-31T07:50:20.662577+00:00",
-  "ethreporterjobs": "2026-12-31T07:50:20.662577+00:00",
-  "freelance_ethio": "2026-12-31T07:50:20.662577+00:00",
-  "geezjobs_ethiopia": "2026-12-31T07:50:20.662577+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T07:50:20.662577+00:00",
-  "Ethiojobs2000": "2026-12-31T07:50:20.662577+00:00",
-  "Ethiojobshubs": "2026-12-31T07:50:20.662577+00:00",
-  "ethio_job_vacancy1": "2026-12-31T07:50:20.662577+00:00",
-  "sera7": "2026-12-31T07:50:20.662577+00:00",
-  "vacancyforallethio": "2026-12-31T07:50:20.662577+00:00",
-  "josad_software": "2026-12-31T07:50:20.662577+00:00",
-  "michujobs": "2026-12-31T07:50:20.662577+00:00",
-  "ngojobethiopia": "2026-12-31T07:50:20.662577+00:00",
-  "ngovacancy": "2026-12-31T07:50:20.662577+00:00",
-  "vacancy3": "2026-12-31T07:50:20.662577+00:00",
-  "melat_nigussie_16": "2026-12-31T07:50:20.662577+00:00"
+  "etcareersjobs": "2026-12-31T08:00:30.393882+00:00",
+  "ethiojobsofficial": "2026-12-31T08:00:30.393882+00:00",
+  "ethreporterjobs": "2026-12-31T08:00:30.393882+00:00",
+  "freelance_ethio": "2026-12-31T08:00:30.393882+00:00",
+  "geezjobs_ethiopia": "2026-12-31T08:00:30.393882+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T08:00:30.393882+00:00",
+  "Ethiojobs2000": "2026-12-31T08:00:30.393882+00:00",
+  "Ethiojobshubs": "2026-12-31T08:00:30.393882+00:00",
+  "ethio_job_vacancy1": "2026-12-31T08:00:30.393882+00:00",
+  "sera7": "2026-12-31T08:00:30.393882+00:00",
+  "vacancyforallethio": "2026-12-31T08:00:30.393882+00:00",
+  "josad_software": "2026-12-31T08:00:30.393882+00:00",
+  "michujobs": "2026-12-31T08:00:30.393882+00:00",
+  "ngojobethiopia": "2026-12-31T08:00:30.393882+00:00",
+  "ngovacancy": "2026-12-31T08:00:30.393882+00:00",
+  "vacancy3": "2026-12-31T08:00:30.393882+00:00",
+  "melat_nigussie_16": "2026-12-31T08:00:30.393882+00:00"
  },
  "alerted": {},
  "live": [
@@ -30879,6 +30884,32 @@
    "sc": "freelance_ethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 197,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by RC Construction PLC | Jobs Opportunity Dec 31 | 2026",
+   "em": "RC Construction PLC",
+   "pl": "",
+   "tg": "#Program #Management",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1465,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by RC Construction PLC | Jobs Opportunity Dec 31 | 2026",
+   "em": "RC Construction PLC",
+   "pl": "",
+   "tg": "#Program #Management",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
