@@ -3,8 +3,8 @@
   "etcareersjobs": 3774,
   "ethiojobsofficial": 19582,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110422,
-  "geezjobs_ethiopia": 26885,
+  "freelance_ethio": 110423,
+  "geezjobs_ethiopia": 26886,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34044,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:50:40.378979+00:00",
-   "tn": "sales person",
-   "bn": "job title sales person job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description crossroads import export is looking for two 2 highly motivated goal oriented and experienced sales persons to join our growing team you will be responsible for driving sales building strong cl see the original post for full details crossroads agricultural solution verified company",
-   "ln": [
-    "crossroads agricultural solution",
-    "job title sales person",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:50:40.378979+00:00",
    "tn": "preschool educator 3 4 years",
@@ -5753,26 +5740,40 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T15:00:25.142293+00:00",
+   "tn": "laundry section head",
+   "bn": "laundry section head company geezjobs recruitment department employment fulltime permanent place of work gerji jackross addis abeba deadline date january 06 2027 6 days left job summary on behalf of our client we are looking for a hands on laundry section head who knows clothes and fabric care understands laundry chemicals and dosing and knows how to lead and motivate a team you will plan direct and control all laundry production on your assigned shift at the main processing center from receivin",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "laundry section head",
+    "place of work gerji jackross addis abeba"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T14:50:23.678507+00:00",
-  "ethiojobsofficial": "2026-12-31T14:50:23.678507+00:00",
-  "ethreporterjobs": "2026-12-31T14:50:23.678507+00:00",
-  "freelance_ethio": "2026-12-31T14:50:23.678507+00:00",
-  "geezjobs_ethiopia": "2026-12-31T14:50:23.678507+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T14:50:23.678507+00:00",
-  "Ethiojobs2000": "2026-12-31T14:50:23.678507+00:00",
-  "Ethiojobshubs": "2026-12-31T14:50:23.678507+00:00",
-  "ethio_job_vacancy1": "2026-12-31T14:50:23.678507+00:00",
-  "sera7": "2026-12-31T14:50:23.678507+00:00",
-  "vacancyforallethio": "2026-12-31T14:50:23.678507+00:00",
-  "josad_software": "2026-12-31T14:50:23.678507+00:00",
-  "michujobs": "2026-12-31T14:50:23.678507+00:00",
-  "ngojobethiopia": "2026-12-31T14:50:23.678507+00:00",
-  "ngovacancy": "2026-12-31T14:50:23.678507+00:00",
-  "vacancy3": "2026-12-31T14:50:23.678507+00:00",
-  "melat_nigussie_16": "2026-12-31T14:50:23.678507+00:00"
+  "etcareersjobs": "2026-12-31T15:00:25.142293+00:00",
+  "ethiojobsofficial": "2026-12-31T15:00:25.142293+00:00",
+  "ethreporterjobs": "2026-12-31T15:00:25.142293+00:00",
+  "freelance_ethio": "2026-12-31T15:00:25.142293+00:00",
+  "geezjobs_ethiopia": "2026-12-31T15:00:25.142293+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T15:00:25.142293+00:00",
+  "Ethiojobs2000": "2026-12-31T15:00:25.142293+00:00",
+  "Ethiojobshubs": "2026-12-31T15:00:25.142293+00:00",
+  "ethio_job_vacancy1": "2026-12-31T15:00:25.142293+00:00",
+  "sera7": "2026-12-31T15:00:25.142293+00:00",
+  "vacancyforallethio": "2026-12-31T15:00:25.142293+00:00",
+  "josad_software": "2026-12-31T15:00:25.142293+00:00",
+  "michujobs": "2026-12-31T15:00:25.142293+00:00",
+  "ngojobethiopia": "2026-12-31T15:00:25.142293+00:00",
+  "ngovacancy": "2026-12-31T15:00:25.142293+00:00",
+  "vacancy3": "2026-12-31T15:00:25.142293+00:00",
+  "melat_nigussie_16": "2026-12-31T15:00:25.142293+00:00"
  },
  "alerted": {},
  "live": [
@@ -32815,6 +32816,32 @@
    "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 182,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Laundry Section Head",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#Cleaning #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1549,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Laundry Section Head",
+   "em": "GeezJobs (Recruitment Department)",
+   "pl": "Addis Ababa",
+   "tg": "#Cleaning #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
