@@ -3,7 +3,7 @@
   "etcareersjobs": 3772,
   "ethiojobsofficial": 19457,
   "ethreporterjobs": 4103,
-  "freelance_ethio": 110360,
+  "freelance_ethio": 110362,
   "geezjobs_ethiopia": 26871,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67157,
@@ -19,39 +19,6 @@
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T11:30:25.897611+00:00",
-   "tn": "now hiring ethiopian engineering corporation",
-   "bn": "now hiring ethiopian engineering corporation ethiopian engineering corporation has exciting career opportunities open for fresh graduate and experienced professionals apply through reporter jobs categories it engineering construction location addisababa available positions procurement engineer expert iv senior network and hardware engineer senior system development engineer junior system engineer your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs",
-   "ln": [
-    "available positions",
-    "categories it engineering construction",
-    "find your perfect fit",
-    "junior system engineer",
-    "now hiring ethiopian engineering corporation",
-    "procurement engineer expert iv",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert engineering freshgraduate",
-    "senior network and hardware engineer",
-    "senior system development engineer"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T11:30:25.897611+00:00",
-   "tn": "operations head",
-   "bn": "job title operations head job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 31st 2026 description job summary lead and supervise daily two shift taxi dispatch and driver management operations ensuring full fleet deployment high driver productivity adherence to transport service standards and see the original post for full details",
-   "ln": [
-    "job summary",
-    "job title operations head",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-28T11:30:25.897611+00:00",
    "tn": "junior asset officer",
@@ -5751,26 +5718,55 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T06:20:20.254148+00:00",
+   "tn": "social media sales officer",
+   "bn": "job title social media sales officer job type hybrid part time work location addis ababa ethiopia applicants needed female salary compensation 5000 etb monthly deadline january 8th 2027 description we are hiring akoda social media sales officer akoda is looking for a creative energetic and sales oriented individual to join our growing online shopping business responsibilities make t see the original post for full details",
+   "ln": [
+    "akoda social media sales officer",
+    "applicants needed female",
+    "job title social media sales officer",
+    "job type hybrid part time",
+    "make t see the original post for full details",
+    "we are hiring"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T06:20:20.254148+00:00",
+   "tn": "architect",
+   "bn": "job title architect job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description we are looking for a talented and innova see the original post for full details time creatives verified company",
+   "ln": [
+    "job title architect",
+    "job type on site permanent full time",
+    "time creatives"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T06:10:19.895830+00:00",
-  "ethiojobsofficial": "2026-12-31T06:10:19.895830+00:00",
-  "ethreporterjobs": "2026-12-31T06:10:19.895830+00:00",
-  "freelance_ethio": "2026-12-31T06:10:19.895830+00:00",
-  "geezjobs_ethiopia": "2026-12-31T06:10:19.895830+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T06:10:19.895830+00:00",
-  "Ethiojobs2000": "2026-12-31T06:10:19.895830+00:00",
-  "Ethiojobshubs": "2026-12-31T06:10:19.895830+00:00",
-  "ethio_job_vacancy1": "2026-12-31T06:10:19.895830+00:00",
-  "sera7": "2026-12-31T06:10:19.895830+00:00",
-  "vacancyforallethio": "2026-12-31T06:10:19.895830+00:00",
-  "josad_software": "2026-12-31T06:10:19.895830+00:00",
-  "michujobs": "2026-12-31T06:10:19.895830+00:00",
-  "ngojobethiopia": "2026-12-31T06:10:19.895830+00:00",
-  "ngovacancy": "2026-12-31T06:10:19.895830+00:00",
-  "vacancy3": "2026-12-31T06:10:19.895830+00:00",
-  "melat_nigussie_16": "2026-12-31T06:10:19.895830+00:00"
+  "etcareersjobs": "2026-12-31T06:20:20.254148+00:00",
+  "ethiojobsofficial": "2026-12-31T06:20:20.254148+00:00",
+  "ethreporterjobs": "2026-12-31T06:20:20.254148+00:00",
+  "freelance_ethio": "2026-12-31T06:20:20.254148+00:00",
+  "geezjobs_ethiopia": "2026-12-31T06:20:20.254148+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T06:20:20.254148+00:00",
+  "Ethiojobs2000": "2026-12-31T06:20:20.254148+00:00",
+  "Ethiojobshubs": "2026-12-31T06:20:20.254148+00:00",
+  "ethio_job_vacancy1": "2026-12-31T06:20:20.254148+00:00",
+  "sera7": "2026-12-31T06:20:20.254148+00:00",
+  "vacancyforallethio": "2026-12-31T06:20:20.254148+00:00",
+  "josad_software": "2026-12-31T06:20:20.254148+00:00",
+  "michujobs": "2026-12-31T06:20:20.254148+00:00",
+  "ngojobethiopia": "2026-12-31T06:20:20.254148+00:00",
+  "ngovacancy": "2026-12-31T06:20:20.254148+00:00",
+  "vacancy3": "2026-12-31T06:20:20.254148+00:00",
+  "melat_nigussie_16": "2026-12-31T06:20:20.254148+00:00"
  },
  "alerted": {},
  "live": [
@@ -30135,6 +30131,58 @@
    "sc": "vacancyforallethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1089,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Social media sales officer",
+   "em": "Akoda",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1435,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Social media sales officer",
+   "em": "Akoda",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 436,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Architect",
+   "em": "Time Creatives",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1436,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Architect",
+   "em": "Time Creatives",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
