@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3774,
-  "ethiojobsofficial": 19570,
+  "ethiojobsofficial": 19572,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110418,
+  "freelance_ethio": 110422,
   "geezjobs_ethiopia": 26885,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
@@ -13,64 +13,12 @@
   "vacancyforallethio": 14742,
   "josad_software": 5957,
   "michujobs": 8325,
-  "ngojobethiopia": 1329,
+  "ngojobethiopia": 1330,
   "ngovacancy": 28,
   "vacancy3": 23207,
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "sales representatives",
-   "bn": "job title sales representatives job type on site contractual work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 9th 2027 description about us phoenix language school is school which empowers individuals through transformative language education fostering global communication and culture understanding where we focus on real world see the original post for full details phoenix language school verified company",
-   "ln": [
-    "about us",
-    "applicants needed female",
-    "job title sales representatives",
-    "job type on site contractual",
-    "phoenix language school"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "new jobs by national election board of ethiopia jobs opportunity dec 29 2026",
-   "bn": "new jobs by national election board of ethiopia jobs opportunity dec 29 2026 ma or ba degree in management business administration business management public administration development management law and other related fields how to apply https elelanjobs com job senior training expert deadline january 7th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "20 fresh graduates jobs by yango jobs opportunity dec 29 2026",
-   "bn": "20 fresh graduates jobs by yango jobs opportunity dec 29 2026 1 call center operator number of people needed 20 minimum diploma and above in any field of study how to apply https elelanjobs com job call center operator deadline january 5th 2027",
-   "ln": [
-    "call center operator",
-    "minimum diploma and above in any field of study",
-    "number of people needed 20"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:20:37.019922+00:00",
-   "tn": "senior macroeconomist macroeconomic modelling and forecasting",
-   "bn": "senior macroeconomist macroeconomic modelling and forecasting at ethiopian economics association eea categories economics location addis ababa deadline jan 10 2027 career level senior 5 8 years number of people required 1 requirements required qualifications and experienceeducationphd in economics or a master s degree in economics with equivalent professional experience in macroeconomic modelling and policy analysisspecialization in macroeconomics quantitative economics econometrics or a closely",
-   "ln": [
-    "at ethiopian economics association eea",
-    "career level senior 5 8 years",
-    "categories economics",
-    "number of people required 1",
-    "senior macroeconomist macroeconomic modelling and forecasting"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:20:37.019922+00:00",
    "tn": "sales manager",
@@ -5751,26 +5699,78 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T14:00:26.394142+00:00",
+   "tn": "transport security and cleaning supervisor",
+   "bn": "transport security and cleaning supervisor at timex trading p l c categories management location addis ababa deadline jan 06 2027 career level junior level 1 3 years number of people required 2 requirements job requirements bachelor s degree in management or a related field more than 2 years of relevant work experience",
+   "ln": [
+    "at timex trading p l c",
+    "career level junior level 1 3 years",
+    "categories management",
+    "number of people required 2",
+    "transport security and cleaning supervisor"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:00:26.394142+00:00",
+   "tn": "sales persons sales representatives",
+   "bn": "job title sales persons sales representatives job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 27 000 etb monthly deadline january 14th 2027 description we are looking foor a slases person with very good communication skills with both amharic and english languages with a minimum of 2 years experiance in real estate sales and with her own socila media see the original post for full details nova real estate verified company",
+   "ln": [
+    "applicants needed female",
+    "job title sales persons sales representatives",
+    "job type on site permanent full time",
+    "nova real estate"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:00:26.394142+00:00",
+   "tn": "customer support agent",
+   "bn": "job title customer support agent job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 14th 2027 description zero experience full potential excellent english we re looking for motivated individuals to join our customer support team who we re looking for high school graduates with a certificate or univ see the original post for full details cci ethiopia verified company",
+   "ln": [
+    "cci ethiopia",
+    "job title customer support agent",
+    "job type on site permanent full time",
+    "who we re looking for"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:00:26.394142+00:00",
+   "tn": "world vision new vacancy",
+   "bn": "world vision new vacancy program strategy quality and impact director master s or bachelor s with equivalent senior leadership experience 10 yrs experience 5 yrs senior leadership finance manager master s or equivalent bachelor s in finance accounting business admin or related 3 5 yrs emergency relief experience midwife officer bsc in midwifery nursing or related 3 yrs ngo experience fp imnci iccm misp skilled birth iycf certs iycf officer bsc in public health clinical nursing nutrition or relat",
+   "ln": [],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T13:50:25.153418+00:00",
-  "ethiojobsofficial": "2026-12-31T13:50:25.153418+00:00",
-  "ethreporterjobs": "2026-12-31T13:50:25.153418+00:00",
-  "freelance_ethio": "2026-12-31T13:50:25.153418+00:00",
-  "geezjobs_ethiopia": "2026-12-31T13:50:25.153418+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T13:50:25.153418+00:00",
-  "Ethiojobs2000": "2026-12-31T13:50:25.153418+00:00",
-  "Ethiojobshubs": "2026-12-31T13:50:25.153418+00:00",
-  "ethio_job_vacancy1": "2026-12-31T13:50:25.153418+00:00",
-  "sera7": "2026-12-31T13:50:25.153418+00:00",
-  "vacancyforallethio": "2026-12-31T13:50:25.153418+00:00",
-  "josad_software": "2026-12-31T13:50:25.153418+00:00",
-  "michujobs": "2026-12-31T13:50:25.153418+00:00",
-  "ngojobethiopia": "2026-12-31T13:50:25.153418+00:00",
-  "ngovacancy": "2026-12-31T13:50:25.153418+00:00",
-  "vacancy3": "2026-12-31T13:50:25.153418+00:00",
-  "melat_nigussie_16": "2026-12-31T13:50:25.153418+00:00"
+  "etcareersjobs": "2026-12-31T14:00:26.394142+00:00",
+  "ethiojobsofficial": "2026-12-31T14:00:26.394142+00:00",
+  "ethreporterjobs": "2026-12-31T14:00:26.394142+00:00",
+  "freelance_ethio": "2026-12-31T14:00:26.394142+00:00",
+  "geezjobs_ethiopia": "2026-12-31T14:00:26.394142+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T14:00:26.394142+00:00",
+  "Ethiojobs2000": "2026-12-31T14:00:26.394142+00:00",
+  "Ethiojobshubs": "2026-12-31T14:00:26.394142+00:00",
+  "ethio_job_vacancy1": "2026-12-31T14:00:26.394142+00:00",
+  "sera7": "2026-12-31T14:00:26.394142+00:00",
+  "vacancyforallethio": "2026-12-31T14:00:26.394142+00:00",
+  "josad_software": "2026-12-31T14:00:26.394142+00:00",
+  "michujobs": "2026-12-31T14:00:26.394142+00:00",
+  "ngojobethiopia": "2026-12-31T14:00:26.394142+00:00",
+  "ngovacancy": "2026-12-31T14:00:26.394142+00:00",
+  "vacancy3": "2026-12-31T14:00:26.394142+00:00",
+  "melat_nigussie_16": "2026-12-31T14:00:26.394142+00:00"
  },
  "alerted": {},
  "live": [
@@ -32605,6 +32605,84 @@
    "sc": "josad_software",
    "pd": "31 Dec 2026",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1139,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Transport, Security and Cleaning Supervisor",
+   "em": "TimeX Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1538,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Transport, Security and Cleaning Supervisor",
+   "em": "TimeX Trading P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1140,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales persons/Sales Representatives",
+   "em": "Nova Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1539,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Sales persons/Sales Representatives",
+   "em": "Nova Real Estate",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1141,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Customer Support Agent",
+   "em": "CCI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1540,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Customer Support Agent",
+   "em": "CCI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#CustomerService #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
