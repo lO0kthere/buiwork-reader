@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3772,
-  "ethiojobsofficial": 19485,
+  "ethiojobsofficial": 19486,
   "ethreporterjobs": 4103,
   "freelance_ethio": 110381,
-  "geezjobs_ethiopia": 26874,
+  "geezjobs_ethiopia": 26875,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67160,
-  "Ethiojobshubs": 34032,
+  "Ethiojobshubs": 34033,
   "ethio_job_vacancy1": 23134,
   "sera7": 28923,
   "vacancyforallethio": 14738,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2927
  },
  "posted": [
-  {
-   "t": "2026-12-28T13:10:44.043033+00:00",
-   "tn": "refugee program officer protection",
-   "bn": "refugee program officer protection at anppcan ethiopia categories consultancy training development projectmanagement location addis ababa deadline jan 03 2027 career level senior 5 8 years requirements required qualifications experienceeducation bachelor s or master s degree in social work psychology sociology development studies human rights international law or a related field experience 4 6 years of relevant professional experience in program management and child protection technical programm",
-   "ln": [
-    "at anppcan ethiopia",
-    "career level senior 5 8 years",
-    "categories consultancy training development projectmanagement",
-    "refugee program officer protection"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-28T13:10:44.043033+00:00",
-   "tn": "program manager",
-   "bn": "program manager at anppcan ethiopia categories management location addis ababa deadline jan 03 2027 career level senior 5 8 years requirements education master s or bachelor s degree in social work psychology sociology development studies law project management or a related field experience 5 7 years of relevant progressive experience in program management within the ngo development sector with demonstrated technical expertise in child protection core competencies proven track record in project ",
-   "ln": [
-    "at anppcan ethiopia",
-    "career level senior 5 8 years",
-    "categories management",
-    "program manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T13:10:44.043033+00:00",
    "tn": "supervisor scout supervisor taxi meter drivers acquisition supervisor",
@@ -5772,26 +5744,54 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T08:10:28.328006+00:00",
+   "tn": "machinist",
+   "bn": "machinist at bgi ethiopia categories engineering fmcg manufacturing location addis ababa deadline jan 15 2027 career level mid level 3 5 years number of people required 1 requirements the position requires bachelor s degree in mechanical engineering manufacturing technology industrial engineering general mechanics or related field 3 5 years of relevant experience in machining mechanical maintenance or workshop operations within an fmcg manufacturing or industrial environment alternatively 1 year",
+   "ln": [
+    "at bgi ethiopia",
+    "career level mid level 3 5 years",
+    "categories engineering fmcg manufacturing",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T08:10:28.328006+00:00",
+   "tn": "fresh graduates jobs by ethio telecom jobs opportunity dec 31 2026",
+   "bn": "fresh graduates jobs by ethio telecom jobs opportunity dec 31 2026 1 contact center advisor amharic 2 contact center advisor afan oromo 3 contact center advisor tigrigna 4 contact center advisor aff somali ba degree or level v with coc in business administration marketing management management business management economics accounting accounting and finance business information system management information system or financial accounts management how to apply https elelanjobs com job contact cent",
+   "ln": [
+    "contact center advisor afan oromo",
+    "contact center advisor aff somali",
+    "contact center advisor amharic",
+    "contact center advisor tigrigna"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T08:00:30.393882+00:00",
-  "ethiojobsofficial": "2026-12-31T08:00:30.393882+00:00",
-  "ethreporterjobs": "2026-12-31T08:00:30.393882+00:00",
-  "freelance_ethio": "2026-12-31T08:00:30.393882+00:00",
-  "geezjobs_ethiopia": "2026-12-31T08:00:30.393882+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T08:00:30.393882+00:00",
-  "Ethiojobs2000": "2026-12-31T08:00:30.393882+00:00",
-  "Ethiojobshubs": "2026-12-31T08:00:30.393882+00:00",
-  "ethio_job_vacancy1": "2026-12-31T08:00:30.393882+00:00",
-  "sera7": "2026-12-31T08:00:30.393882+00:00",
-  "vacancyforallethio": "2026-12-31T08:00:30.393882+00:00",
-  "josad_software": "2026-12-31T08:00:30.393882+00:00",
-  "michujobs": "2026-12-31T08:00:30.393882+00:00",
-  "ngojobethiopia": "2026-12-31T08:00:30.393882+00:00",
-  "ngovacancy": "2026-12-31T08:00:30.393882+00:00",
-  "vacancy3": "2026-12-31T08:00:30.393882+00:00",
-  "melat_nigussie_16": "2026-12-31T08:00:30.393882+00:00"
+  "etcareersjobs": "2026-12-31T08:10:28.328006+00:00",
+  "ethiojobsofficial": "2026-12-31T08:10:28.328006+00:00",
+  "ethreporterjobs": "2026-12-31T08:10:28.328006+00:00",
+  "freelance_ethio": "2026-12-31T08:10:28.328006+00:00",
+  "geezjobs_ethiopia": "2026-12-31T08:10:28.328006+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T08:10:28.328006+00:00",
+  "Ethiojobs2000": "2026-12-31T08:10:28.328006+00:00",
+  "Ethiojobshubs": "2026-12-31T08:10:28.328006+00:00",
+  "ethio_job_vacancy1": "2026-12-31T08:10:28.328006+00:00",
+  "sera7": "2026-12-31T08:10:28.328006+00:00",
+  "vacancyforallethio": "2026-12-31T08:10:28.328006+00:00",
+  "josad_software": "2026-12-31T08:10:28.328006+00:00",
+  "michujobs": "2026-12-31T08:10:28.328006+00:00",
+  "ngojobethiopia": "2026-12-31T08:10:28.328006+00:00",
+  "ngovacancy": "2026-12-31T08:10:28.328006+00:00",
+  "vacancy3": "2026-12-31T08:10:28.328006+00:00",
+  "melat_nigussie_16": "2026-12-31T08:10:28.328006+00:00"
  },
  "alerted": {},
  "live": [
@@ -30910,6 +30910,58 @@
    "sc": "Ethiojobshubs",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 444,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Machinist",
+   "em": "BGI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1466,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Machinist",
+   "em": "BGI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 445,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ Fresh Graduates ] Jobs by Ethio telecom | Jobs Opportunity Dec 31 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Networking",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1467,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ Fresh Graduates ] Jobs by Ethio telecom | Jobs Opportunity Dec 31 | 2026",
+   "em": "",
+   "pl": "",
+   "tg": "#Networking",
+   "sc": "Ethiojobshubs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
