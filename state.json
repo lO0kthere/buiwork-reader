@@ -3,10 +3,10 @@
   "etcareersjobs": 3773,
   "ethiojobsofficial": 19524,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110394,
-  "geezjobs_ethiopia": 26879,
+  "freelance_ethio": 110398,
+  "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
-  "Ethiojobs2000": 67160,
+  "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34033,
   "ethio_job_vacancy1": 23137,
   "sera7": 28931,
@@ -19,62 +19,6 @@
   "melat_nigussie_16": 2927
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:00:33.285930+00:00",
-   "tn": "engineer ii",
-   "bn": "job title engineer ii job type on site full time work location addis ababa deadline january 5 2027 description educational qualification a bachelor of science degree in mechanical engineering automotive engineering or an allied discipline conferred by an accredited institution experience 3 years of relevant work experience possess a minimum of one year of professional experience in the insurance sector work location addis ababa the remuneration package is both highly competitive and fully aligne",
-   "ln": [
-    "employment type permanent",
-    "job title engineer ii",
-    "job type on site full time",
-    "required no 1",
-    "standard insurance s c"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T16:10:27.008257+00:00",
-   "tn": "marketing manager",
-   "bn": "job title marketing manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 17 000 etb monthly deadline january 8th 2027 description job description about us grace commerce and trading is a vibrant consulting company offering high value global education services at fair prices online and via b2b job summary lead our digital see the original post for full details grace commerce and trading plc verified company",
-   "ln": [
-    "about us",
-    "applicants needed female",
-    "grace commerce and trading plc",
-    "job description",
-    "job summary",
-    "job title marketing manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:10:27.008257+00:00",
-   "tn": "afriwork freelance ethiopia pinned job title marketing manager job type on site",
-   "bn": "afriwork freelance ethiopia pinned job title marketing manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 17 000 etb monthly deadline january 8th 2027 description job description about us grace commerce",
-   "ln": [],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:10:27.008257+00:00",
-   "tn": "female sales outbound customer service officer",
-   "bn": "job title female sales outbound customer service officer job type on site permanent full time work location addis ababa ethiopia salary compensation 16 000 etb monthly deadline january 4th 2027 description join the seri team female sales outbound customer service officer are you confident in communication are you passionate about sales can you turn a simple conversation into a successful business see the original post for full details seri skill center trading plc verified company",
-   "ln": [
-    "female sales outbound customer service officer",
-    "job title female sales outbound customer service officer",
-    "job type on site permanent full time",
-    "join the seri team",
-    "seri skill center trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T16:10:27.008257+00:00",
    "tn": "supervisor for a supermarket",
@@ -5786,26 +5730,74 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T10:20:23.802828+00:00",
+   "tn": "admin assistant hr",
+   "bn": "job title admin assistant hr job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description applicants must hold a bachelor s degree in human resource management business administration or a related field with a minimum of 5 years of relevant work experience and above specifically in the see the original post for full details",
+   "ln": [
+    "job title admin assistant hr",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T10:20:23.802828+00:00",
+   "tn": "accountant",
+   "bn": "job title accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description applicants must hold a bachelor s degree in accounting accounting finance or a related field with a minimum of 5 years of relevant work experience and above specifically in the construction indus see the original post for full details",
+   "ln": [
+    "job title accountant",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T10:20:23.802828+00:00",
+   "tn": "office engineer",
+   "bn": "job title office engineer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description applicants must hold a bachelor s degree in civil engineering or a related field with 5 years or more of proven experience specifically in the construction industry candidates must demonstrate solid see the original post for full details",
+   "ln": [
+    "job title office engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T10:20:23.802828+00:00",
+   "tn": "senior project manager",
+   "bn": "job title senior project manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description applicants must hold a bachelor s degree in civil engineering construction management or a related field with 7 years or more of proven experience specifically in the construction industry candida see the original post for full details",
+   "ln": [
+    "job title senior project manager",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T10:10:22.518353+00:00",
-  "ethiojobsofficial": "2026-12-31T10:10:22.518353+00:00",
-  "ethreporterjobs": "2026-12-31T10:10:22.518353+00:00",
-  "freelance_ethio": "2026-12-31T10:10:22.518353+00:00",
-  "geezjobs_ethiopia": "2026-12-31T10:10:22.518353+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T10:10:22.518353+00:00",
-  "Ethiojobs2000": "2026-12-31T10:10:22.518353+00:00",
-  "Ethiojobshubs": "2026-12-31T10:10:22.518353+00:00",
-  "ethio_job_vacancy1": "2026-12-31T10:10:22.518353+00:00",
-  "sera7": "2026-12-31T10:10:22.518353+00:00",
-  "vacancyforallethio": "2026-12-31T10:10:22.518353+00:00",
-  "josad_software": "2026-12-31T10:10:22.518353+00:00",
-  "michujobs": "2026-12-31T10:10:22.518353+00:00",
-  "ngojobethiopia": "2026-12-31T10:10:22.518353+00:00",
-  "ngovacancy": "2026-12-31T10:10:22.518353+00:00",
-  "vacancy3": "2026-12-31T10:10:22.518353+00:00",
-  "melat_nigussie_16": "2026-12-31T10:10:22.518353+00:00"
+  "etcareersjobs": "2026-12-31T10:20:23.802828+00:00",
+  "ethiojobsofficial": "2026-12-31T10:20:23.802828+00:00",
+  "ethreporterjobs": "2026-12-31T10:20:23.802828+00:00",
+  "freelance_ethio": "2026-12-31T10:20:23.802828+00:00",
+  "geezjobs_ethiopia": "2026-12-31T10:20:23.802828+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T10:20:23.802828+00:00",
+  "Ethiojobs2000": "2026-12-31T10:20:23.802828+00:00",
+  "Ethiojobshubs": "2026-12-31T10:20:23.802828+00:00",
+  "ethio_job_vacancy1": "2026-12-31T10:20:23.802828+00:00",
+  "sera7": "2026-12-31T10:20:23.802828+00:00",
+  "vacancyforallethio": "2026-12-31T10:20:23.802828+00:00",
+  "josad_software": "2026-12-31T10:20:23.802828+00:00",
+  "michujobs": "2026-12-31T10:20:23.802828+00:00",
+  "ngojobethiopia": "2026-12-31T10:20:23.802828+00:00",
+  "ngovacancy": "2026-12-31T10:20:23.802828+00:00",
+  "vacancy3": "2026-12-31T10:20:23.802828+00:00",
+  "melat_nigussie_16": "2026-12-31T10:20:23.802828+00:00"
  },
  "alerted": {},
  "live": [
@@ -31494,6 +31486,110 @@
    "pl": "",
    "tg": "#PublicHealth #NGO",
    "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1114,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "ADMIN ASSISTANT & HR",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1490,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "ADMIN ASSISTANT & HR",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1115,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "ACCOUNTANT",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1491,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "ACCOUNTANT",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 451,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "OFFICE ENGINEER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1492,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "OFFICE ENGINEER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 201,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "SENIOR PROJECT MANAGER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1493,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "SENIOR PROJECT MANAGER",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
   }
