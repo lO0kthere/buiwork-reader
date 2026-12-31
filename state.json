@@ -1,14 +1,14 @@
 {
  "last_id": {
-  "etcareersjobs": 3772,
-  "ethiojobsofficial": 19513,
+  "etcareersjobs": 3773,
+  "ethiojobsofficial": 19524,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110394,
   "geezjobs_ethiopia": 26879,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67160,
   "Ethiojobshubs": 34033,
-  "ethio_job_vacancy1": 23136,
+  "ethio_job_vacancy1": 23137,
   "sera7": 28931,
   "vacancyforallethio": 14741,
   "josad_software": 5955,
@@ -19,34 +19,6 @@
   "melat_nigussie_16": 2927
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:00:33.285930+00:00",
-   "tn": "junior accountant",
-   "bn": "job title junior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline december 30th 2026 description job title junior finance associate job summary we are seeking detail oriented junior finance associate to support the finance team with routine accounting reporting and administrative tasks the su see the original post for full details sungo solar importplc verified company",
-   "ln": [
-    "job summary",
-    "job title junior accountant",
-    "job title junior finance associate",
-    "job type on site permanent full time",
-    "sungo solar importplc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T16:00:33.285930+00:00",
-   "tn": "expert digital marketing manager",
-   "bn": "job title expert digital marketing manager job type on site permanent full time work location addis ababa ethiopia salary compensation 50 000 etb monthly deadline january 10th 2027 description seri skill center is looking for a senior digital marketing manager we are not looking for someone who simply manages social media pages we are looking for a visionary marketing professional who und see the original post for full details seri skill center trading plc verified company",
-   "ln": [
-    "job title expert digital marketing manager",
-    "job type on site permanent full time",
-    "seri skill center trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T16:00:33.285930+00:00",
    "tn": "engineer ii",
@@ -5789,26 +5761,51 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-31T10:10:22.518353+00:00",
+   "tn": "ethio telecom contact center advisor",
+   "bn": "ethio telecom contact center advisor text fresh graduates are welcome no prior work experience required text qualification ba degree or level v with coc in listed business management economics or accounting fields eligibility graduates from 2022 onward maximum age 27 languages amharic and english plus afan oromo tigrigna or aff somali location addis ababa deadline january 7 2027 apply see details https etcareers com jobs contact center advisor 30cbd435 important applicants can apply for a maximu",
+   "ln": [
+    "eligibility graduates from 2022 onward maximum age 27",
+    "ethio telecom contact center advisor"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T10:10:22.518353+00:00",
+   "tn": "ngo plan international ethiopia vacancy",
+   "bn": "ngo plan international ethiopia vacancy deadline jan 3 2027 plan international ethiopia vacancy for the following job positions position 1 nutrition assistant position 2 logistics assistant position 3 senior tsfp facilitator education ba degree or diploma in supply chain management purchasing supplies business administration accounting public health nursing nutrition midwifery or related fields how to apply online https ethiojobshub com plan international vacancy 8",
+   "ln": [
+    "logistics assistant",
+    "nutrition assistant",
+    "senior tsfp facilitator"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T10:00:29.337972+00:00",
-  "ethiojobsofficial": "2026-12-31T10:00:29.337972+00:00",
-  "ethreporterjobs": "2026-12-31T10:00:29.337972+00:00",
-  "freelance_ethio": "2026-12-31T10:00:29.337972+00:00",
-  "geezjobs_ethiopia": "2026-12-31T10:00:29.337972+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T10:00:29.337972+00:00",
-  "Ethiojobs2000": "2026-12-31T10:00:29.337972+00:00",
-  "Ethiojobshubs": "2026-12-31T10:00:29.337972+00:00",
-  "ethio_job_vacancy1": "2026-12-31T10:00:29.337972+00:00",
-  "sera7": "2026-12-31T10:00:29.337972+00:00",
-  "vacancyforallethio": "2026-12-31T10:00:29.337972+00:00",
-  "josad_software": "2026-12-31T10:00:29.337972+00:00",
-  "michujobs": "2026-12-31T10:00:29.337972+00:00",
-  "ngojobethiopia": "2026-12-31T10:00:29.337972+00:00",
-  "ngovacancy": "2026-12-31T10:00:29.337972+00:00",
-  "vacancy3": "2026-12-31T10:00:29.337972+00:00",
-  "melat_nigussie_16": "2026-12-31T10:00:29.337972+00:00"
+  "etcareersjobs": "2026-12-31T10:10:22.518353+00:00",
+  "ethiojobsofficial": "2026-12-31T10:10:22.518353+00:00",
+  "ethreporterjobs": "2026-12-31T10:10:22.518353+00:00",
+  "freelance_ethio": "2026-12-31T10:10:22.518353+00:00",
+  "geezjobs_ethiopia": "2026-12-31T10:10:22.518353+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T10:10:22.518353+00:00",
+  "Ethiojobs2000": "2026-12-31T10:10:22.518353+00:00",
+  "Ethiojobshubs": "2026-12-31T10:10:22.518353+00:00",
+  "ethio_job_vacancy1": "2026-12-31T10:10:22.518353+00:00",
+  "sera7": "2026-12-31T10:10:22.518353+00:00",
+  "vacancyforallethio": "2026-12-31T10:10:22.518353+00:00",
+  "josad_software": "2026-12-31T10:10:22.518353+00:00",
+  "michujobs": "2026-12-31T10:10:22.518353+00:00",
+  "ngojobethiopia": "2026-12-31T10:10:22.518353+00:00",
+  "ngovacancy": "2026-12-31T10:10:22.518353+00:00",
+  "vacancy3": "2026-12-31T10:10:22.518353+00:00",
+  "melat_nigussie_16": "2026-12-31T10:10:22.518353+00:00"
  },
  "alerted": {},
  "live": [
@@ -31447,6 +31444,58 @@
    "sc": "freelance_ethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 450,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Ethio telecom – Contact Center Advisor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Networking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1488,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Ethio telecom – Contact Center Advisor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Networking #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 200,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[NGO] Plan International Ethiopia vacancy አዲስ የስራ ማስታወቂያ",
+   "em": "[NGO] Plan International Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1489,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "[NGO] Plan International Ethiopia vacancy አዲስ የስራ ማስታወቂያ",
+   "em": "[NGO] Plan International Ethiopia",
+   "pl": "",
+   "tg": "#PublicHealth #NGO",
+   "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
