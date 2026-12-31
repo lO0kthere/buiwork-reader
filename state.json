@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3774,
-  "ethiojobsofficial": 19577,
+  "ethiojobsofficial": 19579,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110422,
   "geezjobs_ethiopia": 26885,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:30:27.671676+00:00",
-   "tn": "marketing events coordinator",
-   "bn": "job title marketing events coordinator job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 5th 2027 description we are looking for an organized well connected and proactive professional to join our marketing team you will support the marketing manager with planning and follow up keep marketing work moving a see the original post for full details rivet trading plc verified company",
-   "ln": [
-    "applicants needed female",
-    "job title marketing events coordinator",
-    "job type on site permanent full time",
-    "rivet trading plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:50:40.378979+00:00",
    "tn": "hr generalist manager supply chain ethiopia on behalf of our client",
@@ -5744,26 +5730,40 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T14:30:22.208159+00:00",
+   "tn": "terms of reference refugee and displaced person rdp inclusion analysis",
+   "bn": "terms of reference refugee and displaced person rdp inclusion analysis at fc africa categories consultancy training location addis ababa deadline jan 25 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements required qualificationsthe consulting firm must demonstrate the following advanced degree in forced migration or refugee studies development studies economics sociology social work public policy public health international development humanitar",
+   "ln": [
+    "at fc africa",
+    "career level senior 5 8 years",
+    "categories consultancy training",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T14:20:21.288272+00:00",
-  "ethiojobsofficial": "2026-12-31T14:20:21.288272+00:00",
-  "ethreporterjobs": "2026-12-31T14:20:21.288272+00:00",
-  "freelance_ethio": "2026-12-31T14:20:21.288272+00:00",
-  "geezjobs_ethiopia": "2026-12-31T14:20:21.288272+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T14:20:21.288272+00:00",
-  "Ethiojobs2000": "2026-12-31T14:20:21.288272+00:00",
-  "Ethiojobshubs": "2026-12-31T14:20:21.288272+00:00",
-  "ethio_job_vacancy1": "2026-12-31T14:20:21.288272+00:00",
-  "sera7": "2026-12-31T14:20:21.288272+00:00",
-  "vacancyforallethio": "2026-12-31T14:20:21.288272+00:00",
-  "josad_software": "2026-12-31T14:20:21.288272+00:00",
-  "michujobs": "2026-12-31T14:20:21.288272+00:00",
-  "ngojobethiopia": "2026-12-31T14:20:21.288272+00:00",
-  "ngovacancy": "2026-12-31T14:20:21.288272+00:00",
-  "vacancy3": "2026-12-31T14:20:21.288272+00:00",
-  "melat_nigussie_16": "2026-12-31T14:20:21.288272+00:00"
+  "etcareersjobs": "2026-12-31T14:30:22.208159+00:00",
+  "ethiojobsofficial": "2026-12-31T14:30:22.208159+00:00",
+  "ethreporterjobs": "2026-12-31T14:30:22.208159+00:00",
+  "freelance_ethio": "2026-12-31T14:30:22.208159+00:00",
+  "geezjobs_ethiopia": "2026-12-31T14:30:22.208159+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T14:30:22.208159+00:00",
+  "Ethiojobs2000": "2026-12-31T14:30:22.208159+00:00",
+  "Ethiojobshubs": "2026-12-31T14:30:22.208159+00:00",
+  "ethio_job_vacancy1": "2026-12-31T14:30:22.208159+00:00",
+  "sera7": "2026-12-31T14:30:22.208159+00:00",
+  "vacancyforallethio": "2026-12-31T14:30:22.208159+00:00",
+  "josad_software": "2026-12-31T14:30:22.208159+00:00",
+  "michujobs": "2026-12-31T14:30:22.208159+00:00",
+  "ngojobethiopia": "2026-12-31T14:30:22.208159+00:00",
+  "ngovacancy": "2026-12-31T14:30:22.208159+00:00",
+  "vacancy3": "2026-12-31T14:30:22.208159+00:00",
+  "melat_nigussie_16": "2026-12-31T14:30:22.208159+00:00"
  },
  "alerted": {},
  "live": [
@@ -32728,6 +32728,32 @@
    "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 205,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Terms of Reference Refugee and Displaced Person/RDP Inclusion Analysis",
+   "em": "FC Africa",
+   "pl": "Addis Ababa",
+   "tg": "#Humanitarian #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1545,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Terms of Reference Refugee and Displaced Person/RDP Inclusion Analysis",
+   "em": "FC Africa",
+   "pl": "Addis Ababa",
+   "tg": "#Humanitarian #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_health"
   }
  ]
 }
