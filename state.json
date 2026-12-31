@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3772,
-  "ethiojobsofficial": 19497,
+  "ethiojobsofficial": 19498,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110387,
-  "geezjobs_ethiopia": 26877,
+  "freelance_ethio": 110391,
+  "geezjobs_ethiopia": 26879,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67160,
   "Ethiojobshubs": 34033,
   "ethio_job_vacancy1": 23136,
-  "sera7": 28923,
-  "vacancyforallethio": 14738,
+  "sera7": 28931,
+  "vacancyforallethio": 14739,
   "josad_software": 5955,
   "michujobs": 8325,
   "ngojobethiopia": 1329,
@@ -19,99 +19,6 @@
   "melat_nigussie_16": 2927
  },
  "posted": [
-  {
-   "t": "2026-12-28T13:50:45.549846+00:00",
-   "tn": "oromia bank job vacancy announcement",
-   "bn": "oromia bank job vacancy announcement position 1 human capital expert education bachelor s degree in human resources management organizational development management business administration business management or related fields of study experience 2 years of relevant experience position 2 digital applications auditor education bachelor s degree in computer science information technology computer engineering or related fields of study experience 4 years of relevant experience position 3 talent att",
-   "ln": [
-    "1 human capital expert",
-    "2 digital applications auditor",
-    "3 talent attraction and onboarding officer",
-    "4 system auditor",
-    "5 district attorney",
-    "general application notes",
-    "place of work addis ababa",
-    "proficiency in afaan oromo is mandatory"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T14:10:20.296390+00:00",
-   "tn": "software sales and marketing executive",
-   "bn": "job title software sales and marketing executive job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description we are looking for a motivated target driven sales marketing executive to promote and sell our software solutions generate new business opportunities and build strong customer relationships the see the original post for full details aquila ict solution verified company",
-   "ln": [
-    "aquila ict solution",
-    "job title software sales and marketing executive",
-    "job type on site permanent full time",
-    "the see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T14:10:20.296390+00:00",
-   "tn": "senior real estate sales executive",
-   "bn": "job title senior real estate sales executive job type on site permanent full time work location addis ababa ethiopia salary compensation 39 500 etb monthly deadline january 14th 2027 description position senior real estate sales executive monthly salary etb 39 500 commission 4 6 key responsibilities develop and execute effective real estate sales strategies identify generate and conver see the original post for full details",
-   "ln": [
-    "commission 4 6",
-    "develop and execute effective real estate sales strategies",
-    "job title senior real estate sales executive",
-    "job type on site permanent full time",
-    "key responsibilities",
-    "senior real estate sales executive"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T14:20:23.180347+00:00",
-   "tn": "pharmaceutical technical manager",
-   "bn": "job title pharmaceutical technical manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 30th 2026 description 1 key responsibilities a pharmaceutical technical management ensure compliance with ethiopian pharmaceutical laws and regulations oversee pharmaceutical importation registration and d see the original post for full details highest technology plc verified company",
-   "ln": [
-    "a pharmaceutical technical management",
-    "ensure compliance with ethiopian pharmaceutical laws and regulations",
-    "highest technology plc",
-    "job title pharmaceutical technical manager",
-    "job type on site permanent full time",
-    "key responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-28T14:20:23.180347+00:00",
-   "tn": "junior assesor",
-   "bn": "0 empire transit plc job vacancy deadline january 3 2027 empire transit plc is a premier customs clearing and freight forwarding agent facilitating the import and export of goods position junior assesor qualification bachelor s degree in management logistics supply chain management business administration or related field fresh graduates encouraged to apply how to apply online https ethiojobshub com empire transit plc vacancy 2026",
-   "ln": [
-    "junior assesor"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T15:10:21.486264+00:00",
-   "tn": "full stack developer",
-   "bn": "job title full stack developer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline december 29th 2026 description frontend development strong knowledge of react js and next js proficiency in typescript and javascript experience building responsive and user friendly interfaces backend development profic see the original post for full details soft valley technology plc verified company",
-   "ln": [
-    "backend development",
-    "frontend development",
-    "job title full stack developer",
-    "job type on site permanent full time",
-    "profic see the original post for full details",
-    "proficiency in typescript and javascript",
-    "soft valley technology plc",
-    "strong knowledge of react js and next js"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-28T15:10:21.486264+00:00",
    "tn": "senior accountant",
@@ -5788,26 +5695,120 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "event ushers and team leaders",
+   "bn": "job title event ushers and team leaders job type on site contractual work location addis ababa ethiopia salary compensation fixed one time deadline january 8th 2027 description job opportunity event ushers team leaders interns be part of an unforgettable event experience are you passionate about events and interested in gaining hands on experience in the event industry see the original post for full details",
+   "ln": [
+    "job opportunity event ushers team leaders interns",
+    "job title event ushers and team leaders",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "photobooth attendant",
+   "bn": "job title photobooth attendant job type on site part time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 19th 2027 description we are hiring photo booth attendant operator clickbooth is seeking a reliable energetic and customer focused individual to take full ownership of our daily photo booth operations if you enjoy wo see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title photobooth attendant",
+    "job type on site part time",
+    "we are hiring photo booth attendant operator"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "stock accountant",
+   "bn": "stock accountant company rainbow plastic and foam industry plc employment fulltime permanent place of work dukem deadline date january 09 2027 9 days left job summary we are seeking a detail oriented and qualified stock accountant to manage inventory accounting maintain accurate stock records and ensure proper control and reconciliation of factory inventory educational requirements bachelor s degree in accounting finance or a related field work experience 5 8 years of relevant experience in stoc",
+   "ln": [
+    "employment fulltime permanent",
+    "job summary",
+    "place of work dukem",
+    "stock accountant"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "ethiopian human rights commission ehrc job vacancy announcement",
+   "bn": "ethiopian human rights commission ehrc job vacancy announcement position 1 human rights officer tj salary 27129 31405 monthly house allowance 12 100 00 transport allowance 4 000 00 qualifications and experience education phd llm ma llb ba in human rights law international law transitional justice governance social sciences or a related field experience 1 years of relevant professional experience for phd 2 years of relevant professional experience for llm ma holder and 4 years of relevant profess",
+   "ln": [
+    "1 human rights officer tj",
+    "2 digital media officer",
+    "3 security escort guard",
+    "computer literate",
+    "knowledge of amharic and english is required",
+    "knowledge of other local languages is advantageous",
+    "place of work head office"
+   ],
+   "ct": [
+    "02319239"
+   ],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "company associated engineering consultants p l c aec",
+   "bn": "job vacancy engineer company associated engineering consultants p l c aec qualification bsc degree in construction technology and management cotm or civil engineering from a recognized university experience minimum 2 years of experience as a contract engineer in road construction projects experience in a consulting company is preferred required skills proficiency in computer skills and project management software excellent written and spoken english strong communication and interpersonal skills ",
+   "ln": [
+    "employment type contract",
+    "excellent written and spoken english",
+    "good teamwork ability",
+    "proficiency in computer skills and project management software",
+    "required skills",
+    "strong communication and interpersonal skills"
+   ],
+   "ct": [
+    "toaecvacancy@gmail.com"
+   ],
+   "src": "sera7",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T09:20:38.769329+00:00",
+   "tn": "hh consulting architects engineering plc external vacancy announcement",
+   "bn": "hh consulting architects engineering plc external vacancy announcement job position 1 secretary job position 2 accountant job position 3 human resources officer job position 4 draftsman job position 5 structural engineer job position 6 civil engineer to apply click here https ethionewjobs com job hh consulting architects engineering plc external vacancy announcement",
+   "ln": [
+    "job position 1 secretary",
+    "job position 2 accountant",
+    "job position 3 human resources officer",
+    "job position 4 draftsman",
+    "job position 5 structural engineer",
+    "job position 6 civil engineer"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T09:00:30.740739+00:00",
-  "ethiojobsofficial": "2026-12-31T09:00:30.740739+00:00",
-  "ethreporterjobs": "2026-12-31T09:00:30.740739+00:00",
-  "freelance_ethio": "2026-12-31T09:00:30.740739+00:00",
-  "geezjobs_ethiopia": "2026-12-31T09:00:30.740739+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T09:00:30.740739+00:00",
-  "Ethiojobs2000": "2026-12-31T09:00:30.740739+00:00",
-  "Ethiojobshubs": "2026-12-31T09:00:30.740739+00:00",
-  "ethio_job_vacancy1": "2026-12-31T09:00:30.740739+00:00",
-  "sera7": "2026-12-31T09:00:30.740739+00:00",
-  "vacancyforallethio": "2026-12-31T09:00:30.740739+00:00",
-  "josad_software": "2026-12-31T09:00:30.740739+00:00",
-  "michujobs": "2026-12-31T09:00:30.740739+00:00",
-  "ngojobethiopia": "2026-12-31T09:00:30.740739+00:00",
-  "ngovacancy": "2026-12-31T09:00:30.740739+00:00",
-  "vacancy3": "2026-12-31T09:00:30.740739+00:00",
-  "melat_nigussie_16": "2026-12-31T09:00:30.740739+00:00"
+  "etcareersjobs": "2026-12-31T09:20:38.769329+00:00",
+  "ethiojobsofficial": "2026-12-31T09:20:38.769329+00:00",
+  "ethreporterjobs": "2026-12-31T09:20:38.769329+00:00",
+  "freelance_ethio": "2026-12-31T09:20:38.769329+00:00",
+  "geezjobs_ethiopia": "2026-12-31T09:20:38.769329+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T09:20:38.769329+00:00",
+  "Ethiojobs2000": "2026-12-31T09:20:38.769329+00:00",
+  "Ethiojobshubs": "2026-12-31T09:20:38.769329+00:00",
+  "ethio_job_vacancy1": "2026-12-31T09:20:38.769329+00:00",
+  "sera7": "2026-12-31T09:20:38.769329+00:00",
+  "vacancyforallethio": "2026-12-31T09:20:38.769329+00:00",
+  "josad_software": "2026-12-31T09:20:38.769329+00:00",
+  "michujobs": "2026-12-31T09:20:38.769329+00:00",
+  "ngojobethiopia": "2026-12-31T09:20:38.769329+00:00",
+  "ngovacancy": "2026-12-31T09:20:38.769329+00:00",
+  "vacancy3": "2026-12-31T09:20:38.769329+00:00",
+  "melat_nigussie_16": "2026-12-31T09:20:38.769329+00:00"
  },
  "alerted": {},
  "live": [
@@ -31186,6 +31187,136 @@
    "sc": "geezjobs_ethiopia",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1111,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Event Ushers and Team Leaders",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1477,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Event Ushers and Team Leaders",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 172,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "Photobooth Attendant",
+   "em": "ClickBooth",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1478,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "Photobooth Attendant",
+   "em": "ClickBooth",
+   "pl": "Addis Ababa",
+   "tg": "#Production #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1112,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Stock Accountant",
+   "em": "Rainbow Plastic And Foam Industry Plc",
+   "pl": "Dukem",
+   "tg": "#Accounting #Other",
+   "sc": "geezjobs_ethiopia",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1479,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Stock Accountant",
+   "em": "Rainbow Plastic And Foam Industry Plc",
+   "pl": "Dukem",
+   "tg": "#Accounting #Other",
+   "sc": "geezjobs_ethiopia",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1113,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Ethiopian Human Rights Commission (EHRC) Job Vacancy Announcement.",
+   "em": "Ethiopian Human Rights Commission (EHRC)",
+   "pl": "Head Office",
+   "tg": "#HR #Other",
+   "sc": "sera7",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1480,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Ethiopian Human Rights Commission (EHRC) Job Vacancy Announcement.",
+   "em": "Ethiopian Human Rights Commission (EHRC)",
+   "pl": "Head Office",
+   "tg": "#HR #Other",
+   "sc": "sera7",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 446,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Company: Associated Engineering Consultants P.L.C (AEC)",
+   "em": "Associated Engineering Consultants P.L.C (AEC)",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "sera7",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1481,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Company: Associated Engineering Consultants P.L.C (AEC)",
+   "em": "Associated Engineering Consultants P.L.C (AEC)",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "sera7",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
