@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3773,
-  "ethiojobsofficial": 19534,
+  "ethiojobsofficial": 19543,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110402,
-  "geezjobs_ethiopia": 26880,
+  "geezjobs_ethiopia": 26881,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34042,
   "ethio_job_vacancy1": 23138,
   "sera7": 28931,
-  "vacancyforallethio": 14741,
+  "vacancyforallethio": 14742,
   "josad_software": 5956,
   "michujobs": 8325,
   "ngojobethiopia": 1329,
@@ -19,58 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T19:40:26.869212+00:00",
-   "tn": "finance operations manager",
-   "bn": "job title finance operations manager job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline december 29th 2026 description on behalf of our partner company tala wellness a newly established premium moroccan wellness service provider joshabel business solutions is looking to recruit a competent and responsible finance see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title finance operations manager",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-28T20:10:28.662375+00:00",
-   "tn": "project manager",
-   "bn": "job title project manager job type hybrid permanent full time work location addis ababa ethiopia salary compensation 30 000 etb monthly deadline january 15th 2027 description the role gebeya stars connects businesses with ethiopian tiktok creators we measure which creators are really being watched match them with businesses and run the campaign videos posting ads an see the original post for full details",
-   "ln": [
-    "job title project manager",
-    "job type hybrid permanent full time",
-    "the role"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-29T04:10:20.723180+00:00",
-   "tn": "ethio telecom job vacancy",
-   "bn": "ethio telecom job vacancy position 1 sales representative education ba degree or level v with coc in marketing management business administration business management management economics or accounting experience not required mandatory requirements level v coc graduated no earlier than 2022 g c age 25 or younger position 2 field operation technician fixed network division education bsc degree or level v with coc in electrical engineering computer engineering electronics and communications technol",
-   "ln": [
-    "1 sales representative",
-    "2 field operation technician fixed network division",
-    "3 field operation technician wireless network infrastructure",
-    "graduation year not before 2022 g c",
-    "level v coc mandatory"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T05:10:27.779923+00:00",
-   "tn": "junior sales engineer elevator and escalator",
-   "bn": "0 sintec ethiopia job vacancy deadline jan 8 2027 sintec ethiopia invites interested and competent applicants for the vacant positions position junior sales engineer elevator and escalator qualification bsc degree in mechanical engineering or related fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com sintec ethiopia vacancy",
-   "ln": [
-    "junior sales engineer elevator and escalator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T06:10:23.970822+00:00",
    "tn": "senior training expert",
@@ -5768,26 +5716,102 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T12:00:29.838803+00:00",
+   "tn": "assistant manager",
+   "bn": "assistant manager at glorious plc categories business administration management location addis ababa deadline jan 13 2027 career level mid level 3 5 years number of people required 1 requirements qualification ba degree in business administration management or a related field experience minimum 3 5 years in office administration executive support or a similar management role",
+   "ln": [
+    "assistant manager",
+    "at glorious plc",
+    "career level mid level 3 5 years",
+    "categories business administration management",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T12:00:29.838803+00:00",
+   "tn": "sales head",
+   "bn": "sales head at glorious plc categories business administration sales marketing location addis ababa deadline jan 13 2027 career level senior 5 8 years number of people required 1 requirements qualification ba ma in marketing business administration or related field experience minimum 5 years in sales with 2 years in a leadership role",
+   "ln": [
+    "at glorious plc",
+    "career level senior 5 8 years",
+    "categories business administration sales marketing",
+    "number of people required 1",
+    "sales head"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T12:00:29.838803+00:00",
+   "tn": "accountant",
+   "bn": "accountant at nazo plc categories accounting finance economics location addis ababa deadline jan 08 2027 career level junior level 1 3 years number of people required 1 requirements qualifications education degree",
+   "ln": [
+    "at nazo plc",
+    "career level junior level 1 3 years",
+    "categories accounting finance economics",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T12:00:29.838803+00:00",
+   "tn": "company yonab construction grade 1",
+   "bn": "vacancy announcement company yonab construction grade 1 location addis ababa head office project sites deadline january 8 2027 tahsas 30 2019 e c 10 working days yonab construction invites qualified and experienced applicants to apply for the following 22 open positions 56 vacancies office engineer 02 office engineering head 02 safety engineer 02 equipment maintenance engineer 02 building administration head 01 senior office secretary 02 stock accountant 02 senior accountant 03 finance team lead",
+   "ln": [
+    "asphalt plant decantor operator 04",
+    "auto electrician 04",
+    "building administration head 01",
+    "cleaner 02",
+    "drill rig operator 01",
+    "equipment maintenance engineer 02",
+    "excavator operator 06",
+    "finance team leader 01",
+    "fixed asset administrator controller 02",
+    "junior store keeper 0 yrs exp 03",
+    "light vehicles driver 10",
+    "messenger 0 yrs exp 02",
+    "office engineer 02",
+    "office engineering head 02",
+    "record officer 02",
+    "safety engineer 02",
+    "senior accountant 03",
+    "senior office secretary 02",
+    "senior store keeper 02",
+    "stationery concrete pump operator 01",
+    "stock accountant 02",
+    "workshop foreman inspector 02"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T11:50:19.056516+00:00",
-  "ethiojobsofficial": "2026-12-31T11:50:19.056516+00:00",
-  "ethreporterjobs": "2026-12-31T11:50:19.056516+00:00",
-  "freelance_ethio": "2026-12-31T11:50:19.056516+00:00",
-  "geezjobs_ethiopia": "2026-12-31T11:50:19.056516+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T11:50:19.056516+00:00",
-  "Ethiojobs2000": "2026-12-31T11:50:19.056516+00:00",
-  "Ethiojobshubs": "2026-12-31T11:50:19.056516+00:00",
-  "ethio_job_vacancy1": "2026-12-31T11:50:19.056516+00:00",
-  "sera7": "2026-12-31T11:50:19.056516+00:00",
-  "vacancyforallethio": "2026-12-31T11:50:19.056516+00:00",
-  "josad_software": "2026-12-31T11:50:19.056516+00:00",
-  "michujobs": "2026-12-31T11:50:19.056516+00:00",
-  "ngojobethiopia": "2026-12-31T11:50:19.056516+00:00",
-  "ngovacancy": "2026-12-31T11:50:19.056516+00:00",
-  "vacancy3": "2026-12-31T11:50:19.056516+00:00",
-  "melat_nigussie_16": "2026-12-31T11:50:19.056516+00:00"
+  "etcareersjobs": "2026-12-31T12:00:29.838803+00:00",
+  "ethiojobsofficial": "2026-12-31T12:00:29.838803+00:00",
+  "ethreporterjobs": "2026-12-31T12:00:29.838803+00:00",
+  "freelance_ethio": "2026-12-31T12:00:29.838803+00:00",
+  "geezjobs_ethiopia": "2026-12-31T12:00:29.838803+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T12:00:29.838803+00:00",
+  "Ethiojobs2000": "2026-12-31T12:00:29.838803+00:00",
+  "Ethiojobshubs": "2026-12-31T12:00:29.838803+00:00",
+  "ethio_job_vacancy1": "2026-12-31T12:00:29.838803+00:00",
+  "sera7": "2026-12-31T12:00:29.838803+00:00",
+  "vacancyforallethio": "2026-12-31T12:00:29.838803+00:00",
+  "josad_software": "2026-12-31T12:00:29.838803+00:00",
+  "michujobs": "2026-12-31T12:00:29.838803+00:00",
+  "ngojobethiopia": "2026-12-31T12:00:29.838803+00:00",
+  "ngovacancy": "2026-12-31T12:00:29.838803+00:00",
+  "vacancy3": "2026-12-31T12:00:29.838803+00:00",
+  "melat_nigussie_16": "2026-12-31T12:00:29.838803+00:00"
  },
  "alerted": {},
  "live": [
@@ -31894,6 +31918,110 @@
    "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1125,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Assistant Manager",
+   "em": "Glorious PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1510,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Assistant Manager",
+   "em": "Glorious PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1126,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Head",
+   "em": "Glorious PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1511,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Head",
+   "em": "Glorious PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1127,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Accountant",
+   "em": "Nazo PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1512,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Accountant",
+   "em": "Nazo PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 179,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Company: YONAB Construction (Grade 1)",
+   "em": "YONAB Construction (Grade 1)",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #Engineering #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1513,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Company: YONAB Construction (Grade 1)",
+   "em": "YONAB Construction (Grade 1)",
+   "pl": "Addis Ababa",
+   "tg": "#Construction #Engineering #AddisAbaba",
+   "sc": "vacancyforallethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
   }
  ]
 }
