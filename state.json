@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34044,
-  "ethio_job_vacancy1": 23140,
+  "ethio_job_vacancy1": 23141,
   "sera7": 28931,
   "vacancyforallethio": 14743,
   "josad_software": 5957,
@@ -19,23 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T07:50:40.378979+00:00",
-   "tn": "preschool educator 3 4 years",
-   "bn": "job title preschool educator 3 4 years job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 15th 2027 description kidtopia international daycare preschool preschool teacher ages 3 4 we are looking for a creative energetic and passionate preschool teacher who loves working with young children requirements see the original post for full details kidtopia international daycare and preschool verified company",
-   "ln": [
-    "applicants needed female",
-    "job title preschool educator 3 4 years",
-    "job type on site permanent full time",
-    "kidtopia international daycare and preschool",
-    "kidtopia international daycare preschool",
-    "preschool teacher ages 3 4",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T07:50:40.378979+00:00",
    "tn": "junior sales",
@@ -5754,26 +5737,41 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-31T15:10:27.349727+00:00",
+   "tn": "glorious plc new job vacancy",
+   "bn": "glorious plc new job vacancy deadline january 13 2027 glorious plc invites qualified applicants for the following job positions position 1 import officer position 2 wholesale officer position 3 warehouse store head position 4 assistant manager position 5 sales head how to apply https ethiojobshub com glorious plc job vacancy 2027",
+   "ln": [
+    "assistant manager",
+    "import officer",
+    "sales head",
+    "warehouse store head",
+    "wholesale officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T15:00:25.142293+00:00",
-  "ethiojobsofficial": "2026-12-31T15:00:25.142293+00:00",
-  "ethreporterjobs": "2026-12-31T15:00:25.142293+00:00",
-  "freelance_ethio": "2026-12-31T15:00:25.142293+00:00",
-  "geezjobs_ethiopia": "2026-12-31T15:00:25.142293+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T15:00:25.142293+00:00",
-  "Ethiojobs2000": "2026-12-31T15:00:25.142293+00:00",
-  "Ethiojobshubs": "2026-12-31T15:00:25.142293+00:00",
-  "ethio_job_vacancy1": "2026-12-31T15:00:25.142293+00:00",
-  "sera7": "2026-12-31T15:00:25.142293+00:00",
-  "vacancyforallethio": "2026-12-31T15:00:25.142293+00:00",
-  "josad_software": "2026-12-31T15:00:25.142293+00:00",
-  "michujobs": "2026-12-31T15:00:25.142293+00:00",
-  "ngojobethiopia": "2026-12-31T15:00:25.142293+00:00",
-  "ngovacancy": "2026-12-31T15:00:25.142293+00:00",
-  "vacancy3": "2026-12-31T15:00:25.142293+00:00",
-  "melat_nigussie_16": "2026-12-31T15:00:25.142293+00:00"
+  "etcareersjobs": "2026-12-31T15:10:27.349727+00:00",
+  "ethiojobsofficial": "2026-12-31T15:10:27.349727+00:00",
+  "ethreporterjobs": "2026-12-31T15:10:27.349727+00:00",
+  "freelance_ethio": "2026-12-31T15:10:27.349727+00:00",
+  "geezjobs_ethiopia": "2026-12-31T15:10:27.349727+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T15:10:27.349727+00:00",
+  "Ethiojobs2000": "2026-12-31T15:10:27.349727+00:00",
+  "Ethiojobshubs": "2026-12-31T15:10:27.349727+00:00",
+  "ethio_job_vacancy1": "2026-12-31T15:10:27.349727+00:00",
+  "sera7": "2026-12-31T15:10:27.349727+00:00",
+  "vacancyforallethio": "2026-12-31T15:10:27.349727+00:00",
+  "josad_software": "2026-12-31T15:10:27.349727+00:00",
+  "michujobs": "2026-12-31T15:10:27.349727+00:00",
+  "ngojobethiopia": "2026-12-31T15:10:27.349727+00:00",
+  "ngovacancy": "2026-12-31T15:10:27.349727+00:00",
+  "vacancy3": "2026-12-31T15:10:27.349727+00:00",
+  "melat_nigussie_16": "2026-12-31T15:10:27.349727+00:00"
  },
  "alerted": {},
  "live": [
@@ -32840,6 +32838,32 @@
    "pl": "Addis Ababa",
    "tg": "#Cleaning #AddisAbaba",
    "sc": "geezjobs_ethiopia",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 183,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Glorious PLC New Job Vacancy",
+   "em": "Glorious PLC",
+   "pl": "",
+   "tg": "#Warehouse",
+   "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1550,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Glorious PLC New Job Vacancy",
+   "em": "Glorious PLC",
+   "pl": "",
+   "tg": "#Warehouse",
+   "sc": "ethio_job_vacancy1",
    "pd": "31 Dec 2026",
    "f": "@buiwork_skilled"
   }
