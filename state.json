@@ -1,17 +1,17 @@
 {
  "last_id": {
   "etcareersjobs": 3774,
-  "ethiojobsofficial": 19569,
+  "ethiojobsofficial": 19570,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110413,
-  "geezjobs_ethiopia": 26884,
+  "freelance_ethio": 110418,
+  "geezjobs_ethiopia": 26885,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34044,
   "ethio_job_vacancy1": 23139,
   "sera7": 28931,
   "vacancyforallethio": 14742,
-  "josad_software": 5956,
+  "josad_software": 5957,
   "michujobs": 8325,
   "ngojobethiopia": 1329,
   "ngovacancy": 28,
@@ -19,81 +19,6 @@
   "melat_nigussie_16": 2929
  },
  "posted": [
-  {
-   "t": "2026-12-29T06:50:21.728329+00:00",
-   "tn": "new jobs by global bank ethiopia jobs opportunity dec 29 2026",
-   "bn": "new jobs by global bank ethiopia jobs opportunity dec 29 2026 1 job title director legal expert 2 job title director consultant security exchange investment bank subsidiary business 3 job title branch manager i 4 principal credit information monitoring officer 5 senior credit information monitoring officer 6 credit information monitoring officer how to apply https elelanjobs com job global bank ethiopia jobs opportunity dec 29 2026 application deadline january 1 2027",
-   "ln": [
-    "credit information monitoring officer",
-    "job title branch manager i",
-    "job title director legal expert",
-    "principal credit information monitoring officer",
-    "senior credit information monitoring officer"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "zonal coordinator",
-   "bn": "zonal coordinator at development expertise center dec categories agriculture economics naturalsciences location bonga deadline jan 07 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experienceeducationbachelor s or master s degree in agribusiness agricultural economics agricultural marketing livestock agriculture or a related field experienceat least 5 years in agricultural value chain or agribusiness development including practical work with rural ",
-   "ln": [
-    "at development expertise center dec",
-    "career level senior 5 8 years",
-    "categories agriculture economics naturalsciences",
-    "number of people required 1",
-    "zonal coordinator"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "monitoring evaluation and learning meal officer",
-   "bn": "monitoring evaluation and learning meal officer at development expertise center dec categories it computerscience softwareengineering socialsciences communityservice location bonga deadline jan 07 2027 career level mid level 3 5 years number of people required 1 requirements requiredmsc bsc in monitoring and evaluation statistics economics development studies social sciences information technology or a related field with at least 5 years of relevant meal experience or a master s degree with at l",
-   "ln": [
-    "at development expertise center dec",
-    "career level mid level 3 5 years",
-    "categories it computerscience softwareengineering socialsciences communityservice",
-    "monitoring evaluation and learning meal officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "internal auditor",
-   "bn": "internal auditor at sungo solar import plc categories accounting finance location addis ababa deadline jan 29 2027 career level mid level 3 5 years number of people required 3 requirements requirements minimum of 4 years of relevant work experience in internal auditing experience working in audit firms institutions is highly preferred",
-   "ln": [
-    "at sungo solar import plc",
-    "career level mid level 3 5 years",
-    "categories accounting finance",
-    "internal auditor",
-    "number of people required 3"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T07:10:21.786541+00:00",
-   "tn": "solar power sales officer",
-   "bn": "solar power sales officer at sungo solar import plc categories sales marketing location addis ababa deadline jan 29 2027 career level mid level 3 5 years number of people required 10 requirements requirements minimum of 3 years of proven work experience in solar energy sales previous work experience in a solar energy company is mandatory",
-   "ln": [
-    "at sungo solar import plc",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "number of people required 10",
-    "solar power sales officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T07:10:21.786541+00:00",
    "tn": "sales representatives",
@@ -5759,26 +5684,93 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T13:50:25.153418+00:00",
+   "tn": "procurement officer",
+   "bn": "job title procurement officer job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 10th 2027 description description socity trading plc is a growing commercial company focused on efficient supply operations and reliable product sourcing we are seeking a proactive trustworthy and detail oriented procur see the original post for full details socity communications and marketing verified company",
+   "ln": [
+    "applicants needed male",
+    "job title procurement officer",
+    "job type on site permanent full time",
+    "socity communications and marketing"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T13:50:25.153418+00:00",
+   "tn": "senior site engineer",
+   "bn": "job title senior site engineer job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 24th 2027 description create a detailed construction takeoff schedule and a work breakdown structure that assigns tasks deadlines and resources to the project team members and subcontractors monitor and c see the original post for full details benmcon construction verified company",
+   "ln": [
+    "applicants needed male",
+    "benmcon construction",
+    "job title senior site engineer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T13:50:25.153418+00:00",
+   "tn": "hr and legal officer",
+   "bn": "job title hr and legal officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 3rd 2027 description contract drafting review draft review and verify the legality of all business employment supplier client and subcontractor agreements legal advisory provide timely legal counse see the original post for full details besufikad solomon gc verified company",
+   "ln": [
+    "besufikad solomon gc",
+    "job title hr and legal officer",
+    "job type hybrid permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T13:50:25.153418+00:00",
+   "tn": "water tretment engener",
+   "bn": "job title water tretment engener job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 14th 2027 description company moresafe water solutions qualification bsc in hydraulic engineering chemical engineering or a related engineering field responsibilities water treatment project handling and site supervis see the original post for full details moresafe ethiopia electrical equpment import verified company",
+   "ln": [
+    "job title water tretment engener",
+    "job type on site permanent full time",
+    "moresafe ethiopia electrical equpment import"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T13:50:25.153418+00:00",
+   "tn": "software developer",
+   "bn": "software developer company moresafe ethiopia electrical equpment import deadline jan 15 2027 salary monthly job type full time company moresafe water solutions qualification bsc in software engineering computer science or a related field responsibilities software development and database management business process automation development and maintenance of internal digital systems requirements female candidates more than 6 months of work experience in any field st freelance ethio software develo",
+   "ln": [
+    "freelance ethio software developer josad tech jobs",
+    "job type full time",
+    "software developer"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T13:40:45.205714+00:00",
-  "ethiojobsofficial": "2026-12-31T13:40:45.205714+00:00",
-  "ethreporterjobs": "2026-12-31T13:40:45.205714+00:00",
-  "freelance_ethio": "2026-12-31T13:40:45.205714+00:00",
-  "geezjobs_ethiopia": "2026-12-31T13:40:45.205714+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T13:40:45.205714+00:00",
-  "Ethiojobs2000": "2026-12-31T13:40:45.205714+00:00",
-  "Ethiojobshubs": "2026-12-31T13:40:45.205714+00:00",
-  "ethio_job_vacancy1": "2026-12-31T13:40:45.205714+00:00",
-  "sera7": "2026-12-31T13:40:45.205714+00:00",
-  "vacancyforallethio": "2026-12-31T13:40:45.205714+00:00",
-  "josad_software": "2026-12-31T13:40:45.205714+00:00",
-  "michujobs": "2026-12-31T13:40:45.205714+00:00",
-  "ngojobethiopia": "2026-12-31T13:40:45.205714+00:00",
-  "ngovacancy": "2026-12-31T13:40:45.205714+00:00",
-  "vacancy3": "2026-12-31T13:40:45.205714+00:00",
-  "melat_nigussie_16": "2026-12-31T13:40:45.205714+00:00"
+  "etcareersjobs": "2026-12-31T13:50:25.153418+00:00",
+  "ethiojobsofficial": "2026-12-31T13:50:25.153418+00:00",
+  "ethreporterjobs": "2026-12-31T13:50:25.153418+00:00",
+  "freelance_ethio": "2026-12-31T13:50:25.153418+00:00",
+  "geezjobs_ethiopia": "2026-12-31T13:50:25.153418+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T13:50:25.153418+00:00",
+  "Ethiojobs2000": "2026-12-31T13:50:25.153418+00:00",
+  "Ethiojobshubs": "2026-12-31T13:50:25.153418+00:00",
+  "ethio_job_vacancy1": "2026-12-31T13:50:25.153418+00:00",
+  "sera7": "2026-12-31T13:50:25.153418+00:00",
+  "vacancyforallethio": "2026-12-31T13:50:25.153418+00:00",
+  "josad_software": "2026-12-31T13:50:25.153418+00:00",
+  "michujobs": "2026-12-31T13:50:25.153418+00:00",
+  "ngojobethiopia": "2026-12-31T13:50:25.153418+00:00",
+  "ngovacancy": "2026-12-31T13:50:25.153418+00:00",
+  "vacancy3": "2026-12-31T13:50:25.153418+00:00",
+  "melat_nigussie_16": "2026-12-31T13:50:25.153418+00:00"
  },
  "alerted": {},
  "live": [
@@ -32483,6 +32475,136 @@
    "sc": "freelance_ethio",
    "pd": "31 Dec 2026",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1137,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Procurement Officer",
+   "em": "Socity Communications and Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1533,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Procurement Officer",
+   "em": "Socity Communications and Marketing",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 461,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Senior site Engineer",
+   "em": "Benmcon construction",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1534,
+   "k": "text",
+   "dl": "2027-01-24",
+   "ti": "Senior site Engineer",
+   "em": "Benmcon construction",
+   "pl": "Addis Ababa",
+   "tg": "#Civil #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1138,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "HR and legal officer",
+   "em": "Besufikad Solomon GC",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1535,
+   "k": "text",
+   "dl": "2027-01-03",
+   "ti": "HR and legal officer",
+   "em": "Besufikad Solomon GC",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 462,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "WATER TRETMENT ENGENER",
+   "em": "MoreSafe Water Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1536,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "WATER TRETMENT ENGENER",
+   "em": "MoreSafe Water Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 463,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "SOFTWARE DEVELOPER",
+   "em": "MORESAFE ETHIOPIA ELECTRICAL EQUPMENT IMPORT",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1537,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "SOFTWARE DEVELOPER",
+   "em": "MORESAFE ETHIOPIA ELECTRICAL EQUPMENT IMPORT",
+   "pl": "",
+   "tg": "#Software",
+   "sc": "josad_software",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
   }
  ]
 }
