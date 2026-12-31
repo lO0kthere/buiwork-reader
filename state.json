@@ -3,15 +3,15 @@
   "etcareersjobs": 3773,
   "ethiojobsofficial": 19525,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110399,
+  "freelance_ethio": 110402,
   "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
-  "Ethiojobshubs": 34040,
+  "Ethiojobshubs": 34042,
   "ethio_job_vacancy1": 23137,
   "sera7": 28931,
   "vacancyforallethio": 14741,
-  "josad_software": 5955,
+  "josad_software": 5956,
   "michujobs": 8325,
   "ngojobethiopia": 1329,
   "ngovacancy": 28,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:50:26.805931+00:00",
-   "tn": "external vacancy announcement",
-   "bn": "external vacancy announcement engineering corporation of oromia would like to invite qualified and competent professionals on the following positions 1 resident engineer re 01 deadline december 29 2026 positions detail and to apply visit eco corporate careers website https careers ecoet org",
-   "ln": [
-    "resident engineer re 01"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T17:10:25.948615+00:00",
-   "tn": "united nations uneca finance assistant g 6",
-   "bn": "united nations uneca finance assistant g 6 the united nations economic commission for africa is recruiting a finance assistant to support accounting financial management budgeting and loan administration location addis ababa experience 7 years 5 years with a first level university degree or higher education high school diploma or equivalent deadline january 26 2027 apply see details https etcareers com jobs finance assistant g 6 c705e1fe",
-   "ln": [
-    "united nations uneca finance assistant g 6"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-28T17:10:25.948615+00:00",
-   "tn": "",
-   "bn": "deadline 2027 01 04 coca cola excited to invite qualified candidates who are prepared to work with passion position 1 people and culture specialist position 2 packaging engineer position 3 cooler technician how to apply online https ethiojobshub com coca cola beverages africa vacancy 10",
-   "ln": [
-    "cooler technician",
-    "packaging engineer",
-    "people and culture specialist"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T17:50:22.516938+00:00",
-   "tn": "new jobs by ahadu bank jobs opportunity dec 28 2026",
-   "bn": "new jobs by ahadu bank jobs opportunity dec 28 2026 education requirements ma or ba in accounting economics management business administration banking finance or related fields how to apply https elelanjobs com job ahadu bank jobs opportunity dec 28 2026 deadline january 3th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T18:10:26.629081+00:00",
    "tn": "digital marketing manager",
@@ -5758,26 +5714,80 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-31T11:20:27.823581+00:00",
+   "tn": "outdoor sales officer",
+   "bn": "job title outdoor sales officer job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 10th 2027 description job title outdoor sales officer company dubai furniture ethiopia location addis ababa ethiopia employment type full time compensation attractive base salary high per sale commission about us see the original post for full details",
+   "ln": [
+    "about us see the original post for full details",
+    "employment type full time",
+    "job title outdoor sales officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:20:27.823581+00:00",
+   "tn": "ai website developer",
+   "bn": "job title ai website developer job type hybrid freelance work location addis ababa ethiopia salary compensation fixed one time deadline january 6th 2027 description responsibilities design and develop professional responsive websites use ai tools to accelerate website development build and maintain web applications integrate apis databases and third see the original post for full details",
+   "ln": [
+    "build and maintain web applications",
+    "design and develop professional responsive websites",
+    "job title ai website developer",
+    "job type hybrid freelance",
+    "use ai tools to accelerate website development"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T11:20:27.823581+00:00",
+   "tn": "sales",
+   "bn": "job title sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description ob title sales executive sales representative company deals to addis printing packaging location addis ababa ethiopia employment type full time about us deals to addis is a fast growing pri see the original post for full details deals to addis trading plc verified company",
+   "ln": [
+    "about us",
+    "deals to addis trading plc",
+    "employment type full time",
+    "job title sales",
+    "job type on site permanent full time",
+    "ob title sales executive sales representative"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:20:27.823581+00:00",
+   "tn": "new jobs by enat bank jobs opportunity dec 31 2026",
+   "bn": "new jobs by enat bank jobs opportunity dec 31 2026 banking finance accounting business administration economics management and any other related fields how to apply https elelanjobs com job branch manager grade c deadline january 07 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T11:10:41.211522+00:00",
-  "ethiojobsofficial": "2026-12-31T11:10:41.211522+00:00",
-  "ethreporterjobs": "2026-12-31T11:10:41.211522+00:00",
-  "freelance_ethio": "2026-12-31T11:10:41.211522+00:00",
-  "geezjobs_ethiopia": "2026-12-31T11:10:41.211522+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T11:10:41.211522+00:00",
-  "Ethiojobs2000": "2026-12-31T11:10:41.211522+00:00",
-  "Ethiojobshubs": "2026-12-31T11:10:41.211522+00:00",
-  "ethio_job_vacancy1": "2026-12-31T11:00:31.483920+00:00",
-  "sera7": "2026-12-31T11:00:31.483920+00:00",
-  "vacancyforallethio": "2026-12-31T11:00:31.483920+00:00",
-  "josad_software": "2026-12-31T11:00:31.483920+00:00",
-  "michujobs": "2026-12-31T11:00:31.483920+00:00",
-  "ngojobethiopia": "2026-12-31T11:00:31.483920+00:00",
-  "ngovacancy": "2026-12-31T11:00:31.483920+00:00",
-  "vacancy3": "2026-12-31T11:00:31.483920+00:00",
-  "melat_nigussie_16": "2026-12-31T11:00:31.483920+00:00"
+  "etcareersjobs": "2026-12-31T11:20:27.823581+00:00",
+  "ethiojobsofficial": "2026-12-31T11:20:27.823581+00:00",
+  "ethreporterjobs": "2026-12-31T11:20:27.823581+00:00",
+  "freelance_ethio": "2026-12-31T11:20:27.823581+00:00",
+  "geezjobs_ethiopia": "2026-12-31T11:20:27.823581+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T11:20:27.823581+00:00",
+  "Ethiojobs2000": "2026-12-31T11:20:27.823581+00:00",
+  "Ethiojobshubs": "2026-12-31T11:20:27.823581+00:00",
+  "ethio_job_vacancy1": "2026-12-31T11:20:27.823581+00:00",
+  "sera7": "2026-12-31T11:20:27.823581+00:00",
+  "vacancyforallethio": "2026-12-31T11:20:27.823581+00:00",
+  "josad_software": "2026-12-31T11:20:27.823581+00:00",
+  "michujobs": "2026-12-31T11:20:27.823581+00:00",
+  "ngojobethiopia": "2026-12-31T11:20:27.823581+00:00",
+  "ngovacancy": "2026-12-31T11:20:27.823581+00:00",
+  "vacancy3": "2026-12-31T11:20:27.823581+00:00",
+  "melat_nigussie_16": "2026-12-31T11:20:27.823581+00:00"
  },
  "alerted": {},
  "live": [
@@ -31650,6 +31660,84 @@
    "sc": "Ethiojobshubs",
    "pd": "31 Dec 2026",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1119,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Outdoor Sales Officer",
+   "em": "Dubai Furniture Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1500,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Outdoor Sales Officer",
+   "em": "Dubai Furniture Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 452,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "AI Website Developer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1501,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "AI Website Developer",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1120,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "sales",
+   "em": "Deals to Addis (Printing & Packaging)",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1502,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "sales",
+   "em": "Deals to Addis (Printing & Packaging)",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
