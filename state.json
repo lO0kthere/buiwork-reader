@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3773,
-  "ethiojobsofficial": 19532,
+  "ethiojobsofficial": 19533,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110402,
   "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
   "Ethiojobshubs": 34042,
-  "ethio_job_vacancy1": 23137,
+  "ethio_job_vacancy1": 23138,
   "sera7": 28931,
   "vacancyforallethio": 14741,
   "josad_software": 5956,
@@ -19,38 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T18:10:26.629081+00:00",
-   "tn": "yasu software development plc vacancy",
-   "bn": "yasu software development plc vacancy deadline january 7 2027 the company is looking for qualified candidates for the following positions position 1 junior seller acquisition officer bachelor s degree in sales and marketing management communication business management or a related field 0 6 months experience working in customer service or sales preferably with a proven success role position 2 junior driver acquisition officer education bachelor s degree in business administ logistics marketing c",
-   "ln": [
-    "junior driver acquisition officer",
-    "junior seller acquisition officer"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-28T18:10:26.629081+00:00",
-   "tn": "dashen bank job vacancy announcement",
-   "bn": "dashen bank job vacancy announcement position 1 branch business manager i job summary the branch business manager is primarily responsible to leading branch level growth and excellence by driving customer acquisition sales performance and market expansion the role holder is responsible for effectively mobilizing and deploying resources and implementing strategic initiatives that align with the bank s business goals experience minimum of seven 7 years relevant experience out of which one 1 year i",
-   "ln": [
-    "1 branch business manager i",
-    "2 senior corporate business relationship manager institutional banking",
-    "3 branch business relationship officer",
-    "4 system development engineer i",
-    "banking operations",
-    "job summary",
-    "management or any other equivalent fields",
-    "place of work branches under addis ababa city",
-    "place of work branches under shire area",
-    "place of work head office addis ababa"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T18:50:25.608396+00:00",
    "tn": "entry level sales",
@@ -5771,26 +5739,54 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "skilled"
+  },
+  {
+   "t": "2026-12-31T11:40:21.539481+00:00",
+   "tn": "finished goods storekeeper",
+   "bn": "finished goods storekeeper at ethio asian industries s c categories management purchasing procurement location addis ababa deadline jan 31 2027 career level mid level 3 5 years number of people required 1 requirements qualification skills requireddiploma tvet level 4 management procurement purchasing experience 4 years required skills competenciescommunication inventory controlregulatory compliancesafety procedure andcomputer software for data processing",
+   "ln": [
+    "at ethio asian industries s c",
+    "career level mid level 3 5 years",
+    "categories management purchasing procurement",
+    "finished goods storekeeper",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:40:21.539481+00:00",
+   "tn": "0 new paradigm consulting vacancy",
+   "bn": "0 new paradigm consulting vacancy deadline jan 30 2027 new paradigm consulting would like to invite competent applicants for the following vacant position position 1 administration human resources position 2 junior sales representative position 3 procurement supply chain education tvet level iv college diploma or bachelor s degree in secretarial science business administration management accounting marketing management sales business administration economics construction technology building cons",
+   "ln": [
+    "administration human resources",
+    "junior sales representative",
+    "procurement supply chain"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T11:30:29.182784+00:00",
-  "ethiojobsofficial": "2026-12-31T11:30:29.182784+00:00",
-  "ethreporterjobs": "2026-12-31T11:30:29.182784+00:00",
-  "freelance_ethio": "2026-12-31T11:30:29.182784+00:00",
-  "geezjobs_ethiopia": "2026-12-31T11:30:29.182784+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T11:30:29.182784+00:00",
-  "Ethiojobs2000": "2026-12-31T11:30:29.182784+00:00",
-  "Ethiojobshubs": "2026-12-31T11:30:29.182784+00:00",
-  "ethio_job_vacancy1": "2026-12-31T11:30:29.182784+00:00",
-  "sera7": "2026-12-31T11:30:29.182784+00:00",
-  "vacancyforallethio": "2026-12-31T11:30:29.182784+00:00",
-  "josad_software": "2026-12-31T11:30:29.182784+00:00",
-  "michujobs": "2026-12-31T11:30:29.182784+00:00",
-  "ngojobethiopia": "2026-12-31T11:30:29.182784+00:00",
-  "ngovacancy": "2026-12-31T11:30:29.182784+00:00",
-  "vacancy3": "2026-12-31T11:30:29.182784+00:00",
-  "melat_nigussie_16": "2026-12-31T11:30:29.182784+00:00"
+  "etcareersjobs": "2026-12-31T11:40:21.539481+00:00",
+  "ethiojobsofficial": "2026-12-31T11:40:21.539481+00:00",
+  "ethreporterjobs": "2026-12-31T11:40:21.539481+00:00",
+  "freelance_ethio": "2026-12-31T11:40:21.539481+00:00",
+  "geezjobs_ethiopia": "2026-12-31T11:40:21.539481+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T11:40:21.539481+00:00",
+  "Ethiojobs2000": "2026-12-31T11:40:21.539481+00:00",
+  "Ethiojobshubs": "2026-12-31T11:40:21.539481+00:00",
+  "ethio_job_vacancy1": "2026-12-31T11:40:21.539481+00:00",
+  "sera7": "2026-12-31T11:40:21.539481+00:00",
+  "vacancyforallethio": "2026-12-31T11:40:21.539481+00:00",
+  "josad_software": "2026-12-31T11:40:21.539481+00:00",
+  "michujobs": "2026-12-31T11:40:21.539481+00:00",
+  "ngojobethiopia": "2026-12-31T11:40:21.539481+00:00",
+  "ngovacancy": "2026-12-31T11:40:21.539481+00:00",
+  "vacancy3": "2026-12-31T11:40:21.539481+00:00",
+  "melat_nigussie_16": "2026-12-31T11:40:21.539481+00:00"
  },
  "alerted": {},
  "live": [
@@ -31819,6 +31815,58 @@
    "sc": "ethiojobsofficial",
    "pd": "31 Dec 2026",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1122,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Finished goods Storekeeper",
+   "em": "Ethio-Asian Industries S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1507,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Finished goods Storekeeper",
+   "em": "Ethio-Asian Industries S.C",
+   "pl": "Addis Ababa",
+   "tg": "#Procurement #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1123,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[በ 0 አመት እና በ ልምድ] New Paradigm Consulting Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] New Paradigm Consulting",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1508,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "[በ 0 አመት እና በ ልምድ] New Paradigm Consulting Vacancy",
+   "em": "[በ 0 አመት እና በ ልምድ] New Paradigm Consulting",
+   "pl": "",
+   "tg": "#Procurement",
+   "sc": "ethio_job_vacancy1",
+   "pd": "31 Dec 2026",
+   "f": "@buiwork_business"
   }
  ]
 }
