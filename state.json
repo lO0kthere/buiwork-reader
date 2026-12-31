@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3773,
-  "ethiojobsofficial": 19524,
+  "ethiojobsofficial": 19525,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110398,
+  "freelance_ethio": 110399,
   "geezjobs_ethiopia": 26880,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67161,
-  "Ethiojobshubs": 34039,
+  "Ethiojobshubs": 34040,
   "ethio_job_vacancy1": 23137,
   "sera7": 28931,
   "vacancyforallethio": 14741,
@@ -19,27 +19,6 @@
   "melat_nigussie_16": 2928
  },
  "posted": [
-  {
-   "t": "2026-12-28T16:50:26.805931+00:00",
-   "tn": "development bank of ethiopia job vacancy announcement",
-   "bn": "development bank of ethiopia job vacancy announcement position 1 trainee attorney legal trainee qualification 1st degree in law business and trade law commercial law and related fields work experience 1st degree with zero years of experience required number 4 position 2 trainee junior procurement officer qualification 1st degree in procurement and supply management logistics and supply chain management and related fields work experience 1st degree with zero years of experience required number 3 ",
-   "ln": [
-    "1 trainee attorney legal trainee",
-    "2 trainee junior procurement officer",
-    "3 trainee human resource management development officer",
-    "age not more than 30",
-    "contract type this is a permanent position",
-    "important application notice",
-    "in person or postal application is not accepted",
-    "place of work head office",
-    "required number 3",
-    "required number 4",
-    "required number 5"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T16:50:26.805931+00:00",
    "tn": "external vacancy announcement",
@@ -5766,17 +5745,30 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2026-12-31T11:10:41.211522+00:00",
+   "tn": "new jobs by ethiopian human rights commission jobs opportunity dec 31 2026",
+   "bn": "new jobs by ethiopian human rights commission jobs opportunity dec 31 2026 position 1 digital media officer position 2 human rights officer position 3 security escort guard how to apply https elelanjobs com job ethiopian human rights commission jobs opportunity dec 31 2026 deadline january 05 th 2027",
+   "ln": [
+    "digital media officer",
+    "human rights officer",
+    "security escort guard"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T11:00:31.483920+00:00",
-  "ethiojobsofficial": "2026-12-31T11:00:31.483920+00:00",
-  "ethreporterjobs": "2026-12-31T11:00:31.483920+00:00",
-  "freelance_ethio": "2026-12-31T11:00:31.483920+00:00",
-  "geezjobs_ethiopia": "2026-12-31T11:00:31.483920+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T11:00:31.483920+00:00",
-  "Ethiojobs2000": "2026-12-31T11:00:31.483920+00:00",
-  "Ethiojobshubs": "2026-12-31T11:00:31.483920+00:00",
+  "etcareersjobs": "2026-12-31T11:10:41.211522+00:00",
+  "ethiojobsofficial": "2026-12-31T11:10:41.211522+00:00",
+  "ethreporterjobs": "2026-12-31T11:10:41.211522+00:00",
+  "freelance_ethio": "2026-12-31T11:10:41.211522+00:00",
+  "geezjobs_ethiopia": "2026-12-31T11:10:41.211522+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T11:10:41.211522+00:00",
+  "Ethiojobs2000": "2026-12-31T11:10:41.211522+00:00",
+  "Ethiojobshubs": "2026-12-31T11:10:41.211522+00:00",
   "ethio_job_vacancy1": "2026-12-31T11:00:31.483920+00:00",
   "sera7": "2026-12-31T11:00:31.483920+00:00",
   "vacancyforallethio": "2026-12-31T11:00:31.483920+00:00",
