@@ -1,38 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3772,
-  "ethiojobsofficial": 19457,
+  "ethiojobsofficial": 19459,
   "ethreporterjobs": 4103,
-  "freelance_ethio": 110362,
+  "freelance_ethio": 110363,
   "geezjobs_ethiopia": 26871,
   "Ethiojob1Vacancy": 45736,
-  "Ethiojobs2000": 67157,
+  "Ethiojobs2000": 67158,
   "Ethiojobshubs": 34026,
   "ethio_job_vacancy1": 23132,
   "sera7": 28923,
-  "vacancyforallethio": 14736,
+  "vacancyforallethio": 14737,
   "josad_software": 5955,
   "michujobs": 8325,
-  "ngojobethiopia": 1327,
+  "ngojobethiopia": 1328,
   "ngovacancy": 28,
   "vacancy3": 23206,
   "melat_nigussie_16": 2920
  },
  "posted": [
-  {
-   "t": "2026-12-28T11:30:25.897611+00:00",
-   "tn": "junior asset officer",
-   "bn": "job title junior asset officer job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description 1 major duties and responsibilities maintain and update the company s fixed asset register record newly purchased transferred and disposed company assets conduct regular physi see the original post for full details chanoly smooth trading verified company",
-   "ln": [
-    "chanoly smooth trading",
-    "job title junior asset officer",
-    "job type hybrid permanent full time",
-    "major duties and responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-28T11:30:25.897611+00:00",
    "tn": "accounting",
@@ -5747,26 +5733,39 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2026-12-31T06:30:25.898697+00:00",
+   "tn": "the norwegian refugee council nrc invites qualified candidates to apply for the",
+   "bn": "the norwegian refugee council nrc invites qualified candidates to apply for the following positions 1 meal technical assistant bachelor s degree in statistics development studies economics information management or related field 4 years relevant experience 2 hr and administration team leader bachelor s degree in hr management business administration public administration management or related field minimum 5 years relevant experience 3 plumber tvet certificate 3 years experience or tvet diploma ",
+   "ln": [
+    "1 meal technical assistant",
+    "2 hr and administration team leader",
+    "3 plumber"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2026-12-31T06:20:20.254148+00:00",
-  "ethiojobsofficial": "2026-12-31T06:20:20.254148+00:00",
-  "ethreporterjobs": "2026-12-31T06:20:20.254148+00:00",
-  "freelance_ethio": "2026-12-31T06:20:20.254148+00:00",
-  "geezjobs_ethiopia": "2026-12-31T06:20:20.254148+00:00",
-  "Ethiojob1Vacancy": "2026-12-31T06:20:20.254148+00:00",
-  "Ethiojobs2000": "2026-12-31T06:20:20.254148+00:00",
-  "Ethiojobshubs": "2026-12-31T06:20:20.254148+00:00",
-  "ethio_job_vacancy1": "2026-12-31T06:20:20.254148+00:00",
-  "sera7": "2026-12-31T06:20:20.254148+00:00",
-  "vacancyforallethio": "2026-12-31T06:20:20.254148+00:00",
-  "josad_software": "2026-12-31T06:20:20.254148+00:00",
-  "michujobs": "2026-12-31T06:20:20.254148+00:00",
-  "ngojobethiopia": "2026-12-31T06:20:20.254148+00:00",
-  "ngovacancy": "2026-12-31T06:20:20.254148+00:00",
-  "vacancy3": "2026-12-31T06:20:20.254148+00:00",
-  "melat_nigussie_16": "2026-12-31T06:20:20.254148+00:00"
+  "etcareersjobs": "2026-12-31T06:30:25.898697+00:00",
+  "ethiojobsofficial": "2026-12-31T06:30:25.898697+00:00",
+  "ethreporterjobs": "2026-12-31T06:30:25.898697+00:00",
+  "freelance_ethio": "2026-12-31T06:30:25.898697+00:00",
+  "geezjobs_ethiopia": "2026-12-31T06:30:25.898697+00:00",
+  "Ethiojob1Vacancy": "2026-12-31T06:30:25.898697+00:00",
+  "Ethiojobs2000": "2026-12-31T06:30:25.898697+00:00",
+  "Ethiojobshubs": "2026-12-31T06:30:25.898697+00:00",
+  "ethio_job_vacancy1": "2026-12-31T06:30:25.898697+00:00",
+  "sera7": "2026-12-31T06:30:25.898697+00:00",
+  "vacancyforallethio": "2026-12-31T06:30:25.898697+00:00",
+  "josad_software": "2026-12-31T06:30:25.898697+00:00",
+  "michujobs": "2026-12-31T06:30:25.898697+00:00",
+  "ngojobethiopia": "2026-12-31T06:30:25.898697+00:00",
+  "ngovacancy": "2026-12-31T06:30:25.898697+00:00",
+  "vacancy3": "2026-12-31T06:30:25.898697+00:00",
+  "melat_nigussie_16": "2026-12-31T06:30:25.898697+00:00"
  },
  "alerted": {},
  "live": [
