@@ -1,16 +1,16 @@
 {
  "last_id": {
   "etcareersjobs": 3777,
-  "ethiojobsofficial": 19589,
+  "ethiojobsofficial": 19590,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110442,
+  "freelance_ethio": 110445,
   "geezjobs_ethiopia": 26896,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67163,
   "Ethiojobshubs": 34053,
   "ethio_job_vacancy1": 23146,
-  "sera7": 28931,
-  "vacancyforallethio": 14746,
+  "sera7": 28945,
+  "vacancyforallethio": 14747,
   "josad_software": 5957,
   "michujobs": 8325,
   "ngojobethiopia": 1331,
@@ -19,70 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "production quality control technician",
-   "bn": "job title production quality control technician job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 26th 2027 description roles and responsibilities sampling and testing of raw materials packing materials and finished products executing test methods developed and validate test protocols for raw materials see the original post for full details repi soap detergent plc verified company",
-   "ln": [
-    "job title production quality control technician",
-    "job type on site permanent full time",
-    "repi soap detergent plc",
-    "roles and responsibilities"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "adg engineering technologies vacancy announcement",
-   "bn": "adg engineering technologies vacancy announcement adg engineering technologies would like to invites competent and interested candidates for the following position position 1 executive assistant business operations associate position 2 senior integration engineer how to apply for details use the link below and apply https sewaseweth com adg engineering technologies job application deadline january 25 2027",
-   "ln": [
-    "executive assistant business operations associate",
-    "senior integration engineer"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "ethiopian pharmaceuticals manufacturing s c vacancy announcement",
-   "bn": "ethiopian pharmaceuticals manufacturing s c vacancy announcement ethiopian pharmaceuticals manufacturing s c would like to invites competent and interested candidates for the following position position 1 junior production pharmacist position 2 machine operator ii how to apply for details use the link below and apply https sewaseweth com ethiopian pharmaceuticals manufacturing s c job deadline january 7 2027",
-   "ln": [
-    "junior production pharmacist",
-    "machine operator ii"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "yasu software development plc vacancy announcement",
-   "bn": "yasu software development plc vacancy announcement yasu software development plc would like to invites competent and interested candidates for the following position position 1 junior seller acquisition officer position 2 junior driver acquisition officer how to apply for details use the link below and apply https sewaseweth com yasu software development plc job 2 application deadline january 27 2027",
-   "ln": [
-    "junior driver acquisition officer",
-    "junior seller acquisition officer"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "global bank vacancy announcement",
-   "bn": "global bank vacancy announcement global bank would like to invites competent and interested candidates for the following position position 1 branch manager i position 2 director legal expert position 3 director consultant security exchange investment bank subsidiary business project how to apply for details use the link below and apply https sewaseweth com global bank job 13 application period december 28 2026 january 1 2027",
-   "ln": [
-    "application period december 28 2026 january 1 2027",
-    "branch manager i",
-    "director consultant security exchange investment bank subsidiary business project",
-    "director legal expert"
-   ],
-   "ct": [],
-   "src": "Ethiojob1Vacancy",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T09:20:24.240923+00:00",
    "tn": "graduate trainee ifb",
@@ -5731,26 +5667,102 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T08:20:18.728012+00:00",
+   "tn": "store keeper",
+   "bn": "job title store keeper job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 5th 2027 description order processing from telegram sending on time finish the daily sales report time amshaj manufacturing plc verified company",
+   "ln": [
+    "amshaj manufacturing plc",
+    "applicants needed female",
+    "finish the daily sales report time",
+    "from telegram",
+    "job title store keeper",
+    "job type on site permanent full time",
+    "order processing",
+    "sending on time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T08:20:18.728012+00:00",
+   "tn": "junior accountant",
+   "bn": "job title junior accountant job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 29th 2027 description requirements education degree in accounting accounting finance or related fields and from recognized institutions languages fluent in amharic english written and spoken skills ms o see the original post for full details welland manufacture of tyers and plastic products verified company",
+   "ln": [
+    "job title junior accountant",
+    "job type on site permanent full time",
+    "languages fluent in amharic english written and spoken",
+    "welland manufacture of tyers and plastic products"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T08:20:18.728012+00:00",
+   "tn": "bgi ethiopia job vacancy announcement",
+   "bn": "bgi ethiopia job vacancy announcement position 1 junior mechanic sebeta the position requires a minimum of bsc degree mechanical electromechanical engineering or industrial engineering or general mechanics or industrial manufacturing technology or related field of studies minimum 0 1 years experience position 2 microbilogist gubre the position requires a minimum of bachelor s degree in applied chemistry applied biology chemical engineering industrial chemistry or food science or microbiology or ",
+   "ln": [
+    "1 junior mechanic sebeta",
+    "2 microbilogist gubre",
+    "3 machinist addis ababa"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T08:20:18.728012+00:00",
+   "tn": "dashen bank job vacancy announcement",
+   "bn": "dashen bank job vacancy announcement position 1 branch business relationship manager ifb academic and professional qualifications bachelor s degree in business administration banking finance or related field diploma certificate in islamic banking finance or related field is an added advantage experience minimum of six 6 years relevant experience place of work under wolaita district fifb kawakoto branch how to apply in order to apply for this job positing click the link below https career55 sapsf",
+   "ln": [
+    "1 branch business relationship manager ifb",
+    "2 branch business manager i",
+    "place of work for branches under adama district",
+    "place of work under wolaita district fifb kawakoto branch",
+    "place of work under wolaita district ifb mitto branch"
+   ],
+   "ct": [],
+   "src": "sera7",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T08:20:18.728012+00:00",
+   "tn": "hibret insurance external vacancy announcement",
+   "bn": "hibret insurance external vacancy announcement job position 1 junior attorney job position 2 grade 2 branch manager job position 3 grade 4 branch manager job position 4 documentation filing clerk job position 5 legal support clerk job position 6 head legal service deadline january 4th 2027 to apply click here https ethionewjobs com job hibret insurance external vacancy announcement",
+   "ln": [
+    "job position 1 junior attorney",
+    "job position 2 grade 2 branch manager",
+    "job position 3 grade 4 branch manager",
+    "job position 4 documentation filing clerk",
+    "job position 5 legal support clerk",
+    "job position 6 head legal service"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T08:10:40.498913+00:00",
-  "ethiojobsofficial": "2027-01-01T08:10:40.498913+00:00",
-  "ethreporterjobs": "2027-01-01T08:10:40.498913+00:00",
-  "freelance_ethio": "2027-01-01T08:10:40.498913+00:00",
-  "geezjobs_ethiopia": "2027-01-01T08:10:40.498913+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T08:10:40.498913+00:00",
-  "Ethiojobs2000": "2027-01-01T08:10:40.498913+00:00",
-  "Ethiojobshubs": "2027-01-01T08:10:40.498913+00:00",
-  "ethio_job_vacancy1": "2027-01-01T08:10:40.498913+00:00",
-  "sera7": "2027-01-01T08:10:40.498913+00:00",
-  "vacancyforallethio": "2027-01-01T08:10:40.498913+00:00",
-  "josad_software": "2027-01-01T08:10:40.498913+00:00",
-  "michujobs": "2027-01-01T08:10:40.498913+00:00",
-  "ngojobethiopia": "2027-01-01T08:10:40.498913+00:00",
-  "ngovacancy": "2027-01-01T08:10:40.498913+00:00",
-  "vacancy3": "2027-01-01T08:10:40.498913+00:00",
-  "melat_nigussie_16": "2027-01-01T08:10:40.498913+00:00"
+  "etcareersjobs": "2027-01-01T08:20:18.728012+00:00",
+  "ethiojobsofficial": "2027-01-01T08:20:18.728012+00:00",
+  "ethreporterjobs": "2027-01-01T08:20:18.728012+00:00",
+  "freelance_ethio": "2027-01-01T08:20:18.728012+00:00",
+  "geezjobs_ethiopia": "2027-01-01T08:20:18.728012+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T08:20:18.728012+00:00",
+  "Ethiojobs2000": "2027-01-01T08:20:18.728012+00:00",
+  "Ethiojobshubs": "2027-01-01T08:20:18.728012+00:00",
+  "ethio_job_vacancy1": "2027-01-01T08:20:18.728012+00:00",
+  "sera7": "2027-01-01T08:20:18.728012+00:00",
+  "vacancyforallethio": "2027-01-01T08:20:18.728012+00:00",
+  "josad_software": "2027-01-01T08:20:18.728012+00:00",
+  "michujobs": "2027-01-01T08:20:18.728012+00:00",
+  "ngojobethiopia": "2027-01-01T08:20:18.728012+00:00",
+  "ngovacancy": "2027-01-01T08:20:18.728012+00:00",
+  "vacancy3": "2027-01-01T08:20:18.728012+00:00",
+  "melat_nigussie_16": "2027-01-01T08:20:18.728012+00:00"
  },
  "alerted": {},
  "live": [
@@ -30401,6 +30413,136 @@
    "sc": "ethio_job_vacancy1",
    "pd": "1 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 187,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Store keeper",
+   "em": "From telegram Sending on time finish The daily sales report ",
+   "pl": "Addis Ababa",
+   "tg": "#Warehouse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1581,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Store keeper",
+   "em": "From telegram Sending on time finish The daily sales report ",
+   "pl": "Addis Ababa",
+   "tg": "#Warehouse #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1163,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Junior Accountant",
+   "em": "Welland Manufacture of tyers and Plastic products",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1582,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Junior Accountant",
+   "em": "Welland Manufacture of tyers and Plastic products",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 469,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "BGI Ethiopia Job Vacancy Announcement.",
+   "em": "BGI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "sera7",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1583,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "BGI Ethiopia Job Vacancy Announcement.",
+   "em": "BGI Ethiopia",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "sera7",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1164,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Dashen Bank Job Vacancy Announcement",
+   "em": "Dashen Bank",
+   "pl": "Adama",
+   "tg": "#Banking #Adama",
+   "sc": "sera7",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1584,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Dashen Bank Job Vacancy Announcement",
+   "em": "Dashen Bank",
+   "pl": "Adama",
+   "tg": "#Banking #Adama",
+   "sc": "sera7",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1165,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Hibret Insurance External Vacancy Announcement",
+   "em": "Hibret Insurance External",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "vacancyforallethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1585,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Hibret Insurance External Vacancy Announcement",
+   "em": "Hibret Insurance External",
+   "pl": "",
+   "tg": "#Legal",
+   "sc": "vacancyforallethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
