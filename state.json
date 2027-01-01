@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19639,
+  "ethiojobsofficial": 19642,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110472,
   "geezjobs_ethiopia": 26907,
@@ -19,42 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T13:50:22.340265+00:00",
-   "tn": "zamzam bank job vacancy announcement",
-   "bn": "zamzam bank job vacancy announcement position 1 branch manager minimum qualification and work experience ba degree in economics management accounting or other business related fields with 5 years of banking operation experience of which 2 years as senior officer customer service manager or equivalent role in branch banking area place of work kelela assosa bambas position 2 banking business officer i educational qualification bachelor s degree in business administration finance or a related field",
-   "ln": [
-    "1 branch manager",
-    "2 banking business officer i",
-    "3 administrative assistant",
-    "4 senior banking business officer",
-    "5 financing appraisal officer ii",
-    "duty station head office",
-    "duty stations addis ababa bahir dar kelela wegdi",
-    "knowledge of ifb is advantageous",
-    "language knowledge of local language is advantageous",
-    "place of work head office",
-    "place of work kelela assosa bambas"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T14:00:29.458349+00:00",
-   "tn": "junior import documentation officer",
-   "bn": "junior import documentation officer at strive manufacturing categories business administration logistics transport supplychain location addis ababa deadline jan 06 2027 career level junior level 1 3 years number of people required 1 requirements professional qualification ba degree in business management or supply chain management or international trade or economics or accounting or any other relevant qualificationsexperience 1 2 year s experience in an import or export documentations customs cl",
-   "ln": [
-    "at strive manufacturing",
-    "career level junior level 1 3 years",
-    "categories business administration logistics transport supplychain",
-    "junior import documentation officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T14:00:29.458349+00:00",
    "tn": "program director",
@@ -5705,26 +5669,54 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T13:40:23.117056+00:00",
+   "tn": "driver",
+   "bn": "driver at geneva global categories logistics transport supplychain location jijiga deadline feb 01 2027 career level mid level 3 5 years requirements required qualifications10th grade or equivalent education valid professional driving license of the grade required for the vehicle at least 3 years of driving experience especially on rural and difficult roads basic vehicle maintenance knowledge clean driving record willingness to travel long distances and stay away from the duty station when neede",
+   "ln": [
+    "at geneva global",
+    "career level mid level 3 5 years",
+    "categories logistics transport supplychain"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2027-01-01T13:40:23.117056+00:00",
+   "tn": "senior database administrator for head office addis ababa",
+   "bn": "senior database administrator for head office addis ababa at dashen bank s c categories it computerscience softwareengineering technology location addis ababa deadline jan 10 2027 career level senior 5 8 years number of people required 1 requirements academic and professional qualificationsbachelor s degree in information technology computer science computer information system software engineering or any other equivalent field professional ict qualifications such as oca experienceat least five 5",
+   "ln": [
+    "at dashen bank s c",
+    "career level senior 5 8 years",
+    "categories it computerscience softwareengineering technology",
+    "number of people required 1",
+    "senior database administrator for head office addis ababa"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T13:30:20.918002+00:00",
-  "ethiojobsofficial": "2027-01-01T13:30:20.918002+00:00",
-  "ethreporterjobs": "2027-01-01T13:30:20.918002+00:00",
-  "freelance_ethio": "2027-01-01T13:30:20.918002+00:00",
-  "geezjobs_ethiopia": "2027-01-01T13:30:20.918002+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T13:30:20.918002+00:00",
-  "Ethiojobs2000": "2027-01-01T13:30:20.918002+00:00",
-  "Ethiojobshubs": "2027-01-01T13:30:20.918002+00:00",
-  "ethio_job_vacancy1": "2027-01-01T13:30:20.918002+00:00",
-  "sera7": "2027-01-01T13:30:20.918002+00:00",
-  "vacancyforallethio": "2027-01-01T13:30:20.918002+00:00",
-  "josad_software": "2027-01-01T13:30:20.918002+00:00",
-  "michujobs": "2027-01-01T13:30:20.918002+00:00",
-  "ngojobethiopia": "2027-01-01T13:30:20.918002+00:00",
-  "ngovacancy": "2027-01-01T13:30:20.918002+00:00",
-  "vacancy3": "2027-01-01T13:30:20.918002+00:00",
-  "melat_nigussie_16": "2027-01-01T13:30:20.918002+00:00"
+  "etcareersjobs": "2027-01-01T13:40:23.117056+00:00",
+  "ethiojobsofficial": "2027-01-01T13:40:23.117056+00:00",
+  "ethreporterjobs": "2027-01-01T13:40:23.117056+00:00",
+  "freelance_ethio": "2027-01-01T13:40:23.117056+00:00",
+  "geezjobs_ethiopia": "2027-01-01T13:40:23.117056+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T13:40:23.117056+00:00",
+  "Ethiojobs2000": "2027-01-01T13:40:23.117056+00:00",
+  "Ethiojobshubs": "2027-01-01T13:40:23.117056+00:00",
+  "ethio_job_vacancy1": "2027-01-01T13:40:23.117056+00:00",
+  "sera7": "2027-01-01T13:40:23.117056+00:00",
+  "vacancyforallethio": "2027-01-01T13:40:23.117056+00:00",
+  "josad_software": "2027-01-01T13:40:23.117056+00:00",
+  "michujobs": "2027-01-01T13:40:23.117056+00:00",
+  "ngojobethiopia": "2027-01-01T13:40:23.117056+00:00",
+  "ngovacancy": "2027-01-01T13:40:23.117056+00:00",
+  "vacancy3": "2027-01-01T13:40:23.117056+00:00",
+  "melat_nigussie_16": "2027-01-01T13:40:23.117056+00:00"
  },
  "alerted": {},
  "live": [
@@ -31675,6 +31667,58 @@
    "sc": "ethio_job_vacancy1",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 221,
+   "k": "text",
+   "dl": "2027-02-01",
+   "ti": "driver",
+   "em": "Geneva Global",
+   "pl": "Jijiga",
+   "tg": "#NGO #Logistics #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1640,
+   "k": "text",
+   "dl": "2027-02-01",
+   "ti": "driver",
+   "em": "Geneva Global",
+   "pl": "Jijiga",
+   "tg": "#NGO #Logistics #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 480,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Database Administrator for Head Office, Addis Ababa",
+   "em": "Dashen Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1641,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Senior Database Administrator for Head Office, Addis Ababa",
+   "em": "Dashen Bank S.C",
+   "pl": "Addis Ababa",
+   "tg": "#ICT #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
