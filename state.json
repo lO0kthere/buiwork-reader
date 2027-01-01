@@ -1,14 +1,14 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19618,
+  "ethiojobsofficial": 19620,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110467,
-  "geezjobs_ethiopia": 26904,
+  "geezjobs_ethiopia": 26905,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34064,
-  "ethio_job_vacancy1": 23149,
+  "ethio_job_vacancy1": 23150,
   "sera7": 28946,
   "vacancyforallethio": 14748,
   "josad_software": 5957,
@@ -19,46 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T12:50:19.861100+00:00",
-   "tn": "senior workshop foreman",
-   "bn": "senior workshop foreman at speed meter trading plc categories engineering location addis ababa deadline jan 04 2027 career level senior 5 8 years number of people required 1 requirements required qualifications experienceeducation tvet diploma level iii iv v or bsc degree in automotive technology mechanical engineering or a related technical field experience minimum of 6 10 years of hands on automotive machinery maintenance experience including at least years in a workshop foreman or supervisory",
-   "ln": [
-    "at speed meter trading plc",
-    "career level senior 5 8 years",
-    "categories engineering",
-    "number of people required 1",
-    "senior workshop foreman"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T12:50:19.861100+00:00",
-   "tn": "pharmaceutical sales",
-   "bn": "job title pharmaceutical sales job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description job vacancy medroute ethiopia trading plc medroute ethiopia is hiring 2 sales representatives to join its growing team in addis ababa requirements relevant diploma or degree minimum 1 year of e see the original post for full details",
-   "ln": [
-    "job title pharmaceutical sales",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-29T13:10:20.756405+00:00",
-   "tn": "national election board of ethiopia nebe gesi intern",
-   "bn": "national election board of ethiopia nebe gesi intern nebe is inviting fresh graduates to apply for an internship supporting gender equality and social inclusion gesi activities in electoral operations qualification ba degree in law political science management economics accounting and finance it computer science civic education or related fields experience 0 1 year duty stations addis ababa and mekelle language advantage afan oromo af somali tigrigna or afar deadline january 7 2027 apply see det",
-   "ln": [
-    "duty stations addis ababa and mekelle",
-    "language advantage afan oromo af somali tigrigna or afar",
-    "national election board of ethiopia nebe gesi intern"
-   ],
-   "ct": [],
-   "src": "etcareersjobs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T13:10:20.756405+00:00",
    "tn": "junior administration officer apply only if you are willing to work on sundays",
@@ -5706,26 +5666,70 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T12:10:18.785284+00:00",
+   "tn": "senior finance officer",
+   "bn": "senior finance officer at ethiopian red cross society addis ababa regional branch categories accounting finance location addis ababa deadline jan 07 2027 career level senior 5 8 years requirements second first degree in in accounting accounting finance accounting software and 6 8 years related work experience out of which 3 4 years in a senior position s",
+   "ln": [
+    "at ethiopian red cross society addis ababa regional branch",
+    "career level senior 5 8 years",
+    "categories accounting finance",
+    "senior finance officer"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T12:10:18.785284+00:00",
+   "tn": "customer relation officer",
+   "bn": "customer relation officer at liyu microfinance institution categories accounting finance business administration location bishofetu branch deadline jan 07 2027 career level mid level 3 5 years number of people required 1 requirements about yourequired qualifications experience tvet 10 4 or ba degree 5 0 years of work experienceprogressive professional experience in credit appraisal savings mobilization loan portfolio management and client relationship management within a microfinance institution",
+   "ln": [
+    "at liyu microfinance institution",
+    "career level mid level 3 5 years",
+    "categories accounting finance business administration",
+    "customer relation officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T12:10:18.785284+00:00",
+   "tn": "medical laboratory technician",
+   "bn": "medical laboratory technician company bethzatha health service plc employment fulltime permanent place of work addis ababa deadline date february 01 2027 31 days left main duties and responsibilities under the general direction and supervision of the head of the central laboratory the medical laboratory technologist collects processes and handles blood and other biological specimens according to established procedures educational qualification msc bsc in laboratory technology or other related fi",
+   "ln": [
+    "employment fulltime permanent",
+    "main duties and responsibilities",
+    "medical laboratory technician",
+    "msc bsc in laboratory technology or other related fields",
+    "place of work addis ababa"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T12:00:25.049513+00:00",
-  "ethiojobsofficial": "2027-01-01T12:00:25.049513+00:00",
-  "ethreporterjobs": "2027-01-01T12:00:25.049513+00:00",
-  "freelance_ethio": "2027-01-01T12:00:25.049513+00:00",
-  "geezjobs_ethiopia": "2027-01-01T12:00:25.049513+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T12:00:25.049513+00:00",
-  "Ethiojobs2000": "2027-01-01T12:00:25.049513+00:00",
-  "Ethiojobshubs": "2027-01-01T12:00:25.049513+00:00",
-  "ethio_job_vacancy1": "2027-01-01T12:00:25.049513+00:00",
-  "sera7": "2027-01-01T12:00:25.049513+00:00",
-  "vacancyforallethio": "2027-01-01T12:00:25.049513+00:00",
-  "josad_software": "2027-01-01T12:00:25.049513+00:00",
-  "michujobs": "2027-01-01T12:00:25.049513+00:00",
-  "ngojobethiopia": "2027-01-01T12:00:25.049513+00:00",
-  "ngovacancy": "2027-01-01T12:00:25.049513+00:00",
-  "vacancy3": "2027-01-01T12:00:25.049513+00:00",
-  "melat_nigussie_16": "2027-01-01T12:00:25.049513+00:00"
+  "etcareersjobs": "2027-01-01T12:10:18.785284+00:00",
+  "ethiojobsofficial": "2027-01-01T12:10:18.785284+00:00",
+  "ethreporterjobs": "2027-01-01T12:10:18.785284+00:00",
+  "freelance_ethio": "2027-01-01T12:10:18.785284+00:00",
+  "geezjobs_ethiopia": "2027-01-01T12:10:18.785284+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T12:10:18.785284+00:00",
+  "Ethiojobs2000": "2027-01-01T12:10:18.785284+00:00",
+  "Ethiojobshubs": "2027-01-01T12:10:18.785284+00:00",
+  "ethio_job_vacancy1": "2027-01-01T12:10:18.785284+00:00",
+  "sera7": "2027-01-01T12:10:18.785284+00:00",
+  "vacancyforallethio": "2027-01-01T12:10:18.785284+00:00",
+  "josad_software": "2027-01-01T12:10:18.785284+00:00",
+  "michujobs": "2027-01-01T12:10:18.785284+00:00",
+  "ngojobethiopia": "2027-01-01T12:10:18.785284+00:00",
+  "ngovacancy": "2027-01-01T12:10:18.785284+00:00",
+  "vacancy3": "2027-01-01T12:10:18.785284+00:00",
+  "melat_nigussie_16": "2027-01-01T12:10:18.785284+00:00"
  },
  "alerted": {},
  "live": [
@@ -31286,6 +31290,84 @@
    "sc": "vacancy3",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1187,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Senior Finance Officer",
+   "em": "Ethiopian Red Cross Society - Addis Ababa Regional Branch",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1625,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Senior Finance Officer",
+   "em": "Ethiopian Red Cross Society - Addis Ababa Regional Branch",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #NGO #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1188,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Customer Relation Officer",
+   "em": "Liyu Microfinance Institution",
+   "pl": "Bishofetu Branch",
+   "tg": "#Finance #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1626,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Customer Relation Officer",
+   "em": "Liyu Microfinance Institution",
+   "pl": "Bishofetu Branch",
+   "tg": "#Finance #Other",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 220,
+   "k": "text",
+   "dl": "2027-02-01",
+   "ti": "Medical Laboratory Technician",
+   "em": "Bethzatha Health Service Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1627,
+   "k": "text",
+   "dl": "2027-02-01",
+   "ti": "Medical Laboratory Technician",
+   "em": "Bethzatha Health Service Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Laboratory #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
   }
  ]
 }
