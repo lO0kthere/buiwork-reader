@@ -8,7 +8,7 @@
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34064,
-  "ethio_job_vacancy1": 23152,
+  "ethio_job_vacancy1": 23153,
   "sera7": 28946,
   "vacancyforallethio": 14748,
   "josad_software": 5958,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-29T18:30:52.933587+00:00",
-   "tn": "legal officer i",
-   "bn": "job title legal officer i job type on site full time work location addis ababa deadline january 1 2027 description ba bachelor of laws llb degree or an equivalent qualification in a cognate discipline candidates must possess a minimum of one year and six months of pertinent professional experience employment type permanent full time salary as per company scale work location addis ababa zemen insurance s c",
-   "ln": [
-    "employment type permanent full time",
-    "job title legal officer i",
-    "job type on site full time",
-    "zemen insurance s c"
-   ],
-   "ct": [],
-   "src": "vacancy3",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T18:40:22.256845+00:00",
    "tn": "20 fresh graduates jobs by tigat sacco jobs opportunity dec 29 2026",
@@ -5699,26 +5685,39 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T16:00:24.207220+00:00",
+   "tn": "",
+   "bn": "deadline january 7 2027 ethio life and general insurance invites qualified applicants for the following job positions position 1 life health insurance officer qualifications ba bsc degree in management accounting finance statistics mathematics business administration or other related filed of studies from a recognized higher learning institution with relevant work experience position 2 life health insurance officer ii qualifications ba bsc degree in management accounting finance statistics mathe",
+   "ln": [
+    "general service technician ii",
+    "life health insurance officer",
+    "life health insurance officer ii"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T15:50:20.891095+00:00",
-  "ethiojobsofficial": "2027-01-01T15:50:20.891095+00:00",
-  "ethreporterjobs": "2027-01-01T15:50:20.891095+00:00",
-  "freelance_ethio": "2027-01-01T15:50:20.891095+00:00",
-  "geezjobs_ethiopia": "2027-01-01T15:50:20.891095+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T15:50:20.891095+00:00",
-  "Ethiojobs2000": "2027-01-01T15:50:20.891095+00:00",
-  "Ethiojobshubs": "2027-01-01T15:50:20.891095+00:00",
-  "ethio_job_vacancy1": "2027-01-01T15:50:20.891095+00:00",
-  "sera7": "2027-01-01T15:50:20.891095+00:00",
-  "vacancyforallethio": "2027-01-01T15:50:20.891095+00:00",
-  "josad_software": "2027-01-01T15:50:20.891095+00:00",
-  "michujobs": "2027-01-01T15:50:20.891095+00:00",
-  "ngojobethiopia": "2027-01-01T15:50:20.891095+00:00",
-  "ngovacancy": "2027-01-01T15:50:20.891095+00:00",
-  "vacancy3": "2027-01-01T15:50:20.891095+00:00",
-  "melat_nigussie_16": "2027-01-01T15:50:20.891095+00:00"
+  "etcareersjobs": "2027-01-01T16:00:24.207220+00:00",
+  "ethiojobsofficial": "2027-01-01T16:00:24.207220+00:00",
+  "ethreporterjobs": "2027-01-01T16:00:24.207220+00:00",
+  "freelance_ethio": "2027-01-01T16:00:24.207220+00:00",
+  "geezjobs_ethiopia": "2027-01-01T16:00:24.207220+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T16:00:24.207220+00:00",
+  "Ethiojobs2000": "2027-01-01T16:00:24.207220+00:00",
+  "Ethiojobshubs": "2027-01-01T16:00:24.207220+00:00",
+  "ethio_job_vacancy1": "2027-01-01T16:00:24.207220+00:00",
+  "sera7": "2027-01-01T16:00:24.207220+00:00",
+  "vacancyforallethio": "2027-01-01T16:00:24.207220+00:00",
+  "josad_software": "2027-01-01T16:00:24.207220+00:00",
+  "michujobs": "2027-01-01T16:00:24.207220+00:00",
+  "ngojobethiopia": "2027-01-01T16:00:24.207220+00:00",
+  "ngovacancy": "2027-01-01T16:00:24.207220+00:00",
+  "vacancy3": "2027-01-01T16:00:24.207220+00:00",
+  "melat_nigussie_16": "2027-01-01T16:00:24.207220+00:00"
  },
  "alerted": {},
  "live": [
@@ -32189,6 +32188,32 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1203,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "ኢትዮ ላይፍ ኢንሹራንስ የስራ ማስታወቂያ",
+   "em": "Ethio Life and General Insurance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1661,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "ኢትዮ ላይፍ ኢንሹራንስ የስራ ማስታወቂያ",
+   "em": "Ethio Life and General Insurance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
