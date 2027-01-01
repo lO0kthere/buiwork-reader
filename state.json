@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3777,
-  "ethiojobsofficial": 19586,
+  "ethiojobsofficial": 19589,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110436,
+  "freelance_ethio": 110437,
   "geezjobs_ethiopia": 26893,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67163,
-  "Ethiojobshubs": 34052,
+  "Ethiojobshubs": 34053,
   "ethio_job_vacancy1": 23145,
   "sera7": 28931,
   "vacancyforallethio": 14746,
@@ -16,30 +16,9 @@
   "ngojobethiopia": 1331,
   "ngovacancy": 28,
   "vacancy3": 23207,
-  "melat_nigussie_16": 2932
+  "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T09:10:38.935540+00:00",
-   "tn": "salesperson beauty products",
-   "bn": "job title salesperson beauty products job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 20 000 etb monthly deadline january 5th 2027 description salesperson beauty products call 0911540494 requirements bachelor s in marketing management or related field beauty retail sales experience strong communication confident advising women call see the original post for full details haileab seifu retail shops verified company",
-   "ln": [
-    "applicants needed female",
-    "bachelor s in marketing management or related field",
-    "call 0911540494",
-    "call see the original post for full details",
-    "haileab seifu retail shops",
-    "job title salesperson beauty products",
-    "job type on site permanent full time",
-    "salesperson beauty products",
-    "strong communication confident advising women"
-   ],
-   "ct": [
-    "911540494"
-   ],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T09:10:38.935540+00:00",
    "tn": "we re hiring heritage resort dire dawa",
@@ -5742,26 +5721,41 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T07:30:19.450107+00:00",
+   "tn": "customer service officer i",
+   "bn": "customer service officer i at grand microfinance institution categories accounting finance business administration management location kera modjo and hawassa branches deadline jan 11 2027 career level junior level 1 3 years number of people required 1 requirements required qualification education ba diploma in accounting business management and related fields work experience and skills a minimum of 2 or 4 years of experience for ba diploma respectively preferable in micro finance institution",
+   "ln": [
+    "at grand microfinance institution",
+    "career level junior level 1 3 years",
+    "categories accounting finance business administration management",
+    "customer service officer i",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T07:20:20.423298+00:00",
-  "ethiojobsofficial": "2027-01-01T07:20:20.423298+00:00",
-  "ethreporterjobs": "2027-01-01T07:20:20.423298+00:00",
-  "freelance_ethio": "2027-01-01T07:20:20.423298+00:00",
-  "geezjobs_ethiopia": "2027-01-01T07:20:20.423298+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T07:20:20.423298+00:00",
-  "Ethiojobs2000": "2027-01-01T07:20:20.423298+00:00",
-  "Ethiojobshubs": "2027-01-01T07:20:20.423298+00:00",
-  "ethio_job_vacancy1": "2027-01-01T07:20:20.423298+00:00",
-  "sera7": "2027-01-01T07:20:20.423298+00:00",
-  "vacancyforallethio": "2027-01-01T07:20:20.423298+00:00",
-  "josad_software": "2027-01-01T07:20:20.423298+00:00",
-  "michujobs": "2027-01-01T07:20:20.423298+00:00",
-  "ngojobethiopia": "2027-01-01T07:20:20.423298+00:00",
-  "ngovacancy": "2027-01-01T07:20:20.423298+00:00",
-  "vacancy3": "2027-01-01T07:20:20.423298+00:00",
-  "melat_nigussie_16": "2027-01-01T07:20:20.423298+00:00"
+  "etcareersjobs": "2027-01-01T07:30:19.450107+00:00",
+  "ethiojobsofficial": "2027-01-01T07:30:19.450107+00:00",
+  "ethreporterjobs": "2027-01-01T07:30:19.450107+00:00",
+  "freelance_ethio": "2027-01-01T07:30:19.450107+00:00",
+  "geezjobs_ethiopia": "2027-01-01T07:30:19.450107+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T07:30:19.450107+00:00",
+  "Ethiojobs2000": "2027-01-01T07:30:19.450107+00:00",
+  "Ethiojobshubs": "2027-01-01T07:30:19.450107+00:00",
+  "ethio_job_vacancy1": "2027-01-01T07:30:19.450107+00:00",
+  "sera7": "2027-01-01T07:30:19.450107+00:00",
+  "vacancyforallethio": "2027-01-01T07:30:19.450107+00:00",
+  "josad_software": "2027-01-01T07:30:19.450107+00:00",
+  "michujobs": "2027-01-01T07:30:19.450107+00:00",
+  "ngojobethiopia": "2027-01-01T07:30:19.450107+00:00",
+  "ngovacancy": "2027-01-01T07:30:19.450107+00:00",
+  "vacancy3": "2027-01-01T07:30:19.450107+00:00",
+  "melat_nigussie_16": "2027-01-01T07:30:19.450107+00:00"
  },
  "alerted": {},
  "live": [
@@ -30282,6 +30276,32 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1161,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Customer Service Officer I",
+   "em": "Grand Microfinance Institution",
+   "pl": "Hawassa",
+   "tg": "#Finance #Hawassa",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1576,
+   "k": "text",
+   "dl": "2027-01-11",
+   "ti": "Customer Service Officer I",
+   "em": "Grand Microfinance Institution",
+   "pl": "Hawassa",
+   "tg": "#Finance #Hawassa",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
