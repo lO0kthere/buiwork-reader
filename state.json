@@ -3,7 +3,7 @@
   "etcareersjobs": 3778,
   "ethiojobsofficial": 19614,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110464,
+  "freelance_ethio": 110466,
   "geezjobs_ethiopia": 26904,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T12:30:42.541086+00:00",
-   "tn": "interior designer",
-   "bn": "job title interior designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description develop design concepts mood boards and thematic presentations that align with client vision deep understanding of design principles develop tailored space plans concept visuals technical d see the original post for full details wb interior verified company",
-   "ln": [
-    "deep understanding of design principles",
-    "job title interior designer",
-    "job type on site permanent full time",
-    "wb interior"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T12:40:26.235792+00:00",
-   "tn": "nutrition officer",
-   "bn": "nutrition officer at rural agency for community development and assistance categories environment naturalresource healthcare naturalsciences location bambasi refugee camp deadline jan 08 2027 career level senior 5 8 years number of people required 1 requirements any other duties as assigned by the line supervisor key requirements for the positiona degree in nutrition and health with solid experience background in nutrition at least five 5 years experience in preventive and curative nutrition ser",
-   "ln": [
-    "at rural agency for community development and assistance",
-    "career level senior 5 8 years",
-    "categories environment naturalresource healthcare naturalsciences",
-    "number of people required 1",
-    "nutrition officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-29T12:40:26.235792+00:00",
    "tn": "operations manager for restaurant",
@@ -5698,26 +5669,61 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T11:10:21.199879+00:00",
+   "tn": "reception",
+   "bn": "job title reception job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description main responsibilities of day spa reception welcome and assist guests professionally handle spa bookings and appointments explain available spa treatments and services manage guest chec see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "explain available spa treatments and services",
+    "handle spa bookings and appointments",
+    "job title reception",
+    "job type on site permanent full time",
+    "main responsibilities of day spa reception",
+    "welcome and assist guests professionally"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T11:10:21.199879+00:00",
+   "tn": "house keeping",
+   "bn": "job title house keeping job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description housekeeping responsibilities day spa maintain cleanliness of all spa areas clean and disinfect treatment rooms and equipment prepare clean towels robes and linens maintain restroo see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "clean and disinfect treatment rooms and equipment",
+    "housekeeping responsibilities day spa",
+    "job title house keeping",
+    "job type on site permanent full time",
+    "maintain cleanliness of all spa areas",
+    "maintain restroo see the original post for full details",
+    "prepare clean towels robes and linens"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T11:00:27.801820+00:00",
-  "ethiojobsofficial": "2027-01-01T11:00:27.801820+00:00",
-  "ethreporterjobs": "2027-01-01T11:00:27.801820+00:00",
-  "freelance_ethio": "2027-01-01T11:00:27.801820+00:00",
-  "geezjobs_ethiopia": "2027-01-01T11:00:27.801820+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T11:00:27.801820+00:00",
-  "Ethiojobs2000": "2027-01-01T11:00:27.801820+00:00",
-  "Ethiojobshubs": "2027-01-01T11:00:27.801820+00:00",
-  "ethio_job_vacancy1": "2027-01-01T11:00:27.801820+00:00",
-  "sera7": "2027-01-01T11:00:27.801820+00:00",
-  "vacancyforallethio": "2027-01-01T11:00:27.801820+00:00",
-  "josad_software": "2027-01-01T11:00:27.801820+00:00",
-  "michujobs": "2027-01-01T11:00:27.801820+00:00",
-  "ngojobethiopia": "2027-01-01T11:00:27.801820+00:00",
-  "ngovacancy": "2027-01-01T11:00:27.801820+00:00",
-  "vacancy3": "2027-01-01T11:00:27.801820+00:00",
-  "melat_nigussie_16": "2027-01-01T11:00:27.801820+00:00"
+  "etcareersjobs": "2027-01-01T11:10:21.199879+00:00",
+  "ethiojobsofficial": "2027-01-01T11:10:21.199879+00:00",
+  "ethreporterjobs": "2027-01-01T11:10:21.199879+00:00",
+  "freelance_ethio": "2027-01-01T11:10:21.199879+00:00",
+  "geezjobs_ethiopia": "2027-01-01T11:10:21.199879+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T11:10:21.199879+00:00",
+  "Ethiojobs2000": "2027-01-01T11:10:21.199879+00:00",
+  "Ethiojobshubs": "2027-01-01T11:10:21.199879+00:00",
+  "ethio_job_vacancy1": "2027-01-01T11:10:21.199879+00:00",
+  "sera7": "2027-01-01T11:10:21.199879+00:00",
+  "vacancyforallethio": "2027-01-01T11:10:21.199879+00:00",
+  "josad_software": "2027-01-01T11:10:21.199879+00:00",
+  "michujobs": "2027-01-01T11:10:21.199879+00:00",
+  "ngojobethiopia": "2027-01-01T11:10:21.199879+00:00",
+  "ngovacancy": "2027-01-01T11:10:21.199879+00:00",
+  "vacancy3": "2027-01-01T11:10:21.199879+00:00",
+  "melat_nigussie_16": "2027-01-01T11:10:21.199879+00:00"
  },
  "alerted": {},
  "live": [
@@ -31174,6 +31180,58 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1185,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Reception",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1621,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Reception",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 191,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "House keeping",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1622,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "House keeping",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
