@@ -3,12 +3,12 @@
   "etcareersjobs": 3777,
   "ethiojobsofficial": 19612,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110459,
+  "freelance_ethio": 110462,
   "geezjobs_ethiopia": 26904,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34064,
-  "ethio_job_vacancy1": 23148,
+  "ethio_job_vacancy1": 23149,
   "sera7": 28946,
   "vacancyforallethio": 14748,
   "josad_software": 5957,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T12:00:34.853173+00:00",
-   "tn": "operation manager",
-   "bn": "operation manager at cobuilt solutions categories humanresource recruitment location addis ababa deadline jan 13 2027 career level senior 5 8 years number of people required 1 requirements educationba ma degree in business administration management operations management or a related field experience5 7 years and above work experience in potato chips industry",
-   "ln": [
-    "at cobuilt solutions",
-    "career level senior 5 8 years",
-    "categories humanresource recruitment",
-    "number of people required 1",
-    "operation manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T12:20:26.758130+00:00",
-   "tn": "administrative assistant",
-   "bn": "administrative assistant at manufacturing import and export categories admin secretarial clerical socialsciences communityservice location addis ababa deadline jan 15 2027 career level junior level 1 3 years number of people required 1 requirements requirements qualifications experience 2 to 3 years of proven experience in an administrative assistant or office support role education bachelor degree secretarial science and office management in business administration and related filed tech savvy ",
-   "ln": [
-    "administrative assistant",
-    "at manufacturing import and export",
-    "career level junior level 1 3 years",
-    "categories admin secretarial clerical socialsciences communityservice",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T12:20:26.758130+00:00",
    "tn": "senior geologist",
@@ -5700,26 +5670,53 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T10:40:16.029562+00:00",
+   "tn": "general office clerk",
+   "bn": "job title general office clerk job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 15 000 etb monthly deadline january 15th 2027 description ezdihar foreign employment agency is looking to hire 5 applicants with little to no work experience job requirements can use a computer properly preferred arabic speaking has a l see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "arabic speaking",
+    "can use a computer properly",
+    "ezdihar foreign employment agency is looking to hire",
+    "job title general office clerk",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T10:40:16.029562+00:00",
+   "tn": "junior mechanic",
+   "bn": "0 bgi ethiopia s c job vacancy deadline january 31 2027 bgi have made a promise to work day in and day out for ethiopia and ethiopians position junior mechanic qualifications bsc degree mechanical electromechanical engineering or industrial engineering or general mechanics or industrial manufacturing technology or related field of studies experience 0 year and above how to apply online https ethiojobshub com bgi ethiopia vacancy 3",
+   "ln": [
+    "junior mechanic"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T10:30:08.281935+00:00",
-  "ethiojobsofficial": "2027-01-01T10:30:08.281935+00:00",
-  "ethreporterjobs": "2027-01-01T10:30:08.281935+00:00",
-  "freelance_ethio": "2027-01-01T10:30:08.281935+00:00",
-  "geezjobs_ethiopia": "2027-01-01T10:30:08.281935+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T10:30:08.281935+00:00",
-  "Ethiojobs2000": "2027-01-01T10:30:08.281935+00:00",
-  "Ethiojobshubs": "2027-01-01T10:30:08.281935+00:00",
-  "ethio_job_vacancy1": "2027-01-01T10:30:08.281935+00:00",
-  "sera7": "2027-01-01T10:30:08.281935+00:00",
-  "vacancyforallethio": "2027-01-01T10:30:08.281935+00:00",
-  "josad_software": "2027-01-01T10:30:08.281935+00:00",
-  "michujobs": "2027-01-01T10:30:08.281935+00:00",
-  "ngojobethiopia": "2027-01-01T10:30:08.281935+00:00",
-  "ngovacancy": "2027-01-01T10:30:08.281935+00:00",
-  "vacancy3": "2027-01-01T10:30:08.281935+00:00",
-  "melat_nigussie_16": "2027-01-01T10:30:08.281935+00:00"
+  "etcareersjobs": "2027-01-01T10:40:16.029562+00:00",
+  "ethiojobsofficial": "2027-01-01T10:40:16.029562+00:00",
+  "ethreporterjobs": "2027-01-01T10:40:16.029562+00:00",
+  "freelance_ethio": "2027-01-01T10:40:16.029562+00:00",
+  "geezjobs_ethiopia": "2027-01-01T10:40:16.029562+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T10:40:16.029562+00:00",
+  "Ethiojobs2000": "2027-01-01T10:40:16.029562+00:00",
+  "Ethiojobshubs": "2027-01-01T10:40:16.029562+00:00",
+  "ethio_job_vacancy1": "2027-01-01T10:40:16.029562+00:00",
+  "sera7": "2027-01-01T10:40:16.029562+00:00",
+  "vacancyforallethio": "2027-01-01T10:40:16.029562+00:00",
+  "josad_software": "2027-01-01T10:40:16.029562+00:00",
+  "michujobs": "2027-01-01T10:40:16.029562+00:00",
+  "ngojobethiopia": "2027-01-01T10:40:16.029562+00:00",
+  "ngovacancy": "2027-01-01T10:40:16.029562+00:00",
+  "vacancy3": "2027-01-01T10:40:16.029562+00:00",
+  "melat_nigussie_16": "2027-01-01T10:40:16.029562+00:00"
  },
  "alerted": {},
  "live": [
@@ -31020,6 +31017,58 @@
    "sc": "Ethiojobshubs",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1182,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "General Office Clerk",
+   "em": "Ezdihar Foreign Employment Agency",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1614,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "General Office Clerk",
+   "em": "Ezdihar Foreign Employment Agency",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 190,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Junior Mechanic",
+   "em": "",
+   "pl": "",
+   "tg": "#Mechanic",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1615,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Junior Mechanic",
+   "em": "",
+   "pl": "",
+   "tg": "#Mechanic",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
