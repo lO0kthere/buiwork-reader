@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19636,
+  "ethiojobsofficial": 19638,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110470,
+  "freelance_ethio": 110472,
   "geezjobs_ethiopia": 26905,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,36 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T13:40:27.537558+00:00",
-   "tn": "material laboratory technician level i",
-   "bn": "material laboratory technician level i at ethiopian construction works corporation ecwc categories qualityassurance location addis ababa deadline jan 05 2027 career level junior level 1 3 years experience level 1 3 years number of people required 2 requirements level 3 2 1 technical and vocational training in general mechanics auto mechanics or a related field with 0 2 4 years of work experience",
-   "ln": [
-    "at ethiopian construction works corporation ecwc",
-    "career level junior level 1 3 years",
-    "categories qualityassurance",
-    "material laboratory technician level i",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-29T13:40:27.537558+00:00",
-   "tn": "logistics intern",
-   "bn": "logistics intern at premi re urgence internationale categories logistics transport supplychain location addis ababa deadline jan 08 2027 career level junior level 1 3 years number of people required 1 requirements required qualifications and professional experienceeducationdiploma or bachelor s degree or final year student in logistics and supply chain management procurement business administration economics information technology or another relevant field language skills fluent in amharic and e",
-   "ln": [
-    "at premi re urgence internationale",
-    "career level junior level 1 3 years",
-    "categories logistics transport supplychain",
-    "logistics intern",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T13:40:27.537558+00:00",
    "tn": "wood",
@@ -5709,26 +5679,54 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T13:10:20.252089+00:00",
+   "tn": "junior field sales representative",
+   "bn": "junior field sales representative at holland dairy p l c categories sales marketing location addis ababa deadline jan 15 2027 career level entry level fresh graduate number of people required 12 requirements report to the territory manager addis and coordinate with sales representatives and the distributor coordinator work with distributors mini distributors trade distribution and quality to resolve outlet issues and protect availability bachelor s degree in business marketing sales or a related",
+   "ln": [
+    "at holland dairy p l c",
+    "career level entry level fresh graduate",
+    "categories sales marketing",
+    "junior field sales representative",
+    "number of people required 12"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T13:10:20.252089+00:00",
+   "tn": "ev minibus driver",
+   "bn": "job title ev minibus driver job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description on behalf of our client raval steel manufacturing plc we are looking for a responsible and experienced ev minibus driver to provide staff transportation services and support the company s daily offi see the original post for full details on point management solutions verified company",
+   "ln": [
+    "job title ev minibus driver",
+    "job type on site permanent full time",
+    "on point management solutions"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T13:00:36.920947+00:00",
-  "ethiojobsofficial": "2027-01-01T13:00:36.920947+00:00",
-  "ethreporterjobs": "2027-01-01T13:00:36.920947+00:00",
-  "freelance_ethio": "2027-01-01T13:00:36.920947+00:00",
-  "geezjobs_ethiopia": "2027-01-01T13:00:36.920947+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T13:00:36.920947+00:00",
-  "Ethiojobs2000": "2027-01-01T13:00:36.920947+00:00",
-  "Ethiojobshubs": "2027-01-01T13:00:36.920947+00:00",
-  "ethio_job_vacancy1": "2027-01-01T13:00:36.920947+00:00",
-  "sera7": "2027-01-01T13:00:36.920947+00:00",
-  "vacancyforallethio": "2027-01-01T13:00:36.920947+00:00",
-  "josad_software": "2027-01-01T13:00:36.920947+00:00",
-  "michujobs": "2027-01-01T13:00:36.920947+00:00",
-  "ngojobethiopia": "2027-01-01T13:00:36.920947+00:00",
-  "ngovacancy": "2027-01-01T13:00:36.920947+00:00",
-  "vacancy3": "2027-01-01T13:00:36.920947+00:00",
-  "melat_nigussie_16": "2027-01-01T13:00:36.920947+00:00"
+  "etcareersjobs": "2027-01-01T13:10:20.252089+00:00",
+  "ethiojobsofficial": "2027-01-01T13:10:20.252089+00:00",
+  "ethreporterjobs": "2027-01-01T13:10:20.252089+00:00",
+  "freelance_ethio": "2027-01-01T13:10:20.252089+00:00",
+  "geezjobs_ethiopia": "2027-01-01T13:10:20.252089+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T13:10:20.252089+00:00",
+  "Ethiojobs2000": "2027-01-01T13:10:20.252089+00:00",
+  "Ethiojobshubs": "2027-01-01T13:10:20.252089+00:00",
+  "ethio_job_vacancy1": "2027-01-01T13:10:20.252089+00:00",
+  "sera7": "2027-01-01T13:10:20.252089+00:00",
+  "vacancyforallethio": "2027-01-01T13:10:20.252089+00:00",
+  "josad_software": "2027-01-01T13:10:20.252089+00:00",
+  "michujobs": "2027-01-01T13:10:20.252089+00:00",
+  "ngojobethiopia": "2027-01-01T13:10:20.252089+00:00",
+  "ngovacancy": "2027-01-01T13:10:20.252089+00:00",
+  "vacancy3": "2027-01-01T13:10:20.252089+00:00",
+  "melat_nigussie_16": "2027-01-01T13:10:20.252089+00:00"
  },
  "alerted": {},
  "live": [
@@ -31601,6 +31599,58 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1194,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Junior Field Sales Representative",
+   "em": "Holland Dairy P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1637,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Junior Field Sales Representative",
+   "em": "Holland Dairy P.L.C",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 193,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "EV Minibus Driver",
+   "em": "On Point Management Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1638,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "EV Minibus Driver",
+   "em": "On Point Management Solutions",
+   "pl": "Addis Ababa",
+   "tg": "#Driver #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
