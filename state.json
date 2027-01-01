@@ -3,12 +3,12 @@
   "etcareersjobs": 3777,
   "ethiojobsofficial": 19589,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110438,
-  "geezjobs_ethiopia": 26894,
+  "freelance_ethio": 110441,
+  "geezjobs_ethiopia": 26895,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67163,
   "Ethiojobshubs": 34053,
-  "ethio_job_vacancy1": 23145,
+  "ethio_job_vacancy1": 23146,
   "sera7": 28931,
   "vacancyforallethio": 14746,
   "josad_software": 5957,
@@ -19,70 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T09:10:38.935540+00:00",
-   "tn": "we re hiring heritage resort dire dawa",
-   "bn": "we re hiring heritage resort dire dawa east african holding eah 1 personal assistant to the managing director ethiojobs net job z7a2ltaxwz pa to md executive administrative assistant 2 resident manager director of operations ethiojobs net job hhrgsmdeas resident manager director of operations 3 human resource manager ethiojobs net job 0x2tcqjnay human resource manager 4 director of sales marketing and public relations ethiojobs net job md4zybesy9 director of sales marketing and public relations ",
-   "ln": [
-    "chief engineer",
-    "director of sales marketing and public relations",
-    "east african holding eah",
-    "ethiojobs net job 0x2tcqjnay human resource manager",
-    "ethiojobs net job hhrgsmdeas resident manager director of operations",
-    "ethiojobs net job v0sj5k08u5 financial controller",
-    "human resource manager",
-    "personal assistant to the managing director",
-    "place of work dire dawa ethiopia",
-    "resident manager director of operations",
-    "we re hiring heritage resort dire dawa"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "receptionist",
-   "bn": "receptionist at sunshine construction categories naturalsciences socialsciences communityservice location addis ababa deadline jan 08 2027 career level junior level 1 3 years number of people required 1 requirements qualification and experiencelevel iii in related discipline 1 year of experience",
-   "ln": [
-    "at sunshine construction",
-    "career level junior level 1 3 years",
-    "categories naturalsciences socialsciences communityservice",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "foreign purchase officer",
-   "bn": "foreign purchase officer at ethio cement plc categories business administration logistics transport supplychain management purchasing procurement socialsciences communityservice location addis ababa deadline dec 30 2026 career level mid level 3 5 years number of people required 1 requirements job requirements and qualificationsmandatory requirements ba degree in procurement and supply chain management purchasing and supplies management management business administration or other related fields m",
-   "ln": [
-    "at ethio cement plc",
-    "career level mid level 3 5 years",
-    "foreign purchase officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T09:20:24.240923+00:00",
-   "tn": "auto mechanic",
-   "bn": "auto mechanic at ethio cement plc categories automotive engineering naturalsciences socialsciences communityservice location chancho deadline dec 30 2026 career level mid level 3 5 years number of people required 2 requirements job requirements and qualificationsmandatory requirementstvet level iv or diploma in automotive mechanics general mechanics or a related field minimum of four 4 years of relevant work experience in the maintenance and repair of heavy equipment additional requirementpracti",
-   "ln": [
-    "at ethio cement plc",
-    "auto mechanic",
-    "career level mid level 3 5 years",
-    "categories automotive engineering naturalsciences socialsciences communityservice",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T09:20:24.240923+00:00",
    "tn": "production quality control technician",
@@ -5736,26 +5672,85 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T07:50:17.862870+00:00",
+   "tn": "back loader operator",
+   "bn": "job title back loader operator job type on site permanent full time work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 19th 2027 description operate back loader safety and efficiently perform excavation loading and backfilling activity inspect equipment before and after operation report mechanical problem to the mai see the original post for full details mol con a engineering p l c verified company",
+   "ln": [
+    "applicants needed male",
+    "inspect equipment before and after operation",
+    "job title back loader operator",
+    "job type on site permanent full time",
+    "mol con a engineering p l c",
+    "operate back loader safety and efficiently",
+    "perform excavation loading and backfilling activity"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T07:50:17.862870+00:00",
+   "tn": "human resource officer",
+   "bn": "job title human resource officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description human resource officer perform professional duties independently makes operational decisions within delegated authority communicates with internal and external stakeholders preparing hr repor see the original post for full details dagem kennedy general trading plc verified company",
+   "ln": [
+    "communicates with internal and external stakeholders",
+    "dagem kennedy general trading plc",
+    "human resource officer",
+    "job title human resource officer",
+    "job type on site permanent full time",
+    "makes operational decisions within delegated authority",
+    "perform professional duties independently"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T07:50:17.862870+00:00",
+   "tn": "cinematographer video editor",
+   "bn": "job title cinematographer video editor job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description the cinematographer video editor is responsible for planning capturing editing producing and delivering high quality visual content that strengthens vertex sacco ltd s brand communicates its pr see the original post for full details vertex sacco ltd verified company",
+   "ln": [
+    "job title cinematographer video editor",
+    "job type on site permanent full time",
+    "vertex sacco ltd"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T07:50:17.862870+00:00",
+   "tn": "0 timex trading plc vacancy for fresh graduates",
+   "bn": "0 timex trading plc vacancy for fresh graduates deadline jan 6 2027 position 1 junior sales officer position 2 transport security cleaning officer qualification bachelor s degree in marketing sales business administration management or related fields experience 0 year and above location addis ababa how to apply online https ethiojobshub com timex trading vacancy",
+   "ln": [
+    "junior sales officer",
+    "transport security cleaning officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T07:40:17.151647+00:00",
-  "ethiojobsofficial": "2027-01-01T07:40:17.151647+00:00",
-  "ethreporterjobs": "2027-01-01T07:40:17.151647+00:00",
-  "freelance_ethio": "2027-01-01T07:40:17.151647+00:00",
-  "geezjobs_ethiopia": "2027-01-01T07:40:17.151647+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T07:40:17.151647+00:00",
-  "Ethiojobs2000": "2027-01-01T07:40:17.151647+00:00",
-  "Ethiojobshubs": "2027-01-01T07:40:17.151647+00:00",
-  "ethio_job_vacancy1": "2027-01-01T07:40:17.151647+00:00",
-  "sera7": "2027-01-01T07:40:17.151647+00:00",
-  "vacancyforallethio": "2027-01-01T07:40:17.151647+00:00",
-  "josad_software": "2027-01-01T07:40:17.151647+00:00",
-  "michujobs": "2027-01-01T07:40:17.151647+00:00",
-  "ngojobethiopia": "2027-01-01T07:40:17.151647+00:00",
-  "ngovacancy": "2027-01-01T07:40:17.151647+00:00",
-  "vacancy3": "2027-01-01T07:40:17.151647+00:00",
-  "melat_nigussie_16": "2027-01-01T07:40:17.151647+00:00"
+  "etcareersjobs": "2027-01-01T07:50:17.862870+00:00",
+  "ethiojobsofficial": "2027-01-01T07:50:17.862870+00:00",
+  "ethreporterjobs": "2027-01-01T07:50:17.862870+00:00",
+  "freelance_ethio": "2027-01-01T07:50:17.862870+00:00",
+  "geezjobs_ethiopia": "2027-01-01T07:50:17.862870+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T07:50:17.862870+00:00",
+  "Ethiojobs2000": "2027-01-01T07:50:17.862870+00:00",
+  "Ethiojobshubs": "2027-01-01T07:50:17.862870+00:00",
+  "ethio_job_vacancy1": "2027-01-01T07:50:17.862870+00:00",
+  "sera7": "2027-01-01T07:50:17.862870+00:00",
+  "vacancyforallethio": "2027-01-01T07:50:17.862870+00:00",
+  "josad_software": "2027-01-01T07:50:17.862870+00:00",
+  "michujobs": "2027-01-01T07:50:17.862870+00:00",
+  "ngojobethiopia": "2027-01-01T07:50:17.862870+00:00",
+  "ngovacancy": "2027-01-01T07:50:17.862870+00:00",
+  "vacancy3": "2027-01-01T07:50:17.862870+00:00",
+  "melat_nigussie_16": "2027-01-01T07:50:17.862870+00:00"
  },
  "alerted": {},
  "live": [
@@ -30302,6 +30297,110 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 467,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "back loader operator",
+   "em": "MOL CON A ENGINEERING P L C",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1577,
+   "k": "text",
+   "dl": "2027-01-19",
+   "ti": "back loader operator",
+   "em": "MOL CON A ENGINEERING P L C",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1162,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Human Resource Officer",
+   "em": "Dagem Kennedy General Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1578,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Human Resource Officer",
+   "em": "Dagem Kennedy General Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#HR #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 468,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Cinematographer & Video Editor",
+   "em": "Vertex Sacco Ltd",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1579,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Cinematographer & Video Editor",
+   "em": "Vertex Sacco Ltd",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 186,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[በ 0 አመት እና በልምድ] Timex Trading PLC Vacancy for Fresh Graduates",
+   "em": "[በ 0 አመት እና በልምድ] Timex Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Cleaning #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1580,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[በ 0 አመት እና በልምድ] Timex Trading PLC Vacancy for Fresh Graduates",
+   "em": "[በ 0 አመት እና በልምድ] Timex Trading PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Cleaning #AddisAbaba",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
