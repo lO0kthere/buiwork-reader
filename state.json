@@ -3,11 +3,11 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19648,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110495,
+  "freelance_ethio": 110496,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
-  "Ethiojobshubs": 34065,
+  "Ethiojobshubs": 34068,
   "ethio_job_vacancy1": 23154,
   "sera7": 28946,
   "vacancyforallethio": 14748,
@@ -19,63 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T05:00:34.073077+00:00",
-   "tn": "finance manager",
-   "bn": "job title finance manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 11th 2027 description a finance manager oversees an organization s day to day financial operations budgeting reporting and risk controls while advising leadership on long term strategy role summary we re looking for a see the original post for full details dagem kennedy general trading plc verified company",
-   "ln": [
-    "dagem kennedy general trading plc",
-    "job title finance manager",
-    "job type on site permanent full time",
-    "role summary"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-30T05:10:24.368095+00:00",
-   "tn": "",
-   "bn": "application period jan 6 2027 vacancy announcement from the commercial bank of ethiopia position 1 data center administrator position 2 neurologist qualification degree in computer science or information science system or mis or electrical and computer engineering or information technology medical doctor who has completed specialty training in neurology with a specialty certificate of neurology salary benefits as per the bank s salary scale benefits package how to apply online https ethiojobshub",
-   "ln": [
-    "application period jan 6 2027",
-    "data center administrator"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-30T05:40:27.876013+00:00",
-   "tn": "recruitment of an independent external audit firm for three consecutive financial years 2026 2028",
-   "bn": "recruitment of an independent external audit firm for three consecutive financial years 2026 2028 at integrated service on health and development organization ishdo categories accounting finance location addis ababa deadline jan 01 2027 career level senior 5 8 years number of people required 1 requirements qualification and eligibility requirementsinterested audit firms must be legally registered and hold a valid public auditor license from aabe authorizing firm to conduct the relevant audit eng",
-   "ln": [
-    "at integrated service on health and development organization ishdo",
-    "career level senior 5 8 years",
-    "categories accounting finance",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-30T05:50:27.496151+00:00",
-   "tn": "cafe supervisor",
-   "bn": "job title cafe supervisor job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 27th 2027 description oversee and follow up on the daily operations of cafe supervise cafe staff monitor attendance discipline and performance monitor daily sales stock levels inventory usage and wastage addre see the original post for full details ficom business plc verified company",
-   "ln": [
-    "addre see the original post for full details",
-    "applicants needed female",
-    "ficom business plc",
-    "job title cafe supervisor",
-    "job type on site permanent full time",
-    "monitor daily sales stock levels inventory usage and wastage",
-    "supervise cafe staff monitor attendance discipline and performance"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T05:50:27.496151+00:00",
    "tn": "east africa bottling share company ethiopia job vacancy announcement",
@@ -5722,26 +5665,72 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T18:00:25.535079+00:00",
+   "tn": "educational content creator",
+   "bn": "job title educational content creator job type remote freelance work location addis ababa ethiopia salary compensation monthly deadline january 4th 2027 description job overview job overview we are looking for a creative and strategic english education scriptwriter content creator to help grow our online english learning channels tiktok instagram reels and see the original post for full details",
+   "ln": [
+    "job overview",
+    "job type remote freelance"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T18:00:25.535079+00:00",
+   "tn": "new jobs by ethswitch jobs opportunity jan 1 2027",
+   "bn": "new jobs by ethswitch jobs opportunity jan 1 2027 ba ma mba in marketing management management or related fields of studies how to apply https elelanjobs com job junior brand management officer deadline january 8th 2027",
+   "ln": [
+    "new jobs by ethswitch jobs opportunity jan 1 2027"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T18:00:25.535079+00:00",
+   "tn": "new jobs by mcm comprehensive specialized hospital jobs opportunity jan 1 2027",
+   "bn": "new jobs by mcm comprehensive specialized hospital jobs opportunity jan 1 2027 position 1 environmental health officer required qualifications bsc degree in environmental health or environmental health sciences position 2 biomedical supervisor education bachelor s degree in biomedical engineering electrical engineering or electromechanical engineering how to apply https elelanjobs com job jobs by mcm comprehensive specialized hospital 2027 deadline january 8th 2027",
+   "ln": [
+    "biomedical supervisor",
+    "environmental health officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2027-01-01T18:00:25.535079+00:00",
+   "tn": "12 jobs by holland dairy jobs opportunity jan 1 2027",
+   "bn": "12 jobs by holland dairy jobs opportunity jan 1 2027 1 junior field sales representative bachelor s degree in business marketing sales or a related field entry level role no work experience required fresh graduates are encouraged to apply how to apply https elelanjobs com job junior field sales representative deadline january 15th 2027",
+   "ln": [
+    "junior field sales representative"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T17:50:17.857948+00:00",
-  "ethiojobsofficial": "2027-01-01T17:50:17.857948+00:00",
-  "ethreporterjobs": "2027-01-01T17:50:17.857948+00:00",
-  "freelance_ethio": "2027-01-01T17:50:17.857948+00:00",
-  "geezjobs_ethiopia": "2027-01-01T17:50:17.857948+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T17:50:17.857948+00:00",
-  "Ethiojobs2000": "2027-01-01T17:50:17.857948+00:00",
-  "Ethiojobshubs": "2027-01-01T17:50:17.857948+00:00",
-  "ethio_job_vacancy1": "2027-01-01T17:50:17.857948+00:00",
-  "sera7": "2027-01-01T17:50:17.857948+00:00",
-  "vacancyforallethio": "2027-01-01T17:50:17.857948+00:00",
-  "josad_software": "2027-01-01T17:50:17.857948+00:00",
-  "michujobs": "2027-01-01T17:50:17.857948+00:00",
-  "ngojobethiopia": "2027-01-01T17:50:17.857948+00:00",
-  "ngovacancy": "2027-01-01T17:50:17.857948+00:00",
-  "vacancy3": "2027-01-01T17:50:17.857948+00:00",
-  "melat_nigussie_16": "2027-01-01T17:50:17.857948+00:00"
+  "etcareersjobs": "2027-01-01T18:00:25.535079+00:00",
+  "ethiojobsofficial": "2027-01-01T18:00:25.535079+00:00",
+  "ethreporterjobs": "2027-01-01T18:00:25.535079+00:00",
+  "freelance_ethio": "2027-01-01T18:00:25.535079+00:00",
+  "geezjobs_ethiopia": "2027-01-01T18:00:25.535079+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T18:00:25.535079+00:00",
+  "Ethiojobs2000": "2027-01-01T18:00:25.535079+00:00",
+  "Ethiojobshubs": "2027-01-01T18:00:25.535079+00:00",
+  "ethio_job_vacancy1": "2027-01-01T18:00:25.535079+00:00",
+  "sera7": "2027-01-01T18:00:25.535079+00:00",
+  "vacancyforallethio": "2027-01-01T18:00:25.535079+00:00",
+  "josad_software": "2027-01-01T18:00:25.535079+00:00",
+  "michujobs": "2027-01-01T18:00:25.535079+00:00",
+  "ngojobethiopia": "2027-01-01T18:00:25.535079+00:00",
+  "ngovacancy": "2027-01-01T18:00:25.535079+00:00",
+  "vacancy3": "2027-01-01T18:00:25.535079+00:00",
+  "melat_nigussie_16": "2027-01-01T18:00:25.535079+00:00"
  },
  "alerted": {},
  "live": [
@@ -32366,6 +32355,110 @@
    "pl": "Addis Ababa",
    "tg": "#Production #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 489,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Educational content creator",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1669,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Educational content creator",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1207,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by EthSwitch | Jobs Opportunity Jan 1 | 2027",
+   "em": "EthSwitch",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1670,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by EthSwitch | Jobs Opportunity Jan 1 | 2027",
+   "em": "EthSwitch",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 227,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by MCM Comprehensive Specialized Hospital | Jobs Opportunity Jan 1 | 2027",
+   "em": "MCM Comprehensive Specialized Hospital",
+   "pl": "",
+   "tg": "#PublicHealth",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1671,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by MCM Comprehensive Specialized Hospital | Jobs Opportunity Jan 1 | 2027",
+   "em": "MCM Comprehensive Specialized Hospital",
+   "pl": "",
+   "tg": "#PublicHealth",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 197,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "[ 12+ ] Jobs by Holland Dairy | Jobs Opportunity Jan 1 | 2027",
+   "em": "",
+   "pl": "",
+   "tg": "#Agriculture",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1672,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "[ 12+ ] Jobs by Holland Dairy | Jobs Opportunity Jan 1 | 2027",
+   "em": "",
+   "pl": "",
+   "tg": "#Agriculture",
+   "sc": "Ethiojobshubs",
    "pd": "1 Jan 2027",
    "f": "@buiwork_skilled"
   }
