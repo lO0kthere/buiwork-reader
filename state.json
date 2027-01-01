@@ -15,21 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1332,
   "ngovacancy": 28,
-  "vacancy3": 23209,
+  "vacancy3": 23210,
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-29T18:40:22.256845+00:00",
-   "tn": "20 fresh graduates jobs by tigat sacco jobs opportunity dec 29 2026",
-   "bn": "20 fresh graduates jobs by tigat sacco jobs opportunity dec 29 2026 ba degree or diploma in marketing management business administration management economics accounting or other related fields number of people required 20 how to apply https elelanjobs com job jobs by tigat sacco 2 deadline january 3th 2027",
-   "ln": [
-    "number of people required 20"
-   ],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T18:50:23.936154+00:00",
    "tn": "new jobs by zemen insurance jobs opportunity dec 29 2026",
@@ -5698,26 +5687,47 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T16:20:34.371238+00:00",
+   "tn": "grade 2 branch manager",
+   "bn": "job title grade 2 branch manager job type on site full time work location addis ababa deadline january 4 2027 description ba bsc in management accounting business administration marketing economics statistics engineering or related fields candidates must demonstrate six years of relevant post qualification professional experience within the insurance sector with either two years in supervisory roles or three years as a senior officer knowledge skill possesses a comprehensive understanding of ins",
+   "ln": [
+    "acceptable marketing selling skills",
+    "communication interpersonal analytical skills",
+    "demonstrated competency in both written and spoken english",
+    "excellent computer skill",
+    "having cii certification is an advantage",
+    "hibret insurance s c",
+    "job title grade 2 branch manager",
+    "job type on site full time",
+    "knowledge skill",
+    "place of work jigjiga",
+    "team building skills"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T16:10:18.866935+00:00",
-  "ethiojobsofficial": "2027-01-01T16:10:18.866935+00:00",
-  "ethreporterjobs": "2027-01-01T16:10:18.866935+00:00",
-  "freelance_ethio": "2027-01-01T16:10:18.866935+00:00",
-  "geezjobs_ethiopia": "2027-01-01T16:10:18.866935+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T16:10:18.866935+00:00",
-  "Ethiojobs2000": "2027-01-01T16:10:18.866935+00:00",
-  "Ethiojobshubs": "2027-01-01T16:10:18.866935+00:00",
-  "ethio_job_vacancy1": "2027-01-01T16:10:18.866935+00:00",
-  "sera7": "2027-01-01T16:10:18.866935+00:00",
-  "vacancyforallethio": "2027-01-01T16:10:18.866935+00:00",
-  "josad_software": "2027-01-01T16:10:18.866935+00:00",
-  "michujobs": "2027-01-01T16:10:18.866935+00:00",
-  "ngojobethiopia": "2027-01-01T16:10:18.866935+00:00",
-  "ngovacancy": "2027-01-01T16:10:18.866935+00:00",
-  "vacancy3": "2027-01-01T16:10:18.866935+00:00",
-  "melat_nigussie_16": "2027-01-01T16:10:18.866935+00:00"
+  "etcareersjobs": "2027-01-01T16:20:34.371238+00:00",
+  "ethiojobsofficial": "2027-01-01T16:20:34.371238+00:00",
+  "ethreporterjobs": "2027-01-01T16:20:34.371238+00:00",
+  "freelance_ethio": "2027-01-01T16:20:34.371238+00:00",
+  "geezjobs_ethiopia": "2027-01-01T16:20:34.371238+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T16:20:34.371238+00:00",
+  "Ethiojobs2000": "2027-01-01T16:20:34.371238+00:00",
+  "Ethiojobshubs": "2027-01-01T16:20:34.371238+00:00",
+  "ethio_job_vacancy1": "2027-01-01T16:20:34.371238+00:00",
+  "sera7": "2027-01-01T16:20:34.371238+00:00",
+  "vacancyforallethio": "2027-01-01T16:20:34.371238+00:00",
+  "josad_software": "2027-01-01T16:20:34.371238+00:00",
+  "michujobs": "2027-01-01T16:20:34.371238+00:00",
+  "ngojobethiopia": "2027-01-01T16:20:34.371238+00:00",
+  "ngovacancy": "2027-01-01T16:20:34.371238+00:00",
+  "vacancy3": "2027-01-01T16:20:34.371238+00:00",
+  "melat_nigussie_16": "2027-01-01T16:20:34.371238+00:00"
  },
  "alerted": {},
  "live": [
@@ -32212,6 +32222,32 @@
    "pl": "",
    "tg": "#Finance",
    "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1204,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Grade 2 Branch Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1662,
+   "k": "text",
+   "dl": "2027-01-04",
+   "ti": "Grade 2 Branch Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "vacancy3",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
   }
