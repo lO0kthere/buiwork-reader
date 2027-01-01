@@ -3,7 +3,7 @@
   "etcareersjobs": 3779,
   "ethiojobsofficial": 19647,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110485,
+  "freelance_ethio": 110487,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:40:42.989827+00:00",
-   "tn": "training expert teacher",
-   "bn": "job title training expert teacher job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description see full details apply here https forms gle ylssvwgopbhwsmfj6 important please do not apply here we only accept applications submitted via the google form link above 360ground verified company",
-   "ln": [
-    "job title training expert teacher",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T15:10:31.975996+00:00",
-   "tn": "intern",
-   "bn": "intern national election board of ethiopia vacancy deadline january 7 2027 national election board of ethiopia nebe for internship opportunity fresh graduates position intern education ba degree in law political science and international relation management economics accounting and finance it computer science civic education or other relevant studies 0 1 year for ba degrees duty station nebe head quarter addis ababa mekelle how to apply online https ethiojobshub com national election board of et",
-   "ln": [
-    "duty station nebe head quarter addis ababa mekelle"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T15:50:22.401283+00:00",
    "tn": "sunshine construction plc vacancy",
@@ -5696,26 +5673,50 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T15:20:21.576296+00:00",
+   "tn": "project manager",
+   "bn": "job title project manager job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description background icehawassa foundation is implementing this project funded by the royal danish embassy in addis ababa from december 2026 to 30 june 2027 it covers green skills training a creative hub fo see the original post for full details",
+   "ln": [
+    "job title project manager",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "health"
+  },
+  {
+   "t": "2027-01-01T15:20:21.576296+00:00",
+   "tn": "finance lead",
+   "bn": "job title finance lead job type on site contractual work location addis ababa ethiopia salary compensation monthly deadline january 9th 2027 description icehawassa foundation is implementing this project funded by the royal danish embassy in addis ababa from december 2026 to 30 june 2027 the junior accountant keeps its accounts accurate current an see the original post for full details",
+   "ln": [
+    "job title finance lead",
+    "job type on site contractual"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T15:10:15.421297+00:00",
-  "ethiojobsofficial": "2027-01-01T15:10:15.421297+00:00",
-  "ethreporterjobs": "2027-01-01T15:10:15.421297+00:00",
-  "freelance_ethio": "2027-01-01T15:10:15.421297+00:00",
-  "geezjobs_ethiopia": "2027-01-01T15:10:15.421297+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T15:10:15.421297+00:00",
-  "Ethiojobs2000": "2027-01-01T15:10:15.421297+00:00",
-  "Ethiojobshubs": "2027-01-01T15:10:15.421297+00:00",
-  "ethio_job_vacancy1": "2027-01-01T15:10:15.421297+00:00",
-  "sera7": "2027-01-01T15:10:15.421297+00:00",
-  "vacancyforallethio": "2027-01-01T15:10:15.421297+00:00",
-  "josad_software": "2027-01-01T15:10:15.421297+00:00",
-  "michujobs": "2027-01-01T15:10:15.421297+00:00",
-  "ngojobethiopia": "2027-01-01T15:10:15.421297+00:00",
-  "ngovacancy": "2027-01-01T15:10:15.421297+00:00",
-  "vacancy3": "2027-01-01T15:10:15.421297+00:00",
-  "melat_nigussie_16": "2027-01-01T15:10:15.421297+00:00"
+  "etcareersjobs": "2027-01-01T15:20:21.576296+00:00",
+  "ethiojobsofficial": "2027-01-01T15:20:21.576296+00:00",
+  "ethreporterjobs": "2027-01-01T15:20:21.576296+00:00",
+  "freelance_ethio": "2027-01-01T15:20:21.576296+00:00",
+  "geezjobs_ethiopia": "2027-01-01T15:20:21.576296+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T15:20:21.576296+00:00",
+  "Ethiojobs2000": "2027-01-01T15:20:21.576296+00:00",
+  "Ethiojobshubs": "2027-01-01T15:20:21.576296+00:00",
+  "ethio_job_vacancy1": "2027-01-01T15:20:21.576296+00:00",
+  "sera7": "2027-01-01T15:20:21.576296+00:00",
+  "vacancyforallethio": "2027-01-01T15:20:21.576296+00:00",
+  "josad_software": "2027-01-01T15:20:21.576296+00:00",
+  "michujobs": "2027-01-01T15:20:21.576296+00:00",
+  "ngojobethiopia": "2027-01-01T15:20:21.576296+00:00",
+  "ngovacancy": "2027-01-01T15:20:21.576296+00:00",
+  "vacancy3": "2027-01-01T15:20:21.576296+00:00",
+  "melat_nigussie_16": "2027-01-01T15:20:21.576296+00:00"
  },
  "alerted": {},
  "live": [
@@ -32053,6 +32054,58 @@
    "em": "SUNGO SOLAR IMPORTPLC",
    "pl": "Addis Ababa",
    "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 225,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Project Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1656,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Project Manager",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Program #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1202,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Finance Lead",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1657,
+   "k": "text",
+   "dl": "2027-01-09",
+   "ti": "Finance Lead",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Finance #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
