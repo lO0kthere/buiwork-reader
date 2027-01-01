@@ -3,7 +3,7 @@
   "etcareersjobs": 3778,
   "ethiojobsofficial": 19633,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110467,
+  "freelance_ethio": 110468,
   "geezjobs_ethiopia": 26905,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T13:20:24.646649+00:00",
-   "tn": "psychosocial officer pss",
-   "bn": "psychosocial officer pss at premi re urgence internationale categories development projectmanagement socialsciences communityservice location lalibela deadline jan 07 2027 career level mid level 3 5 years number of people required 1 requirements required qualifications and professional experiencemaster s or bachelor s degree in psychology or bachelors degree in any health discipline diploma in psychology similar experience of 5 years for first degree or 3 years for mscexperience in humanitarian ",
-   "ln": [
-    "at premi re urgence internationale",
-    "career level mid level 3 5 years",
-    "categories development projectmanagement socialsciences communityservice",
-    "number of people required 1",
-    "psychosocial officer pss"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-29T13:20:24.646649+00:00",
    "tn": "operations manager restaurant",
@@ -5711,26 +5696,40 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T12:50:21.074850+00:00",
+   "tn": "sanitary engineer",
+   "bn": "job title sanitary engineer job type on site contractual work location addis ababa ethiopia salary compensation fixed one time deadline january 15th 2027 description we are looking for a sanitary engineer dynamic planners plc is category one architectural and engineering category one general water resource engineering firm dynamic planners plc invites qualified see the original post for full details dynamic planners plc verified company",
+   "ln": [
+    "dynamic planners plc",
+    "job title sanitary engineer",
+    "job type on site contractual",
+    "we are looking for a sanitary engineer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T12:40:22.238745+00:00",
-  "ethiojobsofficial": "2027-01-01T12:40:22.238745+00:00",
-  "ethreporterjobs": "2027-01-01T12:40:22.238745+00:00",
-  "freelance_ethio": "2027-01-01T12:40:22.238745+00:00",
-  "geezjobs_ethiopia": "2027-01-01T12:40:22.238745+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T12:40:22.238745+00:00",
-  "Ethiojobs2000": "2027-01-01T12:40:22.238745+00:00",
-  "Ethiojobshubs": "2027-01-01T12:40:22.238745+00:00",
-  "ethio_job_vacancy1": "2027-01-01T12:40:22.238745+00:00",
-  "sera7": "2027-01-01T12:40:22.238745+00:00",
-  "vacancyforallethio": "2027-01-01T12:40:22.238745+00:00",
-  "josad_software": "2027-01-01T12:40:22.238745+00:00",
-  "michujobs": "2027-01-01T12:40:22.238745+00:00",
-  "ngojobethiopia": "2027-01-01T12:40:22.238745+00:00",
-  "ngovacancy": "2027-01-01T12:40:22.238745+00:00",
-  "vacancy3": "2027-01-01T12:40:22.238745+00:00",
-  "melat_nigussie_16": "2027-01-01T12:40:22.238745+00:00"
+  "etcareersjobs": "2027-01-01T12:50:21.074850+00:00",
+  "ethiojobsofficial": "2027-01-01T12:50:21.074850+00:00",
+  "ethreporterjobs": "2027-01-01T12:50:21.074850+00:00",
+  "freelance_ethio": "2027-01-01T12:50:21.074850+00:00",
+  "geezjobs_ethiopia": "2027-01-01T12:50:21.074850+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T12:50:21.074850+00:00",
+  "Ethiojobs2000": "2027-01-01T12:50:21.074850+00:00",
+  "Ethiojobshubs": "2027-01-01T12:50:21.074850+00:00",
+  "ethio_job_vacancy1": "2027-01-01T12:50:21.074850+00:00",
+  "sera7": "2027-01-01T12:50:21.074850+00:00",
+  "vacancyforallethio": "2027-01-01T12:50:21.074850+00:00",
+  "josad_software": "2027-01-01T12:50:21.074850+00:00",
+  "michujobs": "2027-01-01T12:50:21.074850+00:00",
+  "ngojobethiopia": "2027-01-01T12:50:21.074850+00:00",
+  "ngovacancy": "2027-01-01T12:50:21.074850+00:00",
+  "vacancy3": "2027-01-01T12:50:21.074850+00:00",
+  "melat_nigussie_16": "2027-01-01T12:50:21.074850+00:00"
  },
  "alerted": {},
  "live": [
@@ -31473,6 +31472,32 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 478,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Sanitary Engineer",
+   "em": "Dynamic Planners PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1632,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Sanitary Engineer",
+   "em": "Dynamic Planners PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
