@@ -4,10 +4,10 @@
   "ethiojobsofficial": 19585,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110435,
-  "geezjobs_ethiopia": 26891,
+  "geezjobs_ethiopia": 26892,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67163,
-  "Ethiojobshubs": 34047,
+  "Ethiojobshubs": 34050,
   "ethio_job_vacancy1": 23145,
   "sera7": 28931,
   "vacancyforallethio": 14746,
@@ -19,47 +19,6 @@
   "melat_nigussie_16": 2932
  },
  "posted": [
-  {
-   "t": "2026-12-29T08:40:22.978321+00:00",
-   "tn": "commercial director",
-   "bn": "commercial director at teklehaimanot general hospital categories sales marketing location addis ababa deadline jan 10 2027 career level executive vp director number of people required 1 requirements master s degree ma mba in business administration marketing management strategic management business management healthcare management or other related fields work experienceminimum of 8 years of relevant work experience at least 5 years in a managerial or leadership position proven experience in busi",
-   "ln": [
-    "at teklehaimanot general hospital",
-    "career level executive vp director",
-    "categories sales marketing",
-    "commercial director",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T08:40:22.978321+00:00",
-   "tn": "construction consultant",
-   "bn": "job title construction consultant job type remote contractual work location addis ababa ethiopia applicants needed male salary compensation 35 000 etb fixed one time deadline december 30th 2026 description the main responsibility of the candidates are to prepare a bill of quantity for ground three residential building and for future we need the candidate to control the site as our consultant",
-   "ln": [
-    "applicants needed male",
-    "job title construction consultant",
-    "job type remote contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-29T08:40:22.978321+00:00",
-   "tn": "customer service coordinator",
-   "bn": "job title customer service coordinator job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 1st 2027 description on behalf of our partner company tala wellness a newly established premium moroccan wellness service provider joshabel business solutions is looking to recruit proactive organized and customer ori see the original post for full details",
-   "ln": [
-    "applicants needed female",
-    "job title customer service coordinator",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T09:10:38.935540+00:00",
    "tn": "marketing officer",
@@ -5764,26 +5723,59 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T07:10:19.628275+00:00",
+   "tn": "junior property marketing and sales officer",
+   "bn": "new jobs by euro property management plc jobs opportunity jan 1 2027 position junior property marketing and sales officer qualification and requirements graduate in marketing management or sales how to apply https elelanjobs com job junior property marketing and sales officer deadline january 09 th 2027",
+   "ln": [
+    "graduate in marketing management or sales",
+    "junior property marketing and sales officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T07:10:19.628275+00:00",
+   "tn": "new jobs by medical teams international jobs opportunity jan 1 2027",
+   "bn": "new jobs by medical teams international jobs opportunity jan 1 2027 diploma or bsc degree in pharmacy public health health sciences or a related field fresh graduates are encouraged to apply how to apply https elelanjobs com job program intern deadline january 07 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "health"
+  },
+  {
+   "t": "2027-01-01T07:10:19.628275+00:00",
+   "tn": "new jobs by timex trading private limited company jobs opportunity jan 1 2027",
+   "bn": "new jobs by timex trading private limited company jobs opportunity jan 1 2027 position 1 junior sales officer position 2 transport security and cleaning supervisor how to apply https elelanjobs com job jobs by timex trading private limited company 2 deadline january 06 th 2027",
+   "ln": [
+    "junior sales officer",
+    "transport security and cleaning supervisor"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T07:00:24.953732+00:00",
-  "ethiojobsofficial": "2027-01-01T07:00:24.953732+00:00",
-  "ethreporterjobs": "2027-01-01T07:00:24.953732+00:00",
-  "freelance_ethio": "2027-01-01T07:00:24.953732+00:00",
-  "geezjobs_ethiopia": "2027-01-01T07:00:24.953732+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T07:00:24.953732+00:00",
-  "Ethiojobs2000": "2027-01-01T07:00:24.953732+00:00",
-  "Ethiojobshubs": "2027-01-01T07:00:24.953732+00:00",
-  "ethio_job_vacancy1": "2027-01-01T07:00:24.953732+00:00",
-  "sera7": "2027-01-01T07:00:24.953732+00:00",
-  "vacancyforallethio": "2027-01-01T07:00:24.953732+00:00",
-  "josad_software": "2027-01-01T07:00:24.953732+00:00",
-  "michujobs": "2027-01-01T07:00:24.953732+00:00",
-  "ngojobethiopia": "2027-01-01T07:00:24.953732+00:00",
-  "ngovacancy": "2027-01-01T07:00:24.953732+00:00",
-  "vacancy3": "2027-01-01T07:00:24.953732+00:00",
-  "melat_nigussie_16": "2027-01-01T07:00:24.953732+00:00"
+  "etcareersjobs": "2027-01-01T07:10:19.628275+00:00",
+  "ethiojobsofficial": "2027-01-01T07:10:19.628275+00:00",
+  "ethreporterjobs": "2027-01-01T07:10:19.628275+00:00",
+  "freelance_ethio": "2027-01-01T07:10:19.628275+00:00",
+  "geezjobs_ethiopia": "2027-01-01T07:10:19.628275+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T07:10:19.628275+00:00",
+  "Ethiojobs2000": "2027-01-01T07:10:19.628275+00:00",
+  "Ethiojobshubs": "2027-01-01T07:10:19.628275+00:00",
+  "ethio_job_vacancy1": "2027-01-01T07:10:19.628275+00:00",
+  "sera7": "2027-01-01T07:10:19.628275+00:00",
+  "vacancyforallethio": "2027-01-01T07:10:19.628275+00:00",
+  "josad_software": "2027-01-01T07:10:19.628275+00:00",
+  "michujobs": "2027-01-01T07:10:19.628275+00:00",
+  "ngojobethiopia": "2027-01-01T07:10:19.628275+00:00",
+  "ngovacancy": "2027-01-01T07:10:19.628275+00:00",
+  "vacancy3": "2027-01-01T07:10:19.628275+00:00",
+  "melat_nigussie_16": "2027-01-01T07:10:19.628275+00:00"
  },
  "alerted": {},
  "live": [
