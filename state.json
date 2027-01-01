@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3779,
-  "ethiojobsofficial": 19647,
+  "ethiojobsofficial": 19648,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110489,
   "geezjobs_ethiopia": 26908,
@@ -19,18 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-29T18:20:24.105250+00:00",
-   "tn": "intern",
-   "bn": "giz 0 internship ngo job vacancy deadline december 31 2026 deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants position intern required qualification a degree in development studies public policy social science business administration economics project management or a related field freshly graduates within the last 6 months how to apply online https ethiojobshub com giz vacancy for fresh graduates 2",
-   "ln": [
-    "deutsche gesellschaft f r internationale zusammenarbeit invites qualified applicants",
-    "freshly graduates within the last 6 months"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "health"
-  },
   {
    "t": "2026-12-29T18:30:52.933587+00:00",
    "tn": "legal officer i",
@@ -5696,26 +5684,41 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T15:40:19.601736+00:00",
+   "tn": "primavera p6 professional fundamentals training",
+   "bn": "primavera p6 professional fundamentals training at kbk construction management consulting categories development projectmanagement engineering location addis ababa deadline jan 06 2027 career level entry level fresh graduate number of people required 1 requirements whether you are a civil engineer project manager planner or student this course will help you build a strong foundation in project planning what you will learn primavera p6 interface and navigationeps obs and project creationwbs activ",
+   "ln": [
+    "at kbk construction management consulting",
+    "career level entry level fresh graduate",
+    "categories development projectmanagement engineering",
+    "number of people required 1",
+    "primavera p6 professional fundamentals training"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T15:30:21.960220+00:00",
-  "ethiojobsofficial": "2027-01-01T15:30:21.960220+00:00",
-  "ethreporterjobs": "2027-01-01T15:30:21.960220+00:00",
-  "freelance_ethio": "2027-01-01T15:30:21.960220+00:00",
-  "geezjobs_ethiopia": "2027-01-01T15:30:21.960220+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T15:30:21.960220+00:00",
-  "Ethiojobs2000": "2027-01-01T15:30:21.960220+00:00",
-  "Ethiojobshubs": "2027-01-01T15:30:21.960220+00:00",
-  "ethio_job_vacancy1": "2027-01-01T15:30:21.960220+00:00",
-  "sera7": "2027-01-01T15:30:21.960220+00:00",
-  "vacancyforallethio": "2027-01-01T15:30:21.960220+00:00",
-  "josad_software": "2027-01-01T15:30:21.960220+00:00",
-  "michujobs": "2027-01-01T15:30:21.960220+00:00",
-  "ngojobethiopia": "2027-01-01T15:30:21.960220+00:00",
-  "ngovacancy": "2027-01-01T15:30:21.960220+00:00",
-  "vacancy3": "2027-01-01T15:30:21.960220+00:00",
-  "melat_nigussie_16": "2027-01-01T15:30:21.960220+00:00"
+  "etcareersjobs": "2027-01-01T15:40:19.601736+00:00",
+  "ethiojobsofficial": "2027-01-01T15:40:19.601736+00:00",
+  "ethreporterjobs": "2027-01-01T15:40:19.601736+00:00",
+  "freelance_ethio": "2027-01-01T15:40:19.601736+00:00",
+  "geezjobs_ethiopia": "2027-01-01T15:40:19.601736+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T15:40:19.601736+00:00",
+  "Ethiojobs2000": "2027-01-01T15:40:19.601736+00:00",
+  "Ethiojobshubs": "2027-01-01T15:40:19.601736+00:00",
+  "ethio_job_vacancy1": "2027-01-01T15:40:19.601736+00:00",
+  "sera7": "2027-01-01T15:40:19.601736+00:00",
+  "vacancyforallethio": "2027-01-01T15:40:19.601736+00:00",
+  "josad_software": "2027-01-01T15:40:19.601736+00:00",
+  "michujobs": "2027-01-01T15:40:19.601736+00:00",
+  "ngojobethiopia": "2027-01-01T15:40:19.601736+00:00",
+  "ngovacancy": "2027-01-01T15:40:19.601736+00:00",
+  "vacancy3": "2027-01-01T15:40:19.601736+00:00",
+  "melat_nigussie_16": "2027-01-01T15:40:19.601736+00:00"
  },
  "alerted": {},
  "live": [
@@ -32158,6 +32161,32 @@
    "pl": "Addis Ababa",
    "tg": "#Research #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 486,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Primavera P6 Professional Fundamentals Training",
+   "em": "KBK Construction Management & Consulting",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1660,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Primavera P6 Professional Fundamentals Training",
+   "em": "KBK Construction Management & Consulting",
+   "pl": "Addis Ababa",
+   "tg": "#Engineering #AddisAbaba",
+   "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
   }
