@@ -1,98 +1,24 @@
 {
  "last_id": {
-  "etcareersjobs": 3778,
+  "etcareersjobs": 3779,
   "ethiojobsofficial": 19647,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110478,
+  "freelance_ethio": 110483,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34064,
-  "ethio_job_vacancy1": 23151,
+  "ethio_job_vacancy1": 23152,
   "sera7": 28946,
   "vacancyforallethio": 14748,
   "josad_software": 5958,
   "michujobs": 8325,
   "ngojobethiopia": 1332,
   "ngovacancy": 28,
-  "vacancy3": 23208,
+  "vacancy3": 23209,
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:10:26.197522+00:00",
-   "tn": "technical and registration manager agrochemicals",
-   "bn": "technical and registration manager agrochemicals at melba plc categories agriculture environment naturalresource location addis ababa deadline jan 29 2027 career level senior 5 8 years experience level 5 8 years number of people required 1 requirements educational and professional qualificationsmsc or phd in plant protection crop science agronomy entomology plant pathology or a closely related field minimum of five years of relevant professional experience in the agricultural chemical industry d",
-   "ln": [
-    "at melba plc",
-    "career level senior 5 8 years",
-    "categories agriculture environment naturalresource",
-    "number of people required 1",
-    "technical and registration manager agrochemicals"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-29T14:10:26.197522+00:00",
-   "tn": "mag school job vacancy 0",
-   "bn": "mag school job vacancy 0 deadline january 4 2027 mag school is looking for qualified committed and passionate professionals to join our kindergarten and primary school team position 1 assistant teacher primary school assistant teacher fresh graduates are welcome to apply kindergarten assistant teacher fresh graduates are welcome to apply position 2 teacher pva practical and visual arts teacher bachelor s degree in music fine arts visual arts or a related field with relevant teaching experience i",
-   "ln": [
-    "assistant teacher",
-    "kindergarten assistant teacher",
-    "kindergarten teacher",
-    "primary school assistant teacher",
-    "primary school teacher",
-    "pva practical and visual arts teacher"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T14:20:21.770947+00:00",
-   "tn": "senior executive service parts sales 2w 3w on behalf of our client sarga",
-   "bn": "senior executive service parts sales 2w 3w on behalf of our client sarga at talent search ethiojobs categories automotive location addis ababa deadline jan 29 2027 career level senior executive c level experience level 5 8 years number of people required 1 requirements requirementsbachelor s degree in marketing business administration management automotive technology mechanical engineering or a related field 4 6 years of relevant professional experience in sales business development spare parts ",
-   "ln": [
-    "at talent search ethiojobs",
-    "career level senior executive c level",
-    "categories automotive",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T14:20:21.770947+00:00",
-   "tn": "gpm portfolio and performance manager",
-   "bn": "gpm portfolio and performance manager at target business consultants plc categories accounting finance business administration economics location addis ababa deadline jan 07 2027 career level executive vp director requirements qualifications and experienceeducation master s degree in business administration finance economics or a related field experience at least 8 years in portfolio management sme investment accelerator programs customer success or grant management knowledge due diligence perfo",
-   "ln": [
-    "at target business consultants plc",
-    "career level executive vp director",
-    "categories accounting finance business administration economics",
-    "gpm portfolio and performance manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T14:20:21.770947+00:00",
-   "tn": "driver and general service",
-   "bn": "driver and general service at yonatan bt plc categories fmcg manufacturing location addis ababa winget deadline jan 10 2027 career level senior executive c level experience level 1 3 years number of people required 2 requirements required qualificationeducation experienceminimum grade 12 completion valid ethiopian driving license appropriate for the assigned vehicle minimum 2 years of relevant driving experience in cargo 1 dereq 1 good knowledge of addis ababa roads and routes skillsgood driving",
-   "ln": [
-    "at yonatan bt plc",
-    "career level senior executive c level",
-    "categories fmcg manufacturing",
-    "driver and general service",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-29T14:20:21.770947+00:00",
    "tn": "structural designer",
@@ -5694,26 +5620,89 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T14:40:20.815792+00:00",
+   "tn": "junior field sales representative",
+   "bn": "holland dairy p l c job vacancy 2027 position junior field sales representative location addis ababa vacancies 12 qualification ba degree in business marketing sales or related fields experience not required fresh graduates are encouraged to apply deadline january 15 2027 requirements strong communication skills integrity reliability and willingness to visit 30 45 customer outlets daily apply see details https etcareers com jobs junior field sales representative 6f748291 join etcareers telegram ",
+   "ln": [
+    "hollanddairy salesjobs freshgraduatejobs addisababajobs ethiopiajobs",
+    "join etcareers telegram",
+    "junior field sales representative"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T14:40:20.815792+00:00",
+   "tn": "quality control officer",
+   "bn": "job title quality control officer job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 6th 2027 description description we are a food manufacturer and exporter located in modjo looking for an experienced and detail oriented quality control officer to ensure that raw materials production processes and fi see the original post for full details",
+   "ln": [
+    "job title quality control officer",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T14:40:20.815792+00:00",
+   "tn": "production coordinator",
+   "bn": "job title production coordinator job type on site permanent full time work location others ethiopia salary compensation monthly deadline january 5th 2027 description description we are a food manufacturer and exporter located in modjo looking for an experienced and organized production coordinator to coordinate and monitor daily production activities ensure eff see the original post for full details",
+   "ln": [
+    "job title production coordinator",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T14:40:20.815792+00:00",
+   "tn": "data administrative",
+   "bn": "job title data administrative job type on site permanent full time work location others ethiopia applicants needed male salary compensation monthly deadline january 5th 2027 description description we are a food manufacturer and exporter located in modjo looking for an organized and detail oriented data administrative officer to manage and maintain company records ensure accurate see the original post for full details",
+   "ln": [
+    "applicants needed male",
+    "job title data administrative",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T14:40:20.815792+00:00",
+   "tn": "tirit microfinance institution vacancy 0",
+   "bn": "tirit microfinance institution vacancy 0 deadline january 5 2027 tirit microfinance institution invitations competent and qualified candidates for the following job positions position 1 customer service officer cso education and experience ba degree in business management business administration marketing or a related field with no work experience required diploma level v in a related field with a minimum of 2 years of relevant work experience position 2 senior accountant education ba degree in ",
+   "ln": [
+    "customer service officer cso",
+    "finance division manager",
+    "senior accountant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T14:30:25.954236+00:00",
-  "ethiojobsofficial": "2027-01-01T14:30:25.954236+00:00",
-  "ethreporterjobs": "2027-01-01T14:30:25.954236+00:00",
-  "freelance_ethio": "2027-01-01T14:30:25.954236+00:00",
-  "geezjobs_ethiopia": "2027-01-01T14:30:25.954236+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T14:30:25.954236+00:00",
-  "Ethiojobs2000": "2027-01-01T14:30:25.954236+00:00",
-  "Ethiojobshubs": "2027-01-01T14:30:25.954236+00:00",
-  "ethio_job_vacancy1": "2027-01-01T14:30:25.954236+00:00",
-  "sera7": "2027-01-01T14:30:25.954236+00:00",
-  "vacancyforallethio": "2027-01-01T14:30:25.954236+00:00",
-  "josad_software": "2027-01-01T14:30:25.954236+00:00",
-  "michujobs": "2027-01-01T14:30:25.954236+00:00",
-  "ngojobethiopia": "2027-01-01T14:30:25.954236+00:00",
-  "ngovacancy": "2027-01-01T14:30:25.954236+00:00",
-  "vacancy3": "2027-01-01T14:30:25.954236+00:00",
-  "melat_nigussie_16": "2027-01-01T14:30:25.954236+00:00"
+  "etcareersjobs": "2027-01-01T14:40:20.815792+00:00",
+  "ethiojobsofficial": "2027-01-01T14:40:20.815792+00:00",
+  "ethreporterjobs": "2027-01-01T14:40:20.815792+00:00",
+  "freelance_ethio": "2027-01-01T14:40:20.815792+00:00",
+  "geezjobs_ethiopia": "2027-01-01T14:40:20.815792+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T14:40:20.815792+00:00",
+  "Ethiojobs2000": "2027-01-01T14:40:20.815792+00:00",
+  "Ethiojobshubs": "2027-01-01T14:40:20.815792+00:00",
+  "ethio_job_vacancy1": "2027-01-01T14:40:20.815792+00:00",
+  "sera7": "2027-01-01T14:40:20.815792+00:00",
+  "vacancyforallethio": "2027-01-01T14:40:20.815792+00:00",
+  "josad_software": "2027-01-01T14:40:20.815792+00:00",
+  "michujobs": "2027-01-01T14:40:20.815792+00:00",
+  "ngojobethiopia": "2027-01-01T14:40:20.815792+00:00",
+  "ngovacancy": "2027-01-01T14:40:20.815792+00:00",
+  "vacancy3": "2027-01-01T14:40:20.815792+00:00",
+  "melat_nigussie_16": "2027-01-01T14:40:20.815792+00:00"
  },
  "alerted": {},
  "live": [
@@ -31872,6 +31861,136 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1197,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Junior Field Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1648,
+   "k": "text",
+   "dl": "2027-01-15",
+   "ti": "Junior Field Sales Representative",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "etcareersjobs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 194,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Quality Control Officer",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Production #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1649,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Quality Control Officer",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Production #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 195,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Production Coordinator",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Production #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1650,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Production Coordinator",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Production #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1198,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Data Administrative",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Admin #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1651,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Data Administrative",
+   "em": "",
+   "pl": "Modjo",
+   "tg": "#Admin #Other",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1199,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Tirit Microfinance Institution Vacancy [ በ0 አመት እና በልምድ]",
+   "em": "Tirit Microfinance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1652,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Tirit Microfinance Institution Vacancy [ በ0 አመት እና በልምድ]",
+   "em": "Tirit Microfinance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
