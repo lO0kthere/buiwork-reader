@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19620,
+  "ethiojobsofficial": 19621,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110467,
   "geezjobs_ethiopia": 26905,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T13:10:20.756405+00:00",
-   "tn": "junior administration officer apply only if you are willing to work on sundays",
-   "bn": "junior administration officer apply only if you are willing to work on sundays at dodai manufacturing plc categories business administration location addis ababa deadline jan 16 2027 career level junior level 1 3 years experience level 0 1 years number of people required 1 requirements bachelor s degree in management business administration public administration or related field0 1 years of relevant experience fresh graduates encouraged to apply strong follow up organization and coordination ski",
-   "ln": [
-    "at dodai manufacturing plc",
-    "career level junior level 1 3 years",
-    "categories business administration",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T13:10:20.756405+00:00",
    "tn": "deputy manager factory manager",
@@ -5710,26 +5696,41 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-01T12:20:16.332658+00:00",
+   "tn": "junior sales representative",
+   "bn": "junior sales representative at dodai manufacturing plc categories sales marketing location addis ababa deadline jan 25 2027 career level junior level 1 3 years number of people required 2 requirements qualifications bachelor s degree in business administration marketing communication or a related field minimum of 1 3 years of experience in customer success or sales preferably with a proven success role advanced understanding of direct sales methodologies strategic planning and best practices dem",
+   "ln": [
+    "at dodai manufacturing plc",
+    "career level junior level 1 3 years",
+    "categories sales marketing",
+    "junior sales representative",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T12:10:18.785284+00:00",
-  "ethiojobsofficial": "2027-01-01T12:10:18.785284+00:00",
-  "ethreporterjobs": "2027-01-01T12:10:18.785284+00:00",
-  "freelance_ethio": "2027-01-01T12:10:18.785284+00:00",
-  "geezjobs_ethiopia": "2027-01-01T12:10:18.785284+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T12:10:18.785284+00:00",
-  "Ethiojobs2000": "2027-01-01T12:10:18.785284+00:00",
-  "Ethiojobshubs": "2027-01-01T12:10:18.785284+00:00",
-  "ethio_job_vacancy1": "2027-01-01T12:10:18.785284+00:00",
-  "sera7": "2027-01-01T12:10:18.785284+00:00",
-  "vacancyforallethio": "2027-01-01T12:10:18.785284+00:00",
-  "josad_software": "2027-01-01T12:10:18.785284+00:00",
-  "michujobs": "2027-01-01T12:10:18.785284+00:00",
-  "ngojobethiopia": "2027-01-01T12:10:18.785284+00:00",
-  "ngovacancy": "2027-01-01T12:10:18.785284+00:00",
-  "vacancy3": "2027-01-01T12:10:18.785284+00:00",
-  "melat_nigussie_16": "2027-01-01T12:10:18.785284+00:00"
+  "etcareersjobs": "2027-01-01T12:20:16.332658+00:00",
+  "ethiojobsofficial": "2027-01-01T12:20:16.332658+00:00",
+  "ethreporterjobs": "2027-01-01T12:20:16.332658+00:00",
+  "freelance_ethio": "2027-01-01T12:20:16.332658+00:00",
+  "geezjobs_ethiopia": "2027-01-01T12:20:16.332658+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T12:20:16.332658+00:00",
+  "Ethiojobs2000": "2027-01-01T12:20:16.332658+00:00",
+  "Ethiojobshubs": "2027-01-01T12:20:16.332658+00:00",
+  "ethio_job_vacancy1": "2027-01-01T12:20:16.332658+00:00",
+  "sera7": "2027-01-01T12:20:16.332658+00:00",
+  "vacancyforallethio": "2027-01-01T12:20:16.332658+00:00",
+  "josad_software": "2027-01-01T12:20:16.332658+00:00",
+  "michujobs": "2027-01-01T12:20:16.332658+00:00",
+  "ngojobethiopia": "2027-01-01T12:20:16.332658+00:00",
+  "ngovacancy": "2027-01-01T12:20:16.332658+00:00",
+  "vacancy3": "2027-01-01T12:20:16.332658+00:00",
+  "melat_nigussie_16": "2027-01-01T12:20:16.332658+00:00"
  },
  "alerted": {},
  "live": [
@@ -31368,6 +31369,32 @@
    "sc": "geezjobs_ethiopia",
    "pd": "1 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1189,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Junior Sales Representative",
+   "em": "Dodai Manufacturing Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1628,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Junior Sales Representative",
+   "em": "Dodai Manufacturing Plc",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
