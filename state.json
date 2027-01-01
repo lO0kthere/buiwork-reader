@@ -1,13 +1,13 @@
 {
  "last_id": {
   "etcareersjobs": 3777,
-  "ethiojobsofficial": 19585,
+  "ethiojobsofficial": 19586,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110435,
-  "geezjobs_ethiopia": 26892,
+  "freelance_ethio": 110436,
+  "geezjobs_ethiopia": 26893,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67163,
-  "Ethiojobshubs": 34050,
+  "Ethiojobshubs": 34052,
   "ethio_job_vacancy1": 23145,
   "sera7": 28931,
   "vacancyforallethio": 14746,
@@ -19,50 +19,6 @@
   "melat_nigussie_16": 2932
  },
  "posted": [
-  {
-   "t": "2026-12-29T09:10:38.935540+00:00",
-   "tn": "marketing officer",
-   "bn": "marketing officer at yonathan bt plc categories fmcg manufacturing location addis ababa winget deadline jan 10 2027 career level entry level fresh graduate experience level 0 1 years number of people required 5 requirements required qualificationeducation experiencebachelor s degree in marketing business administration management or related fields minimum 0 3 years of relevant marketing experience preferably in furniture manufacturing gypsum or retail businesses",
-   "ln": [
-    "at yonathan bt plc",
-    "career level entry level fresh graduate",
-    "categories fmcg manufacturing",
-    "marketing officer",
-    "number of people required 5"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T09:10:38.935540+00:00",
-   "tn": "it officer",
-   "bn": "job title it officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description we are looking for a motivated and fast learning it officer to support the company s day to day it operations and data management the role involves maintaining computers networks and systems suppor see the original post for full details addislife real estate plc verified company",
-   "ln": [
-    "addislife real estate plc",
-    "job title it officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T09:10:38.935540+00:00",
-   "tn": "biomedical engineer laboratory equipment sales",
-   "bn": "job title biomedical engineer laboratory equipment sales job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 12th 2027 description main role and responsibilities promote and sell laboratory analyzers reagents identify potential customers and develop new business opportunities coordinate with technical tea see the original post for full details lab york trading plc verified company",
-   "ln": [
-    "identify potential customers and develop new business opportunities",
-    "job title biomedical engineer laboratory equipment sales",
-    "job type on site permanent full time",
-    "lab york trading plc",
-    "main role and responsibilities",
-    "promote and sell laboratory analyzers reagents"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T09:10:38.935540+00:00",
    "tn": "salesperson beauty products",
@@ -5756,26 +5712,56 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T07:20:20.423298+00:00",
+   "tn": "camera man video editor",
+   "bn": "job title camera man video editor job type on site permanent full time work location addis ababa ethiopia salary compensation fixed one time deadline january 12th 2027 description job vacancy camera man video editor",
+   "ln": [
+    "job title camera man video editor",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T07:20:20.423298+00:00",
+   "tn": "new jobs by yango elegance general trading plc jobs opportunity jan 1 2027",
+   "bn": "new jobs by yango elegance general trading plc jobs opportunity jan 1 2027 degree or diploma in marketing business communications or a related field fresh graduates or 0 2 years of experience how to apply https elelanjobs com job jobs by yango elegance general trading plc deadline january 10 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T07:20:20.423298+00:00",
+   "tn": "new jobs by bgi ethiopia jobs opportunity jan 1 2027",
+   "bn": "new jobs by bgi ethiopia jobs opportunity jan 1 2027 the position requires a minimum of bsc degree mechanical electromechanical engineering or industrial engineering or general mechanics or industrial manufacturing technology or related field of studies minimum 0 1 years experience how to apply https elelanjobs com job junior mechanic deadline january 31 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T07:10:19.628275+00:00",
-  "ethiojobsofficial": "2027-01-01T07:10:19.628275+00:00",
-  "ethreporterjobs": "2027-01-01T07:10:19.628275+00:00",
-  "freelance_ethio": "2027-01-01T07:10:19.628275+00:00",
-  "geezjobs_ethiopia": "2027-01-01T07:10:19.628275+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T07:10:19.628275+00:00",
-  "Ethiojobs2000": "2027-01-01T07:10:19.628275+00:00",
-  "Ethiojobshubs": "2027-01-01T07:10:19.628275+00:00",
-  "ethio_job_vacancy1": "2027-01-01T07:10:19.628275+00:00",
-  "sera7": "2027-01-01T07:10:19.628275+00:00",
-  "vacancyforallethio": "2027-01-01T07:10:19.628275+00:00",
-  "josad_software": "2027-01-01T07:10:19.628275+00:00",
-  "michujobs": "2027-01-01T07:10:19.628275+00:00",
-  "ngojobethiopia": "2027-01-01T07:10:19.628275+00:00",
-  "ngovacancy": "2027-01-01T07:10:19.628275+00:00",
-  "vacancy3": "2027-01-01T07:10:19.628275+00:00",
-  "melat_nigussie_16": "2027-01-01T07:10:19.628275+00:00"
+  "etcareersjobs": "2027-01-01T07:20:20.423298+00:00",
+  "ethiojobsofficial": "2027-01-01T07:20:20.423298+00:00",
+  "ethreporterjobs": "2027-01-01T07:20:20.423298+00:00",
+  "freelance_ethio": "2027-01-01T07:20:20.423298+00:00",
+  "geezjobs_ethiopia": "2027-01-01T07:20:20.423298+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T07:20:20.423298+00:00",
+  "Ethiojobs2000": "2027-01-01T07:20:20.423298+00:00",
+  "Ethiojobshubs": "2027-01-01T07:20:20.423298+00:00",
+  "ethio_job_vacancy1": "2027-01-01T07:20:20.423298+00:00",
+  "sera7": "2027-01-01T07:20:20.423298+00:00",
+  "vacancyforallethio": "2027-01-01T07:20:20.423298+00:00",
+  "josad_software": "2027-01-01T07:20:20.423298+00:00",
+  "michujobs": "2027-01-01T07:20:20.423298+00:00",
+  "ngojobethiopia": "2027-01-01T07:20:20.423298+00:00",
+  "ngovacancy": "2027-01-01T07:20:20.423298+00:00",
+  "vacancy3": "2027-01-01T07:20:20.423298+00:00",
+  "melat_nigussie_16": "2027-01-01T07:20:20.423298+00:00"
  },
  "alerted": {},
  "live": [
@@ -30270,6 +30256,32 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 465,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Camera Man & Video Editor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1573,
+   "k": "text",
+   "dl": "2027-01-12",
+   "ti": "Camera Man & Video Editor",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Media #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
