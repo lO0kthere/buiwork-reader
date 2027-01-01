@@ -3,7 +3,7 @@
   "etcareersjobs": 3778,
   "ethiojobsofficial": 19645,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110476,
+  "freelance_ethio": 110477,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -11,7 +11,7 @@
   "ethio_job_vacancy1": 23151,
   "sera7": 28946,
   "vacancyforallethio": 14748,
-  "josad_software": 5957,
+  "josad_software": 5958,
   "michujobs": 8325,
   "ngojobethiopia": 1332,
   "ngovacancy": 28,
@@ -19,28 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:00:29.458349+00:00",
-   "tn": "intern",
-   "bn": "national election board of ethiopia nebe job vacancy announcement position intern job summary the intern will support the day to day activities of the assigned department education and work experience ba degree in law political science and international relation management economics accounting and finance it computer science civic education or other relevant studies 0 1 year for ba degrees required competencies good verbal and written communication skills basic computer literacy including micros",
-   "ln": [
-    "ability to follow instructions and work under supervision",
-    "basic analytical and problem solving abilities",
-    "basic computer literacy including microsoft office applications",
-    "commitment to professionalism integrity and confidentiality",
-    "good interpersonal and teamwork skills",
-    "good verbal and written communication skills",
-    "interested applicants are invited to send non returnable",
-    "job summary",
-    "place of work addis ababa mekelle",
-    "required competencies",
-    "strong organizational and time management skills",
-    "willingness to learn and adapt to new working environments"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T14:10:26.197522+00:00",
    "tn": "communications lead pmu",
@@ -5698,26 +5676,43 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-01T14:20:18.538854+00:00",
+   "tn": "software developer",
+   "bn": "job title software developer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 5th 2027 description position software developer report to lead ict engineer location around bole dembel employment full time about the position ruftana trading plc invites qualified and motivated candidates t see the original post for full details ruftana trading plc verified company",
+   "ln": [
+    "about the position",
+    "employment full time",
+    "job title software developer",
+    "job type on site permanent full time",
+    "report to lead ict engineer",
+    "ruftana trading plc",
+    "software developer"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T14:10:16.873971+00:00",
-  "ethiojobsofficial": "2027-01-01T14:10:16.873971+00:00",
-  "ethreporterjobs": "2027-01-01T14:10:16.873971+00:00",
-  "freelance_ethio": "2027-01-01T14:10:16.873971+00:00",
-  "geezjobs_ethiopia": "2027-01-01T14:10:16.873971+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T14:10:16.873971+00:00",
-  "Ethiojobs2000": "2027-01-01T14:10:16.873971+00:00",
-  "Ethiojobshubs": "2027-01-01T14:10:16.873971+00:00",
-  "ethio_job_vacancy1": "2027-01-01T14:10:16.873971+00:00",
-  "sera7": "2027-01-01T14:10:16.873971+00:00",
-  "vacancyforallethio": "2027-01-01T14:10:16.873971+00:00",
-  "josad_software": "2027-01-01T14:10:16.873971+00:00",
-  "michujobs": "2027-01-01T14:10:16.873971+00:00",
-  "ngojobethiopia": "2027-01-01T14:10:16.873971+00:00",
-  "ngovacancy": "2027-01-01T14:10:16.873971+00:00",
-  "vacancy3": "2027-01-01T14:10:16.873971+00:00",
-  "melat_nigussie_16": "2027-01-01T14:10:16.873971+00:00"
+  "etcareersjobs": "2027-01-01T14:20:18.538854+00:00",
+  "ethiojobsofficial": "2027-01-01T14:20:18.538854+00:00",
+  "ethreporterjobs": "2027-01-01T14:20:18.538854+00:00",
+  "freelance_ethio": "2027-01-01T14:20:18.538854+00:00",
+  "geezjobs_ethiopia": "2027-01-01T14:20:18.538854+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T14:20:18.538854+00:00",
+  "Ethiojobs2000": "2027-01-01T14:20:18.538854+00:00",
+  "Ethiojobshubs": "2027-01-01T14:20:18.538854+00:00",
+  "ethio_job_vacancy1": "2027-01-01T14:20:18.538854+00:00",
+  "sera7": "2027-01-01T14:20:18.538854+00:00",
+  "vacancyforallethio": "2027-01-01T14:20:18.538854+00:00",
+  "josad_software": "2027-01-01T14:20:18.538854+00:00",
+  "michujobs": "2027-01-01T14:20:18.538854+00:00",
+  "ngojobethiopia": "2027-01-01T14:20:18.538854+00:00",
+  "ngovacancy": "2027-01-01T14:20:18.538854+00:00",
+  "vacancy3": "2027-01-01T14:20:18.538854+00:00",
+  "melat_nigussie_16": "2027-01-01T14:20:18.538854+00:00"
  },
  "alerted": {},
  "live": [
@@ -31798,6 +31793,32 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 481,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Software Developer",
+   "em": "Ruftana Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1645,
+   "k": "text",
+   "dl": "2027-01-05",
+   "ti": "Software Developer",
+   "em": "Ruftana Trading plc",
+   "pl": "Addis Ababa",
+   "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
