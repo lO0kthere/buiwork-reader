@@ -16,25 +16,9 @@
   "ngojobethiopia": 1332,
   "ngovacancy": 28,
   "vacancy3": 23209,
-  "melat_nigussie_16": 2934
+  "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:20:21.770947+00:00",
-   "tn": "accountant",
-   "bn": "job title accountant job type hybrid permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 4th 2027 description knowledge of accounting principles and ethiopian tax regulations working knowledge of microsoft excel word and accounting software such as peachtree good amharic and english vija drilling and exploration plc verified company",
-   "ln": [
-    "applicants needed female",
-    "good amharic and english",
-    "job title accountant",
-    "job type hybrid permanent full time",
-    "knowledge of accounting principles and ethiopian tax regulations",
-    "vija drilling and exploration plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T14:40:42.989827+00:00",
    "tn": "tempering machine operator glass factory",
@@ -5683,26 +5667,51 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T15:00:27.401093+00:00",
+   "tn": "female after school teacher",
+   "bn": "teachers wanted after school teaching opportunities stem academy is looking for qualified dedicated passionate and committed female teachers to join our after school academic support programs if you love teaching are confident in your subject knowledge and are committed to helping students achieve academic excellence we would love to hear from you 1 grade 8 all subjects location bethel behind the fire station around daliya school working days monday wednesday friday position female after school ",
+   "ln": [
+    "ability to deliver engaging well organized and effective lessons",
+    "dedicated responsible and punctual professionals",
+    "excellent communication and classroom management skills",
+    "female after school teacher",
+    "female business and mathematics teacher",
+    "grade 11 business mathematics",
+    "join us in shaping confident knowledgeable and successful learners",
+    "one school one family one future",
+    "passion for teaching and student achievement",
+    "qualified teachers don t miss this opportunity",
+    "stem academy",
+    "strong subject knowledge in business and mathematics",
+    "subjects all grade 8 subjects",
+    "teachers wanted after school teaching opportunities",
+    "working days monday wednesday friday"
+   ],
+   "ct": [],
+   "src": "melat_nigussie_16",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T14:50:22.893202+00:00",
-  "ethiojobsofficial": "2027-01-01T14:50:22.893202+00:00",
-  "ethreporterjobs": "2027-01-01T14:50:22.893202+00:00",
-  "freelance_ethio": "2027-01-01T14:50:22.893202+00:00",
-  "geezjobs_ethiopia": "2027-01-01T14:50:22.893202+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T14:50:22.893202+00:00",
-  "Ethiojobs2000": "2027-01-01T14:50:22.893202+00:00",
-  "Ethiojobshubs": "2027-01-01T14:50:22.893202+00:00",
-  "ethio_job_vacancy1": "2027-01-01T14:50:22.893202+00:00",
-  "sera7": "2027-01-01T14:50:22.893202+00:00",
-  "vacancyforallethio": "2027-01-01T14:50:22.893202+00:00",
-  "josad_software": "2027-01-01T14:50:22.893202+00:00",
-  "michujobs": "2027-01-01T14:50:22.893202+00:00",
-  "ngojobethiopia": "2027-01-01T14:50:22.893202+00:00",
-  "ngovacancy": "2027-01-01T14:50:22.893202+00:00",
-  "vacancy3": "2027-01-01T14:50:22.893202+00:00",
-  "melat_nigussie_16": "2027-01-01T14:50:22.893202+00:00"
+  "etcareersjobs": "2027-01-01T15:00:27.401093+00:00",
+  "ethiojobsofficial": "2027-01-01T15:00:27.401093+00:00",
+  "ethreporterjobs": "2027-01-01T15:00:27.401093+00:00",
+  "freelance_ethio": "2027-01-01T15:00:27.401093+00:00",
+  "geezjobs_ethiopia": "2027-01-01T15:00:27.401093+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T15:00:27.401093+00:00",
+  "Ethiojobs2000": "2027-01-01T15:00:27.401093+00:00",
+  "Ethiojobshubs": "2027-01-01T15:00:27.401093+00:00",
+  "ethio_job_vacancy1": "2027-01-01T15:00:27.401093+00:00",
+  "sera7": "2027-01-01T15:00:27.401093+00:00",
+  "vacancyforallethio": "2027-01-01T15:00:27.401093+00:00",
+  "josad_software": "2027-01-01T15:00:27.401093+00:00",
+  "michujobs": "2027-01-01T15:00:27.401093+00:00",
+  "ngojobethiopia": "2027-01-01T15:00:27.401093+00:00",
+  "ngovacancy": "2027-01-01T15:00:27.401093+00:00",
+  "vacancy3": "2027-01-01T15:00:27.401093+00:00",
+  "melat_nigussie_16": "2027-01-01T15:00:27.401093+00:00"
  },
  "alerted": {},
  "live": [
