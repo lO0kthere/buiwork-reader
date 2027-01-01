@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3777,
-  "ethiojobsofficial": 19608,
+  "ethiojobsofficial": 19609,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110455,
   "geezjobs_ethiopia": 26900,
@@ -10,7 +10,7 @@
   "Ethiojobshubs": 34060,
   "ethio_job_vacancy1": 23148,
   "sera7": 28946,
-  "vacancyforallethio": 14747,
+  "vacancyforallethio": 14748,
   "josad_software": 5957,
   "michujobs": 8325,
   "ngojobethiopia": 1332,
@@ -19,18 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T11:40:29.930503+00:00",
-   "tn": "",
-   "bn": "deadline january 1 2027 zemen insurance s c invites fresh and qualified applicants for the following career positions position 1 facility officer ii position 2 legal officer i qualification bsc degree in mechanical engineering automotive engineering business administration law or related fields salary benefits as per the bank s salary scale benefits package location addis ababa how to apply online https ethiojobshub com zemen insurance s c job vacancy 2",
-   "ln": [
-    "facility officer ii",
-    "legal officer i"
-   ],
-   "ct": [],
-   "src": "ethio_job_vacancy1",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-29T11:46:44.873187+00:00",
    "tn": "leather cutting water cutting machine operator",
@@ -5714,26 +5702,40 @@
    "ct": [],
    "src": "ngojobethiopia",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-01T09:10:17.313959+00:00",
+   "tn": "deputy manager operations french speaker",
+   "bn": "deputy manager operations french speaker at edomias international plc categories customerservice education hotel hospitality management location addis ababa deadline jan 08 2027 career level executive vp director number of people required 1 requirements knowledge key skills proficiency in ms office good typing speedadaptability and presence of mind to handle customer queries and complaintsin depth knowledge and understanding of systems and processesability to innovate and enhance procedures and ",
+   "ln": [
+    "at edomias international plc",
+    "career level executive vp director",
+    "deputy manager operations french speaker",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T09:00:29.550418+00:00",
-  "ethiojobsofficial": "2027-01-01T09:00:29.550418+00:00",
-  "ethreporterjobs": "2027-01-01T09:00:29.550418+00:00",
-  "freelance_ethio": "2027-01-01T09:00:29.550418+00:00",
-  "geezjobs_ethiopia": "2027-01-01T09:00:29.550418+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T09:00:29.550418+00:00",
-  "Ethiojobs2000": "2027-01-01T09:00:29.550418+00:00",
-  "Ethiojobshubs": "2027-01-01T09:00:29.550418+00:00",
-  "ethio_job_vacancy1": "2027-01-01T09:00:29.550418+00:00",
-  "sera7": "2027-01-01T09:00:29.550418+00:00",
-  "vacancyforallethio": "2027-01-01T09:00:29.550418+00:00",
-  "josad_software": "2027-01-01T09:00:29.550418+00:00",
-  "michujobs": "2027-01-01T09:00:29.550418+00:00",
-  "ngojobethiopia": "2027-01-01T09:00:29.550418+00:00",
-  "ngovacancy": "2027-01-01T09:00:29.550418+00:00",
-  "vacancy3": "2027-01-01T09:00:29.550418+00:00",
-  "melat_nigussie_16": "2027-01-01T09:00:29.550418+00:00"
+  "etcareersjobs": "2027-01-01T09:10:17.313959+00:00",
+  "ethiojobsofficial": "2027-01-01T09:10:17.313959+00:00",
+  "ethreporterjobs": "2027-01-01T09:10:17.313959+00:00",
+  "freelance_ethio": "2027-01-01T09:10:17.313959+00:00",
+  "geezjobs_ethiopia": "2027-01-01T09:10:17.313959+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T09:10:17.313959+00:00",
+  "Ethiojobs2000": "2027-01-01T09:10:17.313959+00:00",
+  "Ethiojobshubs": "2027-01-01T09:10:17.313959+00:00",
+  "ethio_job_vacancy1": "2027-01-01T09:10:17.313959+00:00",
+  "sera7": "2027-01-01T09:10:17.313959+00:00",
+  "vacancyforallethio": "2027-01-01T09:10:17.313959+00:00",
+  "josad_software": "2027-01-01T09:10:17.313959+00:00",
+  "michujobs": "2027-01-01T09:10:17.313959+00:00",
+  "ngojobethiopia": "2027-01-01T09:10:17.313959+00:00",
+  "ngovacancy": "2027-01-01T09:10:17.313959+00:00",
+  "vacancy3": "2027-01-01T09:10:17.313959+00:00",
+  "melat_nigussie_16": "2027-01-01T09:10:17.313959+00:00"
  },
  "alerted": {},
  "live": [
@@ -30878,6 +30880,32 @@
    "sc": "Ngojobethiopia",
    "pd": "1 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 189,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Deputy Manager-Operations (French Speaker)",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1608,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Deputy Manager-Operations (French Speaker)",
+   "em": "Edomias International PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #Management #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
