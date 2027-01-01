@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
-  "Ethiojobshubs": 34068,
+  "Ethiojobshubs": 34071,
   "ethio_job_vacancy1": 23154,
   "sera7": 28946,
   "vacancyforallethio": 14748,
@@ -19,61 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T05:50:27.496151+00:00",
-   "tn": "east africa bottling share company ethiopia job vacancy announcement",
-   "bn": "east africa bottling share company ethiopia job vacancy announcement job title 1 packaging engineer key purpose statement to lead and drive the plant asset care plan and the maintenance and support mas team ensuring plant reliability minimal downtime and optimal plant performance through effective maintenance planning and execution root cause analysis continuous improvement budget control and full compliance with safety and housekeeping standards education bachelor s degree in engineering or a r",
-   "ln": [
-    "3 cooler technician",
-    "deep understanding of packaging operations processes and systems",
-    "job title 1 packaging engineer",
-    "job title 2 people and culture specialist",
-    "key purpose statement",
-    "place of work dire dawa",
-    "place of work mekelle",
-    "place of work sebeta"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-30T05:50:27.496151+00:00",
-   "tn": "sansheng pharmaceutical plc",
-   "bn": "sansheng pharmaceutical plc o box 7457 eastern industry zone dukem oromia region ethiopia job posting sansheng pharmaceutical plc ssp we are hiring operator at preparation in dukem qualifications bsc degree in chemical engineering chemistry pharmacy or related filed fluent in english amharic and afan oromo proficient in machine operation and handling experience minimum 0 years of experience location dukem eastern industrial park employment type permanent gender only male salary as per company st",
-   "ln": [
-    "dukem oromia region ethiopia",
-    "employment type permanent",
-    "job posting sansheng pharmaceutical plc ssp",
-    "o box 7457 eastern industry zone",
-    "proficient in machine operation and handling",
-    "sansheng pharmaceutical plc",
-    "we are hiring operator at preparation in dukem"
-   ],
-   "ct": [
-    "kokobechifra46@gmail.com"
-   ],
-   "src": "sera7",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-30T05:50:27.496151+00:00",
-   "tn": "zemen bank job vacancy announcement",
-   "bn": "zemen bank job vacancy announcement position 1 administrative assistant job summary the administrative assistant provides day to day administrative support to the assigned department or work unit including managing office supplies handling correspondence and documents attending to phone calls and maintaining organized records qualifications education level iv tvet diploma in secretarial science and office management or other relevant field experience at least 2 years of relevant experience in a ",
-   "ln": [
-    "1 administrative assistant",
-    "2 customer service officer i",
-    "3 officer help desk",
-    "job purpose",
-    "job summary",
-    "place of work addis ababa",
-    "place of work for batu banking center",
-    "required competencies"
-   ],
-   "ct": [],
-   "src": "sera7",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T05:50:27.496151+00:00",
    "tn": "national election board of ethiopia nebe job vacancy announcement",
@@ -5711,26 +5656,60 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T18:10:17.013280+00:00",
+   "tn": "new jobs by liyu microfinance institution jobs opportunity jan 1 2027",
+   "bn": "new jobs by liyu microfinance institution jobs opportunity jan 1 2027 1 junior field sales representative bachelor s degree in business marketing sales or a related field entry level role no work experience required fresh graduates are encouraged to apply how to apply https elelanjobs com job customer relation officer deadline january 7th 2027",
+   "ln": [
+    "junior field sales representative"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T18:10:17.013280+00:00",
+   "tn": "new jobs by ethio life and general insurance jobs opportunity jan 1 2027",
+   "bn": "new jobs by ethio life and general insurance jobs opportunity jan 1 2027 position 1 life health insurance officer qualifications ba bsc degree in management accounting finance statistics mathematics business administration or other related filed of studies from a recognized higher learning institution position 3 general service technician ii qualifications diploma level iv in sanitary plumbing building electric installation or other related fields of studies from a recognized tvet colleges how t",
+   "ln": [
+    "general service technician ii",
+    "life health insurance officer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T18:10:17.013280+00:00",
+   "tn": "100 jobs by awash bank jobs opportunity jan 1 2027",
+   "bn": "100 jobs by awash bank jobs opportunity jan 1 2027 1 customer service officer i ba degree in banking finance accounting management economics how to apply https elelanjobs com job customer service officer i deadline january 8th 2027",
+   "ln": [
+    "customer service officer i"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T18:00:25.535079+00:00",
-  "ethiojobsofficial": "2027-01-01T18:00:25.535079+00:00",
-  "ethreporterjobs": "2027-01-01T18:00:25.535079+00:00",
-  "freelance_ethio": "2027-01-01T18:00:25.535079+00:00",
-  "geezjobs_ethiopia": "2027-01-01T18:00:25.535079+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T18:00:25.535079+00:00",
-  "Ethiojobs2000": "2027-01-01T18:00:25.535079+00:00",
-  "Ethiojobshubs": "2027-01-01T18:00:25.535079+00:00",
-  "ethio_job_vacancy1": "2027-01-01T18:00:25.535079+00:00",
-  "sera7": "2027-01-01T18:00:25.535079+00:00",
-  "vacancyforallethio": "2027-01-01T18:00:25.535079+00:00",
-  "josad_software": "2027-01-01T18:00:25.535079+00:00",
-  "michujobs": "2027-01-01T18:00:25.535079+00:00",
-  "ngojobethiopia": "2027-01-01T18:00:25.535079+00:00",
-  "ngovacancy": "2027-01-01T18:00:25.535079+00:00",
-  "vacancy3": "2027-01-01T18:00:25.535079+00:00",
-  "melat_nigussie_16": "2027-01-01T18:00:25.535079+00:00"
+  "etcareersjobs": "2027-01-01T18:10:17.013280+00:00",
+  "ethiojobsofficial": "2027-01-01T18:10:17.013280+00:00",
+  "ethreporterjobs": "2027-01-01T18:10:17.013280+00:00",
+  "freelance_ethio": "2027-01-01T18:10:17.013280+00:00",
+  "geezjobs_ethiopia": "2027-01-01T18:10:17.013280+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T18:10:17.013280+00:00",
+  "Ethiojobs2000": "2027-01-01T18:10:17.013280+00:00",
+  "Ethiojobshubs": "2027-01-01T18:10:17.013280+00:00",
+  "ethio_job_vacancy1": "2027-01-01T18:10:17.013280+00:00",
+  "sera7": "2027-01-01T18:10:17.013280+00:00",
+  "vacancyforallethio": "2027-01-01T18:10:17.013280+00:00",
+  "josad_software": "2027-01-01T18:10:17.013280+00:00",
+  "michujobs": "2027-01-01T18:10:17.013280+00:00",
+  "ngojobethiopia": "2027-01-01T18:10:17.013280+00:00",
+  "ngovacancy": "2027-01-01T18:10:17.013280+00:00",
+  "vacancy3": "2027-01-01T18:10:17.013280+00:00",
+  "melat_nigussie_16": "2027-01-01T18:10:17.013280+00:00"
  },
  "alerted": {},
  "live": [
@@ -32461,6 +32440,84 @@
    "sc": "Ethiojobshubs",
    "pd": "1 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1208,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Liyu Microfinance Institution | Jobs Opportunity Jan 1 | 2027",
+   "em": "Liyu Microfinance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1673,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Liyu Microfinance Institution | Jobs Opportunity Jan 1 | 2027",
+   "em": "Liyu Microfinance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1209,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Ethio Life and General Insurance | Jobs Opportunity Jan 1 | 2027",
+   "em": "Ethio Life and General Insurance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1674,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Ethio Life and General Insurance | Jobs Opportunity Jan 1 | 2027",
+   "em": "Ethio Life and General Insurance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1210,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[100+ ] Jobs by Awash Bank | Jobs Opportunity Jan 1 | 2027",
+   "em": "",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1675,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[100+ ] Jobs by Awash Bank | Jobs Opportunity Jan 1 | 2027",
+   "em": "",
+   "pl": "",
+   "tg": "#Banking",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
