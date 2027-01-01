@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19642,
+  "ethiojobsofficial": 19643,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110472,
   "geezjobs_ethiopia": 26907,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:00:29.458349+00:00",
-   "tn": "program director",
-   "bn": "program director at target business consultants plc categories development projectmanagement economics location addis ababa deadline jan 07 2027 career level executive vp director number of people required 1 requirements qualifications and experienceeducation master s degree in business administration economics development studies finance or a related field experience at least 12 years professional experience including 5 years leading donor funded programs of usd 10 million or more with several ",
-   "ln": [
-    "at target business consultants plc",
-    "career level executive vp director",
-    "categories development projectmanagement economics",
-    "number of people required 1",
-    "program director"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T14:00:29.458349+00:00",
    "tn": "call center and operations manager",
@@ -5697,26 +5682,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T13:50:23.168595+00:00",
+   "tn": "truck driver",
+   "bn": "truck driver at afrobin logistic plc categories logistics transport supplychain location addis ababa deadline jan 08 2027 career level junior level 1 3 years number of people required 1 requirements requirements and qualificationsdriving license must possess an old category 4 or new dry 2 driving license work experience a minimum of two years of driving experience is required additional experience previous experience in packing and moving services is highly advantageous personal attributes hones",
+   "ln": [
+    "at afrobin logistic plc",
+    "career level junior level 1 3 years",
+    "categories logistics transport supplychain",
+    "number of people required 1",
+    "truck driver"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T13:40:23.117056+00:00",
-  "ethiojobsofficial": "2027-01-01T13:40:23.117056+00:00",
-  "ethreporterjobs": "2027-01-01T13:40:23.117056+00:00",
-  "freelance_ethio": "2027-01-01T13:40:23.117056+00:00",
-  "geezjobs_ethiopia": "2027-01-01T13:40:23.117056+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T13:40:23.117056+00:00",
-  "Ethiojobs2000": "2027-01-01T13:40:23.117056+00:00",
-  "Ethiojobshubs": "2027-01-01T13:40:23.117056+00:00",
-  "ethio_job_vacancy1": "2027-01-01T13:40:23.117056+00:00",
-  "sera7": "2027-01-01T13:40:23.117056+00:00",
-  "vacancyforallethio": "2027-01-01T13:40:23.117056+00:00",
-  "josad_software": "2027-01-01T13:40:23.117056+00:00",
-  "michujobs": "2027-01-01T13:40:23.117056+00:00",
-  "ngojobethiopia": "2027-01-01T13:40:23.117056+00:00",
-  "ngovacancy": "2027-01-01T13:40:23.117056+00:00",
-  "vacancy3": "2027-01-01T13:40:23.117056+00:00",
-  "melat_nigussie_16": "2027-01-01T13:40:23.117056+00:00"
+  "etcareersjobs": "2027-01-01T13:50:23.168595+00:00",
+  "ethiojobsofficial": "2027-01-01T13:50:23.168595+00:00",
+  "ethreporterjobs": "2027-01-01T13:50:23.168595+00:00",
+  "freelance_ethio": "2027-01-01T13:50:23.168595+00:00",
+  "geezjobs_ethiopia": "2027-01-01T13:50:23.168595+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T13:50:23.168595+00:00",
+  "Ethiojobs2000": "2027-01-01T13:50:23.168595+00:00",
+  "Ethiojobshubs": "2027-01-01T13:50:23.168595+00:00",
+  "ethio_job_vacancy1": "2027-01-01T13:50:23.168595+00:00",
+  "sera7": "2027-01-01T13:50:23.168595+00:00",
+  "vacancyforallethio": "2027-01-01T13:50:23.168595+00:00",
+  "josad_software": "2027-01-01T13:50:23.168595+00:00",
+  "michujobs": "2027-01-01T13:50:23.168595+00:00",
+  "ngojobethiopia": "2027-01-01T13:50:23.168595+00:00",
+  "ngovacancy": "2027-01-01T13:50:23.168595+00:00",
+  "vacancy3": "2027-01-01T13:50:23.168595+00:00",
+  "melat_nigussie_16": "2027-01-01T13:50:23.168595+00:00"
  },
  "alerted": {},
  "live": [
@@ -31719,6 +31719,32 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1196,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Truck Driver",
+   "em": "Afrobin Logistic PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1642,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Truck Driver",
+   "em": "Afrobin Logistic PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Logistics #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
