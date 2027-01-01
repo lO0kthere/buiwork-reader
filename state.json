@@ -4,11 +4,11 @@
   "ethiojobsofficial": 19639,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110472,
-  "geezjobs_ethiopia": 26905,
+  "geezjobs_ethiopia": 26907,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34064,
-  "ethio_job_vacancy1": 23150,
+  "ethio_job_vacancy1": 23151,
   "sera7": 28946,
   "vacancyforallethio": 14748,
   "josad_software": 5957,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T13:40:27.537558+00:00",
-   "tn": "wood",
-   "bn": "job title wood job type hybrid contractual work location addis ababa ethiopia applicants needed male salary compensation monthly deadline january 24th 2027 description we are looking for 5 dedicated fast learning workers for our wood workshop we will train you in machine operation and production tasks candidates must have great attention to detail for accurate m see the original post for full details verified company",
-   "ln": [
-    "applicants needed male",
-    "job title wood",
-    "job type hybrid contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
   {
    "t": "2026-12-29T13:50:22.340265+00:00",
    "tn": "zamzam bank job vacancy announcement",
@@ -5707,26 +5694,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-01T13:30:20.918002+00:00",
+   "tn": "0 let me be a child vacancy 2027",
+   "bn": "0 let me be a child vacancy 2027 deadline january 31 2027 let me be a child e v is inviting passionate dedicated and service oriented graduates to join our team position 1 volunteer accounting assistant qualifications bachelor s degree in accounting or finance fresh graduates are encouraged to apply position 2 psychologist qualifications bachelor s degree or above in psychology fresh graduates are welcome to apply how to apply online https ethiojobshub com grand mfi job vacancy 5",
+   "ln": [
+    "volunteer accounting assistant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T13:20:40.565040+00:00",
-  "ethiojobsofficial": "2027-01-01T13:20:40.565040+00:00",
-  "ethreporterjobs": "2027-01-01T13:20:40.565040+00:00",
-  "freelance_ethio": "2027-01-01T13:20:40.565040+00:00",
-  "geezjobs_ethiopia": "2027-01-01T13:20:40.565040+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T13:20:40.565040+00:00",
-  "Ethiojobs2000": "2027-01-01T13:20:40.565040+00:00",
-  "Ethiojobshubs": "2027-01-01T13:20:40.565040+00:00",
-  "ethio_job_vacancy1": "2027-01-01T13:20:40.565040+00:00",
-  "sera7": "2027-01-01T13:20:40.565040+00:00",
-  "vacancyforallethio": "2027-01-01T13:20:40.565040+00:00",
-  "josad_software": "2027-01-01T13:20:40.565040+00:00",
-  "michujobs": "2027-01-01T13:20:40.565040+00:00",
-  "ngojobethiopia": "2027-01-01T13:20:40.565040+00:00",
-  "ngovacancy": "2027-01-01T13:20:40.565040+00:00",
-  "vacancy3": "2027-01-01T13:20:40.565040+00:00",
-  "melat_nigussie_16": "2027-01-01T13:20:40.565040+00:00"
+  "etcareersjobs": "2027-01-01T13:30:20.918002+00:00",
+  "ethiojobsofficial": "2027-01-01T13:30:20.918002+00:00",
+  "ethreporterjobs": "2027-01-01T13:30:20.918002+00:00",
+  "freelance_ethio": "2027-01-01T13:30:20.918002+00:00",
+  "geezjobs_ethiopia": "2027-01-01T13:30:20.918002+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T13:30:20.918002+00:00",
+  "Ethiojobs2000": "2027-01-01T13:30:20.918002+00:00",
+  "Ethiojobshubs": "2027-01-01T13:30:20.918002+00:00",
+  "ethio_job_vacancy1": "2027-01-01T13:30:20.918002+00:00",
+  "sera7": "2027-01-01T13:30:20.918002+00:00",
+  "vacancyforallethio": "2027-01-01T13:30:20.918002+00:00",
+  "josad_software": "2027-01-01T13:30:20.918002+00:00",
+  "michujobs": "2027-01-01T13:30:20.918002+00:00",
+  "ngojobethiopia": "2027-01-01T13:30:20.918002+00:00",
+  "ngovacancy": "2027-01-01T13:30:20.918002+00:00",
+  "vacancy3": "2027-01-01T13:30:20.918002+00:00",
+  "melat_nigussie_16": "2027-01-01T13:30:20.918002+00:00"
  },
  "alerted": {},
  "live": [
@@ -31651,6 +31649,32 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1195,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "[በ0 አመት] Let Me Be A Child Vacancy 2027",
+   "em": "[በ0 አመት] Let Me Be A Child",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1639,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "[በ0 አመት] Let Me Be A Child Vacancy 2027",
+   "em": "[በ0 አመት] Let Me Be A Child",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
