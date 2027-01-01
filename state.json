@@ -5688,23 +5688,23 @@
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T21:00:25.066561+00:00",
-  "ethiojobsofficial": "2027-01-01T21:00:25.066561+00:00",
-  "ethreporterjobs": "2027-01-01T21:00:25.066561+00:00",
-  "freelance_ethio": "2027-01-01T21:00:25.066561+00:00",
-  "geezjobs_ethiopia": "2027-01-01T21:00:25.066561+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T21:00:25.066561+00:00",
-  "Ethiojobs2000": "2027-01-01T21:00:25.066561+00:00",
-  "Ethiojobshubs": "2027-01-01T21:00:25.066561+00:00",
-  "ethio_job_vacancy1": "2027-01-01T21:00:25.066561+00:00",
-  "sera7": "2027-01-01T21:00:25.066561+00:00",
-  "vacancyforallethio": "2027-01-01T21:00:25.066561+00:00",
-  "josad_software": "2027-01-01T21:00:25.066561+00:00",
-  "michujobs": "2027-01-01T21:00:25.066561+00:00",
-  "ngojobethiopia": "2027-01-01T21:00:25.066561+00:00",
-  "ngovacancy": "2027-01-01T21:00:25.066561+00:00",
-  "vacancy3": "2027-01-01T21:00:25.066561+00:00",
-  "melat_nigussie_16": "2027-01-01T21:00:25.066561+00:00"
+  "etcareersjobs": "2027-01-01T21:10:22.867639+00:00",
+  "ethiojobsofficial": "2027-01-01T21:10:22.867639+00:00",
+  "ethreporterjobs": "2027-01-01T21:10:22.867639+00:00",
+  "freelance_ethio": "2027-01-01T21:10:22.867639+00:00",
+  "geezjobs_ethiopia": "2027-01-01T21:10:22.867639+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T21:10:22.867639+00:00",
+  "Ethiojobs2000": "2027-01-01T21:10:22.867639+00:00",
+  "Ethiojobshubs": "2027-01-01T21:10:22.867639+00:00",
+  "ethio_job_vacancy1": "2027-01-01T21:10:22.867639+00:00",
+  "sera7": "2027-01-01T21:10:22.867639+00:00",
+  "vacancyforallethio": "2027-01-01T21:10:22.867639+00:00",
+  "josad_software": "2027-01-01T21:10:22.867639+00:00",
+  "michujobs": "2027-01-01T21:10:22.867639+00:00",
+  "ngojobethiopia": "2027-01-01T21:10:22.867639+00:00",
+  "ngovacancy": "2027-01-01T21:10:22.867639+00:00",
+  "vacancy3": "2027-01-01T21:10:22.867639+00:00",
+  "melat_nigussie_16": "2027-01-01T21:10:22.867639+00:00"
  },
  "alerted": {},
  "live": [
@@ -10390,32 +10390,6 @@
   },
   {
    "c": "@buiwork_tech",
-   "m": 227,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "System Development Engineer I for Addis Ababa",
-   "em": "Dashen Bank S.C",
-   "pl": "Addis Ababa",
-   "tg": "#Engineering #AddisAbaba",
-   "sc": "josad_software",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 557,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "System Development Engineer I for Addis Ababa",
-   "em": "Dashen Bank S.C",
-   "pl": "Addis Ababa",
-   "tg": "#Engineering #AddisAbaba",
-   "sc": "josad_software",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_tech",
    "m": 228,
    "k": "text",
    "dl": "2027-01-08",
@@ -10633,20 +10607,8 @@
    "tg": "#Sales #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "23 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 574,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Senior Technology Sales Consultant (Enterprise & Corporate)",
-   "em": "DRAGONFLY TRADING PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_business"
+   "f": "@buiwork_business",
+   "x": 1
   },
   {
    "c": "@buiwork_tech",
@@ -10727,58 +10689,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_skilled",
-   "m": 81,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Store keeper",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Warehouse #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 581,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Store keeper",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Warehouse #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_skilled",
-   "m": 82,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "General Foreman",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Production #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 582,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "General Foreman",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Production #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "23 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 240,
    "k": "text",
@@ -10832,32 +10742,6 @@
   },
   {
    "c": "@buiwork_business",
-   "m": 589,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "General Manager",
-   "em": "Keys Global Trading Plc",
-   "pl": "Addis Ababa",
-   "tg": "#Management #AddisAbaba",
-   "sc": "geezjobs_ethiopia",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 588,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "General Manager",
-   "em": "Keys Global Trading Plc",
-   "pl": "Addis Ababa",
-   "tg": "#Management #AddisAbaba",
-   "sc": "geezjobs_ethiopia",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
    "m": 596,
    "k": "text",
    "dl": "2027-01-07",
@@ -10904,32 +10788,6 @@
    "em": "",
    "pl": "",
    "tg": "#Sales",
-   "sc": "Ethiojobshubs",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 599,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[ New ] Jobs by Ziad Mohamed Import and Export | Jobs Opportunity Dec 24 | 2026",
-   "em": "Ziad Mohamed Import and Export",
-   "pl": "",
-   "tg": "#Accounting",
-   "sc": "Ethiojobshubs",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 607,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[ New ] Jobs by Ziad Mohamed Import and Export | Jobs Opportunity Dec 24 | 2026",
-   "em": "Ziad Mohamed Import and Export",
-   "pl": "",
-   "tg": "#Accounting",
    "sc": "Ethiojobshubs",
    "pd": "24 Dec 2026",
    "f": "@buiwork_business"
@@ -12054,32 +11912,6 @@
   },
   {
    "c": "@buiwork_business",
-   "m": 658,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Sales Manager",
-   "em": "ProAddis Marketing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 704,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Sales Manager",
-   "em": "ProAddis Marketing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
    "m": 659,
    "k": "text",
    "dl": "2027-01-05",
@@ -12115,20 +11947,8 @@
    "tg": "#Accounting #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 706,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Junior Accountant",
-   "em": "ProAddis Marketing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "24 Dec 2026",
-   "f": "@buiwork_business"
+   "f": "@buiwork_business",
+   "x": 1
   },
   {
    "c": "@buiwork_health",
@@ -12677,32 +12497,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_business",
-   "m": 701,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Deputy General Manager",
-   "em": "Ethiopian Airlines",
-   "pl": "Addis Ababa",
-   "tg": "#Management #AddisAbaba",
-   "sc": "geezjobs_ethiopia",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 763,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Deputy General Manager",
-   "em": "Ethiopian Airlines",
-   "pl": "Addis Ababa",
-   "tg": "#Management #AddisAbaba",
-   "sc": "geezjobs_ethiopia",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_health",
    "m": 131,
    "k": "text",
@@ -13155,46 +12949,8 @@
    "tg": "#Finance #AddisAbaba",
    "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 793,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Finance and Investment Manager",
-   "em": "Pagumen Tour and Travel S.C.",
-   "pl": "Addis Ababa",
-   "tg": "#Finance #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_tech",
-   "m": 290,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Senior Car Rental & Transportation Officer",
-   "em": "Pagumen Tour and Travel S.C.",
-   "pl": "Addis Ababa",
-   "tg": "#Engineering #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_tech"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 794,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Senior Car Rental & Transportation Officer",
-   "em": "Pagumen Tour and Travel S.C.",
-   "pl": "Addis Ababa",
-   "tg": "#Engineering #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_tech"
+   "f": "@buiwork_business",
+   "x": 1
   },
   {
    "c": "@buiwork_business",
@@ -13207,20 +12963,8 @@
    "tg": "#Accounting #AddisAbaba",
    "sc": "ethiojobsofficial",
    "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 795,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Junior fleet management Officer",
-   "em": "Pagumen Tour and Travel S.C.",
-   "pl": "Addis Ababa",
-   "tg": "#Accounting #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
+   "f": "@buiwork_business",
+   "x": 1
   },
   {
    "c": "@buiwork_business",
@@ -13325,32 +13069,6 @@
    "sc": "geezjobs_ethiopia",
    "pd": "25 Dec 2026",
    "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 722,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Junior Spare part sales officer",
-   "em": "Binget Holding Plc",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 804,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Junior Spare part sales officer",
-   "em": "Binget Holding Plc",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
   },
   {
    "c": "@buiwork_business",
@@ -13561,32 +13279,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_skilled",
-   "m": 100,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Agriculture Officer/Assistant",
-   "em": "CESVI",
-   "pl": "Addis Ababa",
-   "tg": "#Agriculture #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 819,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Agriculture Officer/Assistant",
-   "em": "CESVI",
-   "pl": "Addis Ababa",
-   "tg": "#Agriculture #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_skilled"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 294,
    "k": "text",
@@ -13649,20 +13341,8 @@
    "tg": "#Marketing #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 822,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Marketing Manager",
-   "em": "BHM General Trading and Manufacturing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Marketing #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "25 Dec 2026",
-   "f": "@buiwork_business"
+   "f": "@buiwork_business",
+   "x": 1
   },
   {
    "c": "@buiwork_business",
@@ -14003,32 +13683,6 @@
    "f": "@buiwork_business"
   },
   {
-   "c": "@buiwork_business",
-   "m": 756,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Local Procurement and Logistics Intern",
-   "em": "Dodai Manufacturing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Procurement #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 861,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Local Procurement and Logistics Intern",
-   "em": "Dodai Manufacturing PLC",
-   "pl": "Addis Ababa",
-   "tg": "#Procurement #AddisAbaba",
-   "sc": "freelance_ethio",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
    "c": "@buiwork_tech",
    "m": 302,
    "k": "text",
@@ -14160,32 +13814,6 @@
   },
   {
    "c": "@buiwork_business",
-   "m": 761,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[ New ] Jobs by Pagumen Tour and Travel Share Company | Jobs Opportunity Dec 26 | 2026",
-   "em": "Pagumen Tour and Travel Share Company",
-   "pl": "",
-   "tg": "#Finance",
-   "sc": "Ethiojobshubs",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 871,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[ New ] Jobs by Pagumen Tour and Travel Share Company | Jobs Opportunity Dec 26 | 2026",
-   "em": "Pagumen Tour and Travel Share Company",
-   "pl": "",
-   "tg": "#Finance",
-   "sc": "Ethiojobshubs",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
    "m": 763,
    "k": "text",
    "dl": "2027-01-04",
@@ -14233,32 +13861,6 @@
    "pl": "",
    "tg": "#Banking",
    "sc": "Ethiojobshubs",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 765,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Director Operations",
-   "em": "Digaf & Micro-Credit Provider SC",
-   "pl": "Addis Ababa",
-   "tg": "#Banking #AddisAbaba",
-   "sc": "ethiojobsofficial",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 875,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Director Operations",
-   "em": "Digaf & Micro-Credit Provider SC",
-   "pl": "Addis Ababa",
-   "tg": "#Banking #AddisAbaba",
-   "sc": "ethiojobsofficial",
    "pd": "26 Dec 2026",
    "f": "@buiwork_business"
   },
@@ -14547,32 +14149,6 @@
    "sc": "ethio_job_vacancy1",
    "pd": "26 Dec 2026",
    "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 783,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[በ 0 አመት እና በ ልምድ] Pagumen Tour & Travel Job Vacancy",
-   "em": "[በ 0 አመት እና በ ልምድ] Pagumen Tour & Travel",
-   "pl": "",
-   "tg": "#Finance",
-   "sc": "ethio_job_vacancy1",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 899,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[በ 0 አመት እና በ ልምድ] Pagumen Tour & Travel Job Vacancy",
-   "em": "[በ 0 አመት እና በ ልምድ] Pagumen Tour & Travel",
-   "pl": "",
-   "tg": "#Finance",
-   "sc": "ethio_job_vacancy1",
-   "pd": "26 Dec 2026",
-   "f": "@buiwork_business"
   },
   {
    "c": "@buiwork_tech",
@@ -15356,32 +14932,6 @@
   },
   {
    "c": "@buiwork_business",
-   "m": 809,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Senior Sales Officer",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "vacancy3",
-   "pd": "27 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 938,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Senior Sales Officer",
-   "em": "",
-   "pl": "Addis Ababa",
-   "tg": "#Sales #AddisAbaba",
-   "sc": "vacancy3",
-   "pd": "27 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
    "m": 810,
    "k": "text",
    "dl": "2027-01-09",
@@ -15443,20 +14993,8 @@
    "tg": "#Program #NGO #AddisAbaba",
    "sc": "etcareersjobs",
    "pd": "27 Dec 2026",
-   "f": "@buiwork_health"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 941,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Project Officer – Amref Health Africa | Ethiopia",
-   "em": "Amref Health Africa",
-   "pl": "Addis Ababa",
-   "tg": "#Program #NGO #AddisAbaba",
-   "sc": "etcareersjobs",
-   "pd": "27 Dec 2026",
-   "f": "@buiwork_health"
+   "f": "@buiwork_health",
+   "x": 1
   },
   {
    "c": "@buiwork_health",
@@ -15664,58 +15202,6 @@
    "tg": "#Admin #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "27 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 819,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[በ0 አመት] የኢትዮጵያ ልማት ባንክ የስራ ማስታወቂያ",
-   "em": "",
-   "pl": "",
-   "tg": "#HR",
-   "sc": "ethio_job_vacancy1",
-   "pd": "28 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 954,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "[በ0 አመት] የኢትዮጵያ ልማት ባንክ የስራ ማስታወቂያ",
-   "em": "",
-   "pl": "",
-   "tg": "#HR",
-   "sc": "ethio_job_vacancy1",
-   "pd": "28 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_business",
-   "m": 820,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Development Bank of Ethiopia – 12 Fresh Graduate Job Vacancies | 2027",
-   "em": "Development Bank of Ethiopia",
-   "pl": "Addis Ababa",
-   "tg": "#Legal #AddisAbaba",
-   "sc": "etcareersjobs",
-   "pd": "28 Dec 2026",
-   "f": "@buiwork_business"
-  },
-  {
-   "c": "@buiwork_hub",
-   "m": 955,
-   "k": "text",
-   "dl": "2027-01-01",
-   "ti": "Development Bank of Ethiopia – 12 Fresh Graduate Job Vacancies | 2027",
-   "em": "Development Bank of Ethiopia",
-   "pl": "Addis Ababa",
-   "tg": "#Legal #AddisAbaba",
-   "sc": "etcareersjobs",
-   "pd": "28 Dec 2026",
    "f": "@buiwork_business"
   },
   {
