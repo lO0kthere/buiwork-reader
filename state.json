@@ -7,7 +7,7 @@
   "geezjobs_ethiopia": 26904,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
-  "Ethiojobshubs": 34061,
+  "Ethiojobshubs": 34062,
   "ethio_job_vacancy1": 23148,
   "sera7": 28946,
   "vacancyforallethio": 14748,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T11:50:42.111898+00:00",
-   "tn": "office manager",
-   "bn": "office manager at ramb trading plc categories business administration location addis ababa deadline jan 05 2027 career level mid level 3 5 years number of people required 1 requirements job requirementseducation first degree or above in management business administration accounting or a related fieldexperience minimum of four 4 years in a supervisory positionlanguages good written and spoken amharic and englishcomputer skills microsoft excel word and email knowledge of accounting software is an ",
-   "ln": [
-    "at ramb trading plc",
-    "career level mid level 3 5 years",
-    "categories business administration",
-    "number of people required 1",
-    "office manager"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T11:50:42.111898+00:00",
    "tn": "site engineer interior design fit out",
@@ -5716,26 +5701,37 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-01T10:10:41.091080+00:00",
+   "tn": "new jobs by shemu group jobs opportunity jan 1 2027",
+   "bn": "new jobs by shemu group jobs opportunity jan 1 2027 1 junior accountant bachelor s degree in accounting finance or a related field how to apply https elelanjobs com job junior accountant deadline january 7th 2027",
+   "ln": [
+    "junior accountant"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T10:00:26.459118+00:00",
-  "ethiojobsofficial": "2027-01-01T10:00:26.459118+00:00",
-  "ethreporterjobs": "2027-01-01T10:00:26.459118+00:00",
-  "freelance_ethio": "2027-01-01T10:00:26.459118+00:00",
-  "geezjobs_ethiopia": "2027-01-01T10:00:26.459118+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T10:00:26.459118+00:00",
-  "Ethiojobs2000": "2027-01-01T10:00:26.459118+00:00",
-  "Ethiojobshubs": "2027-01-01T10:00:26.459118+00:00",
-  "ethio_job_vacancy1": "2027-01-01T10:00:26.459118+00:00",
-  "sera7": "2027-01-01T10:00:26.459118+00:00",
-  "vacancyforallethio": "2027-01-01T10:00:26.459118+00:00",
-  "josad_software": "2027-01-01T10:00:26.459118+00:00",
-  "michujobs": "2027-01-01T10:00:26.459118+00:00",
-  "ngojobethiopia": "2027-01-01T10:00:26.459118+00:00",
-  "ngovacancy": "2027-01-01T10:00:26.459118+00:00",
-  "vacancy3": "2027-01-01T10:00:26.459118+00:00",
-  "melat_nigussie_16": "2027-01-01T10:00:26.459118+00:00"
+  "etcareersjobs": "2027-01-01T10:10:41.091080+00:00",
+  "ethiojobsofficial": "2027-01-01T10:10:41.091080+00:00",
+  "ethreporterjobs": "2027-01-01T10:10:41.091080+00:00",
+  "freelance_ethio": "2027-01-01T10:10:41.091080+00:00",
+  "geezjobs_ethiopia": "2027-01-01T10:10:41.091080+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T10:10:41.091080+00:00",
+  "Ethiojobs2000": "2027-01-01T10:10:41.091080+00:00",
+  "Ethiojobshubs": "2027-01-01T10:10:41.091080+00:00",
+  "ethio_job_vacancy1": "2027-01-01T10:10:41.091080+00:00",
+  "sera7": "2027-01-01T10:10:41.091080+00:00",
+  "vacancyforallethio": "2027-01-01T10:10:41.091080+00:00",
+  "josad_software": "2027-01-01T10:10:41.091080+00:00",
+  "michujobs": "2027-01-01T10:10:41.091080+00:00",
+  "ngojobethiopia": "2027-01-01T10:10:41.091080+00:00",
+  "ngovacancy": "2027-01-01T10:10:41.091080+00:00",
+  "vacancy3": "2027-01-01T10:10:41.091080+00:00",
+  "melat_nigussie_16": "2027-01-01T10:10:41.091080+00:00"
  },
  "alerted": {},
  "live": [
@@ -30932,6 +30928,32 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1179,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Shemu Group | Jobs Opportunity Jan 1 | 2027",
+   "em": "Shemu Group",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1610,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "[ New ] Jobs by Shemu Group | Jobs Opportunity Jan 1 | 2027",
+   "em": "Shemu Group",
+   "pl": "",
+   "tg": "#Accounting",
+   "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
