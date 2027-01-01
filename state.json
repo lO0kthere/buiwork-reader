@@ -1,77 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3777,
-  "ethiojobsofficial": 19603,
+  "ethiojobsofficial": 19608,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110454,
-  "geezjobs_ethiopia": 26899,
+  "freelance_ethio": 110455,
+  "geezjobs_ethiopia": 26900,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
   "Ethiojobshubs": 34060,
-  "ethio_job_vacancy1": 23147,
-  "sera7": 28945,
+  "ethio_job_vacancy1": 23148,
+  "sera7": 28946,
   "vacancyforallethio": 14747,
   "josad_software": 5957,
   "michujobs": 8325,
-  "ngojobethiopia": 1331,
+  "ngojobethiopia": 1332,
   "ngovacancy": 28,
   "vacancy3": 23207,
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T11:30:24.804226+00:00",
-   "tn": "architect",
-   "bn": "job title architect job type hybrid contractual work location addis ababa ethiopia salary compensation monthly deadline january 12th 2027 description etop artwork plc is seeking a highly creative architect with a passion for public art and monumental landmarks in this role you will bridge architecture and sculpture translating bold artistic conce see the original post for full details",
-   "ln": [
-    "job title architect",
-    "job type hybrid contractual"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T11:30:24.804226+00:00",
-   "tn": "ethiopia government relations and program support senior officer at oneacre fund",
-   "bn": "ethiopia government relations and program support senior officer at oneacre fund qualification university degree at least three years of relevant work experience at least one year of experience in government relations partnerships stakeholder engagement or communications at least two years of work experience in the oromia region demonstrated experience independently organizing and facilitating workshops and multi stakeholder meetings experience in public speaking presentations or delivering trai",
-   "ln": [
-    "join telegram channel",
-    "strong attention to detail",
-    "very good report writing communication and interpersonal skills"
-   ],
-   "ct": [
-    "globalhotline@oneacrefund.org"
-   ],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T11:30:24.804226+00:00",
-   "tn": "system development engineer i for addis ababa",
-   "bn": "system development engineer i for addis ababa company dashen bank system development engineer i is responsible for the design architecture and development of in house digital solutions platforms and provide high levels of system support the engineer must be able to interpret and articulate business needs and demonstrate competency in providing business solutions academic and professional qualifications linkedin system development engineer i for addis ababa josad tech jobs",
-   "ln": [
-    "system development engineer i for addis ababa"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-29T11:40:29.930503+00:00",
-   "tn": "marketing officer",
-   "bn": "marketing officer at pana dm trading plc categories sales marketing location bulga tulefa deadline jan 29 2027 career level mid level 3 5 years number of people required 1 requirements qualifications and experienceba degree in marketing management or a related field at least 3 years of relevant marketing or sales experience proven record of winning customers and meeting sales targets experience with tenders or manufacturing is an advantage good computer and social media skills good amharic and e",
-   "ln": [
-    "at pana dm trading plc",
-    "career level mid level 3 5 years",
-    "categories sales marketing",
-    "marketing officer",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T11:40:29.930503+00:00",
    "tn": "",
@@ -5714,26 +5661,79 @@
    ],
    "src": "ethio_job_vacancy1",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T09:00:29.550418+00:00",
+   "tn": "graphics designer and marketing officer",
+   "bn": "graphics designer and marketing officer at dana machinery equipment categories businessdevelopment location addis ababa deadline jan 25 2027 career level mid level 3 5 years number of people required 1 requirements bachelor s degree in marketing business or a related field proven experience in sales and marketing with a minimum of x years in a similar role strong interpersonal and communication skills creativity and the ability to think outside the box for marketing campaigns proficiency in digi",
+   "ln": [
+    "at dana machinery equipment",
+    "career level mid level 3 5 years",
+    "categories businessdevelopment",
+    "graphics designer and marketing officer",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T09:00:29.550418+00:00",
+   "tn": "junior accountant",
+   "bn": "junior accountant at dana machinery equipment categories accounting finance location addis ababa ethiopia deadline jan 25 2027 career level mid level 3 5 years number of people required 2 requirements bachelor s degree in accounting finance or a related field strong attention to detail and accuracy in data entry and record keeping proficiency in microsoft excel and accounting software e g quickbooks strong communication skills both written and verbal ability to work well in a team and meet deadl",
+   "ln": [
+    "at dana machinery equipment",
+    "career level mid level 3 5 years",
+    "categories accounting finance",
+    "junior accountant",
+    "number of people required 2"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T09:00:29.550418+00:00",
+   "tn": "marketing assistant",
+   "bn": "yango elegance general trading plc job vacancy deadline january 10 2027 elegance general trading plc is looking for a professional responsible and trustworthy driver to operate our luxury vehicles position marketing assistant education degree or diploma marketing business communication or related fields experience fresh graduate 0 2 years of relevant experience how to apply online https ethiojobshub com elegance general trading plc job 4",
+   "ln": [
+    "marketing assistant"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-01T09:00:29.550418+00:00",
+   "tn": "finance hr officer",
+   "bn": "new ngo vacancy in ethiopia organization solidarit s international si position finance hr officer location ethiopia field base qualification bachelor s degree in accounting finance human resources business administration or related field experience 2 3 years in accountancy recruitment payroll or related field humanitarian field experience is a plus deadline thursday january 14 2027 full details how to apply https bit ly 4avigkf",
+   "ln": [
+    "finance hr officer",
+    "organization solidarit s international si"
+   ],
+   "ct": [],
+   "src": "ngojobethiopia",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T08:50:18.722445+00:00",
-  "ethiojobsofficial": "2027-01-01T08:50:18.722445+00:00",
-  "ethreporterjobs": "2027-01-01T08:50:18.722445+00:00",
-  "freelance_ethio": "2027-01-01T08:50:18.722445+00:00",
-  "geezjobs_ethiopia": "2027-01-01T08:50:18.722445+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T08:50:18.722445+00:00",
-  "Ethiojobs2000": "2027-01-01T08:50:18.722445+00:00",
-  "Ethiojobshubs": "2027-01-01T08:50:18.722445+00:00",
-  "ethio_job_vacancy1": "2027-01-01T08:50:18.722445+00:00",
-  "sera7": "2027-01-01T08:50:18.722445+00:00",
-  "vacancyforallethio": "2027-01-01T08:50:18.722445+00:00",
-  "josad_software": "2027-01-01T08:50:18.722445+00:00",
-  "michujobs": "2027-01-01T08:50:18.722445+00:00",
-  "ngojobethiopia": "2027-01-01T08:50:18.722445+00:00",
-  "ngovacancy": "2027-01-01T08:50:18.722445+00:00",
-  "vacancy3": "2027-01-01T08:50:18.722445+00:00",
-  "melat_nigussie_16": "2027-01-01T08:50:18.722445+00:00"
+  "etcareersjobs": "2027-01-01T09:00:29.550418+00:00",
+  "ethiojobsofficial": "2027-01-01T09:00:29.550418+00:00",
+  "ethreporterjobs": "2027-01-01T09:00:29.550418+00:00",
+  "freelance_ethio": "2027-01-01T09:00:29.550418+00:00",
+  "geezjobs_ethiopia": "2027-01-01T09:00:29.550418+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T09:00:29.550418+00:00",
+  "Ethiojobs2000": "2027-01-01T09:00:29.550418+00:00",
+  "Ethiojobshubs": "2027-01-01T09:00:29.550418+00:00",
+  "ethio_job_vacancy1": "2027-01-01T09:00:29.550418+00:00",
+  "sera7": "2027-01-01T09:00:29.550418+00:00",
+  "vacancyforallethio": "2027-01-01T09:00:29.550418+00:00",
+  "josad_software": "2027-01-01T09:00:29.550418+00:00",
+  "michujobs": "2027-01-01T09:00:29.550418+00:00",
+  "ngojobethiopia": "2027-01-01T09:00:29.550418+00:00",
+  "ngovacancy": "2027-01-01T09:00:29.550418+00:00",
+  "vacancy3": "2027-01-01T09:00:29.550418+00:00",
+  "melat_nigussie_16": "2027-01-01T09:00:29.550418+00:00"
  },
  "alerted": {},
  "live": [
@@ -30774,6 +30774,110 @@
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1176,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Graphics designer and Marketing officer",
+   "em": "Dana Machinery & Equipment",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1604,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Graphics designer and Marketing officer",
+   "em": "Dana Machinery & Equipment",
+   "pl": "Addis Ababa",
+   "tg": "#Marketing #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1177,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Junior Accountant",
+   "em": "Dana Machinery & Equipment",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1605,
+   "k": "text",
+   "dl": "2027-01-25",
+   "ti": "Junior Accountant",
+   "em": "Dana Machinery & Equipment",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1178,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Marketing Assistant",
+   "em": "Elegance General Trading PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1606,
+   "k": "text",
+   "dl": "2027-01-10",
+   "ti": "Marketing Assistant",
+   "em": "Elegance General Trading PLC",
+   "pl": "",
+   "tg": "#Marketing",
+   "sc": "ethio_job_vacancy1",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 216,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Finance-HR Officer",
+   "em": "Solidarités International (SI)",
+   "pl": "Ethiopia (Field Base)",
+   "tg": "#Humanitarian #NGO #Ethiopia",
+   "sc": "Ngojobethiopia",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1607,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Finance-HR Officer",
+   "em": "Solidarités International (SI)",
+   "pl": "Ethiopia (Field Base)",
+   "tg": "#Humanitarian #NGO #Ethiopia",
+   "sc": "Ngojobethiopia",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
   }
  ]
 }
