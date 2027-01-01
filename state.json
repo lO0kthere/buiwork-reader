@@ -10,7 +10,7 @@
   "Ethiojobshubs": 34071,
   "ethio_job_vacancy1": 23154,
   "sera7": 28946,
-  "vacancyforallethio": 14748,
+  "vacancyforallethio": 14749,
   "josad_software": 5960,
   "michujobs": 8325,
   "ngojobethiopia": 1332,
@@ -19,25 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T05:50:27.496151+00:00",
-   "tn": "national election board of ethiopia nebe job vacancy announcement",
-   "bn": "national election board of ethiopia nebe job vacancy announcement position 1 distribution and documentation expert job summary distribution and documentation expert is responsible to ensure efficient and effective documentation and distribution of election materials pack and dispatch election materials to all polling stations within predefined timetable educationandwork experience ba or ma degree in supply chain management business management transport management or any other related field 5 yea",
-   "ln": [
-    "1 distribution and documentation expert",
-    "2 packing and dispatching expert",
-    "3 senior training expert",
-    "4 political parties documentation and analysis expert",
-    "duration permanent",
-    "duty station nebe head quarter addis ababa",
-    "interested applicants are invited to send non returnable",
-    "job summary",
-    "training and certification"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T06:00:28.313359+00:00",
    "tn": "clinical services quality and training director",
@@ -5690,26 +5671,37 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-01T18:20:20.970524+00:00",
+   "tn": "fresh and experienced",
+   "bn": "fresh and experienced 100 jobs by awash bank jobs opportunity jan 1 2027 1 customer service officer i ba degree in banking finance accounting managements economics and related fields deadline january 8th 2027 link https ethionewsjobs com",
+   "ln": [
+    "customer service officer i"
+   ],
+   "ct": [],
+   "src": "vacancyforallethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T18:10:17.013280+00:00",
-  "ethiojobsofficial": "2027-01-01T18:10:17.013280+00:00",
-  "ethreporterjobs": "2027-01-01T18:10:17.013280+00:00",
-  "freelance_ethio": "2027-01-01T18:10:17.013280+00:00",
-  "geezjobs_ethiopia": "2027-01-01T18:10:17.013280+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T18:10:17.013280+00:00",
-  "Ethiojobs2000": "2027-01-01T18:10:17.013280+00:00",
-  "Ethiojobshubs": "2027-01-01T18:10:17.013280+00:00",
-  "ethio_job_vacancy1": "2027-01-01T18:10:17.013280+00:00",
-  "sera7": "2027-01-01T18:10:17.013280+00:00",
-  "vacancyforallethio": "2027-01-01T18:10:17.013280+00:00",
-  "josad_software": "2027-01-01T18:10:17.013280+00:00",
-  "michujobs": "2027-01-01T18:10:17.013280+00:00",
-  "ngojobethiopia": "2027-01-01T18:10:17.013280+00:00",
-  "ngovacancy": "2027-01-01T18:10:17.013280+00:00",
-  "vacancy3": "2027-01-01T18:10:17.013280+00:00",
-  "melat_nigussie_16": "2027-01-01T18:10:17.013280+00:00"
+  "etcareersjobs": "2027-01-01T18:20:20.970524+00:00",
+  "ethiojobsofficial": "2027-01-01T18:20:20.970524+00:00",
+  "ethreporterjobs": "2027-01-01T18:20:20.970524+00:00",
+  "freelance_ethio": "2027-01-01T18:20:20.970524+00:00",
+  "geezjobs_ethiopia": "2027-01-01T18:20:20.970524+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T18:20:20.970524+00:00",
+  "Ethiojobs2000": "2027-01-01T18:20:20.970524+00:00",
+  "Ethiojobshubs": "2027-01-01T18:20:20.970524+00:00",
+  "ethio_job_vacancy1": "2027-01-01T18:20:20.970524+00:00",
+  "sera7": "2027-01-01T18:20:20.970524+00:00",
+  "vacancyforallethio": "2027-01-01T18:20:20.970524+00:00",
+  "josad_software": "2027-01-01T18:20:20.970524+00:00",
+  "michujobs": "2027-01-01T18:20:20.970524+00:00",
+  "ngojobethiopia": "2027-01-01T18:20:20.970524+00:00",
+  "ngovacancy": "2027-01-01T18:20:20.970524+00:00",
+  "vacancy3": "2027-01-01T18:20:20.970524+00:00",
+  "melat_nigussie_16": "2027-01-01T18:20:20.970524+00:00"
  },
  "alerted": {},
  "live": [
@@ -32516,6 +32508,32 @@
    "pl": "",
    "tg": "#Banking",
    "sc": "Ethiojobshubs",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1211,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Fresh and Experienced",
+   "em": "",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "vacancyforallethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1676,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Fresh and Experienced",
+   "em": "",
+   "pl": "",
+   "tg": "#CustomerService",
+   "sc": "vacancyforallethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
   }
