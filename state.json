@@ -1,9 +1,9 @@
 {
  "last_id": {
   "etcareersjobs": 3778,
-  "ethiojobsofficial": 19645,
+  "ethiojobsofficial": 19647,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110477,
+  "freelance_ethio": 110478,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,35 +19,6 @@
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T14:10:26.197522+00:00",
-   "tn": "communications lead pmu",
-   "bn": "communications lead pmu at target business consultants plc categories communications media journalism location addis ababa deadline jan 07 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experienceeducation master s degree in communications journalism public relations marketing or a related field experience at least 7 years in strategic communications including 3 years in donor funded or corporate programs skills digital campaigns brand management m",
-   "ln": [
-    "at target business consultants plc",
-    "career level senior 5 8 years",
-    "categories communications media journalism",
-    "communications lead pmu",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-29T14:10:26.197522+00:00",
-   "tn": "community health officer",
-   "bn": "community health officer at premi re urgence internationale categories healthcare location lalibela deadline jan 07 2027 career level mid level 3 5 years requirements required qualifications and professional experiencedegree in public health midwifery degree in health education or bsc nursesimilar experience 3 years experience in humanitarian work 3 years required knowledge skills compliance with safety rulesgood mastery of word and excelgood computer skills including microsoft word excel and ou",
-   "ln": [
-    "at premi re urgence internationale",
-    "career level mid level 3 5 years",
-    "categories healthcare",
-    "community health officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-29T14:10:26.197522+00:00",
    "tn": "technical and registration manager agrochemicals",
@@ -5693,26 +5664,56 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T14:30:25.954236+00:00",
+   "tn": "capacity building specialist",
+   "bn": "capacity building specialist at fayyaa integrated development organization categories healthcare location jimma deadline jan 08 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experienceeducationbachelor s degree in public health nursing health services management education training or a related field master s degree in a relevant discipline is an advantage experienceminimum of five years of relevant professional experience in public health hiv prog",
+   "ln": [
+    "at fayyaa integrated development organization",
+    "capacity building specialist",
+    "career level senior 5 8 years",
+    "categories healthcare",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "health"
+  },
+  {
+   "t": "2027-01-01T14:30:25.954236+00:00",
+   "tn": "senior architect",
+   "bn": "job title senior architect job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description job title senior architect company amibara properties work location addis ababa employment type full time key responsibilities lead architectural design and project dev see the original post for full details amibara properties real estate verified company",
+   "ln": [
+    "amibara properties real estate",
+    "employment type full time",
+    "job title senior architect",
+    "job type on site permanent full time",
+    "key responsibilities"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T14:20:18.538854+00:00",
-  "ethiojobsofficial": "2027-01-01T14:20:18.538854+00:00",
-  "ethreporterjobs": "2027-01-01T14:20:18.538854+00:00",
-  "freelance_ethio": "2027-01-01T14:20:18.538854+00:00",
-  "geezjobs_ethiopia": "2027-01-01T14:20:18.538854+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T14:20:18.538854+00:00",
-  "Ethiojobs2000": "2027-01-01T14:20:18.538854+00:00",
-  "Ethiojobshubs": "2027-01-01T14:20:18.538854+00:00",
-  "ethio_job_vacancy1": "2027-01-01T14:20:18.538854+00:00",
-  "sera7": "2027-01-01T14:20:18.538854+00:00",
-  "vacancyforallethio": "2027-01-01T14:20:18.538854+00:00",
-  "josad_software": "2027-01-01T14:20:18.538854+00:00",
-  "michujobs": "2027-01-01T14:20:18.538854+00:00",
-  "ngojobethiopia": "2027-01-01T14:20:18.538854+00:00",
-  "ngovacancy": "2027-01-01T14:20:18.538854+00:00",
-  "vacancy3": "2027-01-01T14:20:18.538854+00:00",
-  "melat_nigussie_16": "2027-01-01T14:20:18.538854+00:00"
+  "etcareersjobs": "2027-01-01T14:30:25.954236+00:00",
+  "ethiojobsofficial": "2027-01-01T14:30:25.954236+00:00",
+  "ethreporterjobs": "2027-01-01T14:30:25.954236+00:00",
+  "freelance_ethio": "2027-01-01T14:30:25.954236+00:00",
+  "geezjobs_ethiopia": "2027-01-01T14:30:25.954236+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T14:30:25.954236+00:00",
+  "Ethiojobs2000": "2027-01-01T14:30:25.954236+00:00",
+  "Ethiojobshubs": "2027-01-01T14:30:25.954236+00:00",
+  "ethio_job_vacancy1": "2027-01-01T14:30:25.954236+00:00",
+  "sera7": "2027-01-01T14:30:25.954236+00:00",
+  "vacancyforallethio": "2027-01-01T14:30:25.954236+00:00",
+  "josad_software": "2027-01-01T14:30:25.954236+00:00",
+  "michujobs": "2027-01-01T14:30:25.954236+00:00",
+  "ngojobethiopia": "2027-01-01T14:30:25.954236+00:00",
+  "ngovacancy": "2027-01-01T14:30:25.954236+00:00",
+  "vacancy3": "2027-01-01T14:30:25.954236+00:00",
+  "melat_nigussie_16": "2027-01-01T14:30:25.954236+00:00"
  },
  "alerted": {},
  "live": [
@@ -31816,6 +31817,58 @@
    "em": "Ruftana Trading plc",
    "pl": "Addis Ababa",
    "tg": "#Software #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 224,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "CAPACITY BUILDING SPECIALIST",
+   "em": "Fayyaa Integrated Development Organization",
+   "pl": "Jimma",
+   "tg": "#PublicHealth #Jimma",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1646,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "CAPACITY BUILDING SPECIALIST",
+   "em": "Fayyaa Integrated Development Organization",
+   "pl": "Jimma",
+   "tg": "#PublicHealth #Jimma",
+   "sc": "ethiojobsofficial",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 482,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Senior Architect",
+   "em": "Amibara Properties",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1647,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Senior Architect",
+   "em": "Amibara Properties",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
    "sc": "freelance_ethio",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
