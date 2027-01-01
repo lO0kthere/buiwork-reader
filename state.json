@@ -15,25 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1332,
   "ngovacancy": 28,
-  "vacancy3": 23207,
+  "vacancy3": 23208,
   "melat_nigussie_16": 2934
  },
  "posted": [
-  {
-   "t": "2026-12-29T12:40:26.235792+00:00",
-   "tn": "senior macroeconomist macroeconomic modelling and forecasting",
-   "bn": "vacancy ethiopian economics association eea senior macroeconomist macroeconomic modelling and forecasting addis ababa ethiopia full time part time number required 1 salary as per the eea s pay scale attractive phd in economics or a master s degree in economics with equivalent professional experience at least 5 years of experience in macroeconomic analysis modelling and or forecasting deadline january 10 2027 read more here https eea et org vacancy senior macroeconomist macroeconomic modelling an",
-   "ln": [
-    "addis ababa ethiopia",
-    "full time part time",
-    "number required 1",
-    "read more here",
-    "senior macroeconomist macroeconomic modelling and forecasting"
-   ],
-   "ct": [],
-   "src": "vacancyforallethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-29T12:50:19.861100+00:00",
    "tn": "senior workshop foreman",
@@ -5705,26 +5690,42 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-01T12:00:25.049513+00:00",
+   "tn": "senior training expert",
+   "bn": "job title senior training expert job type on site full time work location addis ababa deadline january 7 2027 description education ma or ba degree in management business administration business management public administration development management law or other related fields experience ma 7 years of relevant experience ba 8 years of relevant experience required skills proficiency in instructional design curriculum development and training delivery possess outstanding interpersonal acumen coup",
+   "ln": [
+    "job title senior training expert",
+    "job type on site full time",
+    "national election board of ethiopia",
+    "possessing robust organizational capabilities coupled with acute analytical proficiency",
+    "proficiency in instructional design curriculum development and training delivery",
+    "required skills"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-01T11:50:16.921662+00:00",
-  "ethiojobsofficial": "2027-01-01T11:50:16.921662+00:00",
-  "ethreporterjobs": "2027-01-01T11:50:16.921662+00:00",
-  "freelance_ethio": "2027-01-01T11:50:16.921662+00:00",
-  "geezjobs_ethiopia": "2027-01-01T11:50:16.921662+00:00",
-  "Ethiojob1Vacancy": "2027-01-01T11:50:16.921662+00:00",
-  "Ethiojobs2000": "2027-01-01T11:50:16.921662+00:00",
-  "Ethiojobshubs": "2027-01-01T11:50:16.921662+00:00",
-  "ethio_job_vacancy1": "2027-01-01T11:50:16.921662+00:00",
-  "sera7": "2027-01-01T11:50:16.921662+00:00",
-  "vacancyforallethio": "2027-01-01T11:50:16.921662+00:00",
-  "josad_software": "2027-01-01T11:50:16.921662+00:00",
-  "michujobs": "2027-01-01T11:50:16.921662+00:00",
-  "ngojobethiopia": "2027-01-01T11:50:16.921662+00:00",
-  "ngovacancy": "2027-01-01T11:50:16.921662+00:00",
-  "vacancy3": "2027-01-01T11:50:16.921662+00:00",
-  "melat_nigussie_16": "2027-01-01T11:50:16.921662+00:00"
+  "etcareersjobs": "2027-01-01T12:00:25.049513+00:00",
+  "ethiojobsofficial": "2027-01-01T12:00:25.049513+00:00",
+  "ethreporterjobs": "2027-01-01T12:00:25.049513+00:00",
+  "freelance_ethio": "2027-01-01T12:00:25.049513+00:00",
+  "geezjobs_ethiopia": "2027-01-01T12:00:25.049513+00:00",
+  "Ethiojob1Vacancy": "2027-01-01T12:00:25.049513+00:00",
+  "Ethiojobs2000": "2027-01-01T12:00:25.049513+00:00",
+  "Ethiojobshubs": "2027-01-01T12:00:25.049513+00:00",
+  "ethio_job_vacancy1": "2027-01-01T12:00:25.049513+00:00",
+  "sera7": "2027-01-01T12:00:25.049513+00:00",
+  "vacancyforallethio": "2027-01-01T12:00:25.049513+00:00",
+  "josad_software": "2027-01-01T12:00:25.049513+00:00",
+  "michujobs": "2027-01-01T12:00:25.049513+00:00",
+  "ngojobethiopia": "2027-01-01T12:00:25.049513+00:00",
+  "ngovacancy": "2027-01-01T12:00:25.049513+00:00",
+  "vacancy3": "2027-01-01T12:00:25.049513+00:00",
+  "melat_nigussie_16": "2027-01-01T12:00:25.049513+00:00"
  },
  "alerted": {},
  "live": [
@@ -31259,6 +31260,32 @@
    "sc": "ethiojobsofficial",
    "pd": "1 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1186,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Senior Training Expert",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1624,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Senior Training Expert",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Business #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "1 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
