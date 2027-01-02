@@ -3,8 +3,8 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19657,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110506,
-  "geezjobs_ethiopia": 26911,
+  "freelance_ethio": 110507,
+  "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
   "Ethiojobshubs": 34072,
@@ -19,41 +19,6 @@
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:00:43.753060+00:00",
-   "tn": "",
-   "bn": "job title job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description driver contract addis ababa negotiable requirements 1 see the original post for full details",
-   "ln": [
-    "addis ababa",
-    "job title",
-    "job type on site permanent full time",
-    "see the original post for full details"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-30T07:10:28.980505+00:00",
-   "tn": "now hiring tsedey bank s c",
-   "bn": "now hiring tsedey bank s c tsedey bank s c is hiring view open roles for experienced professionals on reporter jobs categories engineering marketing economics location ethiopia available positions building construction admin engineer i collateral valuation officer i senior researcher recruitment and selection officer ii and more your career starts with a single step take it today reporter jobs find your perfect fit reporterjobs jobsinethiopia jobalert banking",
-   "ln": [
-    "and more",
-    "available positions",
-    "building construction admin engineer i",
-    "categories engineering marketing economics",
-    "collateral valuation officer i",
-    "find your perfect fit",
-    "now hiring tsedey bank s c",
-    "recruitment and selection officer ii",
-    "reporter jobs",
-    "reporterjobs jobsinethiopia jobalert banking",
-    "senior researcher"
-   ],
-   "ct": [],
-   "src": "ethreporterjobs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:10:28.980505+00:00",
    "tn": "new jobs by komari beverage jobs opportunity dec 29 2026",
@@ -5710,26 +5675,57 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-02T07:30:19.416726+00:00",
+   "tn": "village manager",
+   "bn": "job title village manager job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description vacancy announcement village manager organization zoma zoma village at entoto park location addis ababa ethiopia entoto park employment type full time reports to general manager about zo see the original post for full details zoma museum plc verified company",
+   "ln": [
+    "about zo see the original post for full details",
+    "employment type full time",
+    "job title village manager",
+    "job type on site permanent full time",
+    "organization zoma zoma village at entoto park",
+    "reports to general manager",
+    "zoma museum plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T07:30:19.416726+00:00",
+   "tn": "senior scientist digital agriculture",
+   "bn": "senior scientist digital agriculture company international livestock research institute ilri employment fulltime contract place of work addis ababa nairobi deadline date january 28 2027 26 days left job summary the senior scientist digital agriculture will lead research and development of digital and ai enabled solutions to improve smallholder farming and livestock systems the role involves designing and deploying digital technologies including artificial intelligence remote sensing iot and mach",
+   "ln": [
+    "employment fulltime contract",
+    "job summary",
+    "place of work addis ababa nairobi",
+    "senior scientist digital agriculture"
+   ],
+   "ct": [],
+   "src": "geezjobs_ethiopia",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T07:20:17.447363+00:00",
-  "ethiojobsofficial": "2027-01-02T07:20:17.447363+00:00",
-  "ethreporterjobs": "2027-01-02T07:20:17.447363+00:00",
-  "freelance_ethio": "2027-01-02T07:20:17.447363+00:00",
-  "geezjobs_ethiopia": "2027-01-02T07:20:17.447363+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T07:20:17.447363+00:00",
-  "Ethiojobs2000": "2027-01-02T07:20:17.447363+00:00",
-  "Ethiojobshubs": "2027-01-02T07:20:17.447363+00:00",
-  "ethio_job_vacancy1": "2027-01-02T07:20:17.447363+00:00",
-  "sera7": "2027-01-02T07:20:17.447363+00:00",
-  "vacancyforallethio": "2027-01-02T07:20:17.447363+00:00",
-  "josad_software": "2027-01-02T07:20:17.447363+00:00",
-  "michujobs": "2027-01-02T07:20:17.447363+00:00",
-  "ngojobethiopia": "2027-01-02T07:20:17.447363+00:00",
-  "ngovacancy": "2027-01-02T07:20:17.447363+00:00",
-  "vacancy3": "2027-01-02T07:20:17.447363+00:00",
-  "melat_nigussie_16": "2027-01-02T07:20:17.447363+00:00"
+  "etcareersjobs": "2027-01-02T07:30:19.416726+00:00",
+  "ethiojobsofficial": "2027-01-02T07:30:19.416726+00:00",
+  "ethreporterjobs": "2027-01-02T07:30:19.416726+00:00",
+  "freelance_ethio": "2027-01-02T07:30:19.416726+00:00",
+  "geezjobs_ethiopia": "2027-01-02T07:30:19.416726+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T07:30:19.416726+00:00",
+  "Ethiojobs2000": "2027-01-02T07:30:19.416726+00:00",
+  "Ethiojobshubs": "2027-01-02T07:30:19.416726+00:00",
+  "ethio_job_vacancy1": "2027-01-02T07:30:19.416726+00:00",
+  "sera7": "2027-01-02T07:30:19.416726+00:00",
+  "vacancyforallethio": "2027-01-02T07:30:19.416726+00:00",
+  "josad_software": "2027-01-02T07:30:19.416726+00:00",
+  "michujobs": "2027-01-02T07:30:19.416726+00:00",
+  "ngojobethiopia": "2027-01-02T07:30:19.416726+00:00",
+  "ngovacancy": "2027-01-02T07:30:19.416726+00:00",
+  "vacancy3": "2027-01-02T07:30:19.416726+00:00",
+  "melat_nigussie_16": "2027-01-02T07:30:19.416726+00:00"
  },
  "alerted": {},
  "live": [
@@ -30952,6 +30948,58 @@
    "sc": "freelance_ethio",
    "pd": "2 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1217,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Village Manager",
+   "em": "Zoma (Zoma Village at Entoto Park)",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1692,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Village Manager",
+   "em": "Zoma (Zoma Village at Entoto Park)",
+   "pl": "Addis Ababa",
+   "tg": "#Management #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 201,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Senior Scientist - Digital Agriculture",
+   "em": "International Livestock Research Institute (ILRI)",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1693,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Senior Scientist - Digital Agriculture",
+   "em": "International Livestock Research Institute (ILRI)",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "geezjobs_ethiopia",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
