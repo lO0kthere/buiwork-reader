@@ -3,12 +3,12 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19658,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110513,
+  "freelance_ethio": 110514,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
-  "Ethiojobshubs": 34077,
-  "ethio_job_vacancy1": 23157,
+  "Ethiojobshubs": 34079,
+  "ethio_job_vacancy1": 23158,
   "sera7": 28946,
   "vacancyforallethio": 14756,
   "josad_software": 5961,
@@ -19,55 +19,6 @@
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:50:21.594309+00:00",
-   "tn": "qa operational officer",
-   "bn": "job title qa operational officer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 8th 2027 description audit delivery hubs drivers and vendors to make sure klik standards are followed investigate delayed failed or canceled orders and create simple sops checklists to fix gaps work with other see the original post for full details klik investment plc verified company",
-   "ln": [
-    "job title qa operational officer",
-    "job type on site permanent full time",
-    "klik investment plc"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-30T07:50:21.594309+00:00",
-   "tn": "structural designer",
-   "bn": "job title structural designer job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 27th 2027 description responsible for structural analysis design detailing and technical supervision of structural components associated with interior fit out renovation modification and installation works key respo see the original post for full details wb interior verified company",
-   "ln": [
-    "job title structural designer",
-    "job type on site permanent full time",
-    "key respo see the original post for full details",
-    "wb interior"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
-  {
-   "t": "2026-12-30T08:10:23.388723+00:00",
-   "tn": "it technician",
-   "bn": "job title it technician job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 13th 2027 description sos hermann gmiener school is looking for an it technician position summary the ict technician is responsible for ensuring the effective planning implementation maintenance security continuous improvement of the school s ict infrastructure general aim see the original post for full details",
-   "ln": [
-    "general aim see the original post for full details",
-    "job title it technician",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "skilled"
-  },
-  {
-   "t": "2026-12-30T08:10:23.388723+00:00",
-   "tn": "new jobs by wagwago business group jobs opportunity dec 30 2026",
-   "bn": "new jobs by wagwago business group jobs opportunity dec 30 2026 bachelor s degree in graphic design interaction design human computer interaction computer science or a related field how to apply https elelanjobs com job ui ux designer deadline january 17th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-30T08:20:21.113158+00:00",
    "tn": "project officer",
@@ -5704,26 +5655,72 @@
    "ct": [],
    "src": "Ethiojobshubs",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:40:14.905462+00:00",
+   "tn": "chemistry teacher middle high school",
+   "bn": "job title chemistry teacher middle high school job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 20th 2027 description vacancy announcement organization zoma museum plc zoma school position chemistry teacher middle high school location mekanisa near abo mazoriya addis ababa employment type full time on see the original post for full details zoma museum plc verified company",
+   "ln": [
+    "chemistry teacher middle high school",
+    "job title chemistry teacher middle high school",
+    "job type on site permanent full time",
+    "organization zoma museum plc zoma school",
+    "zoma museum plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
+  },
+  {
+   "t": "2027-01-02T08:40:14.905462+00:00",
+   "tn": "new jobs by visionfund micro finance institution jobs opportunity jan 2 2027",
+   "bn": "new jobs by visionfund micro finance institution jobs opportunity jan 2 2027 ba degree in hr management management or related fields how to apply https elelanjobs com job human resource and admin officer deadline january 6th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:40:14.905462+00:00",
+   "tn": "new jobs by dashen bank jobs opportunity jan 2 2027",
+   "bn": "new jobs by dashen bank jobs opportunity jan 2 2027 bachelor s degree in information technology computer science computer information system software engineering or any other equivalent field how to apply https elelanjobs com job senior database administrator for head office deadline january 10 th 2027",
+   "ln": [],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:40:14.905462+00:00",
+   "tn": "korean hospital new job vacancy",
+   "bn": "korean hospital new job vacancy deadline january 8 2027 mcm comprehensive specialized hospital korean hospital invites applicants for the following positions position 1 environmental health officer required qualifications bsc degree in environmental health or environmental health sciences valid professional license in environmental health at least 2 years of relevant work experience position 2 biomedical supervisor education bachelor s degree in biomedical engineering electrical engineering or e",
+   "ln": [
+    "biomedical supervisor",
+    "environmental health officer",
+    "valid professional license in environmental health"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "health"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T08:30:24.564502+00:00",
-  "ethiojobsofficial": "2027-01-02T08:30:24.564502+00:00",
-  "ethreporterjobs": "2027-01-02T08:30:24.564502+00:00",
-  "freelance_ethio": "2027-01-02T08:30:24.564502+00:00",
-  "geezjobs_ethiopia": "2027-01-02T08:30:24.564502+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T08:30:24.564502+00:00",
-  "Ethiojobs2000": "2027-01-02T08:30:24.564502+00:00",
-  "Ethiojobshubs": "2027-01-02T08:30:24.564502+00:00",
-  "ethio_job_vacancy1": "2027-01-02T08:30:24.564502+00:00",
-  "sera7": "2027-01-02T08:30:24.564502+00:00",
-  "vacancyforallethio": "2027-01-02T08:30:24.564502+00:00",
-  "josad_software": "2027-01-02T08:30:24.564502+00:00",
-  "michujobs": "2027-01-02T08:30:24.564502+00:00",
-  "ngojobethiopia": "2027-01-02T08:30:24.564502+00:00",
-  "ngovacancy": "2027-01-02T08:30:24.564502+00:00",
-  "vacancy3": "2027-01-02T08:30:24.564502+00:00",
-  "melat_nigussie_16": "2027-01-02T08:30:24.564502+00:00"
+  "etcareersjobs": "2027-01-02T08:40:14.905462+00:00",
+  "ethiojobsofficial": "2027-01-02T08:40:14.905462+00:00",
+  "ethreporterjobs": "2027-01-02T08:40:14.905462+00:00",
+  "freelance_ethio": "2027-01-02T08:40:14.905462+00:00",
+  "geezjobs_ethiopia": "2027-01-02T08:40:14.905462+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T08:40:14.905462+00:00",
+  "Ethiojobs2000": "2027-01-02T08:40:14.905462+00:00",
+  "Ethiojobshubs": "2027-01-02T08:40:14.905462+00:00",
+  "ethio_job_vacancy1": "2027-01-02T08:40:14.905462+00:00",
+  "sera7": "2027-01-02T08:40:14.905462+00:00",
+  "vacancyforallethio": "2027-01-02T08:40:14.905462+00:00",
+  "josad_software": "2027-01-02T08:40:14.905462+00:00",
+  "michujobs": "2027-01-02T08:40:14.905462+00:00",
+  "ngojobethiopia": "2027-01-02T08:40:14.905462+00:00",
+  "ngovacancy": "2027-01-02T08:40:14.905462+00:00",
+  "vacancy3": "2027-01-02T08:40:14.905462+00:00",
+  "melat_nigussie_16": "2027-01-02T08:40:14.905462+00:00"
  },
  "alerted": {},
  "live": [
@@ -31310,6 +31307,84 @@
    "sc": "Ethiojobshubs",
    "pd": "2 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 496,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Chemistry Teacher (Middle & High School)",
+   "em": "Zoma Museum PLC – Zoma School",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1707,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Chemistry Teacher (Middle & High School)",
+   "em": "Zoma Museum PLC – Zoma School",
+   "pl": "Addis Ababa",
+   "tg": "#Teaching #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1228,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[ New ] Jobs by VisionFund Micro-Finance Institution | Jobs Opportunity Jan 2 | 2027",
+   "em": "VisionFund Micro-Finance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1708,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "[ New ] Jobs by VisionFund Micro-Finance Institution | Jobs Opportunity Jan 2 | 2027",
+   "em": "VisionFund Micro-Finance Institution",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_health",
+   "m": 230,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Korean Hospital New Job Vacancy",
+   "em": "Korean Hospital",
+   "pl": "",
+   "tg": "#PublicHealth",
+   "sc": "ethio_job_vacancy1",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1710,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Korean Hospital New Job Vacancy",
+   "em": "Korean Hospital",
+   "pl": "",
+   "tg": "#PublicHealth",
+   "sc": "ethio_job_vacancy1",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_health"
   }
  ]
 }
