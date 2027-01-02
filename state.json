@@ -1,17 +1,17 @@
 {
  "last_id": {
   "etcareersjobs": 3780,
-  "ethiojobsofficial": 19657,
+  "ethiojobsofficial": 19658,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110507,
+  "freelance_ethio": 110508,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
   "Ethiojobshubs": 34072,
-  "ethio_job_vacancy1": 23154,
+  "ethio_job_vacancy1": 23157,
   "sera7": 28946,
   "vacancyforallethio": 14756,
-  "josad_software": 5960,
+  "josad_software": 5961,
   "michujobs": 8325,
   "ngojobethiopia": 1334,
   "ngovacancy": 28,
@@ -19,59 +19,6 @@
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:10:28.980505+00:00",
-   "tn": "new jobs by komari beverage jobs opportunity dec 29 2026",
-   "bn": "new jobs by komari beverage jobs opportunity dec 29 2026 ba degree in sales marketing or any other related field from a recognized institution how to apply https elelanjobs com job regional sales manager rsm west deadline january 30th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-30T07:10:28.980505+00:00",
-   "tn": "engenderhealth ngo vacancy",
-   "bn": "engenderhealth ngo vacancy 1 position senior regional manager oromia amhara education bachelor s or master s degree in a relevant field such as public health medicine medical doctor or program management with relevant skills and experience well experienced no of positions 2 2 position regional team leader afar education bachelor s or master s degree in a relevant field such as public health medicine medical doctor or program management with relevant skills and experience well experienced https f",
-   "ln": [
-    "no of positions 2",
-    "position regional team leader afar",
-    "position senior regional manager oromia amhara",
-    "share for others"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-30T07:10:28.980505+00:00",
-   "tn": "intern",
-   "bn": "deutsche gesellschaft f r internationale zusammenarbeit giz gmbh job vacancy announcement position intern supporting the inclusion of displaced persons and host communities in ethiopia stride duty station addis ababa contract end date 31 07 2027 required qualifications competences and experience qualifications freshly graduates within the last 6 months a degree in development studies public policy social science business administration economics project management or a related field strong organ",
-   "ln": [
-    "application procedure",
-    "contract end date 31 07 2027",
-    "duty station addis ababa",
-    "excellent skills in english writing speaking listening",
-    "freshly graduates within the last 6 months"
-   ],
-   "ct": [],
-   "src": "ngojobethiopia",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-30T07:20:21.176364+00:00",
-   "tn": "laboratory technician quality control",
-   "bn": "laboratory technician quality control at luminous trading plc categories engineering fmcg manufacturing naturalsciences location woldia deadline jan 30 2027 career level junior level 1 3 years number of people required 1 requirements 2 educational qualificationsbachelor s degree bsc in food science and technology food technology applied chemistry industrial chemistry laboratory technology or related fields tvet iv or v qualification in laboratory technology food processing food science or relate",
-   "ln": [
-    "at luminous trading plc",
-    "career level junior level 1 3 years",
-    "categories engineering fmcg manufacturing naturalsciences",
-    "laboratory technician quality control",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-30T07:20:21.176364+00:00",
    "tn": "accountant",
@@ -5706,26 +5653,93 @@
    "ct": [],
    "src": "geezjobs_ethiopia",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-02T07:40:18.131764+00:00",
+   "tn": "housekeeping supervisor",
+   "bn": "job title housekeeping supervisor job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 20th 2027 description housekeeping supervisor shift based see the original post for full details zoma museum plc verified company",
+   "ln": [
+    "applicants needed female",
+    "housekeeping supervisor",
+    "job title housekeeping supervisor",
+    "job type on site permanent full time",
+    "see the original post for full details",
+    "shift based",
+    "zoma museum plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
+  },
+  {
+   "t": "2027-01-02T07:40:18.131764+00:00",
+   "tn": "career opportunity mbf real estate",
+   "bn": "career opportunity mbf real estate we are hiring sales person are you passionate about sales property marketing and building strong customer relationships mbf real estate is looking for motivated confident and results driven sales officers to join our team key responsibilities promote and market the company s real estate properties identify and develop potential customers present property projects to prospective buyers arrange property visits and follow up with clients negotiate and support prop",
+   "ln": [
+    "achieve assigned sales targets",
+    "arrange property visits and follow up with clients",
+    "build your career with mbf real estate",
+    "career opportunity mbf real estate",
+    "excellent communication and negotiation skills",
+    "identify and develop potential customers",
+    "key responsibilities",
+    "knowledge of the real estate market is an advantage",
+    "maintain strong customer relationships",
+    "negotiate and support property sales transactions",
+    "present property projects to prospective buyers",
+    "self motivated and target oriented",
+    "strong customer service skills",
+    "we are hiring sales person"
+   ],
+   "ct": [
+    "911140957"
+   ],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T07:40:18.131764+00:00",
+   "tn": "junior store and distribution officer",
+   "bn": "0 deadline january 6 2027 ethiopost invites qualified and energetic candidates for the following positions position junior store and distribution officer education and experience ba bsc degree with 0 years of experience how to apply online https ethiojobshub com ethiopost vacancy fresh graduates 10",
+   "ln": [
+    "junior store and distribution officer"
+   ],
+   "ct": [],
+   "src": "ethio_job_vacancy1",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T07:40:18.131764+00:00",
+   "tn": "senior scientist digital agriculture",
+   "bn": "senior scientist digital agriculture company international livestock research institute ilri deadline jan 28 2027 job type fulltime contract job summary the senior scientist digital agriculture will lead research and development of digital and ai enabled solutions to improve smallholder farming and livestock systems the role involves designing and deploying digital technologies including artificial intelligence remote sensing iot and machine learning to support agricultural pr geezjobs ethiopia ",
+   "ln": [
+    "job summary",
+    "job type fulltime contract",
+    "senior scientist digital agriculture"
+   ],
+   "ct": [],
+   "src": "josad_software",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T07:30:19.416726+00:00",
-  "ethiojobsofficial": "2027-01-02T07:30:19.416726+00:00",
-  "ethreporterjobs": "2027-01-02T07:30:19.416726+00:00",
-  "freelance_ethio": "2027-01-02T07:30:19.416726+00:00",
-  "geezjobs_ethiopia": "2027-01-02T07:30:19.416726+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T07:30:19.416726+00:00",
-  "Ethiojobs2000": "2027-01-02T07:30:19.416726+00:00",
-  "Ethiojobshubs": "2027-01-02T07:30:19.416726+00:00",
-  "ethio_job_vacancy1": "2027-01-02T07:30:19.416726+00:00",
-  "sera7": "2027-01-02T07:30:19.416726+00:00",
-  "vacancyforallethio": "2027-01-02T07:30:19.416726+00:00",
-  "josad_software": "2027-01-02T07:30:19.416726+00:00",
-  "michujobs": "2027-01-02T07:30:19.416726+00:00",
-  "ngojobethiopia": "2027-01-02T07:30:19.416726+00:00",
-  "ngovacancy": "2027-01-02T07:30:19.416726+00:00",
-  "vacancy3": "2027-01-02T07:30:19.416726+00:00",
-  "melat_nigussie_16": "2027-01-02T07:30:19.416726+00:00"
+  "etcareersjobs": "2027-01-02T07:40:18.131764+00:00",
+  "ethiojobsofficial": "2027-01-02T07:40:18.131764+00:00",
+  "ethreporterjobs": "2027-01-02T07:40:18.131764+00:00",
+  "freelance_ethio": "2027-01-02T07:40:18.131764+00:00",
+  "geezjobs_ethiopia": "2027-01-02T07:40:18.131764+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T07:40:18.131764+00:00",
+  "Ethiojobs2000": "2027-01-02T07:40:18.131764+00:00",
+  "Ethiojobshubs": "2027-01-02T07:40:18.131764+00:00",
+  "ethio_job_vacancy1": "2027-01-02T07:40:18.131764+00:00",
+  "sera7": "2027-01-02T07:40:18.131764+00:00",
+  "vacancyforallethio": "2027-01-02T07:40:18.131764+00:00",
+  "josad_software": "2027-01-02T07:40:18.131764+00:00",
+  "michujobs": "2027-01-02T07:40:18.131764+00:00",
+  "ngojobethiopia": "2027-01-02T07:40:18.131764+00:00",
+  "ngovacancy": "2027-01-02T07:40:18.131764+00:00",
+  "vacancy3": "2027-01-02T07:40:18.131764+00:00",
+  "melat_nigussie_16": "2027-01-02T07:40:18.131764+00:00"
  },
  "alerted": {},
  "live": [
@@ -30998,6 +31012,84 @@
    "pl": "Addis Ababa",
    "tg": "#Agriculture #AddisAbaba",
    "sc": "geezjobs_ethiopia",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 202,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Housekeeping Supervisor",
+   "em": "Zoma museum plc",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1694,
+   "k": "text",
+   "dl": "2027-01-20",
+   "ti": "Housekeeping Supervisor",
+   "em": "Zoma museum plc",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1219,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Junior Store and Distribution Officer",
+   "em": "Ethiopost",
+   "pl": "",
+   "tg": "#Logistics",
+   "sc": "ethio_job_vacancy1",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1696,
+   "k": "text",
+   "dl": "2027-01-06",
+   "ti": "Junior Store and Distribution Officer",
+   "em": "Ethiopost",
+   "pl": "",
+   "tg": "#Logistics",
+   "sc": "ethio_job_vacancy1",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 203,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Senior Scientist - Digital Agriculture",
+   "em": "International Livestock Research Institute (ILRI)",
+   "pl": "",
+   "tg": "#Agriculture",
+   "sc": "josad_software",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1697,
+   "k": "text",
+   "dl": "2027-01-28",
+   "ti": "Senior Scientist - Digital Agriculture",
+   "em": "International Livestock Research Institute (ILRI)",
+   "pl": "",
+   "tg": "#Agriculture",
+   "sc": "josad_software",
    "pd": "2 Jan 2027",
    "f": "@buiwork_skilled"
   }
