@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19655,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110502,
+  "freelance_ethio": 110503,
   "geezjobs_ethiopia": 26911,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
@@ -16,18 +16,9 @@
   "ngojobethiopia": 1334,
   "ngovacancy": 28,
   "vacancy3": 23213,
-  "melat_nigussie_16": 2935
+  "melat_nigussie_16": 2936
  },
  "posted": [
-  {
-   "t": "2026-12-30T06:50:21.821383+00:00",
-   "tn": "new jobs by walia forex trading plc jobs opportunity dec 29 2026",
-   "bn": "new jobs by walia forex trading plc jobs opportunity dec 29 2026 bachelor s degree in accounting finance economics banking and finance business administration management or related fields how to apply https elelanjobs com job forex bureau manager deadline january 8th 2027",
-   "ln": [],
-   "ct": [],
-   "src": "Ethiojobshubs",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:00:43.753060+00:00",
    "tn": "deputy general manager",
@@ -5700,26 +5691,44 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-02T06:50:22.732905+00:00",
+   "tn": "chef",
+   "bn": "job title chef job type on site part time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 8th 2027 description main role is to cook chaofan and noodle be fast and handle working under pressure have a working experience in kitchens morning shit or afternoon shift 0983680036 see the original post for full details",
+   "ln": [
+    "be fast and handle working under pressure",
+    "job title chef",
+    "job type on site part time",
+    "main role is to cook chaofan and noodle",
+    "morning shit or afternoon shift",
+    "see the original post for full details"
+   ],
+   "ct": [
+    "983680036"
+   ],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T06:30:20.196471+00:00",
-  "ethiojobsofficial": "2027-01-02T06:30:20.196471+00:00",
-  "ethreporterjobs": "2027-01-02T06:30:20.196471+00:00",
-  "freelance_ethio": "2027-01-02T06:30:20.196471+00:00",
-  "geezjobs_ethiopia": "2027-01-02T06:30:20.196471+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T06:30:20.196471+00:00",
-  "Ethiojobs2000": "2027-01-02T06:30:20.196471+00:00",
-  "Ethiojobshubs": "2027-01-02T06:30:20.196471+00:00",
-  "ethio_job_vacancy1": "2027-01-02T06:30:20.196471+00:00",
-  "sera7": "2027-01-02T06:30:20.196471+00:00",
-  "vacancyforallethio": "2027-01-02T06:30:20.196471+00:00",
-  "josad_software": "2027-01-02T06:30:20.196471+00:00",
-  "michujobs": "2027-01-02T06:30:20.196471+00:00",
-  "ngojobethiopia": "2027-01-02T06:30:20.196471+00:00",
-  "ngovacancy": "2027-01-02T06:30:20.196471+00:00",
-  "vacancy3": "2027-01-02T06:30:20.196471+00:00",
-  "melat_nigussie_16": "2027-01-02T06:30:20.196471+00:00"
+  "etcareersjobs": "2027-01-02T06:50:22.732905+00:00",
+  "ethiojobsofficial": "2027-01-02T06:50:22.732905+00:00",
+  "ethreporterjobs": "2027-01-02T06:50:22.732905+00:00",
+  "freelance_ethio": "2027-01-02T06:50:22.732905+00:00",
+  "geezjobs_ethiopia": "2027-01-02T06:50:22.732905+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T06:50:22.732905+00:00",
+  "Ethiojobs2000": "2027-01-02T06:50:22.732905+00:00",
+  "Ethiojobshubs": "2027-01-02T06:50:22.732905+00:00",
+  "ethio_job_vacancy1": "2027-01-02T06:50:22.732905+00:00",
+  "sera7": "2027-01-02T06:50:22.732905+00:00",
+  "vacancyforallethio": "2027-01-02T06:50:22.732905+00:00",
+  "josad_software": "2027-01-02T06:50:22.732905+00:00",
+  "michujobs": "2027-01-02T06:50:22.732905+00:00",
+  "ngojobethiopia": "2027-01-02T06:50:22.732905+00:00",
+  "ngovacancy": "2027-01-02T06:50:22.732905+00:00",
+  "vacancy3": "2027-01-02T06:50:22.732905+00:00",
+  "melat_nigussie_16": "2027-01-02T06:50:22.732905+00:00"
  },
  "alerted": {},
  "live": [
@@ -30864,6 +30873,32 @@
    "sc": "ethiojobsofficial",
    "pd": "2 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 200,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Chef",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1689,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "Chef",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Hospitality #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
