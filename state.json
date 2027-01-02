@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19648,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110496,
+  "freelance_ethio": 110497,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,21 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T06:00:28.313359+00:00",
-   "tn": "assistant admin and finance officer",
-   "bn": "assistant admin and finance officer at marie stopes international ethiopia categories healthcare location addis ababa deadline jan 30 2027 career level mid level 3 5 years number of people required 2 requirements qualifications and experience bachelor s degree in accounting and finance business administration or a related field with more than two years of experience skills and competencies strong numerical and analytical skills with excellent attention to detail proficient in microsoft office ap",
-   "ln": [
-    "assistant admin and finance officer",
-    "at marie stopes international ethiopia",
-    "career level mid level 3 5 years",
-    "categories healthcare",
-    "number of people required 2"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T06:00:28.313359+00:00",
    "tn": "cashier",
@@ -5685,26 +5670,41 @@
    "ct": [],
    "src": "vacancy3",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-02T04:10:20.332419+00:00",
+   "tn": "architectural physical scale model maker",
+   "bn": "job title architectural physical scale model maker job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 16th 2027 description beton model makers ethiopia we are hiring architectural model maker join ethiopia s premier architectural model making company and become part of a team committed to precision creativity and wor see the original post for full details beton trading plc verified company",
+   "ln": [
+    "beton model makers ethiopia",
+    "beton trading plc",
+    "job title architectural physical scale model maker",
+    "job type on site permanent full time",
+    "we are hiring architectural model maker"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T04:00:22.855919+00:00",
-  "ethiojobsofficial": "2027-01-02T04:00:22.855919+00:00",
-  "ethreporterjobs": "2027-01-02T04:00:22.855919+00:00",
-  "freelance_ethio": "2027-01-02T04:00:22.855919+00:00",
-  "geezjobs_ethiopia": "2027-01-02T04:00:22.855919+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T04:00:22.855919+00:00",
-  "Ethiojobs2000": "2027-01-02T04:00:22.855919+00:00",
-  "Ethiojobshubs": "2027-01-02T04:00:22.855919+00:00",
-  "ethio_job_vacancy1": "2027-01-02T04:00:22.855919+00:00",
-  "sera7": "2027-01-02T04:00:22.855919+00:00",
-  "vacancyforallethio": "2027-01-02T04:00:22.855919+00:00",
-  "josad_software": "2027-01-02T04:00:22.855919+00:00",
-  "michujobs": "2027-01-02T04:00:22.855919+00:00",
-  "ngojobethiopia": "2027-01-02T04:00:22.855919+00:00",
-  "ngovacancy": "2027-01-02T04:00:22.855919+00:00",
-  "vacancy3": "2027-01-02T04:00:22.855919+00:00",
-  "melat_nigussie_16": "2027-01-02T04:00:22.855919+00:00"
+  "etcareersjobs": "2027-01-02T04:10:20.332419+00:00",
+  "ethiojobsofficial": "2027-01-02T04:10:20.332419+00:00",
+  "ethreporterjobs": "2027-01-02T04:10:20.332419+00:00",
+  "freelance_ethio": "2027-01-02T04:10:20.332419+00:00",
+  "geezjobs_ethiopia": "2027-01-02T04:10:20.332419+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T04:10:20.332419+00:00",
+  "Ethiojobs2000": "2027-01-02T04:10:20.332419+00:00",
+  "Ethiojobshubs": "2027-01-02T04:10:20.332419+00:00",
+  "ethio_job_vacancy1": "2027-01-02T04:10:20.332419+00:00",
+  "sera7": "2027-01-02T04:10:20.332419+00:00",
+  "vacancyforallethio": "2027-01-02T04:10:20.332419+00:00",
+  "josad_software": "2027-01-02T04:10:20.332419+00:00",
+  "michujobs": "2027-01-02T04:10:20.332419+00:00",
+  "ngojobethiopia": "2027-01-02T04:10:20.332419+00:00",
+  "ngovacancy": "2027-01-02T04:10:20.332419+00:00",
+  "vacancy3": "2027-01-02T04:10:20.332419+00:00",
+  "melat_nigussie_16": "2027-01-02T04:10:20.332419+00:00"
  },
  "alerted": {},
  "live": [
@@ -30615,6 +30615,32 @@
    "sc": "vacancy3",
    "pd": "1 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 490,
+   "k": "text",
+   "dl": "2027-01-16",
+   "ti": "Architectural physical scale model maker",
+   "em": "BETON TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1678,
+   "k": "text",
+   "dl": "2027-01-16",
+   "ti": "Architectural physical scale model maker",
+   "em": "BETON TRADING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
