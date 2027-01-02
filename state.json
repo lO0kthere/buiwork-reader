@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19658,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110508,
+  "freelance_ethio": 110509,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
@@ -19,29 +19,6 @@
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:20:21.176364+00:00",
-   "tn": "accountant",
-   "bn": "we need accountant ethiovita internal speciality clinic is looking for senior accountant qualified and compassionate to join our team and support our mission position accountant experience 3 5 years employment type full time salary negotiable based on qualifications and experience key responsibilities manage daily accounting and financial transactions prepare financial reports budgets and financial statements monitor income expenses receivables and payables maintain accurate financial records an",
-   "ln": [
-    "employment type full time",
-    "good knowledge of accounting principles and financial reporting",
-    "key responsibilities",
-    "maintain accurate financial records and documentation",
-    "manage daily accounting and financial transactions",
-    "manage the overall financial operations",
-    "monitor income expenses receivables and payables",
-    "prepare financial reports budgets and financial statements",
-    "proficiency in excel and accounting software",
-    "provide financial analysis and reports to management",
-    "strong analytical skills integrity and attention to detail",
-    "support audits and ensure compliance with financial procedures",
-    "we need accountant"
-   ],
-   "ct": [],
-   "src": "Ethiojobs2000",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:20:21.176364+00:00",
    "tn": "information communication technology coordinator",
@@ -5720,26 +5697,39 @@
    "ct": [],
    "src": "josad_software",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-02T07:50:21.637973+00:00",
+   "tn": "receptionist cashier",
+   "bn": "job title receptionist cashier job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 16th 2027 description we are seeking a reliable organized and personable receptionist cashier to manage our front desk operations while handling daily cash transactions and basic financial record keeping the ideal can see the original post for full details",
+   "ln": [
+    "applicants needed female",
+    "job title receptionist cashier",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T07:40:18.131764+00:00",
-  "ethiojobsofficial": "2027-01-02T07:40:18.131764+00:00",
-  "ethreporterjobs": "2027-01-02T07:40:18.131764+00:00",
-  "freelance_ethio": "2027-01-02T07:40:18.131764+00:00",
-  "geezjobs_ethiopia": "2027-01-02T07:40:18.131764+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T07:40:18.131764+00:00",
-  "Ethiojobs2000": "2027-01-02T07:40:18.131764+00:00",
-  "Ethiojobshubs": "2027-01-02T07:40:18.131764+00:00",
-  "ethio_job_vacancy1": "2027-01-02T07:40:18.131764+00:00",
-  "sera7": "2027-01-02T07:40:18.131764+00:00",
-  "vacancyforallethio": "2027-01-02T07:40:18.131764+00:00",
-  "josad_software": "2027-01-02T07:40:18.131764+00:00",
-  "michujobs": "2027-01-02T07:40:18.131764+00:00",
-  "ngojobethiopia": "2027-01-02T07:40:18.131764+00:00",
-  "ngovacancy": "2027-01-02T07:40:18.131764+00:00",
-  "vacancy3": "2027-01-02T07:40:18.131764+00:00",
-  "melat_nigussie_16": "2027-01-02T07:40:18.131764+00:00"
+  "etcareersjobs": "2027-01-02T07:50:21.637973+00:00",
+  "ethiojobsofficial": "2027-01-02T07:50:21.637973+00:00",
+  "ethreporterjobs": "2027-01-02T07:50:21.637973+00:00",
+  "freelance_ethio": "2027-01-02T07:50:21.637973+00:00",
+  "geezjobs_ethiopia": "2027-01-02T07:50:21.637973+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T07:50:21.637973+00:00",
+  "Ethiojobs2000": "2027-01-02T07:50:21.637973+00:00",
+  "Ethiojobshubs": "2027-01-02T07:50:21.637973+00:00",
+  "ethio_job_vacancy1": "2027-01-02T07:50:21.637973+00:00",
+  "sera7": "2027-01-02T07:50:21.637973+00:00",
+  "vacancyforallethio": "2027-01-02T07:50:21.637973+00:00",
+  "josad_software": "2027-01-02T07:50:21.637973+00:00",
+  "michujobs": "2027-01-02T07:50:21.637973+00:00",
+  "ngojobethiopia": "2027-01-02T07:50:21.637973+00:00",
+  "ngovacancy": "2027-01-02T07:50:21.637973+00:00",
+  "vacancy3": "2027-01-02T07:50:21.637973+00:00",
+  "melat_nigussie_16": "2027-01-02T07:50:21.637973+00:00"
  },
  "alerted": {},
  "live": [
@@ -31092,6 +31082,32 @@
    "sc": "josad_software",
    "pd": "2 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1220,
+   "k": "text",
+   "dl": "2027-01-16",
+   "ti": "Receptionist & Cashier",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1698,
+   "k": "text",
+   "dl": "2027-01-16",
+   "ti": "Receptionist & Cashier",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
