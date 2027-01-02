@@ -3,11 +3,11 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19658,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110509,
+  "freelance_ethio": 110512,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
-  "Ethiojobshubs": 34072,
+  "Ethiojobshubs": 34073,
   "ethio_job_vacancy1": 23157,
   "sera7": 28946,
   "vacancyforallethio": 14756,
@@ -15,53 +15,10 @@
   "michujobs": 8325,
   "ngojobethiopia": 1334,
   "ngovacancy": 28,
-  "vacancy3": 23213,
+  "vacancy3": 23214,
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:20:21.176364+00:00",
-   "tn": "information communication technology coordinator",
-   "bn": "information communication technology coordinator company tsruy soap detergent factory salary as per organization scale interested and qualified applicants who fulfil the above requirements are invited to submit their application cv with supporting documents through application period 24 12 2026 to 2 1 2027 linkedin information communication technology coordinator josad tech jobs",
-   "ln": [
-    "application period 24 12 2026 to 2 1 2027",
-    "as per organization scale",
-    "information communication technology coordinator",
-    "linkedin information communication technology coordinator josad tech jobs"
-   ],
-   "ct": [],
-   "src": "josad_software",
-   "ch": "business"
-  },
-  {
-   "t": "2026-12-30T07:30:31.550956+00:00",
-   "tn": "srh officer",
-   "bn": "srh officer at premi re urgence internationale categories development projectmanagement healthcare location lalibela deadline jan 07 2027 career level mid level 3 5 years requirements required qualifications and professional experience degree in midwifery medical doctor or bsc nurse expreince in humanitarian sector 3 years required knowledge skills good computer skills including microsoft word excel and outlook background in sexual and reproductive health 3 years minimum good understanding of th",
-   "ln": [
-    "at premi re urgence internationale",
-    "career level mid level 3 5 years",
-    "categories development projectmanagement healthcare",
-    "srh officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
-  {
-   "t": "2026-12-30T07:40:25.492422+00:00",
-   "tn": "forex bureau manager",
-   "bn": "forex bureau manager at walia forex trading plc categories accounting finance economics management location addis ababa deadline jan 02 2027 career level senior 5 8 years number of people required 1 requirements qualifications and experiencebachelor s degree in accounting finance economics banking and finance business administration management or related fields master s degree is an added advantage minimum of 5 7 years of relevant work experience including at least 2 years in a supervisory or ma",
-   "ln": [
-    "at walia forex trading plc",
-    "career level senior 5 8 years",
-    "categories accounting finance economics management",
-    "forex bureau manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:40:25.492422+00:00",
    "tn": "senior engineer",
@@ -5710,26 +5667,75 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:00:26.592138+00:00",
+   "tn": "senior accountant",
+   "bn": "job title senior accountant job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 30th 2027 description a general accounting management 1 supervise daily accounting transactions and ensure accurate recording 2 review journal entries vouchers invoices and payment documents 3 maintain the see the original post for full details blue elephant fiberboard manufacturing plc verified company",
+   "ln": [
+    "a general accounting management",
+    "applicants needed female",
+    "blue elephant fiberboard manufacturing plc",
+    "job title senior accountant",
+    "job type on site permanent full time",
+    "maintain the see the original post for full details",
+    "review journal entries vouchers invoices and payment documents",
+    "supervise daily accounting transactions and ensure accurate recording"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:00:26.592138+00:00",
+   "tn": "new jobs by aggar microfinance jobs opportunity jan 2 2027",
+   "bn": "new jobs by aggar microfinance jobs opportunity jan 2 2027 1 director credit portfolio management 2 senior strategic partnership developer 3 marketing expert 4 credit and saving product developer 5 senior customer service officer 6 senior accountant 7 senior attorney 8 attorney 9 customer service officer how to apply https elelanjobs com job jobs by aggar microfinance 2027 deadline january 8th 2027",
+   "ln": [
+    "credit and saving product developer",
+    "customer service officer",
+    "director credit portfolio management",
+    "marketing expert",
+    "senior accountant",
+    "senior attorney",
+    "senior customer service officer",
+    "senior strategic partnership developer"
+   ],
+   "ct": [],
+   "src": "Ethiojobshubs",
+   "ch": "business"
+  },
+  {
+   "t": "2027-01-02T08:00:26.592138+00:00",
+   "tn": "sales head",
+   "bn": "job title sales head job type on site full time work location addis ababa deadline january 13 2027 description education ba ma degree in marketing business administration or a related field oversee the sales department to achieve revenue objectives while optimizing showroom and branch performance and cultivating strategic client relationships candidates must possess a minimum of five years of sales acumen with at least two years accrued within a leadership capacity glorious plc",
+   "ln": [
+    "glorious plc",
+    "job title sales head",
+    "job type on site full time"
+   ],
+   "ct": [],
+   "src": "vacancy3",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T07:50:21.637973+00:00",
-  "ethiojobsofficial": "2027-01-02T07:50:21.637973+00:00",
-  "ethreporterjobs": "2027-01-02T07:50:21.637973+00:00",
-  "freelance_ethio": "2027-01-02T07:50:21.637973+00:00",
-  "geezjobs_ethiopia": "2027-01-02T07:50:21.637973+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T07:50:21.637973+00:00",
-  "Ethiojobs2000": "2027-01-02T07:50:21.637973+00:00",
-  "Ethiojobshubs": "2027-01-02T07:50:21.637973+00:00",
-  "ethio_job_vacancy1": "2027-01-02T07:50:21.637973+00:00",
-  "sera7": "2027-01-02T07:50:21.637973+00:00",
-  "vacancyforallethio": "2027-01-02T07:50:21.637973+00:00",
-  "josad_software": "2027-01-02T07:50:21.637973+00:00",
-  "michujobs": "2027-01-02T07:50:21.637973+00:00",
-  "ngojobethiopia": "2027-01-02T07:50:21.637973+00:00",
-  "ngovacancy": "2027-01-02T07:50:21.637973+00:00",
-  "vacancy3": "2027-01-02T07:50:21.637973+00:00",
-  "melat_nigussie_16": "2027-01-02T07:50:21.637973+00:00"
+  "etcareersjobs": "2027-01-02T08:00:26.592138+00:00",
+  "ethiojobsofficial": "2027-01-02T08:00:26.592138+00:00",
+  "ethreporterjobs": "2027-01-02T08:00:26.592138+00:00",
+  "freelance_ethio": "2027-01-02T08:00:26.592138+00:00",
+  "geezjobs_ethiopia": "2027-01-02T08:00:26.592138+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T08:00:26.592138+00:00",
+  "Ethiojobs2000": "2027-01-02T08:00:26.592138+00:00",
+  "Ethiojobshubs": "2027-01-02T08:00:26.592138+00:00",
+  "ethio_job_vacancy1": "2027-01-02T08:00:26.592138+00:00",
+  "sera7": "2027-01-02T08:00:26.592138+00:00",
+  "vacancyforallethio": "2027-01-02T08:00:26.592138+00:00",
+  "josad_software": "2027-01-02T08:00:26.592138+00:00",
+  "michujobs": "2027-01-02T08:00:26.592138+00:00",
+  "ngojobethiopia": "2027-01-02T08:00:26.592138+00:00",
+  "ngovacancy": "2027-01-02T08:00:26.592138+00:00",
+  "vacancy3": "2027-01-02T08:00:26.592138+00:00",
+  "melat_nigussie_16": "2027-01-02T08:00:26.592138+00:00"
  },
  "alerted": {},
  "live": [
@@ -31106,6 +31112,84 @@
    "pl": "Addis Ababa",
    "tg": "#Secretary #AddisAbaba",
    "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1221,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "senior accountant",
+   "em": "BLUE ELEPHANT FIBERBOARD MANUFACTURING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1699,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "senior accountant",
+   "em": "BLUE ELEPHANT FIBERBOARD MANUFACTURING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Accounting #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1222,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by Aggar Microfinance | Jobs Opportunity Jan 2 | 2027",
+   "em": "Aggar Microfinance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1700,
+   "k": "text",
+   "dl": "2027-01-08",
+   "ti": "[ New ] Jobs by Aggar Microfinance | Jobs Opportunity Jan 2 | 2027",
+   "em": "Aggar Microfinance",
+   "pl": "",
+   "tg": "#Finance",
+   "sc": "Ethiojobshubs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1223,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Head",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "vacancy3",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1701,
+   "k": "text",
+   "dl": "2027-01-13",
+   "ti": "Sales Head",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Sales #AddisAbaba",
+   "sc": "vacancy3",
    "pd": "2 Jan 2027",
    "f": "@buiwork_business"
   }
