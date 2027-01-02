@@ -1,39 +1,24 @@
 {
  "last_id": {
   "etcareersjobs": 3780,
-  "ethiojobsofficial": 19655,
+  "ethiojobsofficial": 19656,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110503,
+  "freelance_ethio": 110504,
   "geezjobs_ethiopia": 26911,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
   "Ethiojobshubs": 34072,
   "ethio_job_vacancy1": 23154,
   "sera7": 28946,
-  "vacancyforallethio": 14755,
+  "vacancyforallethio": 14756,
   "josad_software": 5960,
   "michujobs": 8325,
   "ngojobethiopia": 1334,
   "ngovacancy": 28,
   "vacancy3": 23213,
-  "melat_nigussie_16": 2936
+  "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:00:43.753060+00:00",
-   "tn": "deputy general manager",
-   "bn": "deputy general manager at luminous trading plc categories business administration economics logistics transport supplychain fmcg manufacturing location addis ababa deadline jan 30 2027 career level senior 5 8 years number of people required 1 requirements educational qualifications master s or bachelor s degree in supply chain management economics business administration industrial management manufacturing management or related fields required experience minimum 5 8 years of relevant professiona",
-   "ln": [
-    "at luminous trading plc",
-    "career level senior 5 8 years",
-    "categories business administration economics logistics transport supplychain fmcg manufacturing",
-    "deputy general manager",
-    "number of people required 1"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:00:43.753060+00:00",
    "tn": "marketing and sales officer",
@@ -5709,26 +5694,41 @@
    ],
    "src": "freelance_ethio",
    "ch": "skilled"
+  },
+  {
+   "t": "2027-01-02T07:00:35.769805+00:00",
+   "tn": "office assistant",
+   "bn": "office assistant at hengtong wood processing plc categories admin secretarial clerical location addis ababa deadline feb 02 2027 career level junior level 1 3 years experience level 1 3 years number of people required 1 requirements job requirements and qualificationsuniversity degree or above excellent command of english with strong listening speaking reading and writing skills good communication and interpersonal skills strong organizational and time management abilities ability to work indepe",
+   "ln": [
+    "at hengtong wood processing plc",
+    "career level junior level 1 3 years",
+    "categories admin secretarial clerical",
+    "number of people required 1",
+    "office assistant"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T06:50:22.732905+00:00",
-  "ethiojobsofficial": "2027-01-02T06:50:22.732905+00:00",
-  "ethreporterjobs": "2027-01-02T06:50:22.732905+00:00",
-  "freelance_ethio": "2027-01-02T06:50:22.732905+00:00",
-  "geezjobs_ethiopia": "2027-01-02T06:50:22.732905+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T06:50:22.732905+00:00",
-  "Ethiojobs2000": "2027-01-02T06:50:22.732905+00:00",
-  "Ethiojobshubs": "2027-01-02T06:50:22.732905+00:00",
-  "ethio_job_vacancy1": "2027-01-02T06:50:22.732905+00:00",
-  "sera7": "2027-01-02T06:50:22.732905+00:00",
-  "vacancyforallethio": "2027-01-02T06:50:22.732905+00:00",
-  "josad_software": "2027-01-02T06:50:22.732905+00:00",
-  "michujobs": "2027-01-02T06:50:22.732905+00:00",
-  "ngojobethiopia": "2027-01-02T06:50:22.732905+00:00",
-  "ngovacancy": "2027-01-02T06:50:22.732905+00:00",
-  "vacancy3": "2027-01-02T06:50:22.732905+00:00",
-  "melat_nigussie_16": "2027-01-02T06:50:22.732905+00:00"
+  "etcareersjobs": "2027-01-02T07:00:35.769805+00:00",
+  "ethiojobsofficial": "2027-01-02T07:00:35.769805+00:00",
+  "ethreporterjobs": "2027-01-02T07:00:35.769805+00:00",
+  "freelance_ethio": "2027-01-02T07:00:35.769805+00:00",
+  "geezjobs_ethiopia": "2027-01-02T07:00:35.769805+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T07:00:35.769805+00:00",
+  "Ethiojobs2000": "2027-01-02T07:00:35.769805+00:00",
+  "Ethiojobshubs": "2027-01-02T07:00:35.769805+00:00",
+  "ethio_job_vacancy1": "2027-01-02T07:00:35.769805+00:00",
+  "sera7": "2027-01-02T07:00:35.769805+00:00",
+  "vacancyforallethio": "2027-01-02T07:00:35.769805+00:00",
+  "josad_software": "2027-01-02T07:00:35.769805+00:00",
+  "michujobs": "2027-01-02T07:00:35.769805+00:00",
+  "ngojobethiopia": "2027-01-02T07:00:35.769805+00:00",
+  "ngovacancy": "2027-01-02T07:00:35.769805+00:00",
+  "vacancy3": "2027-01-02T07:00:35.769805+00:00",
+  "melat_nigussie_16": "2027-01-02T07:00:35.769805+00:00"
  },
  "alerted": {},
  "live": [
@@ -30899,6 +30899,32 @@
    "sc": "freelance_ethio",
    "pd": "2 Jan 2027",
    "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1216,
+   "k": "text",
+   "dl": "2027-02-02",
+   "ti": "Office Assistant",
+   "em": "HENGTONG WOOD PROCESSING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1690,
+   "k": "text",
+   "dl": "2027-02-02",
+   "ti": "Office Assistant",
+   "em": "HENGTONG WOOD PROCESSING PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Admin #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
