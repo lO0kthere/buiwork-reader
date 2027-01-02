@@ -1,14 +1,14 @@
 {
  "last_id": {
-  "etcareersjobs": 3780,
+  "etcareersjobs": 3781,
   "ethiojobsofficial": 19663,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110518,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
-  "Ethiojobshubs": 34079,
-  "ethio_job_vacancy1": 23159,
+  "Ethiojobshubs": 34080,
+  "ethio_job_vacancy1": 23160,
   "sera7": 28951,
   "vacancyforallethio": 14756,
   "josad_software": 5962,
@@ -19,19 +19,6 @@
   "melat_nigussie_16": 2941
  },
  "posted": [
-  {
-   "t": "2026-12-30T08:40:46.546138+00:00",
-   "tn": "ict and audio visual system installation expert",
-   "bn": "job title ict and audio visual system installation expert job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 27th 2027 description responsible for the installation configuration integration testing and commissioning of ict infrastructure communication networks and audio visual systems in office buildings and interior fit ou see the original post for full details wb interior verified company",
-   "ln": [
-    "job title ict and audio visual system installation expert",
-    "job type on site permanent full time",
-    "wb interior"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "tech"
-  },
   {
    "t": "2026-12-30T08:40:46.546138+00:00",
    "tn": "project manager",
@@ -5714,26 +5701,39 @@
    "ct": [],
    "src": "josad_software",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-02T11:10:18.209113+00:00",
+   "tn": "customer service officer i",
+   "bn": "awash bank job vacancy 2027 position customer service officer i duty stations 35 registration branches across western ethiopia under assosa dembi dolo gimbi nejo gida ayana and shambu branches qualification ba degree in banking finance accounting management or economics experience minimum 1 year in the banking industry employment permanent salary as per the bank s salary scale and benefits package deadline january 7 2027 apply see details https etcareers com jobs customer service officer i 902c9",
+   "ln": [
+    "customer service officer i",
+    "employment permanent",
+    "join etcareers for more job updates"
+   ],
+   "ct": [],
+   "src": "etcareersjobs",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T11:00:49.506333+00:00",
-  "ethiojobsofficial": "2027-01-02T11:00:49.506333+00:00",
-  "ethreporterjobs": "2027-01-02T11:00:49.506333+00:00",
-  "freelance_ethio": "2027-01-02T11:00:49.506333+00:00",
-  "geezjobs_ethiopia": "2027-01-02T11:00:49.506333+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T11:00:49.506333+00:00",
-  "Ethiojobs2000": "2027-01-02T11:00:49.506333+00:00",
-  "Ethiojobshubs": "2027-01-02T11:00:49.506333+00:00",
-  "ethio_job_vacancy1": "2027-01-02T11:00:49.506333+00:00",
-  "sera7": "2027-01-02T11:00:49.506333+00:00",
-  "vacancyforallethio": "2027-01-02T11:00:49.506333+00:00",
-  "josad_software": "2027-01-02T11:00:49.506333+00:00",
-  "michujobs": "2027-01-02T11:00:49.506333+00:00",
-  "ngojobethiopia": "2027-01-02T11:00:49.506333+00:00",
-  "ngovacancy": "2027-01-02T11:00:49.506333+00:00",
-  "vacancy3": "2027-01-02T11:00:49.506333+00:00",
-  "melat_nigussie_16": "2027-01-02T11:00:49.506333+00:00"
+  "etcareersjobs": "2027-01-02T11:10:18.209113+00:00",
+  "ethiojobsofficial": "2027-01-02T11:10:18.209113+00:00",
+  "ethreporterjobs": "2027-01-02T11:10:18.209113+00:00",
+  "freelance_ethio": "2027-01-02T11:10:18.209113+00:00",
+  "geezjobs_ethiopia": "2027-01-02T11:10:18.209113+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T11:10:18.209113+00:00",
+  "Ethiojobs2000": "2027-01-02T11:10:18.209113+00:00",
+  "Ethiojobshubs": "2027-01-02T11:10:18.209113+00:00",
+  "ethio_job_vacancy1": "2027-01-02T11:10:18.209113+00:00",
+  "sera7": "2027-01-02T11:10:18.209113+00:00",
+  "vacancyforallethio": "2027-01-02T11:10:18.209113+00:00",
+  "josad_software": "2027-01-02T11:10:18.209113+00:00",
+  "michujobs": "2027-01-02T11:10:18.209113+00:00",
+  "ngojobethiopia": "2027-01-02T11:10:18.209113+00:00",
+  "ngovacancy": "2027-01-02T11:10:18.209113+00:00",
+  "vacancy3": "2027-01-02T11:10:18.209113+00:00",
+  "melat_nigussie_16": "2027-01-02T11:10:18.209113+00:00"
  },
  "alerted": {},
  "live": [
@@ -31684,6 +31684,32 @@
    "sc": "josad_software",
    "pd": "2 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1239,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Customer Service Officer I",
+   "em": "",
+   "pl": "Assosa",
+   "tg": "#CustomerService #Other",
+   "sc": "etcareersjobs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1724,
+   "k": "text",
+   "dl": "2027-01-07",
+   "ti": "Customer Service Officer I",
+   "em": "",
+   "pl": "Assosa",
+   "tg": "#CustomerService #Other",
+   "sc": "etcareersjobs",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
