@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19657,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110504,
+  "freelance_ethio": 110506,
   "geezjobs_ethiopia": 26911,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
@@ -19,20 +19,6 @@
   "melat_nigussie_16": 2937
  },
  "posted": [
-  {
-   "t": "2026-12-30T07:00:43.753060+00:00",
-   "tn": "marketing and sales officer",
-   "bn": "job title marketing and sales officer job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation 8000 etb monthly deadline january 9th 2027 description the marketing sales officer will be responsible for promoting the company s target digital ekub platform acquiring new customers establishing new ekub members and groups and increasing the company see the original post for full details afriwork recruitment verified company",
-   "ln": [
-    "afriwork recruitment",
-    "applicants needed female",
-    "job title marketing and sales officer",
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T07:00:43.753060+00:00",
    "tn": "",
@@ -5709,26 +5695,41 @@
    "ct": [],
    "src": "ethiojobsofficial",
    "ch": "business"
+  },
+  {
+   "t": "2027-01-02T07:20:17.447363+00:00",
+   "tn": "architecture",
+   "bn": "job title architecture job type on site permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 29th 2027 description architectural design and detail working drawing archicad based modeling good communication skill",
+   "ln": [
+    "archicad based modeling",
+    "architectural design and detail working drawing",
+    "good communication skill",
+    "job title architecture",
+    "job type on site permanent full time"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T07:10:19.420409+00:00",
-  "ethiojobsofficial": "2027-01-02T07:10:19.420409+00:00",
-  "ethreporterjobs": "2027-01-02T07:10:19.420409+00:00",
-  "freelance_ethio": "2027-01-02T07:10:19.420409+00:00",
-  "geezjobs_ethiopia": "2027-01-02T07:10:19.420409+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T07:10:19.420409+00:00",
-  "Ethiojobs2000": "2027-01-02T07:10:19.420409+00:00",
-  "Ethiojobshubs": "2027-01-02T07:10:19.420409+00:00",
-  "ethio_job_vacancy1": "2027-01-02T07:10:19.420409+00:00",
-  "sera7": "2027-01-02T07:10:19.420409+00:00",
-  "vacancyforallethio": "2027-01-02T07:10:19.420409+00:00",
-  "josad_software": "2027-01-02T07:10:19.420409+00:00",
-  "michujobs": "2027-01-02T07:10:19.420409+00:00",
-  "ngojobethiopia": "2027-01-02T07:10:19.420409+00:00",
-  "ngovacancy": "2027-01-02T07:10:19.420409+00:00",
-  "vacancy3": "2027-01-02T07:10:19.420409+00:00",
-  "melat_nigussie_16": "2027-01-02T07:10:19.420409+00:00"
+  "etcareersjobs": "2027-01-02T07:20:17.447363+00:00",
+  "ethiojobsofficial": "2027-01-02T07:20:17.447363+00:00",
+  "ethreporterjobs": "2027-01-02T07:20:17.447363+00:00",
+  "freelance_ethio": "2027-01-02T07:20:17.447363+00:00",
+  "geezjobs_ethiopia": "2027-01-02T07:20:17.447363+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T07:20:17.447363+00:00",
+  "Ethiojobs2000": "2027-01-02T07:20:17.447363+00:00",
+  "Ethiojobshubs": "2027-01-02T07:20:17.447363+00:00",
+  "ethio_job_vacancy1": "2027-01-02T07:20:17.447363+00:00",
+  "sera7": "2027-01-02T07:20:17.447363+00:00",
+  "vacancyforallethio": "2027-01-02T07:20:17.447363+00:00",
+  "josad_software": "2027-01-02T07:20:17.447363+00:00",
+  "michujobs": "2027-01-02T07:20:17.447363+00:00",
+  "ngojobethiopia": "2027-01-02T07:20:17.447363+00:00",
+  "ngovacancy": "2027-01-02T07:20:17.447363+00:00",
+  "vacancy3": "2027-01-02T07:20:17.447363+00:00",
+  "melat_nigussie_16": "2027-01-02T07:20:17.447363+00:00"
  },
  "alerted": {},
  "live": [
@@ -30925,6 +30926,32 @@
    "sc": "ethiojobsofficial",
    "pd": "2 Jan 2027",
    "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 494,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Architecture",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1691,
+   "k": "text",
+   "dl": "2027-01-29",
+   "ti": "Architecture",
+   "em": "",
+   "pl": "Addis Ababa",
+   "tg": "#Architecture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
