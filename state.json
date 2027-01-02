@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19659,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110514,
+  "freelance_ethio": 110515,
   "geezjobs_ethiopia": 26912,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67167,
@@ -16,24 +16,9 @@
   "ngojobethiopia": 1334,
   "ngovacancy": 28,
   "vacancy3": 23214,
-  "melat_nigussie_16": 2937
+  "melat_nigussie_16": 2938
  },
  "posted": [
-  {
-   "t": "2026-12-30T08:20:21.113158+00:00",
-   "tn": "project officer",
-   "bn": "project officer at ilanga categories socialsciences communityservice location adigrat deadline jan 30 2027 career level mid level 3 5 years number of people required 1 requirements requirements ba ma in social work sociology psychology or related field with 4 years for bachelor holder or 2 years for masters holder professional experience in social work or related fields must speak the tigrigna amharic and english language fluently must be a person with effective communication skills integrity et",
-   "ln": [
-    "at ilanga",
-    "career level mid level 3 5 years",
-    "categories socialsciences communityservice",
-    "number of people required 1",
-    "project officer"
-   ],
-   "ct": [],
-   "src": "ethiojobsofficial",
-   "ch": "health"
-  },
   {
    "t": "2026-12-30T08:20:21.113158+00:00",
    "tn": "senior hr officer",
@@ -5701,26 +5686,39 @@
    "ct": [],
    "src": "ethio_job_vacancy1",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-02T09:00:24.140033+00:00",
+   "tn": "regional cupper quality control local language guji yirgacheffe jimma sidama limmu",
+   "bn": "job title regional cupper quality control local language guji yirgacheffe jimma sidama limmu job type hybrid permanent full time work location addis ababa ethiopia salary compensation monthly deadline january 30th 2027 description communication skill english and local language education qualification bachelor s degree plant science agronomy horticulture crop scienceonly duty stations guji yirgacheffe jimma sidama limmu see the original post for full details letsequoia coffee export one member pl",
+   "ln": [
+    "communication skill english and local language",
+    "job type hybrid permanent full time",
+    "letsequoia coffee export one member plc"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "skilled"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T08:50:35.358582+00:00",
-  "ethiojobsofficial": "2027-01-02T08:50:35.358582+00:00",
-  "ethreporterjobs": "2027-01-02T08:50:35.358582+00:00",
-  "freelance_ethio": "2027-01-02T08:50:35.358582+00:00",
-  "geezjobs_ethiopia": "2027-01-02T08:50:35.358582+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T08:50:35.358582+00:00",
-  "Ethiojobs2000": "2027-01-02T08:50:35.358582+00:00",
-  "Ethiojobshubs": "2027-01-02T08:50:35.358582+00:00",
-  "ethio_job_vacancy1": "2027-01-02T08:50:35.358582+00:00",
-  "sera7": "2027-01-02T08:50:35.358582+00:00",
-  "vacancyforallethio": "2027-01-02T08:50:35.358582+00:00",
-  "josad_software": "2027-01-02T08:50:35.358582+00:00",
-  "michujobs": "2027-01-02T08:50:35.358582+00:00",
-  "ngojobethiopia": "2027-01-02T08:50:35.358582+00:00",
-  "ngovacancy": "2027-01-02T08:50:35.358582+00:00",
-  "vacancy3": "2027-01-02T08:50:35.358582+00:00",
-  "melat_nigussie_16": "2027-01-02T08:50:35.358582+00:00"
+  "etcareersjobs": "2027-01-02T09:00:24.140033+00:00",
+  "ethiojobsofficial": "2027-01-02T09:00:24.140033+00:00",
+  "ethreporterjobs": "2027-01-02T09:00:24.140033+00:00",
+  "freelance_ethio": "2027-01-02T09:00:24.140033+00:00",
+  "geezjobs_ethiopia": "2027-01-02T09:00:24.140033+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T09:00:24.140033+00:00",
+  "Ethiojobs2000": "2027-01-02T09:00:24.140033+00:00",
+  "Ethiojobshubs": "2027-01-02T09:00:24.140033+00:00",
+  "ethio_job_vacancy1": "2027-01-02T09:00:24.140033+00:00",
+  "sera7": "2027-01-02T09:00:24.140033+00:00",
+  "vacancyforallethio": "2027-01-02T09:00:24.140033+00:00",
+  "josad_software": "2027-01-02T09:00:24.140033+00:00",
+  "michujobs": "2027-01-02T09:00:24.140033+00:00",
+  "ngojobethiopia": "2027-01-02T09:00:24.140033+00:00",
+  "ngovacancy": "2027-01-02T09:00:24.140033+00:00",
+  "vacancy3": "2027-01-02T09:00:24.140033+00:00",
+  "melat_nigussie_16": "2027-01-02T09:00:24.140033+00:00"
  },
  "alerted": {},
  "live": [
@@ -31385,6 +31383,32 @@
    "sc": "ethio_job_vacancy1",
    "pd": "2 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_skilled",
+   "m": 204,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Regional Cupper & Quality Control( local Language) Guji,Yirgacheffe,Jimma, Sidama, ,Limmu",
+   "em": "LetSequoia Coffee Export One Member PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1711,
+   "k": "text",
+   "dl": "2027-01-30",
+   "ti": "Regional Cupper & Quality Control( local Language) Guji,Yirgacheffe,Jimma, Sidama, ,Limmu",
+   "em": "LetSequoia Coffee Export One Member PLC",
+   "pl": "Addis Ababa",
+   "tg": "#Agriculture #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_skilled"
   }
  ]
 }
