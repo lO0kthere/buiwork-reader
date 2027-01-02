@@ -1,7 +1,7 @@
 {
  "last_id": {
   "etcareersjobs": 3780,
-  "ethiojobsofficial": 19654,
+  "ethiojobsofficial": 19655,
   "ethreporterjobs": 4104,
   "freelance_ethio": 110502,
   "geezjobs_ethiopia": 26911,
@@ -19,17 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T06:50:21.821383+00:00",
-   "tn": "experienced sales representative",
-   "bn": "job title experienced sales representative job type on site permanent full time work location addis ababa ethiopia salary compensation 10 000 etb monthly deadline january 13th 2027 description yehulu enat trading plc is hiring 10 experienced sales representatives to expand our cosmetics and wholesale distribution network across addis ababa this role combines active field visits with office see the original post for full details",
-   "ln": [
-    "job type on site permanent full time"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T06:50:21.821383+00:00",
    "tn": "new jobs by walia forex trading plc jobs opportunity dec 29 2026",
@@ -5698,26 +5687,39 @@
    "ct": [],
    "src": "vacancyforallethio",
    "ch": "health"
+  },
+  {
+   "t": "2027-01-02T06:30:20.196471+00:00",
+   "tn": "chemist",
+   "bn": "chemist at awash wine share company categories fmcg manufacturing qualityassurance location addis ababa deadline jan 31 2027 career level junior level 1 3 years number of people required 1 requirements education bsc degree in applied chemistry or process engineering or food process engineering and harvesting or industrial chemistry or food science or related fields experience 2 years of work experience in process engineering or optimizing winemaking processes or related activities",
+   "ln": [
+    "career level junior level 1 3 years",
+    "categories fmcg manufacturing qualityassurance",
+    "number of people required 1"
+   ],
+   "ct": [],
+   "src": "ethiojobsofficial",
+   "ch": "tech"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T06:20:17.000271+00:00",
-  "ethiojobsofficial": "2027-01-02T06:20:17.000271+00:00",
-  "ethreporterjobs": "2027-01-02T06:20:17.000271+00:00",
-  "freelance_ethio": "2027-01-02T06:20:17.000271+00:00",
-  "geezjobs_ethiopia": "2027-01-02T06:20:17.000271+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T06:20:17.000271+00:00",
-  "Ethiojobs2000": "2027-01-02T06:20:17.000271+00:00",
-  "Ethiojobshubs": "2027-01-02T06:20:17.000271+00:00",
-  "ethio_job_vacancy1": "2027-01-02T06:20:17.000271+00:00",
-  "sera7": "2027-01-02T06:20:17.000271+00:00",
-  "vacancyforallethio": "2027-01-02T06:20:17.000271+00:00",
-  "josad_software": "2027-01-02T06:20:17.000271+00:00",
-  "michujobs": "2027-01-02T06:20:17.000271+00:00",
-  "ngojobethiopia": "2027-01-02T06:20:17.000271+00:00",
-  "ngovacancy": "2027-01-02T06:20:17.000271+00:00",
-  "vacancy3": "2027-01-02T06:20:17.000271+00:00",
-  "melat_nigussie_16": "2027-01-02T06:20:17.000271+00:00"
+  "etcareersjobs": "2027-01-02T06:30:20.196471+00:00",
+  "ethiojobsofficial": "2027-01-02T06:30:20.196471+00:00",
+  "ethreporterjobs": "2027-01-02T06:30:20.196471+00:00",
+  "freelance_ethio": "2027-01-02T06:30:20.196471+00:00",
+  "geezjobs_ethiopia": "2027-01-02T06:30:20.196471+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T06:30:20.196471+00:00",
+  "Ethiojobs2000": "2027-01-02T06:30:20.196471+00:00",
+  "Ethiojobshubs": "2027-01-02T06:30:20.196471+00:00",
+  "ethio_job_vacancy1": "2027-01-02T06:30:20.196471+00:00",
+  "sera7": "2027-01-02T06:30:20.196471+00:00",
+  "vacancyforallethio": "2027-01-02T06:30:20.196471+00:00",
+  "josad_software": "2027-01-02T06:30:20.196471+00:00",
+  "michujobs": "2027-01-02T06:30:20.196471+00:00",
+  "ngojobethiopia": "2027-01-02T06:30:20.196471+00:00",
+  "ngovacancy": "2027-01-02T06:30:20.196471+00:00",
+  "vacancy3": "2027-01-02T06:30:20.196471+00:00",
+  "melat_nigussie_16": "2027-01-02T06:30:20.196471+00:00"
  },
  "alerted": {},
  "live": [
@@ -30836,6 +30838,32 @@
    "sc": "vacancyforallethio",
    "pd": "2 Jan 2027",
    "f": "@buiwork_health"
+  },
+  {
+   "c": "@buiwork_tech",
+   "m": 493,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Chemist",
+   "em": "Awash Wine Share company",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1688,
+   "k": "text",
+   "dl": "2027-01-31",
+   "ti": "Chemist",
+   "em": "Awash Wine Share company",
+   "pl": "Addis Ababa",
+   "tg": "#Mechanical #AddisAbaba",
+   "sc": "ethiojobsofficial",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_tech"
   }
  ]
 }
