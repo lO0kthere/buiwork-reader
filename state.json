@@ -3,7 +3,7 @@
   "etcareersjobs": 3780,
   "ethiojobsofficial": 19648,
   "ethreporterjobs": 4104,
-  "freelance_ethio": 110498,
+  "freelance_ethio": 110499,
   "geezjobs_ethiopia": 26908,
   "Ethiojob1Vacancy": 45736,
   "Ethiojobs2000": 67165,
@@ -19,25 +19,6 @@
   "melat_nigussie_16": 2935
  },
  "posted": [
-  {
-   "t": "2026-12-30T06:00:28.313359+00:00",
-   "tn": "cashier",
-   "bn": "job title cashier job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 27th 2027 description basic computer and cash handling skills good communication and customer service skills honest responsible and detail oriented receive cash and process customer payments issue rec see the original post for full details ficom business plc verified company",
-   "ln": [
-    "applicants needed female",
-    "basic computer and cash handling skills",
-    "ficom business plc",
-    "good communication and customer service skills",
-    "honest responsible and detail oriented",
-    "issue rec see the original post for full details",
-    "job title cashier",
-    "job type on site permanent full time",
-    "receive cash and process customer payments"
-   ],
-   "ct": [],
-   "src": "freelance_ethio",
-   "ch": "business"
-  },
   {
    "t": "2026-12-30T06:10:22.602796+00:00",
    "tn": "architect",
@@ -5685,26 +5666,42 @@
    "ct": [],
    "src": "freelance_ethio",
    "ch": "tech"
+  },
+  {
+   "t": "2027-01-02T04:40:19.761439+00:00",
+   "tn": "reception and and translater urgent",
+   "bn": "job title reception and and translater urgent job type on site permanent full time work location addis ababa ethiopia applicants needed female salary compensation monthly deadline january 14th 2027 description job description job summary we are looking for a professional friendly and customer oriented receptionist and telephone operator to manage front desk operations handle incoming and outgoing teleph see the original post for full details mubarek ahmed hussen verified company",
+   "ln": [
+    "applicants needed female",
+    "job description",
+    "job summary",
+    "job title reception and and translater urgent",
+    "job type on site permanent full time",
+    "mubarek ahmed hussen"
+   ],
+   "ct": [],
+   "src": "freelance_ethio",
+   "ch": "business"
   }
  ],
  "seen_ok": {
-  "etcareersjobs": "2027-01-02T04:30:27.624848+00:00",
-  "ethiojobsofficial": "2027-01-02T04:30:27.624848+00:00",
-  "ethreporterjobs": "2027-01-02T04:30:27.624848+00:00",
-  "freelance_ethio": "2027-01-02T04:30:27.624848+00:00",
-  "geezjobs_ethiopia": "2027-01-02T04:30:27.624848+00:00",
-  "Ethiojob1Vacancy": "2027-01-02T04:30:27.624848+00:00",
-  "Ethiojobs2000": "2027-01-02T04:30:27.624848+00:00",
-  "Ethiojobshubs": "2027-01-02T04:30:27.624848+00:00",
-  "ethio_job_vacancy1": "2027-01-02T04:30:27.624848+00:00",
-  "sera7": "2027-01-02T04:30:27.624848+00:00",
-  "vacancyforallethio": "2027-01-02T04:30:27.624848+00:00",
-  "josad_software": "2027-01-02T04:30:27.624848+00:00",
-  "michujobs": "2027-01-02T04:30:27.624848+00:00",
-  "ngojobethiopia": "2027-01-02T04:30:27.624848+00:00",
-  "ngovacancy": "2027-01-02T04:30:27.624848+00:00",
-  "vacancy3": "2027-01-02T04:30:27.624848+00:00",
-  "melat_nigussie_16": "2027-01-02T04:30:27.624848+00:00"
+  "etcareersjobs": "2027-01-02T04:40:19.761439+00:00",
+  "ethiojobsofficial": "2027-01-02T04:40:19.761439+00:00",
+  "ethreporterjobs": "2027-01-02T04:40:19.761439+00:00",
+  "freelance_ethio": "2027-01-02T04:40:19.761439+00:00",
+  "geezjobs_ethiopia": "2027-01-02T04:40:19.761439+00:00",
+  "Ethiojob1Vacancy": "2027-01-02T04:40:19.761439+00:00",
+  "Ethiojobs2000": "2027-01-02T04:40:19.761439+00:00",
+  "Ethiojobshubs": "2027-01-02T04:40:19.761439+00:00",
+  "ethio_job_vacancy1": "2027-01-02T04:40:19.761439+00:00",
+  "sera7": "2027-01-02T04:40:19.761439+00:00",
+  "vacancyforallethio": "2027-01-02T04:40:19.761439+00:00",
+  "josad_software": "2027-01-02T04:40:19.761439+00:00",
+  "michujobs": "2027-01-02T04:40:19.761439+00:00",
+  "ngojobethiopia": "2027-01-02T04:40:19.761439+00:00",
+  "ngovacancy": "2027-01-02T04:40:19.761439+00:00",
+  "vacancy3": "2027-01-02T04:40:19.761439+00:00",
+  "melat_nigussie_16": "2027-01-02T04:40:19.761439+00:00"
  },
  "alerted": {},
  "live": [
@@ -30641,6 +30638,32 @@
    "sc": "freelance_ethio",
    "pd": "2 Jan 2027",
    "f": "@buiwork_tech"
+  },
+  {
+   "c": "@buiwork_business",
+   "m": 1213,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Reception and and translater(Urgent)",
+   "em": "MUBAREK AHMED HUSSEN",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
+  },
+  {
+   "c": "@buiwork_hub",
+   "m": 1679,
+   "k": "text",
+   "dl": "2027-01-14",
+   "ti": "Reception and and translater(Urgent)",
+   "em": "MUBAREK AHMED HUSSEN",
+   "pl": "Addis Ababa",
+   "tg": "#Secretary #AddisAbaba",
+   "sc": "freelance_ethio",
+   "pd": "2 Jan 2027",
+   "f": "@buiwork_business"
   }
  ]
 }
